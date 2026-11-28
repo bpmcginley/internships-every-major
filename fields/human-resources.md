@@ -1,6 +1,6 @@
 # Human Resources: Summer 2027 Internships
 
-60 open Summer 2027 human resources roles, newest first (all 60). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 138 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
+60 open Summer 2027 human resources roles, newest first (all 60). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 134 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -8,9 +8,9 @@
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Human Resources | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Human-Resources-MD-21230/1434321700/) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | HR Intern - Summer 2027 | Grapeland, TX |  | Nov 23 | [Apply](https://jobs.nucor.com/job/Grapeland-HR-Intern-Summer-2027-TX-75844/1453220100/) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | Talent & HR Intern | Rock Hill, SC |  | Nov 23 | [Apply](https://jobs.nucor.com/job/Rock-Hill-Talent-&-HR-Intern-SC-29730/1453146400/) |
-| [Piper Sandler](https://internscout.org/internships/at/piper-sandler/) | 2027 Campus Recruiting - Investment Banking Summer Associate - Charlotte | Charlotte #2, NC |  | Nov 20 | [Apply](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Charlotte-2-NC/XMLNAME-2027-Campus-Recruiting---Investment-Banking-Summer-Associate---Charlotte_R-100658) |
 | [Rocket Lab](https://internscout.org/internships/at/rocket-lab/) | Total Rewards Intern Summer 2027 | Long Beach, CA |  | Nov 19 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8208976003) |
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, Human Resources (Summer 2027) | Montgomery, Alabama +5 | \$18.40 per hour | Nov 19 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8955457002) |
+| [Piper Sandler](https://internscout.org/internships/at/piper-sandler/) | 2027 Campus Recruiting - Investment Banking Summer Associate - Charlotte | Charlotte #2, NC | \$175,000 per year | Nov 19 | [Apply](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Charlotte-2-NC/XMLNAME-2027-Campus-Recruiting---Investment-Banking-Summer-Associate---Charlotte_R-100658) |
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Summer Internship, Human Resources - Compensation | New York, NY |  | Nov 19 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/92295) |
 | [Mom's Meals](https://internscout.org/internships/at/mom-s-meals/) | Human Resources - Talent Acquisition Intern | Ankeny, IA |  | Nov 18 | [Apply](https://jobs.lever.co/momsmeals/bb119578-f24c-4245-9437-55265d96adcb/apply) |
 | [Mom's Meals](https://internscout.org/internships/at/mom-s-meals/) | Human Resources - Total Rewards Intern | Ankeny, IA |  | Nov 18 | [Apply](https://jobs.lever.co/momsmeals/4c23e842-eab0-4517-95e8-3fa8079a6657/apply) |

@@ -1,10 +1,11 @@
 # Math: Summer 2027 Internships
 
-11 open Summer 2027 math roles, newest first (all 11). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 17 math internships on InternScout](https://internscout.org/internships/math/)
+12 open Summer 2027 math roles, newest first (all 12). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 18 math internships on InternScout](https://internscout.org/internships/math/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | Sanofi | NCES Statistician Expert Intern, AI | Cambridge, MA |  | Nov 25 | [Apply](https://go.vansh.nyc/1L9) |
+| Sanofi | NCES Statistician Intern | Cambridge, MA |  | Nov 24 | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Intern-NCES-statistician-expert-in-AI-Cambridge-MA_R2865668) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Data Science / Biostatistician Intern | Detroit, MI |  | Nov 12 | [Apply](https://go.vansh.nyc/1xL) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Epidemiology / Biostatistics Intern | Detroit, MI |  | Oct 6 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14949) |
 | [SCOR](https://internscout.org/internships/at/scor/) | Actuarial Intern | Charlotte, North Carolina |  | Sep 25 | [Apply](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5435) |

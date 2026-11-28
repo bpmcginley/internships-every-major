@@ -1,6 +1,6 @@
 # Marketing: Summer 2027 Internships
 
-134 open Summer 2027 marketing roles, newest first (all 134). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 385 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+134 open Summer 2027 marketing roles, newest first (all 134). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 381 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -11,6 +11,7 @@
 | [Fortive](https://internscout.org/internships/at/fortive/) | AI Enablement Intern- Marketing | Everett, WA |  | Nov 25 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10795) |
 | [Lunar Outpost](https://internscout.org/internships/at/lunar-outpost/) | Marketing Intern - Summer 2027 | Golden, Colorado |  | Nov 25 | [Apply](https://lunaroutpost.bamboohr.com/careers/421) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Marketing and Communications | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Marketing-and-Communications-MD-21230/1434386400/) |
+| [Philips](https://internscout.org/internships/at/philips/) | Marketing Operations Analyst Intern | Cambridge, MA |  | Nov 24 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Intern---Marketing-Operations---Cambridge--MA---Summer-2027_593642) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Summer 2027 Intern-Marketing Operations | Detroit, MI |  | Nov 24 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15206) |
 | [Emergent Holdings](https://internscout.org/internships/at/emergent-holdings/) | Summer 2027 Intern-Member Marketing | Detroit, MI | Paid | Nov 24 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15144) |
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Marketing Intern IS \| Summer 2027 | Deer Park, TX | \$20/hour | Nov 24 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/167976) |
@@ -24,12 +25,12 @@
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Technical Marketing Engineering Intern, Digital Biology and Scientific Computing | Santa Clara, CA |  | Nov 21 | [Apply](https://go.vansh.nyc/1Gd) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | 2027 (Summer) Marketing Events Logistics Intern | Somerville, MA | \$1,050 | Nov 20 | [Apply](https://careers.formlabs.com/job/8400561/apply/?gh_jid=8400561) |
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Intern - Growth Operations Intern - Fanatics Collect | New York, NY, United States | Paid | Nov 20 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4515600009) |
-| [NVIDIA](https://internscout.org/internships/at/nvidia/) | Technical Marketing Engineer Intern - Digital Biology and Scientific Computing | Santa Clara, CA |  | Nov 20 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--Digital-Biology-and-Scientific-Computing---Summer-2027_JR2029793) |
 | [DTCC](https://internscout.org/internships/at/dtcc/) | Marketing & Communications Intern \[2027 Internship Program\] | Jersey City, NJ |  | Nov 20 | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215290) |
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Summer 2027: Employer Brand Intern (June to August) | Needham, MA, United States |  | Nov 19 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726787006) |
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Brand and Communications - Summer 2027 Intern | New York, New York, United States | \$43.50 per hour | Nov 19 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8949799002) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Product Marketing Intern | Kirkland, WA | Paid | Nov 19 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Product-Marketing-Intern-WA-98033/1450066433/) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | 2027 (Summer) Marketing - Social Media Intern | Somerville, MA | \$1,050 | Nov 18 | [Apply](https://careers.formlabs.com/job/8400491/apply/?gh_jid=8400491) |
+| [CVS Health](https://internscout.org/internships/at/cvs-health/) | Store Brands Corporate Internship | Woonsocket, RI |  | Nov 18 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Store-Brands-Corporate-Internship---Summer-2027_R1106847) |
 | [Thorlabs](https://internscout.org/internships/at/thorlabs/) | Summer 2027 Technical Marketing Internship | Newton, New Jersey | \$20.00 - \$25.00 per hour | Nov 18 | [Apply](https://apply.workable.com/j/FD5D518250/apply) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Marketing Communications Intern | Kirkland, WA | Paid | Nov 18 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Marketing-Communications-Intern-WA-98033/1449526133/) |
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Content and Social Media Marketing Intern | San Francisco, CA - US +1 | \$30/hour | Nov 17 | [Apply](https://jobs.ashbyhq.com/Crusoe/c73e5d49-fcc0-4a27-97aa-020183b9002c/application) |
@@ -38,6 +39,7 @@
 | [Thorlabs](https://internscout.org/internships/at/thorlabs/) | Summer 2027 Marketing Internship | Newton, New Jersey | \$20.00 - \$25.00 per hour | Nov 17 | [Apply](https://apply.workable.com/j/5D42612F30/apply) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Wisconsin Health Plan) – Summer 2027 (Undergraduate) | WI |  | Nov 17 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040147) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Product Marketing Intern | Costa Mesa, California, United States | Paid | Nov 16 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5261735007?gh_jid=5261735007) |
+| L.L.Bean | Marketing Analytics Intern | Freeport, ME |  | Nov 16 | [Apply](https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Marketing-Analytics-Intern--Summer-2027-_JR11305) |
 | [W.W. Grainger](https://internscout.org/internships/at/w-w-grainger/) | Customer Experience Intern | Thornhill, Vaughan, ON, Canada |  | Nov 13 | [Apply](https://jobs.grainger.com/Canada/job/THORNHILL-GCAN-Customer-Experience-Intern-ON-L3T-7W8/1450621700/?ats=successfactors) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Brand Marketing Intern | Costa Mesa, California, United States | Paid | Nov 13 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5261731007?gh_jid=5261731007) |
 | Epiroc | Intern - Product Application & Marketing Engineer (Summer 2027) | Garland, TX |  | Nov 13 | [Apply](https://www.careerprofile.epiroc.com/job/Garland-Intern-Product-Application-&-Marketing-Engineer-%28Summer-2027%29-TX-75040/1457345533/) |
@@ -60,7 +62,7 @@
 | Uline | Marketing Intern | Waukegan, IL +4 |  | Nov 5 | [Apply](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Marketing-Internship---Summer-2027_R268946) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Nebraska Health Plan) – Summer 2027 (Undergraduate) | NE |  | Nov 4 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040148) |
 | Prologis | IT Customer Experience Technologies Intern | Denver, CO |  | Nov 4 | [Apply](https://go.vansh.nyc/1gs) |
-| [Tria Federal](https://internscout.org/internships/at/tria-federal/) | Summer Internship Program - Growth Operations | Arlington, VA +1 |  | Nov 2 | [Apply](https://triafed.com/jobs/?gh_jid=5470246008) |
+| [Tria Federal](https://internscout.org/internships/at/tria-federal/) | Growth Operations Intern | Arlington County, Arlington, VA |  | Nov 2 | [Apply](https://triafed.com/jobs/?gh_jid=5470246008) |
 | [ParetoHealth](https://internscout.org/internships/at/paretohealth/) | Growth Operations Summer Intern | Philadelphia, Pennsylvania, United States |  | Nov 2 | [Apply](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4726002006) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Data Science Project Intern, Advertisement | San Jose, CA |  | Nov 1 | [Apply](https://go.vansh.nyc/18k) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Enterprise Platform Technical Marketing Engineer Intern | Santa Clara, CA |  | Oct 31 | [Apply](https://go.vansh.nyc/12a) |
@@ -69,7 +71,6 @@
 | OTTO Engineering | Embedded Software Intern, Communications | Carpentersville, IL |  | Oct 30 | [Apply](https://go.vansh.nyc/122) |
 | [Boston Scientific](https://internscout.org/internships/at/boston-scientific/) | MBA Marketing Internship Summer 2027 (Minnesota)) | Arden Hills, MN |  | Oct 24 | [Apply](https://bostonscientific.eightfold.ai/careers/job/563602813832514) |
 | [Legrand](https://internscout.org/internships/at/legrand/) | Product Marketing Intern (Summer 2027) | West Hartford, CT |  | Oct 23 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1640) |
-| Together AI | Growth Marketing Intern (Summer 2027) | San Francisco | \$41/hr | Oct 22 | [Apply](https://job-boards.greenhouse.io/togetherai/jobs/5270409007) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Information Communications Technology (ICT ) Intern - Buildings (Summer 2027) | Lynnwood, WA |  | Oct 22 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008438) |
 | Allstate | Product Management Advertising Intern | Illinois |  | Oct 21 | [Apply](https://allstate.wd5.myworkdayjobs.com/sourcing_event/job/USA---IL-Remote/Arity---Product-Management-Advertising-Intern_R36280) |
 | [Amplify](https://internscout.org/internships/at/amplify/) | Summer 2027: Marketing Intern | Remote |  | Oct 19 | [Apply](https://jobs.ashbyhq.com/amplify/c99b2457-451b-4a7b-a874-e50b955288f5/application) |
@@ -78,7 +79,6 @@
 | [Ricoh](https://internscout.org/internships/at/ricoh/) | Software Engineer Intern, Graphic Communications | Boulder, CO |  | Oct 19 | [Apply](https://go.vansh.nyc/Vl) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce User Growth | Seattle, WA |  | Oct 14 | [Apply](https://lifeattiktok.com/search/7694357619162532149) |
 | [Mom's Meals](https://internscout.org/internships/at/mom-s-meals/) | Marketing Intern | Ankeny, IA |  | Oct 14 | [Apply](https://jobs.lever.co/momsmeals/c5ce94ba-f7a4-4fad-bb91-c0c97355d534/apply) |
-| Kyndryl | Marketing Intern - Marketing Analysis | NYC |  | Oct 9 | [Apply](https://kyndryl.wd5.myworkdayjobs.com/KyndrylEarlyCareers/job/New-York-NY-USA/Marketing-Internship--Marketing-Analysis_R-70007-1) |
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Summer Internship – Customer & Digital Growth, Insights and Platforms – Data Systems | New York, NY +1 |  | Oct 6 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/93388) |
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Summer Internship – Consumer Insights: Customer & Digital Intelligence and Analytics | New York, NY +1 |  | Oct 6 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/93380) |
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 MBA Internship – Customer & Digital Growth, Insights and Platforms – Strategy | New York, NY |  | Oct 6 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/93384) |
@@ -104,9 +104,9 @@
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Marketing, Creative & eCommerce Intern Summer Opportunities (May-Aug 2027) | Needham, MA, United States | Paid | Sep 17 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713883006) |
 | Watts Water | Product Marketing Data Analyst Intern | North Andover, MA |  | Sep 17 | [Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/North-Andover-MA/Product-Data-Analyst--Marketing-Intern_10017538) |
 | [Emergent Holdings](https://internscout.org/internships/at/emergent-holdings/) | Summer 2027 Intern - Program Oversight/Marketing Compliance | Detroit, MI | Paid | Sep 16 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/14772) |
+| [National Life](https://internscout.org/internships/at/national-life/) | Market Research Intern | Montpelier, VT +1 |  | Sep 14 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009) |
 | [National Life](https://internscout.org/internships/at/national-life/) | Digital Marketing Intern – Summer 2027 | Addison, TX +1 | Paid | Sep 14 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403684009) |
 | [National Life](https://internscout.org/internships/at/national-life/) | Customer Experience and Transformation Intern – Summer 2027 | Addison, TX +1 | Paid | Sep 14 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403604009) |
-| [National Life](https://internscout.org/internships/at/national-life/) | Market Research Intern – Summer 2027 | Addison, TX +1 | Paid | Sep 14 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Marketing Intern (Remote) | Annapolis, Maryland |  | Sep 14 | [Apply](https://jobs.constellationenergy.com/jobs/138719) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Communications Intern (Baltimore, MD) | Baltimore, Maryland |  | Sep 12 | [Apply](https://jobs.constellationenergy.com/jobs/138732) |
 | [ibotta](https://internscout.org/internships/at/ibotta/) | D2C Marketing Intern | Hybrid - Denver +2 | \$23.08 per hour | Sep 11 | [Apply](https://jobs.ashbyhq.com/ibotta/f543fdd4-7b73-4f57-a6d3-32990967c625/application) |

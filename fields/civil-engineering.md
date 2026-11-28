@@ -1,6 +1,6 @@
 # Civil Engineering: Summer 2027 Internships
 
-221 open Summer 2027 civil engineering roles, newest first (the 200 newest of 221). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 479 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
+221 open Summer 2027 civil engineering roles, newest first (the 200 newest of 221). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 477 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -23,9 +23,10 @@
 | [Tighe & Bond](https://internscout.org/internships/at/tighe-bond/) | Traffic / Transportation Engineering Internship - Roadway - Summer 2027 | Westfield, MA | \$21.00 | Nov 16 | [Apply](https://careers-tighebond.icims.com/jobs/1888/traffic---transportation-engineering-internship---roadway---summer-2027/job) |
 | [Tighe & Bond](https://internscout.org/internships/at/tighe-bond/) | Transportation/ Traffic Engineering Internship - Summer 2027 | Westwood, MA | \$21.00 | Nov 16 | [Apply](https://careers-tighebond.icims.com/jobs/1891/transportation--traffic-engineering-internship---summer-2027/job) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Civil Engineering Intern- Summer 2027 | Morristown, NJ | Paid | Nov 13 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99277) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Hardin, MT | Hardin, MT | Paid | Nov 13 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Hardin-MT/Civil-Engineering-Intern---Hardin--MT_R-16994) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Havre, MT | Havre, MT | Paid | Nov 13 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Havre-MT/Civil-Engineering-Intern---Havre--MT_R-16993) |
+| [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Construction Intern-Afton, Texas | Afton, Texas |  | Nov 12 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6256113004) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern- Roadway | Sacramento, California | \$30.00/hr | Nov 12 | [Apply](https://careers.kimley-horn.com/jobs/27730) |
+| [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Hardin, MT | Hardin, MT | Paid | Nov 12 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Hardin-MT/Civil-Engineering-Intern---Hardin--MT_R-16994) |
+| [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Havre, MT | Havre, MT | Paid | Nov 12 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Havre-MT/Civil-Engineering-Intern---Havre--MT_R-16993) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern Eng - Structural & Aerospace Engineering | Pascagoula, Mississippi |  | Nov 12 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-ENG-STRUCTURAL-&-AEROSPACE-ENGINEERING-Miss/1430053500/) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | San Jose, California | \$34.00/hr | Nov 11 | [Apply](https://careers.kimley-horn.com/jobs/26028) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern- Roadway | South San Francisco, California | \$34.00/hr | Nov 11 | [Apply](https://careers.kimley-horn.com/jobs/27289) |
@@ -55,7 +56,7 @@
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Bachelors/Masters - Structural Engineering Intern (Summer 2027!) | Denver, Colorado | \$42.02 | Nov 3 | [Apply](https://careers.cdmsmith.com/jobs/4920) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Bachelors/Masters - Structural Engineering Intern (Summer 2027!) | Boston, Massachusetts | \$43.93 | Nov 3 | [Apply](https://careers.cdmsmith.com/jobs/4918) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Bachelors/Masters - Structural Engineering Intern (Summer 2027!) | Chicago, Illinois | \$42.02 | Nov 3 | [Apply](https://careers.cdmsmith.com/jobs/4919) |
-| [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Chandler, AZ - Construction Risk | Chandler, AZ | Paid | Nov 3 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Chandler-AZ/Summer-2027-Internship---Chandler--AZ---Construction-Risk_R13926) |
+| [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Chandler, AZ - Construction Risk | Chandler, AZ | Paid | Nov 2 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Chandler-AZ/Summer-2027-Internship---Chandler--AZ---Construction-Risk_R13926) |
 | [Commonwealth Fusion Systems](https://internscout.org/internships/at/commonwealth-fusion-systems/) | Intern - Structural Engineer - Summer 2027 | Devens, MA | Paid | Oct 30 | [Apply](https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3/apply) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | Birmingham, Alabama |  | Oct 30 | [Apply](https://careers.kimley-horn.com/jobs/24884) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Structural Intern | Woodstock, Georgia |  | Oct 30 | [Apply](https://careers.kimley-horn.com/jobs/26921) |
@@ -78,7 +79,6 @@
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Civil Engineering Intern | Manassas, Virginia | \$20.00 | Oct 20 | [Apply](https://careers.trccompanies.com/jobs/27135) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Structural Engineering Intern - Buildings (Summer 2027) | Dallas, TX |  | Oct 20 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008412) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Structural Engineering Intern - Buildings (Summer 2027) | Plano, TX |  | Oct 20 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008419) |
-| [Stantec](https://internscout.org/internships/at/stantec/) | Geotechnical Engineering Co-op Student / Intern (Summer 2027) 4-18 Month Term | Calgary, AB, Canada +3 |  | Oct 20 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008405) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Civil Engineering Intern | Richmond, Virginia | \$20.00 | Oct 19 | [Apply](https://careers.trccompanies.com/jobs/27129) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Structural Engineering Intern- Summer 2027 | Austin, TX |  | Oct 19 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97807) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | Nashville, Tennessee |  | Oct 16 | [Apply](https://careers.kimley-horn.com/jobs/24924) |
@@ -168,7 +168,7 @@
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Bachelors/Masters - Structural Engineering Intern (Bridge Design, Summer 2027!) | Columbia, South Carolina | \$40.11 | Sep 3 | [Apply](https://careers.cdmsmith.com/jobs/4351) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Bachelors/Masters - Structural Engineering Intern (Bridge Design, Summer 2027!) | Wayne, Pennsylvania | \$42.02 | Sep 3 | [Apply](https://careers.cdmsmith.com/jobs/4359) |
 | [Olsson](https://internscout.org/internships/at/olsson/) | Civil Engineering Internship - Data Centers Site Design | Omaha, NE |  | Sep 2 | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5408688008) |
-| [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Civil Engineering | Los Angeles, CA | \$30–\$40 per hour | Sep 2 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5377122008) |
+| [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Civil Engineering | Los Angeles, CA |  | Sep 2 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5377122008) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Construction Intern | Jacksonville, Florida |  | Sep 2 | [Apply](https://haskell.jibeapply.com/jobs/7053) |
 | [Olsson](https://internscout.org/internships/at/olsson/) | Commissioning Student Internship | Kansas City, MO +1 |  | Sep 1 | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5408599008) |
 | [Olsson](https://internscout.org/internships/at/olsson/) | Student Internship - Construction Closeout Administration | Omaha, NE |  | Sep 1 | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5408557008) |
