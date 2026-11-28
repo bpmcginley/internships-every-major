@@ -1,6 +1,6 @@
 # Engineering: Summer 2027 Internships
 
-398 open Summer 2027 engineering roles, newest first (the 200 newest of 398). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 975 engineering internships on InternScout](https://internscout.org/internships/engineering/)
+398 open Summer 2027 engineering roles, newest first (the 200 newest of 398). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 976 engineering internships on InternScout](https://internscout.org/internships/engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

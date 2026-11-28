@@ -1,6 +1,6 @@
 # Mechanical Engineering: Summer 2027 Internships
 
-180 open Summer 2027 mechanical engineering roles, newest first (all 180). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 442 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
+180 open Summer 2027 mechanical engineering roles, newest first (all 180). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 443 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -170,7 +170,7 @@
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Mechanical Design Engineer Intern | Kirkland, WA |  | Oct 26 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Mechanical-Design-Engineer-Intern-WA-98033/1451437133/) |
 | [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Mechanical Engineer (Summer 2027) | Raleigh, NC |  | Oct 24 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Raleigh-NC/Intern---Mechanical-Engineer--Summer-2027-_R040417) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Mechanical Engineering Intern \| Melbourne, FL | Melbourne, FL | Paid | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Melbourne-FL/Mechanical-Engineering-Intern---Melbourne--FL_R-16842) |
-| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Digital Manufacturing Operations Engineer (Summer 2027) | Neenah, WI | \$23 - \$27/hr | Oct 24 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Digital-Manufacuring-Opetiations-Engineer--Summer-2027-_R041222) |
+| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Digital Manufacturing Operations Engineer (Summer 2027) | Neenah, WI |  | Oct 24 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Digital-Manufacuring-Opetiations-Engineer--Summer-2027-_R041222) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Mechanical Engineering Intern \| Anaheim, CA | Anaheim, CA | \$22.00 – \$24.00 per hour | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Anaheim-CA/Mechanical-Engineering-Intern---Anaheim--CA_R-16751) |
 | [OATEY](https://internscout.org/internships/at/oatey/) | Occupational Safety Intern - Cleveland Manufacturing | Cleveland, OH (Manufacturing) | \$20.00 | Oct 23 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Cleveland-OH-Manufacturing/Occupational-Safety-Intern---Cleveland-Manufacturing_R7198) |
 | [OATEY](https://internscout.org/internships/at/oatey/) | Mechanical Engineering Intern - Cleveland Manufacturing | Cleveland, OH (Manufacturing) | \$20.00 | Oct 23 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Cleveland-OH-Manufacturing/Mechanical-Engineering-Intern---Cleveland-Manufacturing_R7199) |

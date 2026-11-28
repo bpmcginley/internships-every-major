@@ -1,6 +1,6 @@
 # Operations: Summer 2027 Internships
 
-220 open Summer 2027 operations roles, newest first (the 200 newest of 220). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 569 operations internships on InternScout](https://internscout.org/internships/operations/)
+220 open Summer 2027 operations roles, newest first (the 200 newest of 220). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 571 operations internships on InternScout](https://internscout.org/internships/operations/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

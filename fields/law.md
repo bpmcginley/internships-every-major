@@ -1,6 +1,6 @@
 # Law and Legal: Summer 2027 Internships
 
-84 open Summer 2027 law and legal roles, newest first (all 84). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 149 law and legal internships on InternScout](https://internscout.org/internships/law/)
+85 open Summer 2027 law and legal roles, newest first (all 85). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 151 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -21,6 +21,7 @@
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Legal Intern | Denver, CO - US +1 | \$45/hour | Nov 18 | [Apply](https://jobs.ashbyhq.com/Crusoe/ffe60cf3-0ddc-4227-9f51-72794e36f4e6/application) |
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Legal Intern | San Francisco, CA - US +1 | \$50/hour | Nov 18 | [Apply](https://jobs.ashbyhq.com/Crusoe/eb8c16c7-b21a-4c59-a24a-78e93788ca88/application) |
 | [Mom's Meals](https://internscout.org/internships/at/mom-s-meals/) | Regulatory, Compliance, & Privacy Intern | Ankeny, IA +1 |  | Nov 18 | [Apply](https://jobs.lever.co/momsmeals/6a8eb87c-46e8-476a-8ef2-e7c1f76af513/apply) |
+| [Apple Bank](https://internscout.org/internships/at/apple-bank/) | 2027 Summer Intern - Compliance | New York, NY |  | Nov 18 | [Apply](https://applebank.wd5.myworkdayjobs.com/applebankcareers/job/New-York-NY/XMLNAME-2027-Summer-Intern---Compliance_2026-1455) |
 | [Aon](https://internscout.org/internships/at/aon/) | 2027 Wealthspire Legal & Compliance Intern - Chicago, IL | Chicago, Illinois | \$20.00 – \$27.00 per hour | Nov 17 | [Apply](https://jobs.aon.com/jobs/113095) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Legal & Compliance Internship (Remote) – Summer 2027 (Undergraduate) | United States |  | Nov 17 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040174) |
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Legal Intern | New York, NY, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507830009) |

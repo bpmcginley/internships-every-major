@@ -1,6 +1,6 @@
 # Electrical Engineering: Summer 2027 Internships
 
-182 open Summer 2027 electrical engineering roles, newest first (all 182). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 405 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
+182 open Summer 2027 electrical engineering roles, newest first (all 182). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 404 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -125,7 +125,7 @@
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering (Small Utility) Intern - Summer 2027 | Lakewood, CO |  | Sep 15 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95351) |
 | [North Atlantic Industries](https://internscout.org/internships/at/north-atlantic-industries/) | Electrical Engineer Power Intern | Bohemia, NY |  | Sep 14 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501161) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Electrical Engineering Intern, Summer 2027 | San Diego, CA |  | Sep 14 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309857) |
-| [Formlabs](https://internscout.org/internships/at/formlabs/) | Electrical Engineering Intern (Summer 2027) | Somerville, MA | \$1,575 | Sep 13 | [Apply](https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Electrical Engineering Intern (Summer 2027) | Somerville, MA |  | Sep 13 | [Apply](https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251) |
 | [Cirrus Logic](https://internscout.org/internships/at/cirrus-logic/) | 2027 Internship - Mixed Signal Products Applications Engineer | Austin, Texas +1 |  | Sep 11 | [Apply](https://jobs.eu.lever.co/cirrus/2ca7b254-5c91-4a4e-9ba8-d05c8604eca2/apply) |
 | [Antares Nuclear](https://internscout.org/internships/at/antares-nuclear/) | Electrical Engineering Intern - Summer 2027 | Los Angeles +2 |  | Sep 10 | [Apply](https://jobs.ashbyhq.com/Antares/3061297c-a666-47be-a58a-b62881bf183d/application) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Electrical Engineering Intern (Summer 2027!) | Dallas, Texas | \$42.21 | Sep 10 | [Apply](https://careers.cdmsmith.com/jobs/4466) |

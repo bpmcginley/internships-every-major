@@ -1,6 +1,6 @@
 # Sales: Summer 2027 Internships
 
-126 open Summer 2027 sales roles, newest first (all 126). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 260 sales internships on InternScout](https://internscout.org/internships/sales/)
+126 open Summer 2027 sales roles, newest first (all 126). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 261 sales internships on InternScout](https://internscout.org/internships/sales/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
