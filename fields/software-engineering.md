@@ -1,6 +1,6 @@
 # Software Engineering: Summer 2027 Internships
 
-1,570 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,570). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 2,788 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
+1,568 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,568). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 2,776 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -20,6 +20,7 @@
 | [OpenSesame](https://internscout.org/internships/at/opensesame/) | Software Engineer Intern | Remote |  | Nov 25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418272) |
 | Digital Control | Software Engineer Intern | Kent, WA |  | Nov 25 | [Apply](https://apply.workable.com/digital-control/j/AB9A181560/apply) |
 | Veeva Systems | Software Engineer Intern | Boston, MA +1 |  | Nov 25 | [Apply](https://go.vansh.nyc/1JM) |
+| ManTech | C++ Developer Intern | Lexington Park, MD |  | Nov 25 | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67268) |
 | [Danaher Corporation](https://internscout.org/internships/at/danaher-corporation/) | IT Data Analyst Intern | Brea, CA |  | Nov 25 | [Apply](https://go.vansh.nyc/1K9) |
 | [Danaher Corporation](https://internscout.org/internships/at/danaher-corporation/) | Software Engineering Intern | Chaska, MN |  | Nov 25 | [Apply](https://go.vansh.nyc/1Jy) |
 | Carrier Global | Software & Controls Engineering Intern | Charlotte, NC |  | Nov 25 | [Apply](https://go.vansh.nyc/1Js) |
@@ -203,7 +204,6 @@
 | [Mom's Meals](https://internscout.org/internships/at/mom-s-meals/) | Software Quality Assurance (QA) Intern | Ankeny, IA |  | Nov 18 | [Apply](https://jobs.lever.co/momsmeals/77331b7f-4efc-488d-a6af-584788e3d1b0/apply) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Business Systems Engineer Intern | Costa Mesa, California, United States +1 | Paid | Nov 18 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007) |
 | [National Interstate Insurance](https://internscout.org/internships/at/national-interstate-insurance/) | Data Engineer Developer Intern | Cincinnati, OH |  | Nov 18 | [Apply](https://go.vansh.nyc/1Ek) |
-| Airbnb | Software Engineering Intern | San Francisco, CA |  | Nov 18 | [Apply](https://go.vansh.nyc/1C6) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

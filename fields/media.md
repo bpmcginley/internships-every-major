@@ -1,6 +1,6 @@
 # Media: Summer 2027 Internships
 
-34 open Summer 2027 media roles, newest first (all 34). **Updated November 28, 2026.** [Back to every major](../README.md) · [See all 105 media internships on InternScout](https://internscout.org/internships/media/)
+34 open Summer 2027 media roles, newest first (all 34). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 104 media internships on InternScout](https://internscout.org/internships/media/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
