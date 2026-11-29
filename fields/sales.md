@@ -1,6 +1,6 @@
 # Sales: Summer 2027 Internships
 
-126 open Summer 2027 sales roles, newest first (all 126). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 262 sales internships on InternScout](https://internscout.org/internships/sales/)
+125 open Summer 2027 sales roles, newest first (all 125). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 262 sales internships on InternScout](https://internscout.org/internships/sales/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -18,7 +18,6 @@
 | [Datadog](https://internscout.org/internships/at/datadog/) | Sales Development Representative - Summer 2027 Graduates - LATAM Spanish Speaking | Boston, Massachusetts, USA | \$50,000 | Nov 19 | [Apply](https://careers.datadoghq.com/detail/8386199/?gh_jid=8386199) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Summer 2027 Intern - Sales Grand Rapids | Grand Rapids, MI |  | Nov 19 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15034) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Sales Application Intern | Kirkland, WA | Paid | Nov 19 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Sales-Application-Intern-WA-98033/1450066333/) |
-| Graybar | Summer 2027 Intern - Lighting Sales | Westwood, MA | \$20.00/hour | Nov 17 | [Apply](https://graybar.wd1.myworkdayjobs.com/Careers/job/Westwood-MA/Summer-2027-Intern---Lighting-Sales_R264617-1) |
 | [Southern States, LLC](https://internscout.org/internships/at/southern-states-llc/) | Summer 2027 Sales Intern | Hampton, GA |  | Nov 15 | [Apply](https://southernstatesllc.applytojob.com/apply/gsPt2Ti7s0/Summer-2027-Sales-Intern) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | Operations and Sales Rotating Internship (Summer 2027) | Opa-locka, FL | \$27.00/hr | Nov 15 | [Apply](https://jobs.nucor.com/job/Opa-locka-Operations-and-Sales-Rotating-Internship-%28Summer-2027%29-FL-33054/1421589800/) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 Management and Sales Intern (Chicago Metro - North Suburbs) | Schaumburg, IL +26 |  | Nov 13 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2621827) |

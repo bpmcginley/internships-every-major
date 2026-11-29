@@ -1,11 +1,10 @@
 # Civil Engineering: Summer 2027 Internships
 
-216 open Summer 2027 civil engineering roles, newest first (the 200 newest of 216). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 472 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
+215 open Summer 2027 civil engineering roles, newest first (the 200 newest of 215). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 472 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Structural Intern | Pleasanton, California | \$34.00/hr | Nov 27 | [Apply](https://careers.kimley-horn.com/jobs/26032) |
-| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Civil / Structural Engineering | Rock Hill, SC | \$25.40 to \$29.00 per hour | Nov 26 | [Apply](https://careers.westinghousenuclear.com/job/Rock-Hill-Summer-Intern-Civil-Structural-Engineering-SC-29730/1425159200/) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Bridge Inspection Intern- Summer 2027 | Baltimore, MD | Paid | Nov 25 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99738) |
 | [M/I Homes](https://internscout.org/internships/at/m-i-homes/) | Construction Internship - Columbus Summer 2027 | Columbus, Ohio |  | Nov 24 | [Apply](https://apply.workable.com/j/D2155C8742/apply) |
 | [Clyde Companies](https://internscout.org/internships/at/clyde-companies/) | Construction Intern | Orem, Utah | Paid | Nov 23 | [Apply](https://careers.clydeinc.com/jobs/23976) |
@@ -23,10 +22,10 @@
 | [Tighe & Bond](https://internscout.org/internships/at/tighe-bond/) | Traffic / Transportation Engineering Internship - Roadway - Summer 2027 | Westfield, MA | \$21.00 | Nov 16 | [Apply](https://careers-tighebond.icims.com/jobs/1888/traffic---transportation-engineering-internship---roadway---summer-2027/job) |
 | [Tighe & Bond](https://internscout.org/internships/at/tighe-bond/) | Transportation/ Traffic Engineering Internship - Summer 2027 | Westwood, MA | \$21.00 | Nov 16 | [Apply](https://careers-tighebond.icims.com/jobs/1891/transportation--traffic-engineering-internship---summer-2027/job) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Civil Engineering Intern- Summer 2027 | Morristown, NJ | Paid | Nov 13 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99277) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Hardin, MT | Hardin, MT | Paid | Nov 13 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Hardin-MT/Civil-Engineering-Intern---Hardin--MT_R-16994) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Havre, MT | Havre, MT | Paid | Nov 13 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Havre-MT/Civil-Engineering-Intern---Havre--MT_R-16993) |
 | [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Construction Intern-Afton, Texas | Afton, Texas |  | Nov 12 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6256113004) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern- Roadway | Sacramento, California | \$30.00/hr | Nov 12 | [Apply](https://careers.kimley-horn.com/jobs/27730) |
+| [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Hardin, MT | Hardin, MT | Paid | Nov 12 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Hardin-MT/Civil-Engineering-Intern---Hardin--MT_R-16994) |
+| [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Havre, MT | Havre, MT | Paid | Nov 12 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Havre-MT/Civil-Engineering-Intern---Havre--MT_R-16993) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern Eng - Structural & Aerospace Engineering | Pascagoula, Mississippi |  | Nov 12 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-ENG-STRUCTURAL-&-AEROSPACE-ENGINEERING-Miss/1430053500/) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | San Jose, California | \$34.00/hr | Nov 11 | [Apply](https://careers.kimley-horn.com/jobs/26028) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern- Roadway | South San Francisco, California | \$34.00/hr | Nov 11 | [Apply](https://careers.kimley-horn.com/jobs/27289) |
@@ -56,7 +55,7 @@
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Bachelors/Masters - Structural Engineering Intern (Summer 2027!) | Denver, Colorado | \$42.02 | Nov 3 | [Apply](https://careers.cdmsmith.com/jobs/4920) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Bachelors/Masters - Structural Engineering Intern (Summer 2027!) | Boston, Massachusetts | \$43.93 | Nov 3 | [Apply](https://careers.cdmsmith.com/jobs/4918) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Bachelors/Masters - Structural Engineering Intern (Summer 2027!) | Chicago, Illinois | \$42.02 | Nov 3 | [Apply](https://careers.cdmsmith.com/jobs/4919) |
-| [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Chandler, AZ - Construction Risk | Chandler, AZ | Paid | Nov 3 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Chandler-AZ/Summer-2027-Internship---Chandler--AZ---Construction-Risk_R13926) |
+| [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Chandler, AZ - Construction Risk | Chandler, AZ | Paid | Nov 2 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Chandler-AZ/Summer-2027-Internship---Chandler--AZ---Construction-Risk_R13926) |
 | [Commonwealth Fusion Systems](https://internscout.org/internships/at/commonwealth-fusion-systems/) | Intern - Structural Engineer - Summer 2027 | Devens, MA | Paid | Oct 30 | [Apply](https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3/apply) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | Birmingham, Alabama |  | Oct 30 | [Apply](https://careers.kimley-horn.com/jobs/24884) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Structural Intern | Woodstock, Georgia |  | Oct 30 | [Apply](https://careers.kimley-horn.com/jobs/26921) |
@@ -204,6 +203,7 @@
 | [IMEG](https://internscout.org/internships/at/imeg/) | Structural Engineering Intern \| Pasadena, CA | Pasadena, CA | \$22.00 –\$24.00 per hour | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Pasadena-CA/Structural-Engineering-Intern---Pasadena--CA_R-16756) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Manassas, VA | Washington, DC | \$22.50-24.50 per hour | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Washington-DC/Intern---Civil-Engineering_R-16561) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Ontario, CA | Ontario, California +3 | \$22.00 – \$24.00 | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Ontario-California/Civil-Engineering-Intern---Ontario--CA_R-16408) |
+| [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Billings, MT | Billings, MT | Paid | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Billings-MT/Civil-Engineering-Intern---Billings--MT_R-16546) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

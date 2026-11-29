@@ -1,6 +1,6 @@
 # Communications: Summer 2027 Internships
 
-18 open Summer 2027 communications roles, newest first (all 18). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 74 communications internships on InternScout](https://internscout.org/internships/communications/)
+18 open Summer 2027 communications roles, newest first (all 18). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 75 communications internships on InternScout](https://internscout.org/internships/communications/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 # Software Engineering: Summer 2027 Internships
 
-1,568 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,568). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 2,776 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
+1,567 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,567). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 2,776 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -13,7 +13,6 @@
 | Siemens | Software Engineer Intern | United States |  | Nov 26 | [Apply](https://go.vansh.nyc/1Lk) |
 | [Atoms](https://internscout.org/internships/at/atoms/) | Software Engineering Intern | San Francisco, CA |  | Nov 26 | [Apply](https://go.vansh.nyc/1KH) |
 | [OpenSesame](https://internscout.org/internships/at/opensesame/) | Software Engineering Intern | Remote +1 |  | Nov 26 | [Apply](https://go.vansh.nyc/1K5) |
-| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern -Computer Engineering / Software Engineering | Rock Hill, SC +2 | \$25.40 to \$29.00 per hour | Nov 26 | [Apply](https://careers.westinghousenuclear.com/job/Rock-Hill-Summer-Intern-Computer-Engineering-Software-Engineering-SC-29730/1425163200/) |
 | [Edison International](https://internscout.org/internships/at/edison-international/) | 2027 Summer Internship - Computer Science (Alhambra/Rosemead/Pomona) | Alhambra, CA |  | Nov 26 | [Apply](https://apply.edisoncareers.com/job/Alhambra-2027-Summer-Internship-Computer-Science-%28AlhambraRosemeadPomona%29-CA-91803-0000/1425151100/) |
 | [Edison International](https://internscout.org/internships/at/edison-international/) | 2027 Summer Internship - Computer Science (Santa Ana) | Santa Ana, CA |  | Nov 26 | [Apply](https://apply.edisoncareers.com/job/Santa-Ana-2027-Summer-Internship-Computer-Science-%28Santa-Ana%29-CA-92705/1425158700/) |
 | Total Quality Logistics | Software Development Intern | Cincinnati, OH |  | Nov 25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19763) |
@@ -40,7 +39,6 @@
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Software Engineering Intern, Simulation Technology | Santa Clara, CA |  | Nov 25 | [Apply](https://go.vansh.nyc/1J0) |
 | Capital Blue Cross | IT Business Engineering Intern | Harrisburg, PA |  | Nov 25 | [Apply](https://go.vansh.nyc/1Kw) |
 | [Hewlett Packard Enterprise](https://internscout.org/internships/at/hewlett-packard-enterprise/) | Cloud Security Engagement Intern | Spring, TX |  | Nov 25 | [Apply](https://go.vansh.nyc/1IP) |
-| [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Software Engineer Intern | Overland Park, KS |  | Nov 25 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineer-Internship_REQ381357) |
 | Signet Jewelers | Software Engineer Intern - Digital Commerce | Irving, TX |  | Nov 25 | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84703) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Software Engineer Intern - Simulation Technology | Canada +2 |  | Nov 25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531) |
 | [State Street](https://internscout.org/internships/at/state-street/) | Software Engineer Intern | Boston, MA |  | Nov 25 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504) |
@@ -73,7 +71,7 @@
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Software Development Test Engineering Co-op | Needham, MA |  | Nov 24 | [Apply](https://go.vansh.nyc/1HH) |
 | [Motorola Solutions](https://internscout.org/internships/at/motorola-solutions/) | Software Engineer Intern | Salt Lake City, UT |  | Nov 24 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Salt-Lake-City-UT-UT17/Software-Engineering-Intern---2027-Internship-Program_R70950) |
 | [RTX](https://internscout.org/internships/at/rtx/) | Software Engineer Intern | Fort Wayne, IN |  | Nov 24 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineering-Intern--Summer-2027-_01890983) |
-| [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Software Engineer Intern | Bellevue, WA |  | Nov 24 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ382100) |
+| T-Mobile | Software Engineer Intern | Bellevue, WA |  | Nov 24 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ382100) |
 | [RTX](https://internscout.org/internships/at/rtx/) | Systems Engineer Co-op - Summer/Fall 2027 | Cedar Rapids, IA |  | Nov 24 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Systems-Engineering-Co-op--Summer-Fall-2027-_01890127) |
 | General Dynamics Information Technology | Artificial Intelligence/Machine Learning Software Development and Engineer Intern | Bossier City, LA |  | Nov 24 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023) |
 | QinetiQ | Software Engineer Intern | Remote +1 |  | Nov 24 | [Apply](https://go.vansh.nyc/1Ip) |
@@ -94,7 +92,7 @@
 | Shield | Software Engineering Intern | Dallas, TX |  | Nov 23 | [Apply](https://go.vansh.nyc/1H8) |
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Summer 2027: Software Development Test Engineering Co-op(May to August) | Needham, MA, United States |  | Nov 23 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725867006) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | 2027 Summer Intern - Software Engineering - 5815 | Dallas, TX, US +2 | Paid | Nov 23 | [Apply](https://jobs.ashbyhq.com/shield/f96617c2-a120-4b3b-844d-790fcda42503/application) |
-| [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Site Reliability Engineering (SRE) Intern, Database Platform Engineering | Atlanta, GA |  | Nov 23 | [Apply](https://go.vansh.nyc/1Ik) |
+| T-Mobile | Site Reliability Engineering (SRE) Intern, Database Platform Engineering | Atlanta, GA |  | Nov 23 | [Apply](https://go.vansh.nyc/1Ik) |
 | Oscar Health | Software Engineering Intern | New York, NY |  | Nov 23 | [Apply](https://go.vansh.nyc/1H6) |
 | [Rockwell Automation](https://internscout.org/internships/at/rockwell-automation/) | Software Engineer Intern | Milwaukee, WI |  | Nov 23 | [Apply](https://go.vansh.nyc/1HN) |
 | [APEX Analytix](https://internscout.org/internships/at/apex-analytix/) | Software Engineer Intern - Platform Tooling | Greensboro, NC |  | Nov 23 | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/0ab75bb7-08ee-403a-bbe5-3937bb948b19) |
@@ -103,7 +101,7 @@
 | First Resonance | Software Engineering Intern, Platform (Summer 2027) | Los Angeles +2 | \$30–\$35 per hour | Nov 23 | [Apply](https://jobs.ashbyhq.com/first-resonance/0c88b508-432d-442d-aa5f-486e08aaf5a7/application) |
 | [Philips](https://internscout.org/internships/at/philips/) | AI-Agentic Embedded Software Development Intern | Bothell, WA |  | Nov 23 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Intern---AI-Agentic-Embedded-Software-Development---Bothell--WA---Summer-2027_594989) |
 | [Illinois Tool Works](https://internscout.org/internships/at/illinois-tool-works/) | Software Engineer Intern | Fairmont, MN |  | Nov 23 | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356) |
-| [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Software Engineer Intern | Frisco, TX +2 |  | Nov 23 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380459) |
+| T-Mobile | Software Engineer Intern | Frisco, TX +2 |  | Nov 23 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380459) |
 | [Leidos](https://internscout.org/internships/at/leidos/) | Software Engineer Intern | Arlington County, Arlington, VA |  | Nov 23 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Arlington-VA/Software-Engineering-Intern_R-00197526) |
 | [Idaho National Laboratory](https://internscout.org/internships/at/idaho-national-laboratory/) | Infrastructure Data Integration & Risk-Informed Maintenance Pilot Intern | Idaho Falls, ID |  | Nov 23 | [Apply](https://go.vansh.nyc/1I6) |
 | [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \| Software Engineer Full Stack \| Back-End | Remote +1 | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27217/summer-internship-%7c-software-engineer-full-stack-%7c-back-end/job) |
@@ -204,6 +202,8 @@
 | [Mom's Meals](https://internscout.org/internships/at/mom-s-meals/) | Software Quality Assurance (QA) Intern | Ankeny, IA |  | Nov 18 | [Apply](https://jobs.lever.co/momsmeals/77331b7f-4efc-488d-a6af-584788e3d1b0/apply) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Business Systems Engineer Intern | Costa Mesa, California, United States +1 | Paid | Nov 18 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007) |
 | [National Interstate Insurance](https://internscout.org/internships/at/national-interstate-insurance/) | Data Engineer Developer Intern | Cincinnati, OH |  | Nov 18 | [Apply](https://go.vansh.nyc/1Ek) |
+| Airbnb | Software Engineering Intern | San Francisco, CA |  | Nov 18 | [Apply](https://go.vansh.nyc/1C6) |
+| Airbnb | Software Engineering Intern (BS/MS) | San Francisco, California +1 | \$7900 month | Nov 18 | [Apply](https://careers.airbnb.com/positions/8360478?gh_jid=8360478) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 
