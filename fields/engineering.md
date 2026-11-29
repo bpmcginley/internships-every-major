@@ -1,6 +1,6 @@
 # Engineering: Summer 2027 Internships
 
-398 open Summer 2027 engineering roles, newest first (the 200 newest of 398). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 964 engineering internships on InternScout](https://internscout.org/internships/engineering/)
+397 open Summer 2027 engineering roles, newest first (the 200 newest of 397). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 965 engineering internships on InternScout](https://internscout.org/internships/engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -36,7 +36,6 @@
 | [Lawrence Livermore National Laboratory (LLNL)](https://internscout.org/internships/at/lawrence-livermore-national-laboratory-llnl/) | Engineering Intern | Livermore, CA |  | Nov 20 | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990016986011) |
 | Littelfuse | R&D Engineering Intern | Rapid City, SD |  | Nov 20 | [Apply](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Rapid-City/R-D-Engineering-Intern_JR-112833-1) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | Summer 2027 Engineering Intern - Quad | Cordova, Illinois | Paid | Nov 20 | [Apply](https://jobs.constellationenergy.com/jobs/139543) |
-| [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | Summer 2027 Site Engineering Intern - Lusby, MD | Lusby, Maryland | Paid | Nov 20 | [Apply](https://jobs.constellationenergy.com/jobs/143843) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | NWS Engineering Intern - Summer 2027 | Monroe, GA |  | Nov 20 | [Apply](https://jobs.nucor.com/job/Monroe-NWS-Engineering-Intern-Summer-2027-GA-30655/1442508100/) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | OTA Test and Validation Automation Intern | Newark, CA |  | Nov 20 | [Apply](https://go.vansh.nyc/1DJ) |
 | [Standard Aero](https://internscout.org/internships/at/standard-aero/) | Engineering Intern – Summer | Stockton, CA | \$20-\$30/hr | Nov 20 | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10823) |
@@ -204,6 +203,7 @@
 | [General Motors](https://internscout.org/internships/at/general-motors/) | Systems/Calibration Engineer Intern - ADAS Drive | Milford, MI |  | Oct 2 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Milford-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Systems-Calibration-Engineer--ADAS-Drive_JR-202621623) |
 | [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Aerodynamics & Analysis Engineering Internship - Summer 2027 | El Segundo, California, United States | \$33.00 | Oct 1 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010632003) |
 | [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Guidance, Navigation & Controls (GNC) Internship - Summer 2027 | El Segundo, California, United States | Paid | Oct 1 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/7865601003) |
+| [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Structures Engineering Internship - Summer 2027 | El Segundo, California, United States | \$33.00 | Oct 1 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010167003) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

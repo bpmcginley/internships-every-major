@@ -1,6 +1,6 @@
 # Quantitative Finance: Summer 2027 Internships
 
-122 open Summer 2027 quantitative finance roles, newest first (all 122). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 167 quantitative finance internships on InternScout](https://internscout.org/internships/quantitative-finance/)
+121 open Summer 2027 quantitative finance roles, newest first (all 121). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 167 quantitative finance internships on InternScout](https://internscout.org/internships/quantitative-finance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -121,7 +121,6 @@
 | Aquatic Capital | Quantitative Researcher, Intern (Summer 2027) | Chicago |  | Apr 1 | [Apply](https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489186002) |
 | Scientech Research Capital | Quantitative Developer Intern | United States |  | Mar 4, 2025 | [Apply](https://go.vansh.nyc/Qy) |
 | [Point72](https://internscout.org/internships/at/point72/) | Summer 2027 Quantitative Research Internship | New York | \$240,000-\$300,000 | Aug 15, 2024 | [Apply](https://boards.greenhouse.io/point72/jobs/7297642002?gh_jid=7297642002) |
-| Garda Capital Partners | Trading Assistant Intern | Wayzata, Minnesota, United States | Paid | Jun 14, 2022 | [Apply](https://job-boards.greenhouse.io/gardacp/jobs/4308947004) |
 | [Brevan Howard](https://internscout.org/internships/at/brevan-howard/) | 2027 Summer Internship Program – Systematic Trading, New York | New York +1 | \$ 200,000 | Sep 18 | [Apply](https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Systematic-Trading--New-York_JR101591) |
 | [Brevan Howard](https://internscout.org/internships/at/brevan-howard/) | 2027 Summer Internship Program – AI & Quantitative Analyst, New York | New York +1 | \$ 150,000 | Sep 18 | [Apply](https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---AI---Quantitative-Analyst--New-York_JR101602) |
 | [Brevan Howard](https://internscout.org/internships/at/brevan-howard/) | 2027 Summer Internship Program – Systematic Trading Technology Software Engineer, New York | New York +1 |  | Sep 18 | [Apply](https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Systematic-Trading-Technology-Software-Engineer--New-York_JR101597) |

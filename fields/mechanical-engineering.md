@@ -1,6 +1,6 @@
 # Mechanical Engineering: Summer 2027 Internships
 
-179 open Summer 2027 mechanical engineering roles, newest first (all 179). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 431 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
+179 open Summer 2027 mechanical engineering roles, newest first (all 179). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 432 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -104,7 +104,7 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mechanical Engineering Intern - Water (Summer 2027) | Lexington, KY |  | Oct 1 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008122) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mechanical Engineering Intern - Water (Summer 2027) | Nashville, TN |  | Oct 1 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008121) |
 | [Muon Space](https://internscout.org/internships/at/muon-space/) | Thermal Engineering Intern (Summer 2027) | San Jose, CA | \$40/hour | Sep 30 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5253474007) |
-| [Freeform](https://internscout.org/internships/at/freeform/) | Manufacturing Engineering Intern, CNC Machining (Summer 2027) | Los Angeles, CA (On-site) |  | Sep 29 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8004101003) |
+| [Freeform](https://internscout.org/internships/at/freeform/) | Manufacturing Engineering Intern, CNC Machining (Summer 2027) | Los Angeles, CA (On-site) | \$30/hour | Sep 29 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8004101003) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Manufacturing Engineering Intern - Summer 2027 | Plainville, CT |  | Sep 29 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10681) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Interns - Manufacturing Engineer - Whitehall, MI (Summer 2027) | Whitehall, MI |  | Sep 29 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119686) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Manufacturing Engineering Intern - Summer 2027 | Boxborough, MA |  | Sep 29 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10680) |

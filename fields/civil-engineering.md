@@ -1,6 +1,6 @@
 # Civil Engineering: Summer 2027 Internships
 
-215 open Summer 2027 civil engineering roles, newest first (the 200 newest of 215). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 472 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
+215 open Summer 2027 civil engineering roles, newest first (the 200 newest of 215). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 471 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -203,7 +203,7 @@
 | [IMEG](https://internscout.org/internships/at/imeg/) | Structural Engineering Intern \| Pasadena, CA | Pasadena, CA | \$22.00 –\$24.00 per hour | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Pasadena-CA/Structural-Engineering-Intern---Pasadena--CA_R-16756) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Manassas, VA | Washington, DC | \$22.50-24.50 per hour | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Washington-DC/Intern---Civil-Engineering_R-16561) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Ontario, CA | Ontario, California +3 | \$22.00 – \$24.00 | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Ontario-California/Civil-Engineering-Intern---Ontario--CA_R-16408) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Billings, MT | Billings, MT | Paid | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Billings-MT/Civil-Engineering-Intern---Billings--MT_R-16546) |
+| [IMEG](https://internscout.org/internships/at/imeg/) | Transportation Engineering Intern \| Fort Lauderdale, FL | Fort Lauderdale, FL | Paid | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Fort-Lauderdale-FL/Transportation-Engineering-Intern---Fort-Lauderdale--FL_R-16506) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

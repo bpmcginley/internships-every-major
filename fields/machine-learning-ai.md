@@ -1,6 +1,6 @@
 # Machine Learning and AI: Summer 2027 Internships
 
-579 open Summer 2027 machine learning and AI roles, newest first (the 200 newest of 579). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 1,170 machine learning and AI internships on InternScout](https://internscout.org/internships/machine-learning-ai/)
+578 open Summer 2027 machine learning and AI roles, newest first (the 200 newest of 578). **Updated November 29, 2026.** [Back to every major](../README.md) · [See all 1,173 machine learning and AI internships on InternScout](https://internscout.org/internships/machine-learning-ai/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
