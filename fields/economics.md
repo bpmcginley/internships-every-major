@@ -1,10 +1,11 @@
 # Economics: Summer 2027 Internships
 
-10 open Summer 2027 economics roles, newest first (all 10). **Updated November 30, 2026.** [Back to every major](../README.md) · [See all 20 economics internships on InternScout](https://internscout.org/internships/economics/)
+11 open Summer 2027 economics roles, newest first (all 11). **Updated November 30, 2026.** [Back to every major](../README.md) · [See all 21 economics internships on InternScout](https://internscout.org/internships/economics/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Illumio](https://internscout.org/internships/at/illumio/) | Product Management Intern, Solution Economics | Sunnyvale, California - HQ +2 |  | Nov 23 | [Apply](https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101/application) |
+| Gusto | Economics Research Intern | SF |  | Nov 20 | [Apply](https://job-boards.greenhouse.io/gusto/jobs/8400148) |
 | [SAS](https://internscout.org/internships/at/sas/) | Econometrics Intern | Cary, NC |  | Nov 17 | [Apply](https://careers-sas.icims.com/jobs/42755/job?mobile=true&needsRedirect=false) |
 | [Amazon](https://internscout.org/internships/at/amazon/) | PhD Economics Intern - Finance, Macroeconomics, And Forecasting | Seattle, WA +3 |  | Oct 27 | [Apply](https://amazon.jobs/en/jobs/10590600/phd-economics-intern-finance-macroeconomics-and-forecasting-summer-2027) |
 | [Amazon](https://internscout.org/internships/at/amazon/) | Economics Intern - Structural IO | Seattle, WA +3 |  | Oct 23 | [Apply](https://amazon.jobs/en/jobs/10564110/phd-economics-intern-structural-io-summer-2027) |
