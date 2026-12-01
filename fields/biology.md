@@ -1,12 +1,11 @@
 # Biology: Summer 2027 Internships
 
-10 open Summer 2027 biology roles, newest first (all 10). **Updated November 30, 2026.** [Back to every major](../README.md) · [See all 44 biology internships on InternScout](https://internscout.org/internships/biology/)
+9 open Summer 2027 biology roles, newest first (all 9). **Updated December 1, 2026.** [Back to every major](../README.md) · [See all 42 biology internships on InternScout](https://internscout.org/internships/biology/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Technical Marketing Engineering Intern, Digital Biology and Scientific Computing | Santa Clara, CA |  | Nov 21 | [Apply](https://go.vansh.nyc/1Gd) |
 | Genentech | AI for Drug Discovery Intern - AI for Drug Discovery - AIDD | NYC |  | Nov 19 | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-129550-1) |
-| [NVIDIA](https://internscout.org/internships/at/nvidia/) | Applied Research Scientist Intern - Agentic Biology | United States |  | Nov 19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Research-Scientist-Intern--Agentic-Biology---Summer-2027_JR2029307) |
 | [Atlantic Health System](https://internscout.org/internships/at/atlantic-health-system/) | Pharmacy (Data Analytics) Intern | Morristown, NJ |  | Nov 19 | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34551) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Summer 2027 Pharmacy Intern – Emerging Therapies and Health Outcomes | Detroit, MI |  | Nov 17 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14836) |
 | [Vizient](https://internscout.org/internships/at/vizient/) | Pharmacy Aggregation Intern | Washington, DC +7 |  | Nov 4 | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Pharmacy-Aggregation_35995R-1) |

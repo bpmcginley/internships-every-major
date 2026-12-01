@@ -1,6 +1,6 @@
 # Nonprofit: Summer 2027 Internships
 
-7 open Summer 2027 nonprofit roles, newest first (all 7). **Updated November 30, 2026.** [Back to every major](../README.md) · [See all 37 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
+7 open Summer 2027 nonprofit roles, newest first (all 7). **Updated December 1, 2026.** [Back to every major](../README.md) · [See all 40 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

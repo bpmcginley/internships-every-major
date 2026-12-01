@@ -1,6 +1,6 @@
 # Insurance: Summer 2027 Internships
 
-21 open Summer 2027 insurance roles, newest first (all 21). **Updated November 30, 2026.** [Back to every major](../README.md) · [See all 27 insurance internships on InternScout](https://internscout.org/internships/insurance/)
+20 open Summer 2027 insurance roles, newest first (all 20). **Updated December 1, 2026.** [Back to every major](../README.md) · [See all 27 insurance internships on InternScout](https://internscout.org/internships/insurance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -20,11 +20,10 @@
 | [AXA](https://internscout.org/internships/at/axa/) | Summer 2027 - Claims Intern, Canada Casualty | TORONTO, Canada | Paid | Oct 19 | [Apply](https://careers.axa.com/jobs/25496) |
 | [AXA](https://internscout.org/internships/at/axa/) | Summer 2027 - Underwriting Intern | NEW YORK +4 | \$25.00/hr | Sep 29 | [Apply](https://careers.axa.com/jobs/25551) |
 | [SCOR](https://internscout.org/internships/at/scor/) | Actuarial Intern | Charlotte, North Carolina |  | Sep 25 | [Apply](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5435) |
-| [Selective Insurance](https://internscout.org/internships/at/selective-insurance/) | IT E&S Insurance Product Delivery Summer Internship – Charlotte, NC or Hartford, CT (Hybrid) | Charlotte, North Carolina +1 | \$25.00 | Sep 8 | [Apply](https://jobs.selective.com/jobs/5778) |
+| [Selective Insurance](https://internscout.org/internships/at/selective-insurance/) | IT E&S Insurance Product Delivery Summer Internship – Charlotte, NC (Hybrid) | Charlotte, North Carolina | \$25.00 | Sep 8 | [Apply](https://jobs.selective.com/jobs/5778) |
 | NJM Insurance Group | Insurance Product Management Analyst Intern 3 | Trenton, NJ |  | Sep 1 | [Apply](https://njm.wd1.myworkdayjobs.com/njm/job/NJM---Trenton/Insurance-Product-Management-Analyst-Intern-3_R2008190) |
 | [Compeer Financial](https://internscout.org/internships/at/compeer-financial/) | Crop Insurance Intern | WI-Fond du Lac | Paid | Aug 31 | [Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5398257008) |
-| [Liberty Mutual](https://internscout.org/internships/at/liberty-mutual/) | Global Risk Solutions Claims Internship - Summer 2027 | Plano, TX +5 |  | Nov 30, 2024 | [Apply](https://campus-libertymutual.icims.com/jobs/261686/global-risk-solutions-claims-internship---summer-2027/job) |
-| [Highmark Health Company](https://internscout.org/internships/at/highmark-health/) | Underwriting Analytics Intern — Summer 2027 | St Paul, MN |  | Nov 29 | [Apply](https://www.jobleads.com/us/job/underwriting-analytics-intern-summer-2027--saint-paul--e471211e7e6826a751e0b012dc324c217?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| [Liberty Mutual](https://internscout.org/internships/at/liberty-mutual/) | Global Risk Solutions Claims Internship - Summer 2027 | Plano, TX +5 |  | Dec 1, 2024 | [Apply](https://campus-libertymutual.icims.com/jobs/261686/global-risk-solutions-claims-internship---summer-2027/job) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

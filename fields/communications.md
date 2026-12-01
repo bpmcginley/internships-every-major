@@ -1,6 +1,6 @@
 # Communications: Summer 2027 Internships
 
-18 open Summer 2027 communications roles, newest first (all 18). **Updated November 30, 2026.** [Back to every major](../README.md) · [See all 68 communications internships on InternScout](https://internscout.org/internships/communications/)
+16 open Summer 2027 communications roles, newest first (all 16). **Updated December 1, 2026.** [Back to every major](../README.md) · [See all 67 communications internships on InternScout](https://internscout.org/internships/communications/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -17,8 +17,6 @@
 | [Ricoh](https://internscout.org/internships/at/ricoh/) | Software Engineer Intern, Graphic Communications | Boulder, CO |  | Oct 19 | [Apply](https://go.vansh.nyc/Vl) |
 | [Worthington Enterprises](https://internscout.org/internships/at/worthington-enterprises/) | Corporate Communications Intern | Columbus, OH |  | Oct 2 | [Apply](https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43366) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Communications Intern (Baltimore, MD) | Baltimore, Maryland |  | Sep 12 | [Apply](https://jobs.constellationenergy.com/jobs/138732) |
-| Hyster-Yale Materials Handling | Summer 2027 Human Resource & Communications Intern | HY US Greenville, NC (Headquarters) |  | Nov 30 | [Apply](https://hysteryale.wd1.myworkdayjobs.com/hyster-yalecareers/job/HY-US-Greenville-NC-Headquarters/Summer-2027-Human-Resource---Communications-Intern_R8537) |
-| Hyster-Yale Materials Handling | Summer 2027 Business Marketing & Communications Intern | HY US Greenville, NC (Headquarters) |  | Nov 30 | [Apply](https://hysteryale.wd1.myworkdayjobs.com/hyster-yalecareers/job/HY-US-Greenville-NC-Headquarters/Summer-2027-Business-Marketing---Communications-Intern_R8540) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Technical Writer Intern | Morristown, New Jersey | Paid | Nov 10 | [Apply](https://se.jibeapply.com/jobs/141894) |
 | [Edison International](https://internscout.org/internships/at/edison-international/) | 2027 Summer Internship - Communications/PR/Digital Media/Advertising (Pomona/Rosemead) | Rosemead, CA |  | Sep 18 | [Apply](https://apply.edisoncareers.com/job/Rosemead-2027-Summer-Internship-CommunicationsPRDigital-MediaAdvertising-%28PomonaRosemead%29-CA-91770-3714/1425065500/) |
 | [Edison International](https://internscout.org/internships/at/edison-international/) | 2027 Summer Internship - Communications/PR/Digital Media/Advertising (Redlands) | Redlands, CA |  | Sep 18 | [Apply](https://apply.edisoncareers.com/job/Redlands-2027-Summer-Internship-CommunicationsPRDigital-MediaAdvertising-%28Redlands%29-CA-92374/1425079000/) |
