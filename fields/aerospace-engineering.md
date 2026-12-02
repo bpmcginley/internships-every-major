@@ -1,6 +1,6 @@
 # Aerospace Engineering: Summer 2027 Internships
 
-23 open Summer 2027 aerospace engineering roles, newest first (all 23). **Updated December 1, 2026.** [Back to every major](../README.md) · [See all 38 aerospace engineering internships on InternScout](https://internscout.org/internships/aerospace-engineering/)
+23 open Summer 2027 aerospace engineering roles, newest first (all 23). **Updated December 2, 2026.** [Back to every major](../README.md) · [See all 37 aerospace engineering internships on InternScout](https://internscout.org/internships/aerospace-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

@@ -1,11 +1,11 @@
 # Health: Summer 2027 Internships
 
-30 open Summer 2027 health roles, newest first (all 30). **Updated December 1, 2026.** [Back to every major](../README.md) · [See all 130 health internships on InternScout](https://internscout.org/internships/health/)
+30 open Summer 2027 health roles, newest first (all 30). **Updated December 2, 2026.** [Back to every major](../README.md) · [See all 133 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Windstar Cruises](https://internscout.org/internships/at/windstar-cruises/) | Summer 2027 Hospitality Internships - Yellowstone National Park, WY | Yellowstone National Park, Wyoming | Paid | Nov 30 | [Apply](https://xanterra.jibeapply.com/jobs/40116) |
-| [Emergent Holdings](https://internscout.org/internships/at/emergent-holdings/) | Summer 2027 Intern- Patient Experience | Detroit, MI | Paid | Nov 30 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065) |
+| Emergent Holdings | Summer 2027 Intern- Patient Experience | Detroit, MI | Paid | Nov 30 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065) |
 | Elevance Health | Clinical Analytics Intern | Richmond, VA |  | Nov 25 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Graduate-Clinical-Analytics-Intern--Summer-2027_JR210775) |
 | Elevance Health | Undergraduate Clinical Analytics Intern | Chicago, IL |  | Nov 24 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IL-CHICAGO-8600-W-BRYN-MAWR-AVE-10th--11th-FL/Undergraduate-Clinical-Analytics-Intern--Summer-2027_JR210774) |
 | [Medpace](https://internscout.org/internships/at/medpace/) | Clinical Intelligence Internship - Summer 2027 | Cincinnati, Ohio +1 |  | Nov 24 | [Apply](https://careers.medpace.com/jobs/13558) |

@@ -1,9 +1,13 @@
 # Law and Legal: Summer 2027 Internships
 
-72 open Summer 2027 law and legal roles, newest first (all 72). **Updated December 1, 2026.** [Back to every major](../README.md) · [See all 131 law and legal internships on InternScout](https://internscout.org/internships/law/)
+72 open Summer 2027 law and legal roles, newest first (all 72). **Updated December 2, 2026.** [Back to every major](../README.md) · [See all 133 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Airbnb](https://internscout.org/internships/at/airbnb/) | Legal Intern, Privacy | United States | Paid | Dec 1 | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
+| [Airbnb](https://internscout.org/internships/at/airbnb/) | Legal Intern, General Counsel | United States | Paid | Dec 1 | [Apply](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
+| [Airbnb](https://internscout.org/internships/at/airbnb/) | Legal Intern, Tax | United States | \$48.00 per hour | Dec 1 | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
+| [RaceTrac](https://internscout.org/internships/at/racetrac/) | Compliance Intern | Atlanta, GA |  | Dec 1 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Compliance-Intern_R10021169) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Regulatory Data Analyst Co-op Intern | Chicago, IL |  | Nov 30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860) |
 | Superhuman | Commercial Legal Intern (New York) | Hub - New York +2 | \$38.00 | Nov 25 | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/27e71e6d-71a3-439d-8c1a-d918f6fb4917/application) |
 | Superhuman | Product Legal Intern (San Francisco) | Hub - San Francisco, NY +2 | \$38.00 | Nov 25 | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/67f2ea53-e05d-4924-81b7-96c928d29c45/application) |
@@ -11,10 +15,8 @@
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Compliance Specialist Intern - Summer 2027 | La Porte, TX | Paid | Nov 24 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166661) |
 | [OATEY](https://internscout.org/internships/at/oatey/) | Compliance Intern (Quality & EHSS) | Omaha, NE (Manufacturing) |  | Nov 24 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Compliance--Intern--Quality---EHSS-_R7305) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Law Student - Summer 2027 | Montreal, QC, Canada |  | Nov 20 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99799) |
-| [Systems Planning and Analysis (SPA)](https://internscout.org/internships/at/systems-planning-and-analysis-spa/) | Policy Intern - Summer 2027 | Alexandria, Virginia | \$23.00/Hr | Nov 20 | [Apply](https://spa.jibeapply.com/jobs/23728) |
 | [SAS](https://internscout.org/internships/at/sas/) | Cybersecurity Compliance and AI Automation Intern | Cary, NC |  | Nov 19 | [Apply](https://go.vansh.nyc/1Dy) |
-| [Crusoe](https://internscout.org/internships/at/crusoe/) | Legal Intern | Denver, CO - US +1 | \$45/hour | Nov 18 | [Apply](https://jobs.ashbyhq.com/Crusoe/ffe60cf3-0ddc-4227-9f51-72794e36f4e6/application) |
-| [Crusoe](https://internscout.org/internships/at/crusoe/) | Legal Intern | San Francisco, CA - US +1 | \$50/hour | Nov 18 | [Apply](https://jobs.ashbyhq.com/Crusoe/eb8c16c7-b21a-4c59-a24a-78e93788ca88/application) |
+| Crusoe | Legal Intern | Denver, CO - US +1 | \$45/hour | Nov 18 | [Apply](https://jobs.ashbyhq.com/Crusoe/ffe60cf3-0ddc-4227-9f51-72794e36f4e6/application) |
 | [Mom's Meals](https://internscout.org/internships/at/mom-s-meals/) | Regulatory, Compliance, & Privacy Intern | Ankeny, IA +1 |  | Nov 18 | [Apply](https://jobs.lever.co/momsmeals/6a8eb87c-46e8-476a-8ef2-e7c1f76af513/apply) |
 | [Aon](https://internscout.org/internships/at/aon/) | 2027 Wealthspire Legal & Compliance Intern - Chicago, IL | Chicago, Illinois | \$20.00 – \$27.00 per hour | Nov 17 | [Apply](https://jobs.aon.com/jobs/113095) |
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Legal Intern | New York, NY, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507830009) |
@@ -33,7 +35,6 @@
 | [Strada Education Foundation](https://internscout.org/internships/at/strada-education-foundation/) | Strada Education Foundation Internship: Legal Intern | Indianapolis, Indiana +1 | \$22.75/hour | Oct 28 | [Apply](https://jobs.lever.co/stradaeducation/cf1023bd-5d9f-4caa-a6ed-270bd965eb25/apply) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Legal Intern (Summer 2027) | Somerville, MA |  | Oct 27 | [Apply](https://careers.formlabs.com/job/8319490/apply/?gh_jid=8319490) |
 | Fervo Energy | Legal Intern | Houston, TX |  | Oct 27 | [Apply](https://job-boards.greenhouse.io/fervoenergy/jobs/4464038009) |
-| Aflac | Global Investments Legal Intern | NYC |  | Oct 23 | [Apply](https://careers.aflac.com/job/New-York-City-2027-Global-Investments-%28NY%29-Legal-Intern-NY-10005/1443294500/?ats=successfactors) |
 | [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Regulatory Products Intern | NYC |  | Oct 23 | [Apply](https://careers-ice.icims.com/jobs/14101/job?mobile=true&needsRedirect=false) |
 | [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Summer Internship Program 2027 - Regulatory Products Intern | New York, New York +1 | \$30 per hour | Oct 23 | [Apply](https://ice.jibeapply.com/jobs/14101) |
 | [State Farm](https://internscout.org/internships/at/state-farm/) | Summer 2027 Intern - Law - Jacksonville, FL CLC | Jacksonville, Florida | \$2,000 | Oct 23 | [Apply](https://jobs.statefarm.com/jobs/45887) |
@@ -64,16 +65,15 @@
 | [Cummins Stránka pro zahájení kariéry](https://internscout.org/internships/at/cummins-str-nka-pro-zah-jen-kari-ry/) | Legal / Law Summer Internship Positions | Columbus, IN |  | Sep 24 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2437767) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Intern - Ethics and Compliance (Legal) | Pittsburgh, PA |  | Sep 24 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119616) |
 | [State Farm](https://internscout.org/internships/at/state-farm/) | Summer 2027 Intern - Law - Orlando, FL CLC | Orlando, Florida | \$2,000 | Sep 16 | [Apply](https://jobs.statefarm.com/jobs/46171) |
-| [Emergent Holdings](https://internscout.org/internships/at/emergent-holdings/) | Summer 2027 Intern - Program Oversight/Marketing Compliance | Detroit, MI | Paid | Sep 16 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/14772) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Public Policy Intern (Kennett Square, PA) | Kennett Square, Pennsylvania |  | Sep 14 | [Apply](https://jobs.constellationenergy.com/jobs/138711) |
 | [Coinbase](https://internscout.org/internships/at/coinbase/) | Policy Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556) |
 | Spirit AeroSystems | Boeing - Wichita Summer 2027 Internship Program (Paid) - Supplier Quality Assurance & Compliance | Wichita, Kansas | \$18.60/hr | Sep 8 | [Apply](https://careers.spiritaero.com/jobs/17513) |
 | [BNY](https://internscout.org/internships/at/bny/) | 2027 BNY Summer Internship Program - Risk and Compliance (New York, NY) | New York, NY |  | Aug 24 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81271) |
 | [BNY](https://internscout.org/internships/at/bny/) | 2027 BNY Summer Internship Program - Risk and Compliance (Pittsburgh, PA) | Pittsburgh, PA |  | Aug 24 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81276) |
 | [BNY](https://internscout.org/internships/at/bny/) | 2027 BNY Summer Internship Program - Risk and Compliance (Lake Mary, FL) | Lake Mary, FL |  | Aug 24 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81277) |
-| [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Legal) | St Petersburg, FL |  | Dec 1, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37832/2027-summer-intern-%28legal%29/job) |
-| [Shure](https://internscout.org/internships/at/shure/) | Information Security Governance, Risk & Compliance Intern | Niles, IL | \$23-\$43 per hour | Dec 1, 2024 | [Apply](https://careersus-shure.icims.com/jobs/4997/information-security-governance%2c-risk-%26-compliance-intern/job) |
-| [Shure](https://internscout.org/internships/at/shure/) | Global Trade Compliance Intern | Niles, IL | \$23-\$43 per hour | Dec 1, 2024 | [Apply](https://careersus-shure.icims.com/jobs/5004/global-trade-compliance-intern/job) |
+| [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Legal) | St Petersburg, FL |  | Dec 2, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37832/2027-summer-intern-%28legal%29/job) |
+| [Shure](https://internscout.org/internships/at/shure/) | Information Security Governance, Risk & Compliance Intern | Niles, IL | \$23-\$43 per hour | Dec 2, 2024 | [Apply](https://careersus-shure.icims.com/jobs/4997/information-security-governance%2c-risk-%26-compliance-intern/job) |
+| [Shure](https://internscout.org/internships/at/shure/) | Global Trade Compliance Intern | Niles, IL | \$23-\$43 per hour | Dec 2, 2024 | [Apply](https://careersus-shure.icims.com/jobs/5004/global-trade-compliance-intern/job) |
 | [Alberta Investment Management Corporation](https://internscout.org/internships/at/alberta-investment-management-corporation/) | Student, Legal | Calgary | Paid | Nov 19 | [Apply](https://aimco.wd10.myworkdayjobs.com/AIMCoCareers/job/Calgary/Student--Legal_JR100948) |
 | [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Phoenix, AZ - Financial Crime Compliance | Phoenix, AZ | Paid | Oct 28 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---Financial-Crime-Compliance_R13732-1) |
 

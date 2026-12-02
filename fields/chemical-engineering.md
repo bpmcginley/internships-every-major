@@ -1,10 +1,11 @@
 # Chemical Engineering: Summer 2027 Internships
 
-19 open Summer 2027 chemical engineering roles, newest first (all 19). **Updated December 1, 2026.** [Back to every major](../README.md) · [See all 52 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
+19 open Summer 2027 chemical engineering roles, newest first (all 19). **Updated December 2, 2026.** [Back to every major](../README.md) · [See all 52 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Texas Instruments](https://internscout.org/internships/at/texas-instruments/) | Plant Process Engineer Intern | Murray, KY | \$27.90 per hour | Nov 30 | [Apply](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/254368) |
+| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Chemical Engineering | Cranberry Township, PA | \$25.40 to \$29.00 per hour | Nov 20 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Chemical-Engineering-PA-16006/1423243900/) |
 | [Corning](https://internscout.org/internships/at/corning/) | Process Engineering Intern - Summer 2027 | Painted Post, NY | \$1,635.00 - \$3,185.00 | Nov 20 | [Apply](https://corningjobs.corning.com/job/Painted-Post-Process-Engineering-Intern-Summer-2027-NY-14870/1452766100/) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Process Engineer Intern (Summer 2027) | Beaverton, OR |  | Nov 19 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11292) |
 | [Boston Scientific](https://internscout.org/internships/at/boston-scientific/) | Process Development Co-op - Summer/Fall 2027 | Arden Hills, MN |  | Nov 3 | [Apply](https://bostonscientific.eightfold.ai/careers/job/563602813554206) |
@@ -18,9 +19,8 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Process/Chemical Engineering Intern - Water (Summer 2027) | Alpharetta, GA |  | Oct 1 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008117) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Interns - Process Engineer - Whitehall, MI (Summer 2027) | Whitehall, MI |  | Sep 29 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119672) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Process Engineering Intern/Co-op - Buildings (Summer 2027) | Burlington, MA +1 |  | Sep 29 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008045) |
-| [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Process Engineering Intern | Del Rio, TX |  | Sep 9 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119147) |
 | [Freeform](https://internscout.org/internships/at/freeform/) | Process Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) |  | Aug 19 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895787003) |
-| [Shure](https://internscout.org/internships/at/shure/) | Process Engineering Machine Controls Intern | Niles, IL | \$23-\$43 per hour | Dec 1, 2024 | [Apply](https://careersus-shure.icims.com/jobs/4993/process-engineering-machine-controls-intern/job) |
+| [Shure](https://internscout.org/internships/at/shure/) | Process Engineering Machine Controls Intern | Niles, IL | \$23-\$43 per hour | Dec 2, 2024 | [Apply](https://careersus-shure.icims.com/jobs/4993/process-engineering-machine-controls-intern/job) |
 | [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Process Engineer (Summer 2027) | Nampa, ID |  | Oct 17 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Nampa-ID/Intern---Process-Engineer--Summer-2027-_R040433) |
 | [Mondelez International](https://internscout.org/internships/at/mondelez-international/) | Manufacturing- Process Engineering Co-Op(For Naperville, IL Local Candidates Only) | Naperville, Illinois, United States | \$1,000 - \$1,300, | Sep 18 | [Apply](https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Naperville-Illinois-United-States/Manufacturing--Process-Engineering-Co-Op-For-Naperville--IL-Local-Candidates-Only-_R-176632) |
 

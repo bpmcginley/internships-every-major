@@ -1,9 +1,10 @@
 # Education: Summer 2027 Internships
 
-24 open Summer 2027 education roles, newest first (all 24). **Updated December 1, 2026.** [Back to every major](../README.md) · [See all 161 education internships on InternScout](https://internscout.org/internships/education/)
+25 open Summer 2027 education roles, newest first (all 25). **Updated December 2, 2026.** [Back to every major](../README.md) · [See all 167 education internships on InternScout](https://internscout.org/internships/education/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Johns Hopkins Applied Physics Laboratory](https://internscout.org/internships/at/johns-hopkins-applied-physics-laboratory/) | 2027 Internship - Material Sciences | Laurel, Maryland | \$22.60 Hour | Dec 1 | [Apply](https://careers.jhuapl.edu/jobs/60857) |
 | [Draper](https://internscout.org/internships/at/draper/) | Operational Analysis Intern - Summer 2027 | Cambridge, MA |  | Nov 20 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Operational-Analysis-Intern--Summer-2027-_JR003182) |
 | [Pennsylvania State University](https://internscout.org/internships/at/pennsylvania-state-university/) | Energy Savings Program Intern | University Park, State College, PA |  | Nov 13 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Energy-Savings-Program-Intern_REQ_0000084318-1) |
 | Art of Problem Solving | Computer Science Curriculum Intern | San Diego, California, United States | \$30/hour | Nov 10 | [Apply](https://artofproblemsolving.com/careers/job/8199446003?gh_jid=8199446003) |
