@@ -1,6 +1,6 @@
 # Human Resources: Summer 2027 Internships
 
-43 open Summer 2027 human resources roles, newest first (all 43). **Updated December 2, 2026.** [Back to every major](../README.md) · [See all 114 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
+49 open Summer 2027 human resources roles, newest first (all 49). **Updated December 3, 2026.** [Back to every major](../README.md) · [See all 124 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -8,6 +8,7 @@
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Human Resources | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Human-Resources-MD-21230/1434321700/) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | HR Intern - Summer 2027 | Grapeland, TX |  | Nov 23 | [Apply](https://jobs.nucor.com/job/Grapeland-HR-Intern-Summer-2027-TX-75844/1453220100/) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | Talent & HR Intern | Rock Hill, SC |  | Nov 23 | [Apply](https://jobs.nucor.com/job/Rock-Hill-Talent-&-HR-Intern-SC-29730/1453146400/) |
+| [Rocket Lab](https://internscout.org/internships/at/rocket-lab/) | Total Rewards Intern Summer 2027 | Long Beach, CA |  | Nov 19 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8208976003) |
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Summer Internship, Human Resources - Compensation | New York, NY |  | Nov 19 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/92295) |
 | [Mom's Meals](https://internscout.org/internships/at/mom-s-meals/) | Human Resources - Talent Acquisition Intern | Ankeny, IA |  | Nov 18 | [Apply](https://jobs.lever.co/momsmeals/bb119578-f24c-4245-9437-55265d96adcb/apply) |
 | [Mom's Meals](https://internscout.org/internships/at/mom-s-meals/) | Human Resources - Total Rewards Intern | Ankeny, IA |  | Nov 18 | [Apply](https://jobs.lever.co/momsmeals/4c23e842-eab0-4517-95e8-3fa8079a6657/apply) |
@@ -18,16 +19,20 @@
 | [DP World](https://internscout.org/internships/at/dp-world/) | AI & Analytics (Talent Management) Intern | Charlotte, NC |  | Nov 10 | [Apply](https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27855) |
 | [Tradeweb](https://internscout.org/internships/at/tradeweb/) | Summer 2027 Human Resources Internship | New York, NY |  | Oct 26 | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301986) |
 | [Tradeweb](https://internscout.org/internships/at/tradeweb/) | Summer 2027 Human Resources Data & Analytics Internship | New York, NY +1 |  | Oct 26 | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301987) |
+| [Ursa Major](https://internscout.org/internships/at/ursa-major/) | 2027 Summer People Operations Intern | Berthoud, Colorado | \$30.00/hour | Oct 19 | [Apply](https://ursamajor.com/careers/?gh_jid=4745117005) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Bachelors/Masters - HR Intern (Summer 2027) | Atlanta, Georgia | \$35.91 | Oct 19 | [Apply](https://careers.cdmsmith.com/jobs/4806) |
+| [RF-SMART](https://internscout.org/internships/at/rf-smart/) | Human Resource Intern - Summer 2027 | Jacksonville, Florida, United States | \$20/hour | Oct 12 | [Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5433175008) |
 | [Coinbase](https://internscout.org/internships/at/coinbase/) | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY +2 | Paid | Oct 9 | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Human Resources Intern \| Summer 2027 | Norwell, MA |  | Oct 5 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166904) |
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Human Resources Intern IS \| Summer 2027 | Deer Park, TX |  | Oct 5 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166743) |
+| [Muon Space](https://internscout.org/internships/at/muon-space/) | People Operations Intern (Summer 2027) | Mountain View, CA | \$40/hour | Oct 2 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5255938007) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Intern (Summer 2027) - Learning and Development | Detroit, MI |  | Sep 24 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14779) |
 | [Kinder Morgan](https://internscout.org/internships/at/kinder-morgan/) | 2027 BOLT Intern- Human Resources (Payroll/Benefits) | HOUSTON, Texas |  | Sep 24 | [Apply](https://careers.kindermorgan.com/jobs/6310) |
 | [Kinder Morgan](https://internscout.org/internships/at/kinder-morgan/) | 2027 BOLT Intern- Human Resources (Compensation) | HOUSTON, Texas |  | Sep 24 | [Apply](https://careers.kindermorgan.com/jobs/6309) |
 | Domino Data Lab | Software Engineer Intern, Campus Recruiting | New York, NY |  | Sep 23 | [Apply](https://go.vansh.nyc/1q4) |
 | F&G | Intern, Human Resources - Summer, 2027 | Des Moines, Iowa, United States |  | Sep 22 | [Apply](https://www.fglife.com/about/careers/intern/apply.html?gh_jid=7996524003) |
 | [AutoZone](https://internscout.org/internships/at/autozone/) | AutoZone 2027 Summer Internship – Human Resources | Memphis, TN |  | Sep 21 | [Apply](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155429) |
+| [Robinhood](https://internscout.org/internships/at/robinhood/) | People Partner Intern (Summer 2027) | New York, NY |  | Sep 14 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Nuclear Human Resources Operations Intern (Lusby, MD) | Lusby, Maryland |  | Sep 14 | [Apply](https://jobs.constellationenergy.com/jobs/138707) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Nuclear Human Resources Operations Intern (Oswego, NY) | Oswego, New York |  | Sep 14 | [Apply](https://jobs.constellationenergy.com/jobs/138706) |
 | [Hormel Foods](https://internscout.org/internships/at/hormel-foods/) | Ecommerce Intern - Summer 2027 - Campus Recruiting | Austin, MN | \$24.50 | Sep 9 | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35361) |
@@ -44,8 +49,9 @@
 | [BNY](https://internscout.org/internships/at/bny/) | 2027 BNY Summer Internship Program - People, Engagement, and Impact (New York, NY) | New York, NY |  | Aug 24 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81243) |
 | [BNY](https://internscout.org/internships/at/bny/) | 2027 BNY Summer Internship Program - People, Engagement, and Impact (Pittsburgh, PA) | Pittsburgh, PA |  | Aug 24 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81246) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Intelligent Sensing Intern - Global Frontier Tech Recruitment Program | San Jose, CA |  | Jun 4 | [Apply](https://jobs.bytedance.com/en/position/7629210458173556997/detail) |
-| [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Human Resources) | St Petersburg, FL |  | Dec 2, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37730/2027-summer-intern-%28human-resources%29/job) |
-| [IDEMIA](https://internscout.org/internships/at/idemia/) | Human Resources Operations Internship - Summer 2027 | Reston, VA | Paid | Dec 2, 2024 | [Apply](https://uscareers-idemia.icims.com/jobs/8694/human-resources-operations-internship---summer-2027/job) |
+| [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Human Resources) | St Petersburg, FL |  | Dec 3, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37730/2027-summer-intern-%28human-resources%29/job) |
+| [IDEMIA](https://internscout.org/internships/at/idemia/) | Human Resources Operations Internship - Summer 2027 | Reston, VA | Paid | Dec 3, 2024 | [Apply](https://uscareers-idemia.icims.com/jobs/8694/human-resources-operations-internship---summer-2027/job) |
+| [AAR](https://internscout.org/internships/at/aar/) | Human Resources Intern | Chicago, Illinois | \$22/hr | Dec 3 | [Apply](https://aarcorp.taleo.net/careersection/aar_mobile/jobdetail.ftl?job=19075) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Human Resources Intern | Kirkland, WA |  | Oct 20 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Human-Resources-Intern-WA-98033/1449175833/) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

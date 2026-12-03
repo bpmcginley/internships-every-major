@@ -1,6 +1,6 @@
 # Health: Summer 2027 Internships
 
-30 open Summer 2027 health roles, newest first (all 30). **Updated December 2, 2026.** [Back to every major](../README.md) · [See all 133 health internships on InternScout](https://internscout.org/internships/health/)
+29 open Summer 2027 health roles, newest first (all 29). **Updated December 3, 2026.** [Back to every major](../README.md) · [See all 136 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -28,7 +28,6 @@
 | [Emory University](https://internscout.org/internships/at/emory-university/) | Emory Healthcare Spiritual Health Internship Summer 2027 | Atlanta, Georgia |  | Nov 2 | [Apply](https://emory.jibeapply.com/jobs/176578) |
 | [Tevora](https://internscout.org/internships/at/tevora/) | Cybersecurity Intern, Healthcare | Irvine, CA +1 |  | Oct 31 | [Apply](https://go.vansh.nyc/12c) |
 | [Trilogy Health Services](https://internscout.org/internships/at/trilogy-health-services/) | Clinical Intern | Louisville, Kentucky | Paid | Oct 30 | [Apply](https://jobs.trilogyhs.com/jobs/213300) |
-| [Universal Health Services](https://internscout.org/internships/at/universal-health-services/) | Hospital Administration Internship - Summer 2027 | SCOTTSDALE, Arizona | Paid | Oct 29 | [Apply](https://jobs.uhsinc.com/jobs/379616) |
 | [Medpace](https://internscout.org/internships/at/medpace/) | Strategy and Insights Intern - Summer 2027 | Cincinnati, Ohio |  | Oct 26 | [Apply](https://careers.medpace.com/jobs/13091) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Epidemiology / Biostatistics Intern | Detroit, MI |  | Oct 6 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14949) |
 | [Wellmark](https://internscout.org/internships/at/wellmark/) | Software Engineer Intern - Technology Healthcare Innovation | Des Moines, IA |  | Sep 21 | [Apply](https://jobs.smartrecruiters.com/WellmarkInc/744000150732768) |

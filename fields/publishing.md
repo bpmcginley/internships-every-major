@@ -1,6 +1,6 @@
 # Publishing: Summer 2027 Internships
 
-6 open Summer 2027 publishing roles, newest first (all 6). **Updated December 2, 2026.** [Back to every major](../README.md) · [See all 12 publishing internships on InternScout](https://internscout.org/internships/publishing/)
+6 open Summer 2027 publishing roles, newest first (all 6). **Updated December 3, 2026.** [Back to every major](../README.md) · [See all 14 publishing internships on InternScout](https://internscout.org/internships/publishing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

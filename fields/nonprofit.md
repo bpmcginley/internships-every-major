@@ -1,10 +1,9 @@
 # Nonprofit: Summer 2027 Internships
 
-9 open Summer 2027 nonprofit roles, newest first (all 9). **Updated December 2, 2026.** [Back to every major](../README.md) · [See all 42 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
+8 open Summer 2027 nonprofit roles, newest first (all 8). **Updated December 3, 2026.** [Back to every major](../README.md) · [See all 43 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Centene](https://internscout.org/internships/at/centene/) | Community Impact Data & Reporting Intern | Remote |  | Dec 1 | [Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Intern--Undergraduate---Summer-_1674027) |
 | [International](https://internscout.org/internships/at/international/) | Social Impact Intern | Lisle, Illinois | \$27–\$32 per hour | Dec 1 | [Apply](https://careers.international.com/jobs/61980) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Community Impact | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Community-Impact-MD-21230/1434384000/) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Wisconsin Health Plan) – Summer 2027 (Undergraduate) | WI |  | Nov 17 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040147) |
