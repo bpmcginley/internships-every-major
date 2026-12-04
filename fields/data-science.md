@@ -1,6 +1,6 @@
 # Data Science and Analytics: Summer 2027 Internships
 
-605 open Summer 2027 data science and analytics roles, newest first (the 200 newest of 605). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 986 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
+606 open Summer 2027 data science and analytics roles, newest first (the 200 newest of 606). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 990 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -47,6 +47,7 @@
 | [Federal Home Loan Bank of Indianapolis](https://internscout.org/internships/at/federal-home-loan-bank-of-indianapolis/) | Analytics Engineer Intern | Indianapolis, IN |  | Dec 1 | [Apply](https://go.vansh.nyc/1NE) |
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Applied AI & Analytics Intern | Needham, MA |  | Dec 1 | [Apply](https://go.vansh.nyc/1NC) |
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Applied AI and Analytics Intern | Miami, FL +1 |  | Dec 1 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) |
+| [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Data Center Finance Intern - NYC | New York | \$55/hr | Dec 1 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6275578004) |
 | [Bandwidth](https://internscout.org/internships/at/bandwidth/) | Data Platform Engineer Intern - Summer 2027 | Raleigh, NC |  | Dec 1 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8432223) |
 | [GoFundMe](https://internscout.org/internships/at/gofundme/) | Decision Science Intern | SF |  | Dec 1 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488) |
 | PricewaterhouseCoopers | Data Engineering Intern, State and Local Tax (SALT) | Rosemont, IL |  | Dec 1 | [Apply](https://go.vansh.nyc/1QZ) |
@@ -203,7 +204,6 @@
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Data & AI Platform Intern | Boston, MA |  | Nov 12 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5474807008) |
 | [Clyde Companies](https://internscout.org/internships/at/clyde-companies/) | Business Intelligence Intern | Orem, UT |  | Nov 12 | [Apply](https://go.vansh.nyc/1QC) |
 | [Duetti](https://internscout.org/internships/at/duetti/) | 2027 Summer Internship - Data | New York, NY +1 | Paid | Nov 12 | [Apply](https://jobs.lever.co/duetti/9db49695-8ec8-40ad-b780-c73bb4594567/apply) |
-| [Zoox](https://internscout.org/internships/at/zoox/) | Data Scientist Intern \[Summer 2027\] | Foster City, CA |  | Nov 12 | [Apply](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db/apply) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

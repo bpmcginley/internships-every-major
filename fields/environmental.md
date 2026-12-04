@@ -1,6 +1,6 @@
 # Environmental Science and Engineering: Summer 2027 Internships
 
-155 open Summer 2027 environmental science and engineering roles, newest first (all 155). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 323 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+156 open Summer 2027 environmental science and engineering roles, newest first (all 156). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 324 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -8,7 +8,7 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Archaeology Co-op Student – Environmental Services (Summer 2027) | Whitehorse, YT, Canada |  | Dec 3 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009160) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Surface Water Resources Co-op Student - Environmental Services (Summer 2027) – 4 or 8 Month Term | Whitehorse, YT, Canada |  | Dec 3 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009164) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Environmental Engineering Intern - Water Services (Summer 2027!) | Chicago, Illinois | \$38.72 | Dec 3 | [Apply](https://careers.cdmsmith.com/jobs/4794) |
-| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Environmental, Health & Safety (Summer 2027) | Neenah, WI |  | Dec 2 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Environmental--Health---Safety--Summer-2027-_R044184) |
+| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Environmental, Health & Safety (Summer 2027) | Neenah, WI |  | Dec 3 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Environmental--Health---Safety--Summer-2027-_R044184) |
 | [Mortenson](https://internscout.org/internships/at/mortenson/) | Sustainability Intern - MPI | MN | Paid | Dec 1 | [Apply](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24191) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | EHS Specialist Intern | Keene, NH |  | Dec 1 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11174) |
 | [Corning](https://internscout.org/internships/at/corning/) | Environmental Health & Safety Intern - Summer 2027 | Wilmington, NC +2 | \$1,635.00 - \$3,185.00 | Dec 1 | [Apply](https://corningjobs.corning.com/job/Wilmington-Environmental-Health-&-Safety-Intern-Summer-2027-NC-28405/1454886600/) |
@@ -35,6 +35,7 @@
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Environmental Intern | Lowell, Massachusetts | \$20.00 | Nov 19 | [Apply](https://careers.trccompanies.com/jobs/29622) |
 | [Hershey](https://internscout.org/internships/at/hershey/) | Future Opportunity Intern Environmental Health & Safety - Reese Plant (Summer 2027) | Hershey, PA |  | Nov 19 | [Apply](https://careers.thehersheycompany.com/job/Hershey-Future-Opportunity-Intern-Environmental-Health-&-Safety-Reese-Plant-%28Summer-2027%29-PA-17033/1442458800/) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil/Environmental Engineering Co-op/Intern – Water (Summer 2027) | Richmond, VA +2 |  | Nov 17 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008928) |
+| [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Environmental Health & Safety Engineer Intern-Afton Texas | Afton, Texas |  | Nov 16 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6262681004) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Software Engineer Intern - Energy Engineering | Palo Alto, CA |  | Nov 13 | [Apply](https://www.tesla.com/careers/search/job/289796) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Environmental Intern | San Francisco, California | \$20.00 | Nov 11 | [Apply](https://careers.trccompanies.com/jobs/28632) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Climate Resiliency and Planning Intern (Summer 2027!) | Denver, Colorado | \$36.44 | Nov 11 | [Apply](https://careers.cdmsmith.com/jobs/4825) |
@@ -77,7 +78,7 @@
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Environmental Intern | Houston, Texas | \$20.00 | Oct 14 | [Apply](https://careers.trccompanies.com/jobs/27082) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Safety Intern | Braintree, Massachusetts | \$20.00 | Oct 14 | [Apply](https://careers.trccompanies.com/jobs/27081) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Environmental Intern | Madison, Wisconsin | \$20.00 | Oct 13 | [Apply](https://careers.trccompanies.com/jobs/27079) |
-| [Scout Clean Energy](https://internscout.org/internships/at/scout-clean-energy/) | Geospatial Intern | Boulder, CO |  | Oct 12 | [Apply](https://apply.workable.com/scout-clean-energy/j/56C8F2E503/apply) |
+| [Scout Clean Energy](https://internscout.org/internships/at/scout-clean-energy/) | Geospatial Intern - Summer 2027 | Boulder, Colorado +1 | \$25-30/hour | Oct 12 | [Apply](https://apply.workable.com/j/56C8F2E503/apply) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Environmental Intern | Concord, California | \$20.00 | Oct 9 | [Apply](https://careers.trccompanies.com/jobs/27051) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Environmental Intern | Austin, Texas | \$20.00 | Oct 9 | [Apply](https://careers.trccompanies.com/jobs/27054) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Environmental Intern | Cary, North Carolina | \$20.00 | Oct 9 | [Apply](https://careers.trccompanies.com/jobs/27052) |
@@ -151,7 +152,7 @@
 | [Textron](https://internscout.org/internships/at/textron/) | 2027 Intern- EHS - Williamsport, PA | Williamsport, Pennsylvania |  | Sep 1 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342599) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | ISC University Relations Development Program (URDP) - HSE Engineering - Summer 2027 Intern (U.S. Person Required) | United States |  | Aug 31 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/122188) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Water Resources Intern | Detroit, MI |  | Aug 31 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309782) |
-| [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Environmental, Health & Safety (EHS) | Los Angeles, CA | \$28–\$36 per hour | Aug 26 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376633008) |
+| [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Environmental, Health & Safety (EHS) | Los Angeles, CA |  | Aug 26 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376633008) |
 | [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Environmental Health & Safety (EHS) Internship – Summer 2027 | El Segundo, California, United States |  | Nov 13, 2025 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/7527870003) |
 | [Shure](https://internscout.org/internships/at/shure/) | Data Driven Sustainability Intern | Niles, IL | \$23-\$43 per hour | Dec 4, 2024 | [Apply](https://careersus-shure.icims.com/jobs/4979/data-driven-sustainability-intern/job) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Environmental Scientist Intern | Richmond, VA |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16286/environmental-scientist-intern/job) |

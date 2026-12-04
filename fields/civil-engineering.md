@@ -1,6 +1,6 @@
 # Civil Engineering: Summer 2027 Internships
 
-267 open Summer 2027 civil engineering roles, newest first (the 200 newest of 267). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 532 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
+267 open Summer 2027 civil engineering roles, newest first (the 200 newest of 267). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 533 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

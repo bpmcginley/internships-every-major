@@ -1,6 +1,6 @@
 # Electrical Engineering: Summer 2027 Internships
 
-174 open Summer 2027 electrical engineering roles, newest first (all 174). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 381 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
+174 open Summer 2027 electrical engineering roles, newest first (all 174). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 382 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -126,7 +126,7 @@
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Summer 2027 - Electrical Engineering Internship, Hardware | Westminster, CO |  | Sep 15 | [Apply](https://jobs.lever.co/CesiumAstro/ccb0f99f-0cc7-4517-8d1c-faeca53b5e5c/apply) |
 | [North Atlantic Industries](https://internscout.org/internships/at/north-atlantic-industries/) | Electrical Engineer Power Intern | Bohemia, NY |  | Sep 14 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501161) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Electrical Engineering Intern, Summer 2027 | San Diego, CA |  | Sep 14 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309857) |
-| [Formlabs](https://internscout.org/internships/at/formlabs/) | Electrical Engineering Intern (Summer 2027) | Somerville, MA |  | Sep 13 | [Apply](https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Electrical Engineering Intern (Summer 2027) | Somerville, MA | \$1,575 | Sep 13 | [Apply](https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251) |
 | [Cirrus Logic](https://internscout.org/internships/at/cirrus-logic/) | 2027 Internship - Mixed Signal Products Applications Engineer | Austin, Texas +1 |  | Sep 11 | [Apply](https://jobs.eu.lever.co/cirrus/2ca7b254-5c91-4a4e-9ba8-d05c8604eca2/apply) |
 | [Antares Nuclear](https://internscout.org/internships/at/antares-nuclear/) | Electrical Engineering Intern - Summer 2027 | Los Angeles +2 |  | Sep 10 | [Apply](https://jobs.ashbyhq.com/Antares/3061297c-a666-47be-a58a-b62881bf183d/application) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Electrical Engineering Intern (Summer 2027!) | Dallas, Texas | \$42.21 | Sep 10 | [Apply](https://careers.cdmsmith.com/jobs/4466) |
@@ -160,8 +160,8 @@
 | Ruekert & Mielke | Electrical Engineer Student Intern (Summer 2027) | Iowa City, Iowa |  | Aug 28 | [Apply](https://ruekertmielke.bamboohr.com/careers/301) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Power Management Intern - Summer 2027 | Delaware, OH |  | Aug 27 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279233) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering (ESSP) Intern - Summer 2027 | Ann Arbor, MI +4 |  | Aug 21 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/93546) |
-| [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Electrical Engineering (Buildings) | Los Angeles, CA | \$30–\$40 per hour | Aug 20 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376639008) |
-| [Freeform](https://internscout.org/internships/at/freeform/) | Electrical Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) +1 |  | Aug 19 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895657003) |
+| [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Electrical Engineering (Buildings) | Los Angeles, CA |  | Aug 20 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376639008) |
+| [Freeform](https://internscout.org/internships/at/freeform/) | Electrical Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) +1 | \$32/hour | Aug 19 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895657003) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Hardware Physical Design / VLSI Intern | Santa Clara, CA |  | Aug 19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Physical-Design---VLSI_JR2023501) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Mixed Signal Design Intern | Santa Clara, CA |  | Aug 19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Mixed-Signal-Design_JR2023502) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Electrical Engineering Intern - Energy Storage (Summer 2027) | Delaware, OH |  | Aug 12 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279271) |
