@@ -1,9 +1,10 @@
 # Architecture: Summer 2027 Internships
 
-58 open Summer 2027 architecture roles, newest first (all 58). **Updated December 3, 2026.** [Back to every major](../README.md) · [See all 128 architecture internships on InternScout](https://internscout.org/internships/architecture/)
+62 open Summer 2027 architecture roles, newest first (all 62). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 133 architecture internships on InternScout](https://internscout.org/internships/architecture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Landscape Architecture Intern | Oakland, California | \$31.00/hr | Dec 3 | [Apply](https://careers.kimley-horn.com/jobs/30922) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Architecture Student - Buildings (Summer 2027) - 4 Month Term | Whitehorse, YT, Canada |  | Dec 2 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009112) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architecture Intern | Frisco, Texas |  | Dec 2 | [Apply](https://careers.haskell.com/jobs/8204) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Landscape Architecture Intern | Memphis, Tennessee |  | Dec 2 | [Apply](https://careers.kimley-horn.com/jobs/24918) |
@@ -31,7 +32,6 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Recommendation Architecture AI/ML Infrastructure Engineer Intern, Data-Arch-TikTok Live | San Jose, CA |  | Nov 1 | [Apply](https://go.vansh.nyc/18h) |
 | [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Learning Architecture and Design Intern | Torrance, California, United States | Paid | Oct 29 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393542008) |
 | [Highmark Health](https://internscout.org/internships/at/highmark-health/) | Enterprise Architecture Software Engineer & Architect Intern | Pittsburgh, PA |  | Oct 26 | [Apply](https://go.vansh.nyc/SS) |
-| Western & Southern Financial Group | Enterprise Architecture Information Technology Intern | Cincinnati, OH |  | Oct 22 | [Apply](https://go.vansh.nyc/eX) |
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Edge AI and Display Hardware Architecture Intern | Markham, ON, Canada |  | Oct 21 | [Apply](https://go.vansh.nyc/dY) |
 | [Adobe](https://internscout.org/internships/at/adobe/) | AI & Architecture Intern | San Jose, CA |  | Oct 19 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Landscape Architecture + Planning (Summer 2027) | New Haven, Connecticut, United States |  | Oct 16 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451447009) |
@@ -39,6 +39,7 @@
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Landscape Architecture + Planning (Summer 2027) | Boston, MA |  | Oct 16 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451484009) |
 | [Tenstorrent](https://internscout.org/internships/at/tenstorrent/) | Systems Intern, Validation, Software, Design, Architecture & Packaging | Austin, TX +1 |  | Oct 14 | [Apply](https://go.vansh.nyc/gg) |
 | [Tenstorrent](https://internscout.org/internships/at/tenstorrent/) | Hardware Intern, Architecture, AI HW & SoC | Austin, TX +3 |  | Oct 9 | [Apply](https://go.vansh.nyc/1qf) |
+| [Dewberry](https://internscout.org/internships/at/dewberry/) | Landscape Architect Intern | Orlando, FL |  | Oct 7 | [Apply](https://careers-dewberry.icims.com/jobs/16456/landscape-architect-intern/job) |
 | [Astera Labs](https://internscout.org/internships/at/astera-labs/) | Design Architecture Engineer Intern | San Jose, CA |  | Oct 6 | [Apply](https://go.vansh.nyc/Fe) |
 | [RosaicLabs](https://internscout.org/internships/at/rosaiclabs/) | CPU Architecture & Performance Engineer Intern | Santa Clara, CA +1 |  | Oct 5 | [Apply](https://go.vansh.nyc/1Fj) |
 | [Oceaneering](https://internscout.org/internships/at/oceaneering/) | IT Security Architecture Intern | Houston, TX |  | Sep 30 | [Apply](https://go.vansh.nyc/H2) |
@@ -51,8 +52,8 @@
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Landscape Architecture & Planning (Summer 2027) | Houston, TX |  | Sep 15 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393425009) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Enterprise Architecture Intern (Chicago, IL) | Chicago, Illinois |  | Sep 14 | [Apply](https://jobs.constellationenergy.com/jobs/138733) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Landscape Architecture + Planning (Summer 2027) | Bellevue, WA |  | Sep 10 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386081009) |
+| [Dewberry](https://internscout.org/internships/at/dewberry/) | Architecture Intern | Danville, VA | \$18.75/hour | Sep 8 | [Apply](https://careers-dewberry.icims.com/jobs/16342/architecture-intern/job) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Landscape Architecture Intern | San Jose, California | \$31.00/hr | Sep 3 | [Apply](https://careers.kimley-horn.com/jobs/26034) |
-| [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Landscape Architecture Intern | Oakland, California | \$31.00/hr | Sep 3 | [Apply](https://careers.kimley-horn.com/jobs/26033) |
 | [Textron](https://internscout.org/internships/at/textron/) | 2027 Intern - Naval Architecture Engineer (Marine) - New Orleans, LA | New Orleans, Louisiana |  | Sep 1 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342579) |
 | [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Architectural Engineering | Los Angeles, CA | \$28–\$40 per hour | Aug 26 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5377117008) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure | Seattle, WA +1 |  | Aug 20 | [Apply](https://lifeattiktok.com/search/7672926068681951493) |
@@ -62,6 +63,9 @@
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Software Engineer Intern - Global Traffic Architecture | San Jose, CA |  | Aug 15 | [Apply](https://jobs.bytedance.com/en/position/7672557061679483189/detail) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture | Seattle, WA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7667934792727906565) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Data Architecture - E-commerce | Seattle, WA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7668582146236631349) |
+| [Dewberry](https://internscout.org/internships/at/dewberry/) | Landscape Architect Design Intern | Charlotte, NC |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16316/landscape-architect-design-intern/job) |
+| [Dewberry](https://internscout.org/internships/at/dewberry/) | Landscape Architect Intern | Raleigh, NC |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16323/landscape-architect-intern/job) |
+| [Dewberry](https://internscout.org/internships/at/dewberry/) | Landscape Architect Intern | Lanham, MD |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16253/landscape-architect-intern/job) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

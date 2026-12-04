@@ -1,6 +1,6 @@
 # Insurance: Summer 2027 Internships
 
-20 open Summer 2027 insurance roles, newest first (all 20). **Updated December 3, 2026.** [Back to every major](../README.md) · [See all 39 insurance internships on InternScout](https://internscout.org/internships/insurance/)
+20 open Summer 2027 insurance roles, newest first (all 20). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 35 insurance internships on InternScout](https://internscout.org/internships/insurance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -23,7 +23,7 @@
 | [SCOR](https://internscout.org/internships/at/scor/) | Actuarial Intern | Charlotte, North Carolina |  | Sep 25 | [Apply](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5435) |
 | Northmarq | Insurance Intern, Summer 2027 | Minneapolis, Minnesota, United States | \$22.00 per hour | Aug 25 | [Apply](https://job-boards.greenhouse.io/northmarq/jobs/5406134008) |
 | [National Life](https://internscout.org/internships/at/national-life/) | Actuarial Intern - Summer 2027 | Addison, TX +1 | Paid | Aug 19 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4376293009) |
-| Tokio Marine North America Services | Actuarial Analyst Internship- Summer 2027/Hybrid, Bala Cynwyd, PA | Bala Cynwyd, PA |  | Dec 2 | [Apply](https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Actuarial-Analyst-Internship--Summer-2027-Hybrid--Bala-Cynwyd--PA_10001163) |
+| North Dakota Ag Connection | Crop Insurance Intern: Learn, Analyze & Impact in Ag | Fargo, ND |  | Dec 4 | [Apply](https://www.jobleads.com/us/job/crop-insurance-intern-learn-analyze-impact-in-ag--fargo--eed8182521851c93bc36aecc480235d11?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 
