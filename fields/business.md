@@ -1,6 +1,6 @@
 # Business: Summer 2027 Internships
 
-25 open Summer 2027 business roles, newest first (all 25). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 57 business internships on InternScout](https://internscout.org/internships/business/)
+26 open Summer 2027 business roles, newest first (all 26). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 58 business internships on InternScout](https://internscout.org/internships/business/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -11,10 +11,11 @@
 | [Cell Signaling Technology](https://internscout.org/internships/at/cell-signaling-technology/) | Commercial Internship | DANVERS, MA |  | Nov 22 | [Apply](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731457006) |
 | [GlobalFoundries](https://internscout.org/internships/at/globalfoundries/) | Tapeout Engineering Business Products & Engineering Intern | Austin, TX |  | Nov 17 | [Apply](https://go.vansh.nyc/1Bc) |
 | [Duetti](https://internscout.org/internships/at/duetti/) | 2027 Summer Internship (MBA) - Product | New York, NY +1 | Paid | Nov 16 | [Apply](https://jobs.lever.co/duetti/cbc1ad6f-ec3d-42d8-8a53-9cd2712787b2/apply) |
-| [Formlabs](https://internscout.org/internships/at/formlabs/) | Go-to-Market MBA Intern (Summer 2027) | Somerville, MA | \$2,750 | Nov 16 | [Apply](https://careers.formlabs.com/job/8385574/apply/?gh_jid=8385574) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Go-to-Market MBA Intern (Summer 2027) | Somerville, MA |  | Nov 16 | [Apply](https://careers.formlabs.com/job/8385574/apply/?gh_jid=8385574) |
 | [GlobalFoundries](https://internscout.org/internships/at/globalfoundries/) | Tapeout Engineering Business Products & Engineer Intern | Austin, TX |  | Nov 16 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926) |
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 MBA Internship - Partnerships & Licensing Intern | Los Angeles, CA, United States |  | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507489009) |
 | [Duetti](https://internscout.org/internships/at/duetti/) | 2027 Summer Internship (MBA) - Catalog Management | New York, NY | Paid | Nov 12 | [Apply](https://jobs.lever.co/duetti/f1d90507-8448-4fc7-9e8c-feca03d6c35e/apply) |
+| [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 Summer College Intern - Business | Pascagoula, Mississippi |  | Nov 12 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-BUSINESS-Miss/1430057000/) |
 | [Securities and Exchange Commission](https://internscout.org/internships/at/securities-and-exchange-commission/) | Summer 2027 SEC Scholars Business Program- RO (Volunteer) | Los Angeles, California +9 |  | Nov 9 | [Apply](https://www.usajobs.gov:443/job/891900000) |
 | [Securities and Exchange Commission](https://internscout.org/internships/at/securities-and-exchange-commission/) | Summer 2027 SEC Scholars Business Program- HQ (Volunteer) | Washington, District of Columbia |  | Nov 9 | [Apply](https://www.usajobs.gov:443/job/891901100) |
 | [Tria Federal](https://internscout.org/internships/at/tria-federal/) | Summer Internship Program - Defense Health Agency (DHA) Uniform Business Office (UBO) | Arlington, VA |  | Oct 30 | [Apply](https://triafed.com/jobs/?gh_jid=5468461008) |

@@ -1,17 +1,17 @@
 # Operations: Summer 2027 Internships
 
-203 open Summer 2027 operations roles, newest first (the 200 newest of 203). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 538 operations internships on InternScout](https://internscout.org/internships/operations/)
+199 open Summer 2027 operations roles, newest first (all 199). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 520 operations internships on InternScout](https://internscout.org/internships/operations/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Nucor](https://internscout.org/internships/at/nucor/) | Operations Management Internship (Summer 2027) | St. Louis, MO | \$27.00/hr | Dec 4 | [Apply](https://jobs.nucor.com/job/St_-Louis-Operations-Management-Internship-%28Summer-2027%29-MO-63102/1423595700/) |
 | Neighbor | Local Growth Intern – Marketing Operations (Part-Time, Full-Time in Summer) | Lehi, UT | Paid | Dec 3 | [Apply](https://jobs.lever.co/neighbor/9921fdd1-c773-430f-a8fc-4b2b1b409032/apply) |
 | Withum | Project Management Innovation Summer Internship 2027 | Whippany +1 |  | Dec 3 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Whippany/Project-Management-Innovation-Summer-Internship-2027_JR-100749) |
-| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Operations Leadership (Summer 2027) | Neenah, WI |  | Dec 3 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Operations-Leadership-Co-Op--Jan---Aug-2027-_R040314) |
 | [Eaton](https://internscout.org/internships/at/eaton/) | Software Quality Assurance Intern | Brossard, Canada |  | Dec 2 | [Apply](https://go.vansh.nyc/1Pn) |
 | [Intuitive](https://internscout.org/internships/at/intuitive/) | AI Solutions Engineering Intern, Global Operations | Sunnyvale, CA |  | Dec 2 | [Apply](https://go.vansh.nyc/1OD) |
 | [Staples](https://internscout.org/internships/at/staples/) | Supply Chain and Operations Intern, Denver CO - June 2027 | Denver, CO |  | Dec 2 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78284) |
 | [IPConfigure](https://internscout.org/internships/at/ipconfigure/) | Quality Assurance Intern, Browser-based Video Surveillance System | Norfolk, VA |  | Dec 2 | [Apply](https://go.vansh.nyc/1OT) |
+| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Operations Leadership (Summer 2027) | Neenah, WI |  | Dec 2 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Operations-Leadership-Co-Op--Jan---Aug-2027-_R040314) |
 | [United Educators](https://internscout.org/internships/at/united-educators/) | Resolutions (Claims) Operations Intern | Bethesda, Maryland | Paid | Dec 1 | [Apply](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313605007) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Technology Operations Intern (Summer 2027) | Somerville, MA |  | Dec 1 | [Apply](https://careers.formlabs.com/job/8434614/apply/?gh_jid=8434614) |
 | AutoNation | Security Architecture, Engineering and Operations Intern | United States |  | Dec 1 | [Apply](https://go.vansh.nyc/1Nm) |
@@ -46,7 +46,8 @@
 | [Thorlabs](https://internscout.org/internships/at/thorlabs/) | Summer 2027 Business Operations Internship | Newton, New Jersey | \$20.00 - \$25.00 per hour | Nov 17 | [Apply](https://apply.workable.com/j/A99615DCF8/apply) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Mission Operations Engineer Intern | Honolulu, Hawaii, United States +1 | Paid | Nov 16 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5297134007?gh_jid=5297134007) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Deployment Operations Intern | Quincy, Massachusetts, United States | Paid | Nov 16 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5296825007?gh_jid=5296825007) |
-| [Formlabs](https://internscout.org/internships/at/formlabs/) | Global Operations MBA Intern (Summer 2027) | Somerville, MA | \$2,750 | Nov 16 | [Apply](https://careers.formlabs.com/job/8385550/apply/?gh_jid=8385550) |
+| [Schonfeld](https://internscout.org/internships/at/schonfeld/) | Cybersecurity Operations Intern | New York, NY |  | Nov 16 | [Apply](https://go.vansh.nyc/1Aj) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Global Operations MBA Intern (Summer 2027) | Somerville, MA |  | Nov 16 | [Apply](https://careers.formlabs.com/job/8385550/apply/?gh_jid=8385550) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | Edmonton Consulting Summer Internship, Operations - Government Solutions (May - August 2027) | Edmonton, Alberta, Canada |  | Nov 16 | [Apply](https://careers.kpmg.ca/jobs/36504) |
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Intern - Pre-Press & Business Operations | New York, NY, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507753009) |
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Manufacturing and Business Operations Summer 2027 Intern | Sunnyvale, TX, United States |  | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507664009) |
@@ -74,9 +75,9 @@
 | [Two Six Technologies](https://internscout.org/internships/at/two-six-technologies/) | Security Operations Intern | Arlington, VA |  | Nov 3 | [Apply](https://go.vansh.nyc/1dI) |
 | [GCM Grosvenor](https://internscout.org/internships/at/gcm-grosvenor/) | 2027 Investor Operations Summer Intern | Chicago, Illinois, United States | \$65,000 | Nov 3 | [Apply](https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8003489003) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Pharmacy Operations Internship (Remote) – Summer 2027 (Undergraduate) | United States |  | Nov 3 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040155) |
+| [Tria Federal](https://internscout.org/internships/at/tria-federal/) | Growth Operations Intern | Arlington County, Arlington, VA |  | Nov 2 | [Apply](https://triafed.com/jobs/?gh_jid=5470246008) |
 | [ISO New England](https://internscout.org/internships/at/iso-new-england/) | Operations Process Automation Developer Intern | Holyoke, MA |  | Nov 2 | [Apply](https://go.vansh.nyc/1xG) |
 | [Zoox](https://internscout.org/internships/at/zoox/) | Hardware Engineer Intern, Manufacturing Operations \[Summer 2027\] | Foster City, CA |  | Nov 2 | [Apply](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded/apply) |
-| [Tria Federal](https://internscout.org/internships/at/tria-federal/) | Summer Internship Program - Growth Operations | Arlington, VA +1 |  | Nov 2 | [Apply](https://triafed.com/jobs/?gh_jid=5470246008) |
 | [AXA](https://internscout.org/internships/at/axa/) | Operations Metrics and Reporting Intern | Scottsdale, AZ |  | Nov 2 | [Apply](https://careers.axa.com/jobs/25497?icims=1) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Procurement Intern IGT Summer 2027 | Hampton, VA |  | Nov 2 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120205) |
 | [GCM Grosvenor](https://internscout.org/internships/at/gcm-grosvenor/) | 2027 IT Operations Summer Intern | Chicago, Illinois, United States |  | Oct 30 | [Apply](https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8035967003) |
@@ -121,7 +122,7 @@
 | [Rocket Lab](https://internscout.org/internships/at/rocket-lab/) | Government Operations Intern Summer 2027 | Littleton, CO | \$22.00 | Oct 2 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8001401003) |
 | [Rocket Lab](https://internscout.org/internships/at/rocket-lab/) | Government Operations Intern Summer 2027 | Washington, DC | \$22.00 | Oct 2 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7992754003) |
 | [Scout Clean Energy](https://internscout.org/internships/at/scout-clean-energy/) | Operations Engineering Intern - Summer 2027 | Boulder, Colorado +1 | \$25-30/hour | Oct 2 | [Apply](https://apply.workable.com/j/7BF0CEDF9F/apply) |
-| [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Mission Operations Internship - Summer 2027 | El Segundo, California, United States +1 | \$37.00 | Oct 1 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010682003) |
+| Varda Space | Mission Operations Intern - Summer 2027 | El Segundo, CA |  | Oct 1 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010682003) |
 | [Garmin](https://internscout.org/internships/at/garmin/) | Project Manager Intern - Global Partnerships & Engineering Business Development | Olathe, Kansas |  | Oct 1 | [Apply](https://careers.garmin.com/jobs/20134) |
 | [CarGurus](https://internscout.org/internships/at/cargurus/) | Business Operations Intern | Boston, Massachusetts, United States | Paid | Sep 30 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8231797) |
 | [AXA](https://internscout.org/internships/at/axa/) | Summer 2027 - Operations Intern | ATLANTA +1 | \$25.00/hr | Sep 29 | [Apply](https://careers.axa.com/jobs/25504) |
@@ -130,7 +131,6 @@
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | Summer 2027 Operations Engineering Internship - Delta, PA | Delta, Pennsylvania | Paid | Sep 28 | [Apply](https://jobs.constellationenergy.com/jobs/138674) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Operations & Maintenance Intern - Program Services (Summer 2027) | Boca Raton, Florida | \$34.79 | Sep 23 | [Apply](https://careers.cdmsmith.com/jobs/4565) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | Summer 2027 Technical Operations Intern ASSOCIATE DEGREE ONLY - Braceville, IL | Braceville, Illinois | Paid | Sep 22 | [Apply](https://jobs.constellationenergy.com/jobs/139333) |
-| [National Life](https://internscout.org/internships/at/national-life/) | Strategic Operations Analyst Intern - Summer 2027 | Addison, TX +1 | Paid | Sep 21 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4410899009) |
 | [Bound](https://internscout.org/internships/at/bound/) | Revenue Operations Intern (Summer 2027) | Ames, IA |  | Sep 21 | [Apply](https://ats.rippling.com/bound/jobs/a19799d2-bd8e-49f3-bad6-a6674d2a1a47) |
 | [AutoZone](https://internscout.org/internships/at/autozone/) | AutoZone 2027 Summer Internship – Store Operations | Memphis, TN |  | Sep 21 | [Apply](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155441) |
 | [Bound](https://internscout.org/internships/at/bound/) | IT Operations & Security Intern (Summer 2027) | Ames, IA |  | Sep 18 | [Apply](https://ats.rippling.com/bound/jobs/379531ae-64b1-45cb-811b-197ecb8fbd89) |
@@ -143,7 +143,6 @@
 | [Kinder Morgan](https://internscout.org/internships/at/kinder-morgan/) | 2027 BOLT Intern Gas Pipelines Operations (SHERIDAN, TX) | SHERIDAN, Texas |  | Sep 15 | [Apply](https://careers.kindermorgan.com/jobs/6279) |
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Quality Internship | MILWAUKEE, Wisconsin | Paid | Sep 15 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/36235) |
 | [SimVentions](https://internscout.org/internships/at/simventions/) | 2027 Business Operations Intern | Fredericksburg, Virginia | \$18.00 - \$22.00/Hour | Sep 15 | [Apply](https://simventions.jibeapply.com/jobs/1637) |
-| Bracebridge Capital | Summer 2027 Investment Operations Intern | Boston, MA | \$35 per hour | Sep 14 | [Apply](https://job-boards.greenhouse.io/bracebridgecapital/jobs/4733666005) |
 | [Antares Nuclear](https://internscout.org/internships/at/antares-nuclear/) | Nuclear Operations & Licensing Engineering Intern - Summer 2027 | Idaho Falls +1 |  | Sep 14 | [Apply](https://jobs.ashbyhq.com/Antares/ec96a761-509f-44e9-90aa-e1fee5388aa1/application) |
 | [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Quality Programs Internship | Grand Rapids, Michigan | Paid | Sep 14 | [Apply](https://jobportal.reyescocacola.com/jobs/36201) |
 | [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Operations Automation Internship | West Dundee, Illinois | Paid | Sep 14 | [Apply](https://jobportal.reyescocacola.com/jobs/36205) |
@@ -162,16 +161,13 @@
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | Summer 2027 Technical Operations Internship - Middletown, PA (ASSOCIATE'S DEGREE ONLY) | Middletown, Pennsylvania | Paid | Sep 8 | [Apply](https://jobs.constellationenergy.com/jobs/138597) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | 2027 Summer Intern - Procurement | Detroit, MI |  | Sep 8 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14726) |
 | [Schonfeld](https://internscout.org/internships/at/schonfeld/) | 2027 Core Operations Intern | Miami, Florida, United States | \$60,000 | Sep 4 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8172070) |
-| [Schonfeld](https://internscout.org/internships/at/schonfeld/) | 2027 Cybersecurity Operations Intern | New York, New York, United States +1 | \$85,000 | Sep 4 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8171696) |
 | [Bound](https://internscout.org/internships/at/bound/) | Quality Assurance Intern (Summer 2027) | Ames, IA |  | Sep 4 | [Apply](https://ats.rippling.com/bound/jobs/f34367a8-2849-412e-a691-2d608df0f651) |
 | [Hormel Foods](https://internscout.org/internships/at/hormel-foods/) | Food Safety & Quality Intern - Summer 2027 - Campus Recruiting (Multiple Locations) | Austin, MN +11 |  | Sep 4 | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35738) |
 | [Royal Electric Company](https://internscout.org/internships/at/royal-electric-company/) | Project Management Internship - Summer 2027 | Pleasanton, California +3 | Paid | Sep 3 | [Apply](https://apply.workable.com/j/75705CC6F6/apply) |
 | [V2X](https://internscout.org/internships/at/v2x/) | Program Operations Intern, Summer 2027 | Indianapolis, Indiana | Paid | Sep 3 | [Apply](https://careers.gov2x.com/jobs/62785) |
-| [Waymo](https://internscout.org/internships/at/waymo/) | 2027 Summer Intern, MBA, Operations Planning | San Francisco, California, United States | Paid | Sep 1 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8165014) |
 | [Textron](https://internscout.org/internships/at/textron/) | 2027 Intern - Procurement (Lycoming) - Williamsport, PA | Williamsport, Pennsylvania |  | Sep 1 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342718) |
 | [Compeer Financial](https://internscout.org/internships/at/compeer-financial/) | Intern Appraisal Operations | WI-Janesville +3 | Paid | Aug 31 | [Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5409802008) |
 | [iA](https://internscout.org/internships/at/ia/) | Supply Chain Operations Intern | Johnson City, NY | \$18.00 to \$26.00 per hour | Aug 28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&ccId=19000101_000001&jobId=578207&lang=en_US) |
-| WhiteWater Midstream | Trading Operations Intern - Summer 2027 | Austin, TX |  | Aug 26 | [Apply](https://job-boards.greenhouse.io/whitewatermidstream/jobs/5221723007) |
 | Empirical Foods | Operations Intern - Summer 2027 | Garden City, KS |  | Aug 25 | [Apply](https://careers-empiricalfoods.icims.com/jobs/4117/operations-intern---summer-2027/job) |
 | Empirical Foods | Operations Intern - Summer 2027 | South Sioux City, NE |  | Aug 25 | [Apply](https://careers-empiricalfoods.icims.com/jobs/4113/operations-intern---summer-2027/job) |
 | [BNY](https://internscout.org/internships/at/bny/) | 2027 BNY Summer Internship Program – Office of the COO (Pittsburgh, PA) | Pittsburgh, PA |  | Aug 24 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81245) |
@@ -204,6 +200,9 @@
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Supply Chain Operations Intern - Summer 2027 | Middletown, Pennsylvania | \$23 to \$27.50 per hour | Oct 31 | [Apply](https://se.jibeapply.com/jobs/138181) |
 | [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Digital Manufacturing Operations Engineer (Summer 2027) | Neenah, WI |  | Oct 24 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Digital-Manufacuring-Opetiations-Engineer--Summer-2027-_R041222) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Sales Planning & Operations Intern | Kirkland, WA |  | Oct 20 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Sales-Planning-&-Operations-Intern-WA-98033/1449176633/) |
+| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Operations/Production Management (Summer 2027) | Buffalo Grove, IL |  | Oct 17 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Buffalo-Grove-IL/Intern---Operations-Production-Management--Summer-2027-_R041429) |
+| [Hyatt](https://internscout.org/internships/at/hyatt/) | Summer 2027 - Facilities Corporate Internship Program | United States | \$17.00 to \$21.00 per hour | Sep 18 | [Apply](https://hyatt.taleo.net/careersection/10780/jobdetail.ftl?job=UNI002287) |
+| [Hyatt](https://internscout.org/internships/at/hyatt/) | Summer 2027 - Operations Corporate Internship Program | United States | \$17.00 to \$21.00 per hour | Sep 18 | [Apply](https://hyatt.taleo.net/careersection/10780/jobdetail.ftl?job=UNI002290) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

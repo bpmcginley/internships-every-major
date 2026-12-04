@@ -1,6 +1,6 @@
 # Civil Engineering: Summer 2027 Internships
 
-269 open Summer 2027 civil engineering roles, newest first (the 200 newest of 269). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 536 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
+266 open Summer 2027 civil engineering roles, newest first (the 200 newest of 266). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 530 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -12,7 +12,6 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Community Development (Summer 2027) | Honolulu, HI |  | Dec 2 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009068) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | Franklin, Tennessee |  | Dec 2 | [Apply](https://careers.kimley-horn.com/jobs/24932) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | Memphis, Tennessee |  | Dec 2 | [Apply](https://careers.kimley-horn.com/jobs/24915) |
-| [Stantec](https://internscout.org/internships/at/stantec/) | Geotechnical Engineering Co-op Student / Intern (Summer 2027) 4-18 Month Term | Calgary, AB, Canada +3 |  | Dec 1 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008405) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | Savannah, Georgia |  | Dec 1 | [Apply](https://careers.kimley-horn.com/jobs/24806) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Structural Engineering Intern \| Naperville, IL/Chicago, IL | Naperville, IL +1 | \$22.50–\$24.50 per hour | Dec 1 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Naperville-IL/Structural-Engineering-Intern---Naperville--IL_R-16480) |
 | [Woolpert](https://internscout.org/internships/at/woolpert/) | Survey Internship (Summer 2027) | Boston, MA | Paid | Nov 30 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4426161009) |
@@ -76,14 +75,12 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Internship - Community Development (Summer 2027) | Minneapolis, MN +1 |  | Oct 27 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008526) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Infrastructure (Summer 2027) | Naples, FL |  | Oct 27 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008448) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Community Development (Summer 2027) | Pasadena, CA |  | Oct 27 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008346) |
-| [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Construction Management Intern | Rancho Cordova, California | \$20.00 | Oct 27 | [Apply](https://careers.trccompanies.com/jobs/27157) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Testing & Commissioning Intern | New York, New York | \$20.00 | Oct 26 | [Apply](https://careers.trccompanies.com/jobs/27148) |
 | [Amazon](https://internscout.org/internships/at/amazon/) | Economics Intern - Structural IO | Seattle, WA +3 |  | Oct 23 | [Apply](https://amazon.jobs/en/jobs/10564110/phd-economics-intern-structural-io-summer-2027) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Fort Lauderdale, Florida, United States +1 |  | Oct 22 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4375433009) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Geotechnical Summer Student - Summer 2027 | Winnipeg, MB, Canada +1 |  | Oct 22 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008366) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Structural Engineering Intern - Buildings (Summer 2027) | Raleigh, NC |  | Oct 21 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008423) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Structural Engineering Intern - Buildings (Summer 2027) | Houston, TX |  | Oct 21 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008421) |
-| [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Civil Engineering Intern | Manassas, Virginia | \$20.00 | Oct 20 | [Apply](https://careers.trccompanies.com/jobs/27135) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Structural Engineering Intern - Buildings (Summer 2027) | Dallas, TX |  | Oct 20 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008412) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Civil Engineering Intern | Richmond, Virginia | \$20.00 | Oct 19 | [Apply](https://careers.trccompanies.com/jobs/27129) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Structural Engineering Intern- Summer 2027 | Austin, TX |  | Oct 19 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97807) |
@@ -93,12 +90,12 @@
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Tampa, Florida, United States |  | Oct 15 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4368837009) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Water (Summer 2027) | Orlando, FL |  | Oct 15 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008302) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Civil Engineering Intern | Chicago, Illinois | \$20.00 | Oct 14 | [Apply](https://careers.trccompanies.com/jobs/27097) |
+| [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Civil Engineering Intern | Manassas, Virginia | \$20.00 | Oct 14 | [Apply](https://careers.trccompanies.com/jobs/27096) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Structural Engineering Intern - Buildings (Summer 2027) | Los Angeles, CA |  | Oct 14 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008287) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Structural Engineering Intern - Buildings (Summer 2027) | San Diego, CA |  | Oct 14 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008296) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Structural Engineering Intern - Buildings (Summer 2027) | Sacramento, CA |  | Oct 14 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008288) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Structural Engineering Intern - Buildings (Summer 2027) | Seattle, WA |  | Oct 14 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008290) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Civil Engineering Intern, Federal - Summer 2027 | Jacksonville, FL |  | Oct 13 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310064) |
-| [Stantec](https://internscout.org/internships/at/stantec/) | Geotechnical Engineering Intern - E&R (Summer 2027) | Chicago, IL |  | Oct 13 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008262) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | Irvine, California | Paid | Oct 12 | [Apply](https://careers.kimley-horn.com/jobs/27037) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Bridge Design Intern - Infrastructure (Summer 2027) | Columbia, SC |  | Oct 12 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008240) |
 | SAM | Land Surveying Internship Program - Summer 2027 | Austin, Texas | \$20.00 | Oct 12 | [Apply](https://careers.sam.biz/jobs/8091) |
@@ -139,6 +136,7 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Commissioning Engineer Intern/Co-op - Buildings (Summer 2027) | New York, NY |  | Sep 23 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007961) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Construction Management Intern | Scott Depot, West Virginia | \$20.00 | Sep 22 | [Apply](https://careers.trccompanies.com/jobs/26907) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Construction Management Intern | Baton Rouge, Louisiana | \$20.00 | Sep 22 | [Apply](https://careers.trccompanies.com/jobs/26908) |
+| [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Construction Management Intern | Rancho Cordova, California | \$20.00 | Sep 22 | [Apply](https://careers.trccompanies.com/jobs/26903) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Transportation Engineering Co-op/Intern - Infrastructure (Summer 2027) | Portland, ME |  | Sep 22 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007919) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Water (Summer 2027) | Knoxville, TN |  | Sep 22 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007934) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil/Geotechnical Engineering Intern - Water (Summer 2027) | Nashville, TN |  | Sep 22 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007943) |
@@ -162,7 +160,6 @@
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Milwaukee, WI |  | Sep 16 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403141009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Cleveland, OH |  | Sep 16 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403137009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - Land Survey (Summer 2027) | Cleveland, OH +1 |  | Sep 16 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403119009) |
-| [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Civil Engineering Intern | Rancho Cordova, California | \$20.00 | Sep 16 | [Apply](https://careers.trccompanies.com/jobs/26815) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Structural Intern, Summer 2027 | Salt Lake City, UT |  | Sep 16 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309900) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern – Water (Summer 2027) | Salt Lake City, UT |  | Sep 16 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007798) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Structural Intern, Summer 2027 | Jacksonville, FL |  | Sep 16 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309902) |
@@ -204,6 +201,9 @@
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Civil Engineering Intern | Madison, Wisconsin | \$20.00 | Sep 9 | [Apply](https://careers.trccompanies.com/jobs/26735) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Construction Intern, Summer 2027 | Madison, WI +1 |  | Sep 9 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309859) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Civil Engineering Intern | Peoria, IL | \$18.75/hour | Sep 8 | [Apply](https://careers-dewberry.icims.com/jobs/16333/civil-engineering-intern/job) |
+| [Dewberry](https://internscout.org/internships/at/dewberry/) | Telecom/Civil Engineering Intern | Boston, MA | \$18.75/hour | Sep 8 | [Apply](https://careers-dewberry.icims.com/jobs/16341/telecom-civil-engineering-intern/job) |
+| [Dewberry](https://internscout.org/internships/at/dewberry/) | Telecom/Civil Engineering Intern | Richmond, VA | \$18.75/hour | Sep 8 | [Apply](https://careers-dewberry.icims.com/jobs/16339/telecom-civil-engineering-intern/job) |
+| [Dewberry](https://internscout.org/internships/at/dewberry/) | Telecom/Civil Engineering Intern | Orlando, FL |  | Sep 8 | [Apply](https://careers-dewberry.icims.com/jobs/16338/telecom-civil-engineering-intern/job) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

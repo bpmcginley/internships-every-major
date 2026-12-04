@@ -1,9 +1,10 @@
 # Health: Summer 2027 Internships
 
-28 open Summer 2027 health roles, newest first (all 28). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 136 health internships on InternScout](https://internscout.org/internships/health/)
+29 open Summer 2027 health roles, newest first (all 29). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 138 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Quality Analytics Internship (Massachusetts) – Summer 2027 (Undergraduate) | United States |  | Dec 4 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040154) |
 | Blue Cross Blue Shield of Massachusetts | Healthcare Data Analytics & Cost Reporting Intern | Hingham, MA |  | Dec 3 | [Apply](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) |
 | [Windstar Cruises](https://internscout.org/internships/at/windstar-cruises/) | Summer 2027 Hospitality Internships - Yellowstone National Park, WY | Yellowstone National Park, Wyoming | Paid | Nov 30 | [Apply](https://xanterra.jibeapply.com/jobs/40116) |
 | Emergent Holdings | Summer 2027 Intern- Patient Experience | Detroit, MI | Paid | Nov 30 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065) |
