@@ -1,6 +1,6 @@
 # Education: Summer 2027 Internships
 
-30 open Summer 2027 education roles, newest first (all 30). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 180 education internships on InternScout](https://internscout.org/internships/education/)
+29 open Summer 2027 education roles, newest first (all 29). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 180 education internships on InternScout](https://internscout.org/internships/education/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -33,7 +33,6 @@
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Leadership Instructional Design Internship | IRVINE, California | Paid | Sep 30 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/36762) |
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Sales Instructional Design Internship | Caledonia, Michigan | Paid | Sep 30 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/36655) |
 | [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | Malware Analysis Intern - Summer 2027 | Pittsburgh, PA |  | Nov 24 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Malware-Analysis-Intern---Summer-2027_2025185-1) |
-| [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | Enabling Mission Capability at Scale Intern - Summer 2027 | Pittsburgh, PA |  | Oct 30 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300-1) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

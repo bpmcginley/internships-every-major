@@ -5,7 +5,7 @@
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | PricewaterhouseCoopers (PwC) | Data Engineering Intern, State and Local Tax (SALT) | Rosemont, IL +5 |  | Dec 1 | [Apply](https://go.vansh.nyc/1NH) |
-| [Robinhood](https://internscout.org/internships/at/robinhood/) | Internal Audit Intern (Summer 2027) | Chicago, IL +1 |  | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547) |
+| [Robinhood](https://internscout.org/internships/at/robinhood/) | Internal Audit Intern (Summer 2027) | Chicago, IL +1 | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547) |
 | Airbnb | Legal Intern, Tax | United States | \$48.00 per hour | Dec 1 | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
 | PricewaterhouseCoopers | Data Engineering Intern, State and Local Tax (SALT) | Rosemont, IL |  | Dec 1 | [Apply](https://go.vansh.nyc/1QZ) |
 | PricewaterhouseCoopers (PwC) | State and Local Tax Intern - Salt - Data Engineering | Houston, TX +5 |  | Dec 1 | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD) |

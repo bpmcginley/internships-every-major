@@ -1,6 +1,6 @@
 # Environmental Science and Engineering: Summer 2027 Internships
 
-157 open Summer 2027 environmental science and engineering roles, newest first (all 157). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 325 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+158 open Summer 2027 environmental science and engineering roles, newest first (all 158). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 324 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -9,6 +9,7 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Surface Water Resources Co-op Student - Environmental Services (Summer 2027) – 4 or 8 Month Term | Whitehorse, YT, Canada |  | Dec 3 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009164) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Environmental Engineering Intern - Water Services (Summer 2027!) | Chicago, Illinois | \$38.72 | Dec 3 | [Apply](https://careers.cdmsmith.com/jobs/4794) |
 | [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Environmental, Health & Safety (Summer 2027) | Neenah, WI |  | Dec 3 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Environmental--Health---Safety--Summer-2027-_R044184) |
+| [Olsson](https://internscout.org/internships/at/olsson/) | Student Internship - Environmental Sciences | Denver, CO | \$22.75 | Dec 2 | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5499141008) |
 | [Mortenson](https://internscout.org/internships/at/mortenson/) | Sustainability Intern - MPI | MN | Paid | Dec 1 | [Apply](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24191) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | EHS Specialist Intern | Keene, NH |  | Dec 1 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11174) |
 | [Corning](https://internscout.org/internships/at/corning/) | Environmental Health & Safety Intern - Summer 2027 | Wilmington, NC +2 | \$1,635.00 - \$3,185.00 | Dec 1 | [Apply](https://corningjobs.corning.com/job/Wilmington-Environmental-Health-&-Safety-Intern-Summer-2027-NC-28405/1454886600/) |
@@ -23,7 +24,7 @@
 | [WSP](https://internscout.org/internships/at/wsp/) | Water Resources Engineering Intern - Summer 2027 | Redmond, WA +1 | \$23.03 - \$32.22 | Nov 23 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99828) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Hydrogeology Intern – Energy & Resources (Summer 2027) | Salt Lake City, UT |  | Nov 23 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008923) |
 | [Cell Signaling Technology](https://internscout.org/internships/at/cell-signaling-technology/) | Environmental & Social Responsibility / Sustainability Internship | Danvers, MA |  | Nov 22 | [Apply](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731463006) |
-| The Allen Institute for AI | Research Intern - Climate Modeling | Seattle, WA |  | Nov 20 | [Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052) |
+| [The Allen Institute for AI](https://internscout.org/internships/at/the-allen-institute-for-ai/) | Research Internship, Climate Modeling | Seattle, WA | \$94,320 | Nov 20 | [Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052) |
 | [Corning](https://internscout.org/internships/at/corning/) | Environment, Health, and Safety Intern - Summer 2027 | Hickory, NC | \$1,635.00 - \$3,185.00 | Nov 20 | [Apply](https://corningjobs.corning.com/job/Hickory-Environment%2C-Health%2C-and-Safety-Intern-Summer-2027-NC-28601/1452784500/) |
 | [Corning](https://internscout.org/internships/at/corning/) | Environmental Health and Safety Intern - Summer 2027 | Winston-Salem, NC | \$1,635.00 - \$3,185.00 | Nov 20 | [Apply](https://corningjobs.corning.com/job/Winston-Salem-Environmental-Health-and-Safety-Intern-Summer-2027-NC-27107/1452796900/) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Summer 2027 EHS Intern | Cleveland, OH +1 | \$23-25/hour | Nov 20 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119770) |
@@ -48,7 +49,6 @@
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - Environmental (Summer 2027) | Philadelphia, PA |  | Nov 5 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4371114009) |
 | [Berkshire Hathaway Energy](https://internscout.org/internships/at/berkshire-hathaway-energy/) | Renewable Generation Performance Intern | Des Moines, IA |  | Nov 5 | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006008) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Renewable Energy Intern - Houston Office | Houston, Texas +1 | Paid | Nov 4 | [Apply](https://jobs.constellationenergy.com/jobs/141851) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Sustainability & Energy Engineering Intern | St. Louis, MO +3 | \$22.00–\$24.00 per hour | Nov 4 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/St-Louis-MO/Sustainability---Energy-Engineering-Intern_R-16761) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - Environmental (Summer 2027) | Nashville, TN |  | Nov 3 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4463370009) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Masters Environmental Engineering Intern (Summer 2027!) | Austin, Texas | \$38.72 | Nov 2 | [Apply](https://careers.cdmsmith.com/jobs/4141) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Environmental Intern | West Allis, Wisconsin | \$20.00 | Oct 30 | [Apply](https://careers.trccompanies.com/jobs/27681) |
@@ -161,6 +161,7 @@
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Water Resources Engineering Intern | Fairfax, VA |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16098/water-resources-engineering-intern/job) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Environmental, Health & Safety Intern | Fairfield, Ohio | \$23 to \$27.50 per hour | Nov 6 | [Apply](https://se.jibeapply.com/jobs/141019) |
 | [OATEY](https://internscout.org/internships/at/oatey/) | Occupational Safety Intern - Cleveland Manufacturing | Cleveland, OH (Manufacturing) | \$20.00 | Oct 23 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Cleveland-OH-Manufacturing/Occupational-Safety-Intern---Cleveland-Manufacturing_R7198) |
+| [IMEG](https://internscout.org/internships/at/imeg/) | Sustainability & Energy Engineering Intern | St. Louis, MO +3 | \$22.00–\$24.00 per hour | Sep 18 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/St-Louis-MO/Sustainability---Energy-Engineering-Intern_R-16761) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

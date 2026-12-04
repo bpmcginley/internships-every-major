@@ -1,6 +1,6 @@
 # Law and Legal: Summer 2027 Internships
 
-84 open Summer 2027 law and legal roles, newest first (all 84). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 147 law and legal internships on InternScout](https://internscout.org/internships/law/)
+85 open Summer 2027 law and legal roles, newest first (all 85). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 148 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -8,13 +8,14 @@
 | [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Office of the General Counsel Legal Internship | Washington D.C. +1 | \$8,360 | Dec 3 | [Apply](https://brennancenter.applytojob.com/apply/i55jwcNz72/Summer-2027-Office-Of-The-General-Counsel-Legal-Internship) |
 | First Citizens BancShares | 2027 Summer Intern - Trust & Compliance (Raleigh, NC) | Raleigh, North Carolina |  | Dec 3 | [Apply](https://firstcitizens.jibeapply.com/jobs/39990) |
 | [National Life](https://internscout.org/internships/at/national-life/) | Law & Compliance Intern – Summer 2027 | Addison, TX +1 | Paid | Dec 2 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4521767009) |
+| Wikimedia Foundation | Legal Fellow (Summer 2027) | Remote | \$36.29 | Dec 2 | [Apply](https://job-boards.greenhouse.io/wikimedia/jobs/8430554) |
 | Airbnb | Legal Intern, Privacy | United States | Paid | Dec 1 | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
 | Airbnb | Legal Intern, General Counsel | United States | Paid | Dec 1 | [Apply](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
 | [Sony Music](https://internscout.org/internships/at/sony-music/) | Summer 2027 Business & Legal Affairs Internship, New York City - Onsite | United States, New York, New York | Paid | Dec 1 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966372002) |
-| [Robinhood](https://internscout.org/internships/at/robinhood/) | Crypto Legal Intern (Summer 2027) | Washington, DC |  | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792) |
-| [Robinhood](https://internscout.org/internships/at/robinhood/) | Corporate and Commercial Legal Intern (Summer 2027) | Washington, DC |  | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840) |
-| [Robinhood](https://internscout.org/internships/at/robinhood/) | Crypto Compliance Intern (Summer 2027) | New York, NY |  | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058) |
-| [Robinhood](https://internscout.org/internships/at/robinhood/) | Product Regulatory and Privacy Intern (Summer 2027) | New York, NY +1 |  | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091) |
+| [Robinhood](https://internscout.org/internships/at/robinhood/) | Crypto Legal Intern (Summer 2027) | Washington, DC | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792) |
+| [Robinhood](https://internscout.org/internships/at/robinhood/) | Corporate and Commercial Legal Intern (Summer 2027) | Washington, DC | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840) |
+| [Robinhood](https://internscout.org/internships/at/robinhood/) | Crypto Compliance Intern (Summer 2027) | New York, NY | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058) |
+| [Robinhood](https://internscout.org/internships/at/robinhood/) | Product Regulatory and Privacy Intern (Summer 2027) | New York, NY +1 | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091) |
 | Airbnb | Legal Intern, Tax | United States | \$48.00 per hour | Dec 1 | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Compliance Intern | Atlanta, GA |  | Dec 1 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Compliance-Intern_R10021169) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Regulatory Data Analyst Co-op Intern | Chicago, IL |  | Nov 30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860) |
@@ -23,7 +24,7 @@
 | Superhuman | Product Legal Intern (San Francisco) | Hub - San Francisco, NY +2 | \$38.00 | Nov 25 | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/67f2ea53-e05d-4924-81b7-96c928d29c45/application) |
 | [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Legal Intern | Torrance, California, United States | \$34.73 | Nov 24 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5376576008) |
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Compliance Specialist Intern - Summer 2027 | La Porte, TX | Paid | Nov 24 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166661) |
-| [OATEY](https://internscout.org/internships/at/oatey/) | Compliance Intern (Quality & EHSS) | Omaha, NE (Manufacturing) |  | Nov 24 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Compliance--Intern--Quality---EHSS-_R7305) |
+| [OATEY](https://internscout.org/internships/at/oatey/) | Compliance Intern (Quality & EHSS) | Omaha, NE (Manufacturing) |  | Nov 23 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Compliance--Intern--Quality---EHSS-_R7305) |
 | [SAS](https://internscout.org/internships/at/sas/) | Cybersecurity Compliance and AI Automation Intern | Cary, NC |  | Nov 19 | [Apply](https://go.vansh.nyc/1Dy) |
 | [BGE](https://internscout.org/internships/at/bge/) | 2027 Summer Internship - Legal Intern 1st Year Law Students (Oakbrook Terrace, IL) | OAKBROOK TERRACE, Illinois | \$29.00/Hr | Nov 19 | [Apply](https://careers.bge.com/jobs/33549) |
 | Exelon | 2027 Summer Internship - Legal Intern 1st Year Law Students (Oakbrook Terrace, IL) | OAKBROOK TERRACE, Illinois | \$29.00/Hr | Nov 19 | [Apply](https://careers.comed.com/jobs/33549) |
@@ -38,8 +39,8 @@
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Compliance Specialist Intern - Summer 2027 | Dugway, UT | Paid | Nov 9 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/168515) |
 | [Securities and Exchange Commission](https://internscout.org/internships/at/securities-and-exchange-commission/) | Summer 2027 SEC Scholars Legal Program- RO (1L, 2L, 3L, or LL.M.) (Volunteer) | Los Angeles, California +9 |  | Nov 9 | [Apply](https://www.usajobs.gov:443/job/891904500) |
 | [Securities and Exchange Commission](https://internscout.org/internships/at/securities-and-exchange-commission/) | Summer 2027 SEC Scholars Legal Program- HQ (1L, 2L, 3L, or LL.M.) (Volunteer) | Washington, District of Columbia |  | Nov 9 | [Apply](https://www.usajobs.gov:443/job/891903400) |
-| [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Phoenix, AZ - Compliance | Phoenix, AZ | Paid | Nov 6 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---Compliance_R13733-1) |
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Trone Center for Justice and Equality | Remote/Hybrid- Washington D.C. |  | Nov 5 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8932353002) |
+| [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Phoenix, AZ - Compliance | Phoenix, AZ | Paid | Nov 5 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---Compliance_R13733-1) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Software Engineer Intern, Global Payment - Risk & Compliance | San Jose, CA |  | Nov 1 | [Apply](https://go.vansh.nyc/14k) |
 | [Strada Education Foundation](https://internscout.org/internships/at/strada-education-foundation/) | Strada Education Foundation Internship: Policy Intern | Washington, DC | \$22.75/hour | Oct 28 | [Apply](https://jobs.lever.co/stradaeducation/a5d0b720-c67c-466d-829e-bd3cc72d1339/apply) |
 | [Strada Education Foundation](https://internscout.org/internships/at/strada-education-foundation/) | Strada Education Foundation Internship: Legal Intern | Indianapolis, Indiana +1 | \$22.75/hour | Oct 28 | [Apply](https://jobs.lever.co/stradaeducation/cf1023bd-5d9f-4caa-a6ed-270bd965eb25/apply) |

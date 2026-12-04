@@ -1,6 +1,6 @@
 # Health: Summer 2027 Internships
 
-29 open Summer 2027 health roles, newest first (all 29). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 137 health internships on InternScout](https://internscout.org/internships/health/)
+28 open Summer 2027 health roles, newest first (all 28). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 136 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -24,7 +24,6 @@
 | [Emory University](https://internscout.org/internships/at/emory-university/) | Emory Healthcare Administrative Graduate Internship- Summer 2027 | Atlanta, Georgia | Paid | Nov 3 | [Apply](https://emory.jibeapply.com/jobs/175657) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Services Internship (Nebraska Health Plan) – Summer 2027 (Undergraduate) | NE |  | Nov 3 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040150) |
 | [Trilogy Health Services](https://internscout.org/internships/at/trilogy-health-services/) | Revenue Cycle Intern | Louisville, Kentucky | Paid | Nov 2 | [Apply](https://jobs.trilogyhs.com/jobs/214103) |
-| Merck | Future Talent Program Co-op - Patient Data Learning | Cambridge, MA |  | Nov 2 | [Apply](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program---Patient-Data-Learning---Co-op_R424526) |
 | [Emory University](https://internscout.org/internships/at/emory-university/) | Emory Healthcare Spiritual Health Internship Summer 2027 | Atlanta, Georgia |  | Nov 2 | [Apply](https://emory.jibeapply.com/jobs/176578) |
 | [Tevora](https://internscout.org/internships/at/tevora/) | Cybersecurity Intern, Healthcare | Irvine, CA +1 |  | Oct 31 | [Apply](https://go.vansh.nyc/12c) |
 | [Trilogy Health Services](https://internscout.org/internships/at/trilogy-health-services/) | Clinical Intern | Louisville, Kentucky | Paid | Oct 30 | [Apply](https://jobs.trilogyhs.com/jobs/213300) |
