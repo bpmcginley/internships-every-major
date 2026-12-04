@@ -1,6 +1,6 @@
 # Communications: Summer 2027 Internships
 
-23 open Summer 2027 communications roles, newest first (all 23). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 79 communications internships on InternScout](https://internscout.org/internships/communications/)
+24 open Summer 2027 communications roles, newest first (all 24). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 81 communications internships on InternScout](https://internscout.org/internships/communications/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -25,6 +25,7 @@
 | [Mom's Meals](https://internscout.org/internships/at/mom-s-meals/) | Marketing Communications Intern | Ankeny, IA |  | Oct 14 | [Apply](https://jobs.lever.co/momsmeals/c5ce94ba-f7a4-4fad-bb91-c0c97355d534/apply) |
 | [Worthington Enterprises](https://internscout.org/internships/at/worthington-enterprises/) | Corporate Communications Intern | Columbus, OH |  | Oct 2 | [Apply](https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43366) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Communications Intern (Baltimore, MD) | Baltimore, Maryland |  | Sep 12 | [Apply](https://jobs.constellationenergy.com/jobs/138732) |
+| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Strategy & Operations, Corporate Communications | Boston, MA |  | Dec 4 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Strategy---Operations--Corporate-Communications_REQ-31402) |
 | TIAA | 2027 Early Talent Internship: Marketing & Communications | Charlotte, NC | \$22.00/hr | Dec 4 | [Apply](https://careers.tiaa.org/2027-early-talent-internship-marketing-communications/job/B1D624C6773F445D6AE251A4D0B67DF2?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Technical Writer Intern | Morristown, New Jersey | Paid | Nov 10 | [Apply](https://se.jibeapply.com/jobs/141894) |
 

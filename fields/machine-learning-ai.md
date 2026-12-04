@@ -1,6 +1,6 @@
 # Machine Learning and AI: Summer 2027 Internships
 
-594 open Summer 2027 machine learning and AI roles, newest first (the 200 newest of 594). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 1,193 machine learning and AI internships on InternScout](https://internscout.org/internships/machine-learning-ai/)
+595 open Summer 2027 machine learning and AI roles, newest first (the 200 newest of 595). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 1,193 machine learning and AI internships on InternScout](https://internscout.org/internships/machine-learning-ai/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -67,7 +67,7 @@
 | [JPMorgan Chase](https://internscout.org/internships/at/jpmorgan-chase/) | 2027 Applied AI - HR CDAO - Summer Associate | New York, NY +1 |  | Nov 27 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806549) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - PhD | Seattle, WA |  | Nov 26 | [Apply](https://lifeattiktok.com/search/7712192759532357893) |
 | Total Quality Logistics | AI Product Intern | Cincinnati, OH |  | Nov 25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19757) |
-| Vertex Pharmaceuticals | Digital Pathology and AI Validation Intern | Boston, MA |  | Nov 25 | [Apply](https://go.vansh.nyc/1Lj) |
+| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Digital Pathology and AI Validation Intern | Boston, MA |  | Nov 25 | [Apply](https://go.vansh.nyc/1Lj) |
 | [Celestica](https://internscout.org/internships/at/celestica/) | AI Agent Developer and Sales Enablement Intern | Remote +1 |  | Nov 25 | [Apply](https://go.vansh.nyc/1QW) |
 | [Celestica](https://internscout.org/internships/at/celestica/) | Engineering AI Development Intern | Toronto, Canada |  | Nov 25 | [Apply](https://go.vansh.nyc/1Jn) |
 | [SambaNova](https://internscout.org/internships/at/sambanova/) | Machine Learning Engineer Intern | Austin, TX +1 |  | Nov 25 | [Apply](https://go.vansh.nyc/1Jr) |
@@ -153,6 +153,7 @@
 | Birdseye Security Solutions | AI Systems Intern | Mississauga, Canada +1 |  | Nov 17 | [Apply](https://go.vansh.nyc/1AX) |
 | Birdseye Security Solutions | Computer Vision Intern | Mississauga, Canada +1 |  | Nov 17 | [Apply](https://go.vansh.nyc/1AY) |
 | [Marvell](https://internscout.org/internships/at/marvell/) | AI Infrastructure Engineer Intern | Santa Clara, CA |  | Nov 17 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829) |
+| [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | AI Engineer Intern - Mission Innovation Lab (Summer 2027) | Pittsburgh, PA |  | Nov 17 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1) |
 | [Zurich Insurance](https://internscout.org/internships/at/zurich-insurance/) | Data Analytics & AI Intern | Toronto, Canada |  | Nov 16 | [Apply](https://go.vansh.nyc/1AD) |
 | [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | AI Engineer Intern, Mission Innovation Lab | Pittsburgh, PA |  | Nov 16 | [Apply](https://go.vansh.nyc/1Az) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Client Security & Data Foundation Machine Learning Engineer Intern | San Jose, CA |  | Nov 16 | [Apply](https://lifeattiktok.com/search/7708750900450134325) |
@@ -203,7 +204,6 @@
 | [DreamWorks Animation](https://internscout.org/internships/at/dreamworks-animation/) | Media Tech: Data – AI & Machine Learning Intern | NYC |  | Nov 9 | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000160650767) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | AI Engineering Design Intern | Jacksonville, FL |  | Nov 9 | [Apply](https://go.vansh.nyc/1tj) |
 | [Trilogy Health Services](https://internscout.org/internships/at/trilogy-health-services/) | Information Systems Developer of AI Intern | Louisville, Kentucky +1 | Paid | Nov 9 | [Apply](https://jobs.trilogyhs.com/jobs/214624) |
-| [Johns Hopkins Applied Physics Laboratory](https://internscout.org/internships/at/johns-hopkins-applied-physics-laboratory/) | 2027 Internship - Artificial Intelligence - Information Fusion | Laurel, Maryland +1 | \$22.60 Hour | Nov 9 | [Apply](https://careers.jhuapl.edu/jobs/60673) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

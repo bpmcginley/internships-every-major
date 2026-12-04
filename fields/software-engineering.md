@@ -1,6 +1,6 @@
 # Software Engineering: Summer 2027 Internships
 
-1,561 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,561). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 2,699 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
+1,561 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,561). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 2,700 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -32,6 +32,7 @@
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Software Engineering Intern (Summer 2027) | Austin, TX |  | Dec 3 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290087) |
 | Palantir | Software Engineer Intern, Production Infrastructure | Washington, DC |  | Dec 3 | [Apply](https://go.vansh.nyc/1PR) |
 | Palantir | Forward Deployed Software Engineer Intern, US Government | Washington, DC |  | Dec 3 | [Apply](https://go.vansh.nyc/1PQ) |
+| Withum | Technology Innovation Summer Internship 2027 | Whippany +3 |  | Dec 3 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Whippany/Technology-Innovation-Summer-Internship-2027_JR-100748) |
 | [Rivian and Volkswagen Group Technologies](https://internscout.org/internships/at/rivian-and-volkswagen-group-technologies/) | Software Engineering Intern, Applications, Infotainment & Mobile | Irvine, CA +1 |  | Dec 2 | [Apply](https://go.vansh.nyc/1PK) |
 | Podium | Software Engineer Intern | Lehi, UT |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8396524) |
 | [Rivian and Volkswagen Group Technologies](https://internscout.org/internships/at/rivian-and-volkswagen-group-technologies/) | Software Engineering Intern - Applications, Infotainment & Mobile (May/June - December 2027) | Irvine, California +4 |  | Dec 2 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application) |
@@ -52,7 +53,6 @@
 | JPL | Interactive / Web Development Intern (Summer 2027) | Harrisburg, PA |  | Dec 2 | [Apply](https://jpl.applytojob.com/apply/ytnDdZoKkO/Interactive-Web-Development-Intern-Summer-2027) |
 | Arkansas Blue Cross | Data Integration Developer Intern | Little Rock, AR |  | Dec 2 | [Apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897) |
 | [Northrop Grumman](https://internscout.org/internships/at/northrop-grumman/) | Software Engineer Intern | Chandler, AZ |  | Dec 2 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1) |
-| Withum | Technology Innovation Intern | Hanover, NJ +1 |  | Dec 2 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Whippany/Technology-Innovation-Summer-Internship-2027_JR-100748) |
 | [RTX](https://internscout.org/internships/at/rtx/) | Engineer Intern - Agile Software Development | East Hartford, CT |  | Dec 2 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359) |
 | [Staples](https://internscout.org/internships/at/staples/) | Software Engineer Intern - Enterprise Product & Pricing Platforms | Framingham, MA |  | Dec 2 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151) |
 | Texas Capital Bank | Technology Intern | Richardson, TX |  | Dec 2 | [Apply](https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1) |
@@ -106,6 +106,7 @@
 | BlackRock | CUNY Sophomore Intern - Technology - Data Analytics & Modeling | NYC |  | Dec 1 | [Apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344) |
 | QTS | Software Engineering & DevOps Intern | Ashburn, VA |  | Dec 1 | [Apply](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591) |
 | Verizon Communications | Marketing Technology Engineering Intern | Basking Ridge, Bernards, NJ |  | Dec 1 | [Apply](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Marketing-Technology-Engineering-Summer-2027-Internship_R-1104284) |
+| Modernizing Medicine | Software Engineering Intern | Boca Raton, FL |  | Dec 1 | [Apply](https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148) |
 | ENFOS | Software Engineer Intern (Summer 2027) | Durham, North Carolina +3 |  | Dec 1 | [Apply](https://apply.workable.com/j/CA15908E0A/apply) |
 | [Solidigm](https://internscout.org/internships/at/solidigm/) | AI Software Engineer Intern | San Jose, CA +1 |  | Nov 30 | [Apply](https://go.vansh.nyc/1Na) |
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Embedded Software Engineering Intern, Systems | Markham, Canada |  | Nov 30 | [Apply](https://go.vansh.nyc/1MT) |
@@ -203,7 +204,6 @@
 | [Samsung](https://internscout.org/internships/at/samsung/) | Software Development Engineer Intern | Mountain View, CA |  | Nov 24 | [Apply](https://go.vansh.nyc/1L4) |
 | [Trimble](https://internscout.org/internships/at/trimble/) | AI Software Developer Engineer in Test Intern | Lake Oswego, OR |  | Nov 24 | [Apply](https://go.vansh.nyc/1I5) |
 | ZOLL Medical Corporation | Software Automation Intern | Chelmsford, MA |  | Nov 24 | [Apply](https://go.vansh.nyc/1I1) |
-| ZOLL Medical Corporation | Software Engineering Intern | Chelmsford, MA |  | Nov 24 | [Apply](https://go.vansh.nyc/1HW) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

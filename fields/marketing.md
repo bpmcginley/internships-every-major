@@ -1,6 +1,6 @@
 # Marketing: Summer 2027 Internships
 
-161 open Summer 2027 marketing roles, newest first (all 161). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 404 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+162 open Summer 2027 marketing roles, newest first (all 162). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 406 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -142,6 +142,7 @@
 | Octaura | Intern, Product and Marketing Rotation | New York |  | Apr 29, 2025 | [Apply](https://job-boards.greenhouse.io/octaura/jobs/4719079007) |
 | [Shure](https://internscout.org/internships/at/shure/) | Global Marketing Intern – ShureCloud & Customer Value Streams | Niles, IL | \$23-\$43 per hour | Dec 4, 2024 | [Apply](https://careersus-shure.icims.com/jobs/4988/global-marketing-intern-%e2%80%93-shurecloud-%26-customer-value-streams/job) |
 | [Shure](https://internscout.org/internships/at/shure/) | Global Marketing Intern (Events & Content Small Scale) | Niles, IL | \$23-\$43 per hour | Dec 4, 2024 | [Apply](https://careersus-shure.icims.com/jobs/5023/global-marketing-intern-%28events-%26-content-small-scale%29/job) |
+| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Strategy & Operations, Corporate Communications | Boston, MA |  | Dec 4 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Strategy---Operations--Corporate-Communications_REQ-31402) |
 | Clancy & Theys Construction Co | Summer 2027 Marketing Intern | Charlotte, NC +1 |  | Dec 4 | [Apply](https://www.indeed.com/viewjob?jk=9dbeb22f037ca282&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | North Carolina Courage | 2027 Marketing Intern | Raleigh, NC | Paid | Dec 4 | [Apply](https://www.teamworkonline.com/soccer-jobs/nwslsoccer/north-carolina-courage-/2027-marketing-intern-2192827?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | D.R. Horton | Summer 2027 Marketing Intern | Burnsville, NC |  | Dec 4 | [Apply](https://bebee.com/us/jobs/summer-2027-marketing-intern-dr-horton-north-carolina--t7xk-994569179?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |

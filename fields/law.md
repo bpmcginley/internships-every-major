@@ -1,6 +1,6 @@
 # Law and Legal: Summer 2027 Internships
 
-85 open Summer 2027 law and legal roles, newest first (all 85). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 147 law and legal internships on InternScout](https://internscout.org/internships/law/)
+84 open Summer 2027 law and legal roles, newest first (all 84). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 147 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -16,7 +16,6 @@
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Crypto Compliance Intern (Summer 2027) | New York, NY |  | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Product Regulatory and Privacy Intern (Summer 2027) | New York, NY +1 |  | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091) |
 | Airbnb | Legal Intern, Tax | United States | \$48.00 per hour | Dec 1 | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
-| AAA Club Alliance | Legal Intern | California - Home Teleworkers | \$29.00 | Dec 1 | [Apply](https://aaaie.wd1.myworkdayjobs.com/csaacareers/job/California---Home-Teleworkers/Legal-Intern_R8035) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Compliance Intern | Atlanta, GA |  | Dec 1 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Compliance-Intern_R10021169) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Regulatory Data Analyst Co-op Intern | Chicago, IL |  | Nov 30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860) |
 | [OpenSesame](https://internscout.org/internships/at/opensesame/) | Legal Internship - Summer 2027 | Remote | Paid | Nov 25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418253?gh_jid=8418253) |

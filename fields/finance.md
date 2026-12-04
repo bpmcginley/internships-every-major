@@ -1,6 +1,6 @@
 # Finance: Summer 2027 Internships
 
-181 open Summer 2027 finance roles, newest first (all 181). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 316 finance internships on InternScout](https://internscout.org/internships/finance/)
+180 open Summer 2027 finance roles, newest first (all 180). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 317 finance internships on InternScout](https://internscout.org/internships/finance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -72,7 +72,6 @@
 | Lazard | 2027 Summer Associate - New York M&A/Restructuring | New York |  | Nov 11 | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6769) |
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Summer 2027: Category Finance Intern (May through August) | Needham, MA, United States |  | Nov 10 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4714635006) |
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Summer 2027: Commercial Finance Internship, Americas (May through August) | Needham, MA, United States |  | Nov 10 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727554006) |
-| Acushnet Holdings | Summer 2027 MBA Corporate Finance Intern | Fairhaven, Massachusetts, United States of America |  | Nov 10 | [Apply](https://acushnetgolf.wd12.myworkdayjobs.com/ACU/job/Fairhaven-Massachusetts-United-States-of-America/Summer-2027-MBA-Corporate-Finance-Intern_Req102030-1) |
 | [Trilogy Health Services](https://internscout.org/internships/at/trilogy-health-services/) | Financial Planning & Analysis Intern | Louisville, Kentucky | Paid | Nov 10 | [Apply](https://jobs.trilogyhs.com/jobs/216558) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Treasury & Payment Solutions Strategy Intern | Toronto, ON, Canada |  | Nov 10 | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Treasury---Payment-Solutions-Strategy-Internship--Summer-2027--4-months-_R260031382) |
 | [Royal Caribbean Group](https://internscout.org/internships/at/royal-caribbean-group/) | Intern, Revenue Management (Summer 2027) | Miami, FL |  | Nov 10 | [Apply](https://jobs.royalcaribbeangroup.com/job/Miami-Intern%2C-Revenue-Management-%28Summer-2027%29-FL-33132/1449350000/) |
@@ -183,8 +182,8 @@
 | [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Finance (Summer 2027) | Buffalo Grove, IL | \$22 - \$24/hr | Oct 24 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Buffalo-Grove-IL/Intern---Finance--Summer-2027-_R041058) |
 | [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Phoenix, AZ - Hotel Franchise Finance | Phoenix, AZ | Paid | Sep 28 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---Hotel-Franchise-Finance_R13954) |
 | [Clorox](https://internscout.org/internships/at/clorox/) | MBA Finance Intern (Summer 2027) | Oakland, CA - USA | \$26 - \$40/hr | Sep 18 | [Apply](https://wd1.myworkdaysite.com/recruiting/clorox/Clorox/job/Oakland-CA---USA/MBA-Finance-Intern--Summer-2027-_JR23493) |
+| [Allied Solutions](https://internscout.org/internships/at/allied-solutions/) | Product Management Intern - Risk Management | St. Paul, MN +1 | \$16 to \$22 | Sep 18 | [Apply](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/St-Paul-MN/Product-Management-Intern---Risk-Management_R-011083) |
 | [Hyatt](https://internscout.org/internships/at/hyatt/) | Summer 2027 - Finance Corporate Internship Program | United States | \$17.00 to \$21.00 per hour | Sep 18 | [Apply](https://hyatt.taleo.net/careersection/10780/jobdetail.ftl?job=UNI002288) |
-| [Allied Solutions](https://internscout.org/internships/at/allied-solutions/) | Product Management Intern - Risk Management | St. Paul, MN +1 |  | Sep 18 | [Apply](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/St-Paul-MN/Product-Management-Intern---Risk-Management_R-011083) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

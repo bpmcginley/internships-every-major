@@ -1,10 +1,11 @@
 # Operations: Summer 2027 Internships
 
-207 open Summer 2027 operations roles, newest first (the 200 newest of 207). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 535 operations internships on InternScout](https://internscout.org/internships/operations/)
+209 open Summer 2027 operations roles, newest first (the 200 newest of 209). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 537 operations internships on InternScout](https://internscout.org/internships/operations/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | Neighbor | Local Growth Intern – Marketing Operations (Part-Time, Full-Time in Summer) | Lehi, UT | Paid | Dec 3 | [Apply](https://jobs.lever.co/neighbor/9921fdd1-c773-430f-a8fc-4b2b1b409032/apply) |
+| Withum | Project Management Innovation Summer Internship 2027 | Whippany +1 |  | Dec 3 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Whippany/Project-Management-Innovation-Summer-Internship-2027_JR-100749) |
 | [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Operations Leadership (Summer 2027) | Neenah, WI |  | Dec 3 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Operations-Leadership-Co-Op--Jan---Aug-2027-_R040314) |
 | [Eaton](https://internscout.org/internships/at/eaton/) | Software Quality Assurance Intern | Brossard, Canada |  | Dec 2 | [Apply](https://go.vansh.nyc/1Pn) |
 | [Intuitive](https://internscout.org/internships/at/intuitive/) | AI Solutions Engineering Intern, Global Operations | Sunnyvale, CA |  | Dec 2 | [Apply](https://go.vansh.nyc/1OD) |
@@ -199,11 +200,10 @@
 | [IDEMIA](https://internscout.org/internships/at/idemia/) | Business Operations and Leadership Internship | Eden Prairie, MN | Paid | Dec 4, 2024 | [Apply](https://uscareers-idemia.icims.com/jobs/8701/business-operations-and-leadership-internship/job) |
 | [IDEMIA](https://internscout.org/internships/at/idemia/) | Human Resources Operations Internship - Summer 2027 | Reston, VA | Paid | Dec 4, 2024 | [Apply](https://uscareers-idemia.icims.com/jobs/8694/human-resources-operations-internship---summer-2027/job) |
 | [Shure](https://internscout.org/internships/at/shure/) | AI Specialist (Operations) Intern | Niles, IL | \$23-\$43 per hour | Dec 4, 2024 | [Apply](https://careersus-shure.icims.com/jobs/5029/ai-specialist-%28operations%29-intern/job) |
+| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Strategy & Operations, Corporate Communications | Boston, MA |  | Dec 4 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Strategy---Operations--Corporate-Communications_REQ-31402) |
 | CHS Inc | Agronomy Sales/Operations Intern | Gwinner, ND | Paid | Dec 4 | [Apply](https://jobs.chsinc.com/job/gwinner/agronomy-sales-operations-intern/34006/100991510496?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | McKenney's Inc. | Summer 2027 Quality Intern | Atlanta, GA |  | Nov 24 | [Apply](https://mckenneys.applytojob.com/apply/Y8C8IWhZgm/Summer-2027-Quality-Intern) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Summer 2027 Quality Assurance Co-Op | Red Oak, Texas | \$23.00-\$27.50 per hour | Nov 20 | [Apply](https://se.jibeapply.com/jobs/140829) |
-| [SRC, Inc](https://internscout.org/internships/at/src-inc/) | QMS/Supplier Quality (Intern - Summer 2027) | Syracuse, New York | \$20.00 to \$22.00/hour | Nov 19 | [Apply](https://jobs.jobvite.com/src-inc/job/oiJIAfw3/apply) |
-| [AAR](https://internscout.org/internships/at/aar/) | Procurement Intern | Chicago, Illinois | \$22/hr | Nov 12 | [Apply](https://aarcorp.taleo.net/careersection/aar_mobile/jobdetail.ftl?job=18988) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

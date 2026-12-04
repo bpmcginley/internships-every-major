@@ -1,6 +1,6 @@
 # Environmental Science and Engineering: Summer 2027 Internships
 
-156 open Summer 2027 environmental science and engineering roles, newest first (all 156). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 324 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+157 open Summer 2027 environmental science and engineering roles, newest first (all 157). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 325 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -155,6 +155,7 @@
 | [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Environmental, Health & Safety (EHS) | Los Angeles, CA |  | Aug 26 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376633008) |
 | [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Environmental Health & Safety (EHS) Internship – Summer 2027 | El Segundo, California, United States |  | Nov 13, 2025 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/7527870003) |
 | [Shure](https://internscout.org/internships/at/shure/) | Data Driven Sustainability Intern | Niles, IL | \$23-\$43 per hour | Dec 4, 2024 | [Apply](https://careersus-shure.icims.com/jobs/4979/data-driven-sustainability-intern/job) |
+| Tarrant Regional Water District | Summer 2027 Water Resources Engineering Intern (T027) | Fort Worth, TX |  | Dec 4 | [Apply](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Water-Resources-Engineering-Intern--T027-_JR100215) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Environmental Scientist Intern | Richmond, VA |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16286/environmental-scientist-intern/job) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Water Resources Engineering Intern | Owings Mills, MD |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16285/water-resources-engineering-intern/job) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Water Resources Engineering Intern | Fairfax, VA |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16098/water-resources-engineering-intern/job) |
