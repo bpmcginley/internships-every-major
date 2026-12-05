@@ -1,18 +1,18 @@
 # Consulting: Summer 2027 Internships
 
-77 open Summer 2027 consulting roles, newest first (all 77). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 125 consulting internships on InternScout](https://internscout.org/internships/consulting/)
+77 open Summer 2027 consulting roles, newest first (all 77). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 128 consulting internships on InternScout](https://internscout.org/internships/consulting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Lazard | 2027 Data Governance Summer Internship | New York +1 |  | Dec 4 | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894) |
+| Lazard | 2027 Data Governance Summer Internship | New York +2 |  | Dec 4 | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Data Governance Intern | Atlanta, GA |  | Dec 4 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042) |
 | Chick-fil-A | Digital Transformation & Technology Business Analyst Intern, Summer 2027 | Atlanta, Georgia |  | Dec 4 | [Apply](https://careers.chick-fil-a.com/jobs/20559) |
 | Scotiabank | GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 4 | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-ON/605897917/) |
 | Scotiabank | GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027 (12-16 Months) | Toronto, ON, Canada |  | Dec 4 | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/) |
-| Withum | Valuation Consulting Summer Internship 2027 | Boston |  | Dec 3 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Boston/Valuation-Consulting-Summer-Internship-2027_JR-100529) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | Montréal Consultant, Internship (Summer '27) | Montreal, Quebec, Canada |  | Dec 3 | [Apply](https://careers.kpmg.ca/jobs/39007) |
 | Planview | Strategy Analyst Intern | Austin, Texas |  | Dec 3 | [Apply](https://careers.planview.com/jobs/5141) |
 | Klick | Associate Data Solutions Consultant Intern | Toronto, ON, Canada +1 |  | Dec 2 | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164669430) |
+| [Withum](https://internscout.org/internships/at/withum/) | Valuation Consulting Summer Internship 2027 | Boston | \$25 to \$30 | Dec 2 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Boston/Valuation-Consulting-Summer-Internship-2027_JR-100529) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Finance and Strategy Intern (Summer 2027) | Menlo Park, CA +1 | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) |
 | [PatientPoint](https://internscout.org/internships/at/patientpoint/) | Data Governance Engineer Intern | Cincinnati, OH |  | Nov 30 | [Apply](https://go.vansh.nyc/1N5) |
 | [Signet Jewelers](https://internscout.org/internships/at/signet-jewelers/) | Business Analyst Intern | Akron, OH |  | Nov 30 | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Business-Analyst-Intern--Remote-_REQ_84702) |
@@ -35,7 +35,6 @@
 | [SAS](https://internscout.org/internships/at/sas/) | IoT Product Strategy Intern | Cary, NC |  | Nov 14 | [Apply](https://careers-sas.icims.com/jobs/43309/job?mobile=true&needsRedirect=false) |
 | [UL Solutions](https://internscout.org/internships/at/ul-solutions/) | 2027 Summer Intern: Business Analyst Intern RC&S | Northbrook, IL +1 | \$25.50 | Nov 11 | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11495) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Treasury & Payment Solutions Strategy Intern | Toronto, ON, Canada |  | Nov 10 | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Treasury---Payment-Solutions-Strategy-Internship--Summer-2027--4-months-_R260031382) |
-| [NBCUniversal](https://internscout.org/internships/at/nbcuniversal/) | Cybersecurity, Governance & Security Engineering Intern, Media Tech | New York, NY |  | Nov 9 | [Apply](https://go.vansh.nyc/1oC) |
 | [Trilogy Health Services](https://internscout.org/internships/at/trilogy-health-services/) | Growth Strategy Intern | Louisville, Kentucky | Paid | Oct 30 | [Apply](https://jobs.trilogyhs.com/jobs/213298) |
 | [Hunt Oil Company](https://internscout.org/internships/at/hunt-oil-company/) | IT Business Analyst Intern - Summer 2027 | Dallas, TX |  | Oct 30 | [Apply](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1100) |
 | [Highmark Health](https://internscout.org/internships/at/highmark-health/) | Enterprise Data Governance Intern | Pittsburgh, PA |  | Oct 26 | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Governance-enGen-Undergraduate-Internship_J289807) |
@@ -61,7 +60,8 @@
 | 3M | Business Analyst Intern - Consumer Business Group | Maplewood, MN |  | Sep 14 | [Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Business-Analytics-Intern---Consumer-Business-Group--CBG-_R01171049) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Sustainability and Climate Strategy Intern (Remote) | Baltimore, Maryland |  | Sep 12 | [Apply](https://jobs.constellationenergy.com/jobs/138731) |
 | [Navy Federal](https://internscout.org/internships/at/navy-federal/) | Summer Associate Internship (Fraud Data Governance) | Vienna, VA |  | Sep 9 | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32310) |
-| [RF-SMART](https://internscout.org/internships/at/rf-smart/) | Product Strategy Intern | Jacksonville, FL |  | Sep 8 | [Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5409030008) |
+| [RF-SMART](https://internscout.org/internships/at/rf-smart/) | Product Strategy Intern - Summer 2027 | Jacksonville, Florida, United States +1 | \$25/hour | Sep 8 | [Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5409030008) |
+| The MJ Companies | Consultative Sales Intern | Carmel, Indiana |  | Sep 3 | [Apply](https://job-boards.greenhouse.io/themjcos/jobs/5415703008) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | AI Governance Strategy Product Manager Intern - Platform Trust and Ecosystem | San Jose, CA |  | Sep 3 | [Apply](https://lifeattiktok.com/search/7677493272788683013) |
 | First National Bank | Enterprise Data Governance Intern - Data Quality and Governance | Pittsburgh, PA |  | Sep 2 | [Apply](https://fnbcorp.wd501.myworkdayjobs.com/FNBCORP/job/Pittsburgh-PA/Summer-2027-Enterprise-Data-Governance-Intern_2026-01835-1) |
 | PIMCO | Quant Research Analyst Intern - Client Solutions & Analytics | Newport Beach, CA |  | Sep 1 | [Apply](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/XMLNAME-2027-Summer-Intern---PhD-Quant-Research-Analyst--Client-Solutions---Analytics--US_R106815) |
