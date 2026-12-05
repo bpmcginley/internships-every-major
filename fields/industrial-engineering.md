@@ -1,12 +1,14 @@
 # Industrial Engineering: Summer 2027 Internships
 
-133 open Summer 2027 industrial engineering roles, newest first (all 133). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 316 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
+137 open Summer 2027 industrial engineering roles, newest first (all 137). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 321 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Saab | Systems Engineering Co-op | East Syracuse, NY |  | Dec 4 | [Apply](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Spring---Summer-2027-_R-03230-1) |
+| [Applied Materials](https://internscout.org/internships/at/applied-materials/) | Systems Engineering Intern - Optics | Santa Clara, CA |  | Dec 4 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526) |
 | Starkey | Systems Engineering Intern – Data Analytics | Eden Prairie, MN |  | Dec 3 | [Apply](https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816) |
 | STARKEY DE MÉXICO S.A. DE C.V. | Systems Engineering Intern | Eden Prairie, MN |  | Dec 3 | [Apply](https://go.vansh.nyc/1RF) |
-| Starfish Space | Satellite Systems Engineering Intern | Tukwila, Washington +1 | \$1,200/week | Dec 3 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/d91ac652-3fc0-4aa2-8ea2-0b92b7ef1a8d/application) |
+| [Starfish Space](https://internscout.org/internships/at/starfish-space/) | Satellite Systems Engineering Intern | Tukwila, Washington +1 | \$1,200/week | Dec 3 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/d91ac652-3fc0-4aa2-8ea2-0b92b7ef1a8d/application) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Manufacturing Engineering Intern | Del Rio, TX |  | Dec 3 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120897) |
 | [Staples](https://internscout.org/internships/at/staples/) | Supply Chain Intern, Ontario, CA - June 2027 | Ontario, CA |  | Dec 3 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/74728) |
 | [Samsung Semiconductor](https://internscout.org/internships/at/samsung-semiconductor/) | AI Storage Systems Engineering Intern | San Jose, CA |  | Dec 2 | [Apply](https://go.vansh.nyc/1Oz) |
@@ -58,6 +60,7 @@
 | [Rocket Lab](https://internscout.org/internships/at/rocket-lab/) | Ground Systems Engineering Intern Summer 2027 | Stennis Space Center, MS |  | Oct 19 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8007202003) |
 | [DoorDash](https://internscout.org/internships/at/doordash/) | Operations Research Intern (PhD), Summer 2027 | Sunnyvale, CA | Paid | Oct 19 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8273965) |
 | [Rocket Lab](https://internscout.org/internships/at/rocket-lab/) | Supply Chain Intern Summer 2027 | Silver Spring, MD |  | Oct 16 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7999237003) |
+| [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM / Agent | Seattle, WA |  | Oct 14 | [Apply](https://lifeattiktok.com/search/7694365861943953717) |
 | [Inversion Space](https://internscout.org/internships/at/inversion-space/) | Manufacturing Engineer - Summer Internship 2027 | Playa Vista, California, United States | Paid | Oct 14 | [Apply](https://job-boards.greenhouse.io/inversionspace/jobs/4743748005) |
 | [Rivian](https://internscout.org/internships/at/rivian/) | Supply Chain, Purchasing, Procurement and Logistics - Summer 2027 Internships | Normal, Illinois | \$24-\$51.00 per hour | Oct 9 | [Apply](https://careers.rivian.com/jobs/34297) |
 | [Peraton](https://internscout.org/internships/at/peraton/) | Summer 2027 Industrial Engineer Intern- Topeka, KS | Topeka, Kansas | \$24.50/hour | Oct 8 | [Apply](https://peraton.jibeapply.com/jobs/172058) |
@@ -120,11 +123,12 @@
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Supply Chain Internship - Summer 2027 | United States |  | Aug 28 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119833) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | ISC University Relations Development Program (URDP) - ISC (Supply Chain) - Summer 2027 Intern Phoenix AZ (U.S. Person R… | Phoenix, AZ |  | Aug 27 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119972) |
 | [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Manufacturing Engineering | Los Angeles, CA |  | Aug 20 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376060008) |
-| [Freeform](https://internscout.org/internships/at/freeform/) | Manufacturing Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) | \$30/hour | Aug 19 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895700003) |
+| [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - PhD | Seattle, WA |  | Aug 20 | [Apply](https://lifeattiktok.com/search/7675845333947812149) |
+| [Freeform](https://internscout.org/internships/at/freeform/) | Manufacturing Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) |  | Aug 19 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895700003) |
 | [Kairos Power](https://internscout.org/internships/at/kairos-power/) | Mechanical and Manufacturing Engineering Internship - Summer 2027 | Alameda, CA +2 |  | Jul 23 | [Apply](https://job-boards.greenhouse.io/kairospower/jobs/6123676004) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Manufacturing Engineer Intern | Atlanta, Georgia, United States +7 | Paid | Jun 11 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007) |
-| [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Supply Chain) | St Petersburg, FL |  | Dec 4, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37507/2027-summer-intern-%28supply-chain%29/job) |
-| [Shure](https://internscout.org/internships/at/shure/) | Global Logistics Intern | Niles, IL | \$23-\$43 per hour | Dec 4, 2024 | [Apply](https://careersus-shure.icims.com/jobs/4987/global-logistics-intern/job) |
+| [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Supply Chain) | St Petersburg, FL |  | Dec 5, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37507/2027-summer-intern-%28supply-chain%29/job) |
+| [Shure](https://internscout.org/internships/at/shure/) | Global Logistics Intern | Niles, IL | \$23-\$43 per hour | Dec 5, 2024 | [Apply](https://careersus-shure.icims.com/jobs/4987/global-logistics-intern/job) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Summer 2027 Supply Chain Planning Co-Op | Red Oak, Texas | \$23.00-\$29.50 per hour | Dec 4 | [Apply](https://se.jibeapply.com/jobs/140828) |
 | Capital Power | Supply Chain Summer Student | Edmonton, AB | \$36.18 | Nov 21 | [Apply](https://capitalpower.wd10.myworkdayjobs.com/External/job/Edmonton-AB/Supply-Chain-Summer-Student_JR807179) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Logistics Engineering Intern - Summer 2027 | Middletown, Pennsylvania | \$23 to \$27.50 per hour | Nov 19 | [Apply](https://se.jibeapply.com/jobs/137750) |

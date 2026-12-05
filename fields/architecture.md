@@ -1,6 +1,6 @@
 # Architecture: Summer 2027 Internships
 
-58 open Summer 2027 architecture roles, newest first (all 58). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 127 architecture internships on InternScout](https://internscout.org/internships/architecture/)
+62 open Summer 2027 architecture roles, newest first (all 62). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 134 architecture internships on InternScout](https://internscout.org/internships/architecture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -56,9 +56,13 @@
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Landscape Architecture Intern | San Jose, California | \$31.00/hr | Sep 3 | [Apply](https://careers.kimley-horn.com/jobs/26034) |
 | [Textron](https://internscout.org/internships/at/textron/) | 2027 Intern - Naval Architecture Engineer (Marine) - New Orleans, LA | New Orleans, Louisiana |  | Sep 1 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342579) |
 | [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Architectural Engineering | Los Angeles, CA | \$28–\$40 per hour | Aug 26 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5377117008) |
+| [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure | Seattle, WA +1 |  | Aug 20 | [Apply](https://lifeattiktok.com/search/7672926068681951493) |
+| [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - TikTok Search Architecture | San Jose, CA |  | Aug 20 | [Apply](https://lifeattiktok.com/search/7675517686256863541) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Deep Learning Computer Architecture Intern | Santa Clara, CA |  | Aug 19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning-Computer-Architecture_JR2023491) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Landscape Architecture Intern | Atlanta, Georgia |  | Aug 17 | [Apply](https://careers.kimley-horn.com/jobs/24822) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Software Engineer Intern - Global Traffic Architecture | San Jose, CA |  | Aug 15 | [Apply](https://jobs.bytedance.com/en/position/7672557061679483189/detail) |
+| [TikTok](https://internscout.org/internships/at/tiktok/) | Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture | Seattle, WA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7667934792727906565) |
+| [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Data Architecture - E-commerce | Seattle, WA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7668582146236631349) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Landscape Architect Design Intern | Charlotte, NC |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16316/landscape-architect-design-intern/job) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Landscape Architect Intern | Raleigh, NC |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16323/landscape-architect-intern/job) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Landscape Architect Intern | Lanham, MD |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16253/landscape-architect-intern/job) |

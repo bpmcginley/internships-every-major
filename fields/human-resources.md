@@ -1,9 +1,14 @@
 # Human Resources: Summer 2027 Internships
 
-50 open Summer 2027 human resources roles, newest first (all 50). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 117 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
+55 open Summer 2027 human resources roles, newest first (all 55). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 123 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [TerraPower](https://internscout.org/internships/at/terrapower/) | AI Developer Intern, HR Technology and Workforce Intelligence | Bellevue, WA |  | Dec 4 | [Apply](https://go.vansh.nyc/1SX) |
+| [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Human Resources Business Partner Intern | Minneapolis, Minnesota | \$24/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4532981009) |
+| [Xometry](https://internscout.org/internships/at/xometry/) | Recruiting Intern | North Bethesda, MD | \$20.00 per hour | Dec 4 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317288007) |
+| [Xometry](https://internscout.org/internships/at/xometry/) | Talent Management Intern | North Bethesda, MD | \$20.00 per hour | Dec 4 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317278007) |
+| [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Talent Acquisition Intern | Minneapolis, Minnesota | \$24/hr | Nov 30 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4526128009) |
 | [JPMorgan Chase](https://internscout.org/internships/at/jpmorgan-chase/) | 2027 Applied AI - HR CDAO - Summer Associate | New York, NY +1 |  | Nov 27 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806549) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Human Resources | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Human-Resources-MD-21230/1434321700/) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | HR Intern - Summer 2027 | Grapeland, TX |  | Nov 23 | [Apply](https://jobs.nucor.com/job/Grapeland-HR-Intern-Summer-2027-TX-75844/1453220100/) |
@@ -50,8 +55,8 @@
 | [BNY](https://internscout.org/internships/at/bny/) | 2027 BNY Summer Internship Program - People, Engagement, and Impact (New York, NY) | New York, NY |  | Aug 24 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81243) |
 | [BNY](https://internscout.org/internships/at/bny/) | 2027 BNY Summer Internship Program - People, Engagement, and Impact (Pittsburgh, PA) | Pittsburgh, PA |  | Aug 24 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81246) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Intelligent Sensing Intern - Global Frontier Tech Recruitment Program | San Jose, CA |  | Jun 4 | [Apply](https://jobs.bytedance.com/en/position/7629210458173556997/detail) |
-| [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Human Resources) | St Petersburg, FL |  | Dec 4, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37730/2027-summer-intern-%28human-resources%29/job) |
-| [IDEMIA](https://internscout.org/internships/at/idemia/) | Human Resources Operations Internship - Summer 2027 | Reston, VA | Paid | Dec 4, 2024 | [Apply](https://uscareers-idemia.icims.com/jobs/8694/human-resources-operations-internship---summer-2027/job) |
+| [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Human Resources) | St Petersburg, FL |  | Dec 5, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37730/2027-summer-intern-%28human-resources%29/job) |
+| [IDEMIA](https://internscout.org/internships/at/idemia/) | Human Resources Operations Internship - Summer 2027 | Reston, VA | Paid | Dec 5, 2024 | [Apply](https://uscareers-idemia.icims.com/jobs/8694/human-resources-operations-internship---summer-2027/job) |
 | [AAR](https://internscout.org/internships/at/aar/) | Human Resources Intern | Chicago, Illinois | \$22/hr | Dec 3 | [Apply](https://aarcorp.taleo.net/careersection/aar_mobile/jobdetail.ftl?job=19075) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Human Resources Intern | Kirkland, WA |  | Oct 20 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Human-Resources-Intern-WA-98033/1449175833/) |
 

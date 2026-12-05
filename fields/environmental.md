@@ -1,6 +1,6 @@
 # Environmental Science and Engineering: Summer 2027 Internships
 
-160 open Summer 2027 environmental science and engineering roles, newest first (all 160). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 319 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+159 open Summer 2027 environmental science and engineering roles, newest first (all 159). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 318 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -36,7 +36,6 @@
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Environmental Intern | Lowell, Massachusetts | \$20.00 | Nov 19 | [Apply](https://careers.trccompanies.com/jobs/29622) |
 | [Hershey](https://internscout.org/internships/at/hershey/) | Future Opportunity Intern Environmental Health & Safety - Reese Plant (Summer 2027) | Hershey, PA |  | Nov 19 | [Apply](https://careers.thehersheycompany.com/job/Hershey-Future-Opportunity-Intern-Environmental-Health-&-Safety-Reese-Plant-%28Summer-2027%29-PA-17033/1442458800/) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil/Environmental Engineering Co-op/Intern – Water (Summer 2027) | Richmond, VA +2 |  | Nov 17 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008928) |
-| [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Environmental Health & Safety Engineer Intern-Afton Texas | Afton, Texas |  | Nov 16 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6262681004) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Software Engineer Intern - Energy Engineering | Palo Alto, CA |  | Nov 13 | [Apply](https://www.tesla.com/careers/search/job/289796) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern - Infrastructure & Sustainability | Pascagoula, Mississippi |  | Nov 12 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-INFRASTRUCTURE-&-SUSTAINABILITY-Miss/1430056400/) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Environmental Intern | San Francisco, California | \$20.00 | Nov 11 | [Apply](https://careers.trccompanies.com/jobs/28632) |
@@ -78,7 +77,7 @@
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Environmental Intern | Houston, Texas | \$20.00 | Oct 14 | [Apply](https://careers.trccompanies.com/jobs/27082) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Safety Intern | Braintree, Massachusetts | \$20.00 | Oct 14 | [Apply](https://careers.trccompanies.com/jobs/27081) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Environmental Intern | Madison, Wisconsin | \$20.00 | Oct 13 | [Apply](https://careers.trccompanies.com/jobs/27079) |
-| [Scout Clean Energy](https://internscout.org/internships/at/scout-clean-energy/) | Geospatial Intern - Summer 2027 | Boulder, Colorado +1 | \$25-30/hour | Oct 12 | [Apply](https://apply.workable.com/j/56C8F2E503/apply) |
+| [Scout Clean Energy](https://internscout.org/internships/at/scout-clean-energy/) | Geospatial Intern | Boulder, CO |  | Oct 12 | [Apply](https://apply.workable.com/scout-clean-energy/j/56C8F2E503/apply) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Environmental Intern | Concord, California | \$20.00 | Oct 9 | [Apply](https://careers.trccompanies.com/jobs/27051) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Environmental Intern | Austin, Texas | \$20.00 | Oct 9 | [Apply](https://careers.trccompanies.com/jobs/27054) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Environmental Intern | Cary, North Carolina | \$20.00 | Oct 9 | [Apply](https://careers.trccompanies.com/jobs/27052) |
@@ -139,7 +138,6 @@
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - Environmental (Summer 2027) | Santa Barbara, California, United States | Paid | Sep 9 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386922009) |
 | [Arcadis](https://internscout.org/internships/at/arcadis/) | Environmental Geologist/Scientist Intern | Cary, NC | \$16.50- \$35.00/hour | Sep 9 | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/44000) |
 | [Arcadis](https://internscout.org/internships/at/arcadis/) | Water Resources Engineering Intern | Chicago, IL | \$24.98- \$37.44/hour | Sep 8 | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43959) |
-| Burlington Stores | Sustainability Intern | Burlington, VT |  | Sep 8 | [Apply](https://burlington.wd5.myworkdayjobs.com/BurlingtonCareers/job/00000---Burlington-Corporate-Office/Sustainability-Intern---Summer-2027_R104521) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Environmental Engineering Intern - Water Services (Summer 2027!) | Boca Raton, Florida | \$36.96 | Sep 4 | [Apply](https://careers.cdmsmith.com/jobs/4191) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Environmental Engineering Intern - Water Services (Summer 2027!) | Chattanooga, Tennessee | \$36.96 | Sep 4 | [Apply](https://careers.cdmsmith.com/jobs/4090) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Environmental Engineering Intern - Water Services (Summer 2027!) | Lancaster, Pennsylvania | \$38.72 | Sep 4 | [Apply](https://careers.cdmsmith.com/jobs/4286) |
@@ -155,7 +153,8 @@
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Water Resources Intern | Detroit, MI |  | Aug 31 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309782) |
 | [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Environmental, Health & Safety (EHS) | Los Angeles, CA |  | Aug 26 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376633008) |
 | [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Environmental Health & Safety (EHS) Internship – Summer 2027 | El Segundo, California, United States |  | Nov 13, 2025 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/7527870003) |
-| [Shure](https://internscout.org/internships/at/shure/) | Data Driven Sustainability Intern | Niles, IL | \$23-\$43 per hour | Dec 4, 2024 | [Apply](https://careersus-shure.icims.com/jobs/4979/data-driven-sustainability-intern/job) |
+| [Shure](https://internscout.org/internships/at/shure/) | Data Driven Sustainability Intern | Niles, IL | \$23-\$43 per hour | Dec 5, 2024 | [Apply](https://careersus-shure.icims.com/jobs/4979/data-driven-sustainability-intern/job) |
+| Hoffman Enclosures, Inc. | Environmental, Health, and Safety (EHS) Internship (June - August 2027) | Remote | \$22 hour | Dec 5 | [Apply](https://nvent.wd5.myworkdayjobs.com/en-US/nVent/job/Environmental--Health--and-Safety--EHS--Internship---June---August-2027-_R23710?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Verdantas](https://internscout.org/internships/at/verdantas/) | Summer 2027 Environmental Intern | Wilmington DE |  | Dec 4 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Summer-2027-Environmental-Intern_R-101162) |
 | Tarrant Regional Water District | Summer 2027 Water Resources Engineering Intern (T027) | Fort Worth, TX |  | Dec 4 | [Apply](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Water-Resources-Engineering-Intern--T027-_JR100215) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Environmental Scientist Intern | Richmond, VA |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16286/environmental-scientist-intern/job) |

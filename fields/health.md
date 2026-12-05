@@ -1,10 +1,12 @@
 # Health: Summer 2027 Internships
 
-29 open Summer 2027 health roles, newest first (all 29). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 138 health internships on InternScout](https://internscout.org/internships/health/)
+33 open Summer 2027 health roles, newest first (all 33). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 140 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Patient Services Intern | Minneapolis, Minnesota | \$24/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4535008009) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Quality Analytics Internship (Massachusetts) – Summer 2027 (Undergraduate) | United States |  | Dec 4 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040154) |
+| [Mayo Clinic](https://internscout.org/internships/at/mayo-clinic/) | Healthcare Administrative Graduate Intern | Rochester, MN |  | Dec 4 | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/392444) |
 | Blue Cross Blue Shield of Massachusetts | Healthcare Data Analytics & Cost Reporting Intern | Hingham, MA |  | Dec 3 | [Apply](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) |
 | [Windstar Cruises](https://internscout.org/internships/at/windstar-cruises/) | Summer 2027 Hospitality Internships - Yellowstone National Park, WY | Yellowstone National Park, Wyoming | Paid | Nov 30 | [Apply](https://xanterra.jibeapply.com/jobs/40116) |
 | Emergent Holdings | Summer 2027 Intern- Patient Experience | Detroit, MI | Paid | Nov 30 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065) |
@@ -14,7 +16,6 @@
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Quality Analytics Internship (Michigan Health Plan) – Summer 2027 (Undergraduate) | MI +1 |  | Nov 23 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040141) |
 | [Atlantic Health System](https://internscout.org/internships/at/atlantic-health-system/) | Speech Language Pathology Intern | Morristown, NJ |  | Nov 20 | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34626) |
 | [Atlantic Health System](https://internscout.org/internships/at/atlantic-health-system/) | Occupational Therapy Intern | Morristown, NJ |  | Nov 20 | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34625) |
-| [Atlantic Health System](https://internscout.org/internships/at/atlantic-health-system/) | Physical Therapy Intern | Morristown, NJ |  | Nov 20 | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34623) |
 | [Highmark Health](https://internscout.org/internships/at/highmark-health/) | Healthcare Interoperability Data Engineer & Analyst Intern | Pittsburgh, PA |  | Nov 19 | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Data-Engineer---Analyst-enGen-Undergraduate-Intern_J291722) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Wisconsin Health Plan) – Summer 2027 (Undergraduate) | WI |  | Nov 17 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040147) |
 | [Medpace](https://internscout.org/internships/at/medpace/) | Clinical Informatics Internship/Co-op - Summer 2027 | Cincinnati, Ohio +1 |  | Nov 10 | [Apply](https://careers.medpace.com/jobs/12988) |
@@ -32,7 +33,10 @@
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Epidemiology / Biostatistics Intern | Detroit, MI |  | Oct 6 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14949) |
 | Netsmart | Revenue Cycle Management Operations Analyst Intern - Revenue Cycle Management | Overland Park, KS |  | Sep 18 | [Apply](https://ntst.wd1.myworkdayjobs.com/careers/job/Overland-Park-KS/Revenue-Cycle-Management--RCM--Operations-Analyst-Intern-Summer-2027-Internship-_R015757) |
 | [Medpace](https://internscout.org/internships/at/medpace/) | Account Management Internship - Summer 2027 | Cincinnati, Ohio |  | Aug 20 | [Apply](https://careers.medpace.com/jobs/12957) |
+| State of Nebraska | Public Health Internship: Data & Outreach (Summer 2027) | Lincoln, NE |  | Dec 5 | [Apply](https://www.jobleads.com/us/job/public-health-internship-data-outreach-summer-2027--lincoln--ec653b0a6c33345b0d11a9118594ffa8d?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| Holmes Murphy | Clinical Wellbeing Intern - Summer 2027 | Minneapolis, MN | Paid | Dec 5 | [Apply](https://prosple.com/graduate-employers/holmes-murphy/jobs-internships/clinical-wellbeing-intern-summer-2027?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Pathobiology, Preclinical Safety Assessment | Boston, MA |  | Dec 4 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-Intern-2027--Pathobiology--Preclinical-Safety-Assessment_REQ-31422) |
+| [Highmark Health](https://internscout.org/internships/at/highmark-health/) | Summer 2027 Clinical and Population Health Graduate Intern | Washington +48 | Paid | Oct 29 | [Apply](https://bebee.com/us/jobs/summer-2027-clinical-and-population-health-graduate-intern-highmark-health-north-dakota--jooble--434879368404288965?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

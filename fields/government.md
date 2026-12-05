@@ -1,6 +1,6 @@
 # Government and Public Policy: Summer 2027 Internships
 
-35 open Summer 2027 government and public policy roles, newest first (all 35). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 192 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+35 open Summer 2027 government and public policy roles, newest first (all 35). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 189 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -36,7 +36,7 @@
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Public Policy Intern (Kennett Square, PA) | Kennett Square, Pennsylvania |  | Sep 14 | [Apply](https://jobs.constellationenergy.com/jobs/138711) |
 | [Coinbase](https://internscout.org/internships/at/coinbase/) | Policy Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556) |
 | [Air Force Civilian Career Training](https://internscout.org/internships/at/air-force-civilian-career-training/) | Student Trainee | Clear AFB, Alaska +83 | \$36409 - \$52957 Per Year | Sep 1 | [Apply](https://www.usajobs.gov:443/job/882786200) |
-| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Consulting Internship - Government Procurement and Contracting | Portland, ME | \$30 per hour | Dec 4, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4066/summer-2027-consulting-internship---government-procurement-and-contracting/job) |
+| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Consulting Internship - Government Procurement and Contracting | Portland, ME | \$30 per hour | Dec 5, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4066/summer-2027-consulting-internship---government-procurement-and-contracting/job) |
 | Port Authority of New York and New Jersey | Interest Form, 2027 Summer Internship Program | New York, New York | Paid | Dec 2 | [Apply](https://jobs.jobvite.com/panynj/job/ozTEAfwq/apply) |
 | Port Authority of New York and New Jersey | Summer Intern, Human Capital | New York, New York | \$18.07 to \$30.31 | Dec 2 | [Apply](https://jobs.jobvite.com/panynj/job/oxcaBfwe/apply) |
 

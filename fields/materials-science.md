@@ -1,6 +1,6 @@
 # Materials Science: Summer 2027 Internships
 
-9 open Summer 2027 materials science roles, newest first (all 9). **Updated December 4, 2026.** [Back to every major](../README.md) · [See all 18 materials science internships on InternScout](https://internscout.org/internships/materials-science/)
+9 open Summer 2027 materials science roles, newest first (all 9). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 18 materials science internships on InternScout](https://internscout.org/internships/materials-science/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
