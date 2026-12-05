@@ -1,9 +1,10 @@
 # Human Resources: Summer 2027 Internships
 
-57 open Summer 2027 human resources roles, newest first (all 57). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 137 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
+58 open Summer 2027 human resources roles, newest first (all 58). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 128 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [TerraPower](https://internscout.org/internships/at/terrapower/) | AI Developer Intern - HR Technology & Workforce Intelligence | Bellevue, WA |  | Dec 4 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009) |
 | [TerraPower](https://internscout.org/internships/at/terrapower/) | AI Developer Intern, HR Technology and Workforce Intelligence | Bellevue, WA |  | Dec 4 | [Apply](https://go.vansh.nyc/1SX) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Human Resources Business Partner Intern | Minneapolis, Minnesota | \$24/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4532981009) |
 | [Xometry](https://internscout.org/internships/at/xometry/) | Recruiting Intern | North Bethesda, MD | \$20.00 per hour | Dec 4 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317288007) |
@@ -28,7 +29,7 @@
 | [Ursa Major](https://internscout.org/internships/at/ursa-major/) | 2027 Summer People Operations Intern | Berthoud, Colorado | \$30.00/hour | Oct 19 | [Apply](https://ursamajor.com/careers/?gh_jid=4745117005) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Bachelors/Masters - HR Intern (Summer 2027) | Atlanta, Georgia | \$35.91 | Oct 19 | [Apply](https://careers.cdmsmith.com/jobs/4806) |
 | [RF-SMART](https://internscout.org/internships/at/rf-smart/) | Human Resource Intern - Summer 2027 | Jacksonville, Florida, United States | \$20/hour | Oct 12 | [Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5433175008) |
-| [Coinbase](https://internscout.org/internships/at/coinbase/) | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY +2 | Paid | Oct 9 | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
+| [Coinbase](https://internscout.org/internships/at/coinbase/) | Forward Deployed Engineer Intern - HR Technology | NYC +1 |  | Oct 9 | [Apply](https://boards.greenhouse.io/embed/job_app?token=8175510) |
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Human Resources Intern \| Summer 2027 | Norwell, MA |  | Oct 5 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166904) |
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Human Resources Intern IS \| Summer 2027 | Deer Park, TX |  | Oct 5 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166743) |
 | [Muon Space](https://internscout.org/internships/at/muon-space/) | People Operations Intern (Summer 2027) | Mountain View, CA | \$40/hour | Oct 2 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5255938007) |

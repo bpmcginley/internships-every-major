@@ -1,6 +1,6 @@
 # Mechanical Engineering: Summer 2027 Internships
 
-179 open Summer 2027 mechanical engineering roles, newest first (all 179). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 434 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
+173 open Summer 2027 mechanical engineering roles, newest first (all 173). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 411 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -36,7 +36,6 @@
 | [PTC](https://internscout.org/internships/at/ptc/) | Full-Stack Engineer Intern - Cloud Data Management - CAD | Boston, MA |  | Nov 19 | [Apply](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Mechanical Engineering Intern | Charlotte, North Carolina |  | Nov 19 | [Apply](https://careers.haskell.com/jobs/7676) |
 | [Mom's Meals](https://internscout.org/internships/at/mom-s-meals/) | Production Intern (Mechanical Engineering) | Oklahoma City, OK |  | Nov 18 | [Apply](https://jobs.lever.co/momsmeals/ff278459-9abf-43af-9898-2d16cfb0ac74/apply) |
-| Astronics | Manufacturing Engineering Intern - Summer 2027 | Redmond, Washington, United States | \$30 per hour | Nov 16 | [Apply](https://job-boards.greenhouse.io/astronicscorporation/jobs/4508864009) |
 | [Pacific Fusion](https://internscout.org/internships/at/pacific-fusion/) | Summer 2027 Nuclear Diagnostics Mechanical Engineering Internship | San Leandro, CA | Paid | Nov 16 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4505884009) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | CAD Designer Intern | Orlando, FL |  | Nov 16 | [Apply](https://careers-dewberry.icims.com/jobs/16704/cad-designer-intern/job) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | CAD Co-op Student - Water - Summer 2027 | Winnipeg, MB, Canada |  | Nov 16 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008892) |
@@ -52,8 +51,6 @@
 | [Hoffman Construction](https://internscout.org/internships/at/hoffman-construction/) | CAD/Modeling Tech Intern OR - Summer 2027 | Lake Oswego, OR +2 |  | Nov 12 | [Apply](https://efsp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1624) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Manufacturing Quality Engineering | Blairsville, PA | \$25.40 to \$29.00 per hour | Nov 12 | [Apply](https://careers.westinghousenuclear.com/job/Blairsville-Summer-Intern-Manufacturing-Quality-Engineering-PA-15717/1440029900/) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern- Mechanical Engineering | Pascagoula, Mississippi |  | Nov 12 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-MECHANICAL-ENGINEERING-Miss/1430054800/) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Packaging Thermal and Mechanical Analysis Internship - Summer 2027 | Mountain View, CA | Paid | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473871008?gh_jid=5473871008) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Packaging Mechanical Design Internship - Summer 2027 | Mountain View, CA | Paid | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479684008?gh_jid=5479684008) |
 | Rambus | CAD Engineer Intern | San Jose, CA |  | Nov 10 | [Apply](https://go.vansh.nyc/1sx) |
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Mechanical Engineering Intern Industrial Services \| Summer 2027 | Canal Fulton, OH | \$20/hour | Nov 10 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/168741) |
 | [Pivotal Software](https://internscout.org/internships/at/pivotal-software/) | Internship, Mechanical Engineering (Summer 2027) | Palo Alto, CA |  | Nov 9 | [Apply](https://jobs.lever.co/pivotal/b7f01112-1ca4-47c4-bd34-c291206bd506/apply) |
@@ -64,13 +61,12 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mechanical Intern - Buildings (Summer 2027) - 12 Month Term | Calgary, AB, Canada |  | Nov 9 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008815) |
 | Enovation Controls | Manufacturing Engineering Test Intern | Tulsa, OK |  | Nov 6 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648371) |
 | Enovation Controls | Manufacturing Software Engineer Intern | Tulsa, OK |  | Nov 6 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648416) |
-| MetOx International | Mechanical Engineering Co-Op/Intern (Summer & Fall 2027) | Houston, TX |  | Nov 4 | [Apply](https://job-boards.greenhouse.io/metoxinternationalinc/jobs/5471476008) |
 | Allegion | Digital Manufacturing Intern | Colorado Springs, CO |  | Nov 3 | [Apply](https://go.vansh.nyc/1c2) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | Structures / Mechanical Test Co-op - January 2027 Co-op | Dallas, TX, US +1 |  | Nov 2 | [Apply](https://jobs.ashbyhq.com/shield/ebdcc6cf-04da-47a7-971d-17e43f64c37c/application) |
 | [Zoox](https://internscout.org/internships/at/zoox/) | Hardware Engineer Intern, Manufacturing Operations \[Summer 2027\] | Foster City, CA |  | Nov 2 | [Apply](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded/apply) |
+| [Stratolaunch](https://internscout.org/internships/at/stratolaunch/) | Manufacturing Systems & Data Intern - Systems | Mojave, CA |  | Oct 30 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5467824008) |
 | [Stratolaunch](https://internscout.org/internships/at/stratolaunch/) | Manufacturing (Electrical) Engineering Intern Summer 2027 | Mojave, California, United States | \$33.00/hr | Oct 30 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5467832008) |
 | [Stratolaunch](https://internscout.org/internships/at/stratolaunch/) | Manufacturing Engineering Intern Summer 2027 | Mojave, California, United States | \$33.00/hr | Oct 30 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5467828008) |
-| [Stratolaunch](https://internscout.org/internships/at/stratolaunch/) | Manufacturing (Systems) Engineering Intern Summer 2027 | Mojave, California, United States +1 | \$33.00/hr | Oct 30 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5467824008) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mechanical Engineering Intern - Buildings (Summer 2027) | San Diego, CA |  | Oct 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008571) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mechanical Engineering Intern - Buildings (Summer 2027) | San Francisco, CA |  | Oct 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008569) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mechanical Engineering Intern - Buildings (Summer 2027) | Los Angeles, CA |  | Oct 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008570) |
@@ -87,7 +83,6 @@
 | [Skydio](https://internscout.org/internships/at/skydio/) | Manufacturing Intern - Summer 2027 | Hayward, California, United States +1 | \$47/hr | Oct 26 | [Apply](https://jobs.ashbyhq.com/skydio/8f4f62b0-a2ea-498d-b78f-6f661b724a3c/application) |
 | [Burns Engineering](https://internscout.org/internships/at/burns-engineering/) | Mechanical Engineering Intern - Summer 2027 | All Burns Locations, PA |  | Oct 26 | [Apply](https://www.burns-group.com/careers/current-openings/?gh_jid=4467832009) |
 | [Integration Innovation (i3)](https://internscout.org/internships/at/integration-innovation-i3/) | Mechanical Engineering Intern | Washington, D.C. | \$25-48/hour | Oct 26 | [Apply](https://i3-corps.jibeapply.com/jobs/5347) |
-| [DoorDash](https://internscout.org/internships/at/doordash/) | Mechanical Engineering, Intern - Labs (Summer 2027) | Oakland, CA | Paid | Oct 22 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8313401) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Process Mechanical Engineering Intern - Water (Summer 2027) | Phoenix, AZ |  | Oct 21 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008324) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mechanical Engineering Intern - Buildings (Summer 2027) | Dallas, TX |  | Oct 20 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008413) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mechanical Engineering Intern - Buildings (Summer 2027) | Austin, TX |  | Oct 20 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008370) |
@@ -146,7 +141,6 @@
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Mechanical Engineering Intern | Raleigh, NC |  | Sep 8 | [Apply](https://careers-dewberry.icims.com/jobs/16328/mechanical-engineering-intern/job) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | Summer 2027 Technical Mechanical Maintenance Internship - Lusby, MD (ASSOCIATE'S DEGREE ONLY) | Lusby, Maryland | Paid | Sep 8 | [Apply](https://jobs.constellationenergy.com/jobs/138593) |
 | [Solidigm](https://internscout.org/internships/at/solidigm/) | Hardware & Product Development Engineering Intern | Rancho Cordova, CA |  | Sep 5 | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000147613839) |
-| AMCA | Mechanical Engineering Intern (Summer 2027) | El Segundo, CA | Paid | Sep 4 | [Apply](https://job-boards.greenhouse.io/amca/jobs/4396629009) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Mechanical Engineering Intern (Summer 2027!) | Dallas, Texas | \$40.11 | Sep 4 | [Apply](https://careers.cdmsmith.com/jobs/4388) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Manufacturing & Industrial Engineering Intern - Summer 2027 (US Person Required) | United States |  | Aug 31 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120239) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Manufacturing & Industrial Engineering Intern - Summer 2027 | United States |  | Aug 31 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120470) |

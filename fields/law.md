@@ -1,6 +1,6 @@
 # Law and Legal: Summer 2027 Internships
 
-88 open Summer 2027 law and legal roles, newest first (all 88). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 151 law and legal internships on InternScout](https://internscout.org/internships/law/)
+87 open Summer 2027 law and legal roles, newest first (all 87). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 148 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -9,7 +9,6 @@
 | [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Office of the General Counsel Legal Internship | Washington D.C. +1 | \$8,360 | Dec 3 | [Apply](https://brennancenter.applytojob.com/apply/i55jwcNz72/Summer-2027-Office-Of-The-General-Counsel-Legal-Internship) |
 | First Citizens BancShares | 2027 Summer Intern - Trust & Compliance (Raleigh, NC) | Raleigh, North Carolina |  | Dec 3 | [Apply](https://firstcitizens.jibeapply.com/jobs/39990) |
 | [National Life](https://internscout.org/internships/at/national-life/) | Law & Compliance Intern – Summer 2027 | Addison, TX +1 | Paid | Dec 2 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4521767009) |
-| Wikimedia Foundation | Legal Fellow (Summer 2027) | Remote | \$36.29 | Dec 2 | [Apply](https://job-boards.greenhouse.io/wikimedia/jobs/8430554) |
 | Airbnb | Legal Intern, Privacy | United States | Paid | Dec 1 | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
 | Airbnb | Legal Intern, General Counsel | United States | Paid | Dec 1 | [Apply](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
 | [Sony Music](https://internscout.org/internships/at/sony-music/) | Summer 2027 Business & Legal Affairs Internship, New York City - Onsite | United States, New York, New York | Paid | Dec 1 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966372002) |

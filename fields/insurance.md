@@ -1,6 +1,6 @@
 # Insurance: Summer 2027 Internships
 
-24 open Summer 2027 insurance roles, newest first (all 24). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 36 insurance internships on InternScout](https://internscout.org/internships/insurance/)
+24 open Summer 2027 insurance roles, newest first (all 24). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 35 insurance internships on InternScout](https://internscout.org/internships/insurance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -16,7 +16,7 @@
 | [Zurich Insurance](https://internscout.org/internships/at/zurich-insurance/) | Underwriting Internship - Summer 2027 - Denver | Denver, CO | \$21.00 - \$23.00 | Nov 12 | [Apply](https://www.careers.zurich.com/job/Denver-Underwriting-Internship-Summer-2027-Denver-CO-80002/1372139757/) |
 | [Zurich Insurance](https://internscout.org/internships/at/zurich-insurance/) | Underwriting Internship - Summer 2027 - Boston | Boston, MA | \$21.00 - \$23.00 | Nov 12 | [Apply](https://www.careers.zurich.com/job/Boston-Underwriting-Internship-Summer-2027-Boston-MA-02108/1372139457/) |
 | [Zurich Insurance](https://internscout.org/internships/at/zurich-insurance/) | Underwriting Internship - Summer 2027 - Maitland | Maitland, FL | \$21.00 - \$23.00 | Nov 12 | [Apply](https://www.careers.zurich.com/job/Maitland-Underwriting-Internship-Summer-2027-Maitland-FL-32751/1372140057/) |
-| [ParetoHealth](https://internscout.org/internships/at/paretohealth/) | Underwriting Summer Intern | Philadelphia, Pennsylvania, United States |  | Nov 2 | [Apply](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725315006) |
+| ParetoHealth | Underwriting Summer Intern | Philadelphia, Pennsylvania, United States |  | Nov 2 | [Apply](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725315006) |
 | [AXA](https://internscout.org/internships/at/axa/) | Summer 2027 - Underwriting Data & Analytics Intern | NEW YORK +1 | \$25.00/hr | Oct 29 | [Apply](https://careers.axa.com/jobs/25498) |
 | Revantage Corporate Services | Insurance Technology & AI Analytics Intern | Dallas, TX +1 |  | Oct 28 | [Apply](https://revantage.wd1.myworkdayjobs.com/Revantage/job/Chicago-IL/Insurance-Technology---AI-Analytics-Intern--Summer-2027_JR104539) |
 | [Arthur J. Gallagher & Co.](https://internscout.org/internships/at/arthur-j-gallagher-co/) | U.S. Internship - Actuary - ALL LOCATIONS | Rolling Meadows, Illinois |  | Oct 20 | [Apply](https://jobs.ajg.com/jobs/57700) |

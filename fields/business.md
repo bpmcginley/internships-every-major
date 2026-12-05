@@ -1,6 +1,6 @@
 # Business: Summer 2027 Internships
 
-27 open Summer 2027 business roles, newest first (all 27). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 57 business internships on InternScout](https://internscout.org/internships/business/)
+27 open Summer 2027 business roles, newest first (all 27). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 54 business internships on InternScout](https://internscout.org/internships/business/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
