@@ -1,6 +1,6 @@
 # Education: Summer 2027 Internships
 
-32 open Summer 2027 education roles, newest first (all 32). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 167 education internships on InternScout](https://internscout.org/internships/education/)
+34 open Summer 2027 education roles, newest first (all 34). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 168 education internships on InternScout](https://internscout.org/internships/education/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -34,8 +34,10 @@
 | [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Leadership Instructional Design Internship | IRVINE, California | Paid | Sep 30 | [Apply](https://jobportal.reyescocacola.com/jobs/36762) |
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Leadership Instructional Design Internship | IRVINE, California | Paid | Sep 30 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/36762) |
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Sales Instructional Design Internship | Caledonia, Michigan | Paid | Sep 30 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/36655) |
+| Argonne National Laboratory | Undergraduate Seasonal Intern General Application - Summer 2027 | Lemont, IL USA |  | Dec 6 | [Apply](https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/Undergraduate-Seasonal-Intern-General-Application---Summer-2027_423618) |
 | [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | Malware Analysis Intern - Summer 2027 | Pittsburgh, PA |  | Nov 24 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Malware-Analysis-Intern---Summer-2027_2025185-1) |
 | [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | Enabling Edge Intelligence (E2I) Intern - Summer 2027 | Pittsburgh, PA |  | Nov 24 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Edge-Intelligence--E2I--Intern---Summer-2027_2025308-1) |
+| [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | Enabling Mission Capability at Scale Intern - Summer 2027 | Pittsburgh, PA |  | Oct 30 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300-1) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

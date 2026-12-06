@@ -1,6 +1,6 @@
 # Cybersecurity: Summer 2027 Internships
 
-202 open Summer 2027 cybersecurity roles, newest first (the 200 newest of 202). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 288 cybersecurity internships on InternScout](https://internscout.org/internships/cybersecurity/)
+202 open Summer 2027 cybersecurity roles, newest first (the 200 newest of 202). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 290 cybersecurity internships on InternScout](https://internscout.org/internships/cybersecurity/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -28,7 +28,7 @@
 | Blue Cross and Blue Shield of Kansas | Cyber Security Intern | Topeka, KS |  | Dec 1 | [Apply](https://go.vansh.nyc/1Ne) |
 | [Royal Electric Company](https://internscout.org/internships/at/royal-electric-company/) | Cybersecurity Intern - Summer 2027 | Sacramento, California +1 | Paid | Dec 1 | [Apply](https://apply.workable.com/j/2DD909B4EE/apply) |
 | BMO | Junior Cybersecurity Intern | Toronto, Canada |  | Nov 30 | [Apply](https://go.vansh.nyc/1NZ) |
-| AT&T | Cybersecurity Intern | Middletown, NJ +2 |  | Nov 30 | [Apply](https://go.vansh.nyc/1MC) |
+| [AT&T](https://internscout.org/internships/at/at-t/) | Cybersecurity Intern | Middletown, NJ +2 |  | Nov 30 | [Apply](https://go.vansh.nyc/1MC) |
 | [Signet Jewelers](https://internscout.org/internships/at/signet-jewelers/) | Information Security Intern | Akron, OH |  | Nov 30 | [Apply](https://go.vansh.nyc/1MF) |
 | [Jabil](https://internscout.org/internships/at/jabil/) | Cybersecurity Incident Response (CIRT) Intern | St. Petersburg, FL +1 |  | Nov 30 | [Apply](https://go.vansh.nyc/1Ml) |
 | Nightwing | Cyber Engineering Intern | Greenville, SC |  | Nov 30 | [Apply](https://go.vansh.nyc/1Mj) |

@@ -1,6 +1,6 @@
 # Machine Learning and AI: Summer 2027 Internships
 
-597 open Summer 2027 machine learning and AI roles, newest first (the 200 newest of 597). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 1,192 machine learning and AI internships on InternScout](https://internscout.org/internships/machine-learning-ai/)
+596 open Summer 2027 machine learning and AI roles, newest first (the 200 newest of 596). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 1,190 machine learning and AI internships on InternScout](https://internscout.org/internships/machine-learning-ai/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -21,8 +21,8 @@
 | [Rivian and Volkswagen Group Technologies](https://internscout.org/internships/at/rivian-and-volkswagen-group-technologies/) | Data Engineering Intern - AI & Analytics (Summer 2027) | Toronto, Ontario +1 |  | Dec 3 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083/application) |
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | AI/ML Research Intern - Autonomous Agents | Markham, ON, Canada +1 |  | Dec 3 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722470696) |
 | Proofpoint | AI GTM Engineer Intern - Marketing Intelligence | Sunnyvale, CA |  | Dec 3 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080) |
+| Cambridge Associates | Data Science & AI Engineer Internship Program | Boston +1 | \$25 / hour | Dec 3 | [Apply](https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493) |
 | The Andersons | AI Development Intern - Information Services | Maumee, OH |  | Dec 3 | [Apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472) |
-| Cambridge Associates | Data Science & AI Engineer Intern | Boston, MA |  | Dec 3 | [Apply](https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493) |
 | Zebra Technologies | Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing | Holtsville, NY |  | Dec 3 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933) |
 | [Waters Corporation](https://internscout.org/internships/at/waters-corporation/) | IT Intern, AI Center of Excellence | Milford, MA |  | Dec 3 | [Apply](https://uscareers-waters.icims.com/jobs/30398/2026-30398/job) |
 | [Idaho National Laboratory](https://internscout.org/internships/at/idaho-national-laboratory/) | Computational Science and AI/SI Intern | Idaho Falls, ID |  | Dec 3 | [Apply](https://go.vansh.nyc/1Rs) |
@@ -165,6 +165,7 @@
 | [Constellation Brands](https://internscout.org/internships/at/constellation-brands/) | Data and AI Enablement Intern | Rochester, NY +1 |  | Nov 16 | [Apply](https://go.vansh.nyc/1Bp) |
 | [Boston Scientific](https://internscout.org/internships/at/boston-scientific/) | AI Engineering Intern, Generative and Agentic AI | Marlborough, MA |  | Nov 16 | [Apply](https://go.vansh.nyc/1A8) |
 | [GlobalFoundries](https://internscout.org/internships/at/globalfoundries/) | AI-Enabled Computational Materials & Device Engineering PhD Intern | Malta, NY |  | Nov 16 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-Computational-Materials---Device-Engineering-PhD-Intern---Summer-2027-_JR-2604435) |
+| [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | AI Engineer Intern - Mission Innovation Lab (Summer 2027) | Pittsburgh, PA |  | Nov 16 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1) |
 | Carnival Corporation | Data & AI Solutions Intern | Miami, FL |  | Nov 16 | [Apply](https://go.vansh.nyc/1Ag) |
 | [Ericsson](https://internscout.org/internships/at/ericsson/) | AI Software Engineer Intern | Plano, TX |  | Nov 14 | [Apply](https://go.vansh.nyc/1zB) |
 | [ICONIQ Capital](https://internscout.org/internships/at/iconiq-capital/) | AI Engineer Intern | New York, NY |  | Nov 13 | [Apply](https://go.vansh.nyc/1KM) |
@@ -203,7 +204,6 @@
 | [Cirrus Logic](https://internscout.org/internships/at/cirrus-logic/) | Applied AI Engineering Intern | Austin, TX |  | Nov 9 | [Apply](https://go.vansh.nyc/1pL) |
 | [Epic Games](https://internscout.org/internships/at/epic-games/) | AI Programmer Intern | Cary, NC |  | Nov 9 | [Apply](https://go.vansh.nyc/1pv) |
 | Johns Hopkins APL | Artificial Intelligence Intern, Information Fusion | Laurel, MD |  | Nov 9 | [Apply](https://go.vansh.nyc/1oQ) |
-| Biodesix | AI Research & Development Intern | Louisville, CO |  | Nov 9 | [Apply](https://www.biodesix.com/careers/current-openings?gh_jid=4485306009) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

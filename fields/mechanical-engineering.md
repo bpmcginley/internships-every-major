@@ -1,6 +1,6 @@
 # Mechanical Engineering: Summer 2027 Internships
 
-178 open Summer 2027 mechanical engineering roles, newest first (all 178). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 428 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
+178 open Summer 2027 mechanical engineering roles, newest first (all 178). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 433 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -153,7 +153,7 @@
 | [Hoffman Construction](https://internscout.org/internships/at/hoffman-construction/) | CAD/Modeling Technician Intern Summer 2027 | Childress, TX |  | Aug 26 | [Apply](https://efsp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1474) |
 | [Hoffman Construction](https://internscout.org/internships/at/hoffman-construction/) | CAD/Modeling Technician Intern Summer 2027 | Boise, ID |  | Aug 26 | [Apply](https://efsp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1473) |
 | [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Manufacturing Engineering | Los Angeles, CA |  | Aug 20 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376060008) |
-| [Freeform](https://internscout.org/internships/at/freeform/) | Manufacturing Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) |  | Aug 19 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895700003) |
+| [Freeform](https://internscout.org/internships/at/freeform/) | Manufacturing Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) | \$30/hour | Aug 19 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895700003) |
 | [Freeform](https://internscout.org/internships/at/freeform/) | Mechanical Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) |  | Aug 18 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7894117003) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Mechanical Engineering Intern (Summer 2027) | United States +1 |  | Aug 12 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278503) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Thermal Engineer Intern - Summer 2027 | Westerville, OH |  | Aug 10 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278813) |
@@ -179,7 +179,7 @@
 | [OATEY](https://internscout.org/internships/at/oatey/) | Mechanical Engineering Intern - Cleveland Manufacturing | Cleveland, OH (Manufacturing) | \$20.00 | Oct 23 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Cleveland-OH-Manufacturing/Mechanical-Engineering-Intern---Cleveland-Manufacturing_R7199) |
 | [OATEY](https://internscout.org/internships/at/oatey/) | Quality Engineering Intern - Cleveland Manufacturing | Cleveland, OH (Manufacturing) | \$20.00 | Oct 23 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Cleveland-OH-Manufacturing/Quality-Engineering-Intern---Cleveland-Manufacturing_R7197) |
 | [OATEY](https://internscout.org/internships/at/oatey/) | Materials Intern - Cleveland Manufacturing | Cleveland, OH (Manufacturing) | \$20.00 | Oct 23 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Cleveland-OH-Manufacturing/Materials-Intern---Cleveland-Manufacturing_R7196) |
-| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Manufacturing Leadership (Summer 2027) | Nampa, ID | \$22 - \$26/hr | Oct 17 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Nampa-ID/Intern---Manufacturing-Leadership--Summer-2027-_R040430) |
+| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Manufacturing Leadership (Summer 2027) | Nampa, ID |  | Oct 17 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Nampa-ID/Intern---Manufacturing-Leadership--Summer-2027-_R040430) |
 | [Aerotech](https://internscout.org/internships/at/aerotech/) | Mechanical Engineering Internship or Co-op 2027 | Pittsburgh, PA | Paid | Sep 18 | [Apply](https://aerotech.applytojob.com/apply/4jCpoo8uKA/Mechanical-Engineering-Internship-Or-Coop-2027) |
 | Mondelez International | Manufacturing- Process Engineering Co-Op(For Naperville, IL Local Candidates Only) | Naperville, Illinois, United States | \$1,000 - \$1,300, | Sep 18 | [Apply](https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Naperville-Illinois-United-States/Manufacturing--Process-Engineering-Co-Op-For-Naperville--IL-Local-Candidates-Only-_R-176632) |
 

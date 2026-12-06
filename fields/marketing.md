@@ -1,6 +1,6 @@
 # Marketing: Summer 2027 Internships
 
-143 open Summer 2027 marketing roles, newest first (all 143). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 377 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+144 open Summer 2027 marketing roles, newest first (all 144). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 383 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -38,6 +38,7 @@
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Summer 2027 Intern-Marketing Operations | Detroit, MI |  | Nov 24 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15206) |
 | Emergent Holdings | Summer 2027 Intern-Member Marketing | Detroit, MI | Paid | Nov 24 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15144) |
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Marketing Intern IS \| Summer 2027 | Deer Park, TX | \$20/hour | Nov 24 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/167976) |
+| [Everest](https://internscout.org/internships/at/everest/) | 2027 Marketing & Communications Internship Program | Warren, NJ | \$800.00 | Nov 23 | [Apply](https://everestre.wd5.myworkdayjobs.com/careers/job/Warren-NJ/XMLNAME-2026-Underwriting-Rotational-Development-Program---Miami--FL_R6902) |
 | [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \| PR Communications | Remote | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27223/summer-internship-%7c-pr-communications/job) |
 | [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \| NextGen Marketing | Remote | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27222/summer-internship-%7c-nextgen-marketing/job) |
 | [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \| Books Product Marketing | Remote | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27230/summer-internship-%7c-books-product-marketing/job) |

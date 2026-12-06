@@ -1,6 +1,6 @@
 # Operations: Summer 2027 Internships
 
-213 open Summer 2027 operations roles, newest first (the 200 newest of 213). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 542 operations internships on InternScout](https://internscout.org/internships/operations/)
+213 open Summer 2027 operations roles, newest first (the 200 newest of 213). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 548 operations internships on InternScout](https://internscout.org/internships/operations/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -84,7 +84,7 @@
 | [Zoox](https://internscout.org/internships/at/zoox/) | Hardware Engineer Intern, Manufacturing Operations \[Summer 2027\] | Foster City, CA |  | Nov 2 | [Apply](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded/apply) |
 | [AXA](https://internscout.org/internships/at/axa/) | Operations Metrics and Reporting Intern | Scottsdale, AZ |  | Nov 2 | [Apply](https://careers.axa.com/jobs/25497?icims=1) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Procurement Intern IGT Summer 2027 | Hampton, VA |  | Nov 2 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120205) |
-| [GCM Grosvenor](https://internscout.org/internships/at/gcm-grosvenor/) | 2027 IT Operations Summer Intern | Chicago, Illinois, United States |  | Oct 30 | [Apply](https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8035967003) |
+| [GCM Grosvenor](https://internscout.org/internships/at/gcm-grosvenor/) | 2027 IT Operations Summer Intern | Chicago, Illinois, United States | \$50,000 | Oct 30 | [Apply](https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8035967003) |
 | [Road Commission for Oakland County](https://internscout.org/internships/at/road-commission-for-oakland-county/) | Central Operations Internship | Waterford, Michigan |  | Oct 30 | [Apply](https://rcoc.bamboohr.com/careers/329) |
 | [Nissan](https://internscout.org/internships/at/nissan/) | Procurement Transformation Intern | Franklin, TN |  | Oct 30 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Procurement-Transformation---Summer-2027---Franklin--TN_R00214279) |
 | HCSC | Cybersecurity Operations Intern | Chicago, IL |  | Oct 29 | [Apply](https://go.vansh.nyc/11Z) |
@@ -198,7 +198,7 @@
 | [IDEMIA](https://internscout.org/internships/at/idemia/) | Business Operations and Leadership Internship | Eden Prairie, MN | Paid | Dec 6, 2024 | [Apply](https://uscareers-idemia.icims.com/jobs/8701/business-operations-and-leadership-internship/job) |
 | [IDEMIA](https://internscout.org/internships/at/idemia/) | Human Resources Operations Internship - Summer 2027 | Reston, VA | Paid | Dec 6, 2024 | [Apply](https://uscareers-idemia.icims.com/jobs/8694/human-resources-operations-internship---summer-2027/job) |
 | [Shure](https://internscout.org/internships/at/shure/) | AI Specialist (Operations) Intern | Niles, IL | \$23-\$43 per hour | Dec 6, 2024 | [Apply](https://careersus-shure.icims.com/jobs/5029/ai-specialist-%28operations%29-intern/job) |
-| Virtu | Internship - Trading Operations Analyst | New York | \$2,300 - \$3,000 week | Jan 13, 2022 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5827302002) |
+| Primient | Quality Control/Quality Assurance Intern - Summer 2027 | Decatur, IL |  | Dec 6 | [Apply](https://primient.wd1.myworkdayjobs.com/External_Careers/job/Decatur-IL/Quality-Control-Quality-Assurance-Intern---Summer-2027_JREQ7016) |
 | [Amazon](https://internscout.org/internships/at/amazon/) | Operations Finance (OFRP) Intern - Summer 2027 (AFRP) | Toronto, ON |  | Dec 6 | [Apply](https://careercenter.bauer.uh.edu/jobs/amazon-operations-finance-ofrp-intern-summer-2027-afrp/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | Iowa Ag | Quality Assurance Intern - Food Safety & Audits | Cedar Rapids, IA |  | Dec 6 | [Apply](https://www.jobleads.com/us/job/quality-assurance-intern-food-safety-audits--cedar-rapids--edd6347aba19320163386ddf707e01d33?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Mary Free Bed Rehabilitation Hospital](https://internscout.org/internships/at/mary-free-bed-rehabilitation-hospital/) | Process Improvement Intern - Summer 2027 | Grand Rapids, MI | \$18/hour | Dec 5 | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Grand-Rapids-MI/Process-Improvement-Intern---Summer-2027_JB103361) |

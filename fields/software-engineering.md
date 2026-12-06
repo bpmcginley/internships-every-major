@@ -1,6 +1,6 @@
 # Software Engineering: Summer 2027 Internships
 
-1,566 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,566). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 2,698 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
+1,567 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,567). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 2,698 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

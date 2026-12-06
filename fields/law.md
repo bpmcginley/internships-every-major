@@ -1,9 +1,10 @@
 # Law and Legal: Summer 2027 Internships
 
-86 open Summer 2027 law and legal roles, newest first (all 86). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 144 law and legal internships on InternScout](https://internscout.org/internships/law/)
+88 open Summer 2027 law and legal roles, newest first (all 88). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 150 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Everest](https://internscout.org/internships/at/everest/) | 2027 Legal Summer Internship Program | Warren, NJ |  | Dec 4 | [Apply](https://everestre.wd5.myworkdayjobs.com/careers/job/Warren-NJ/XMLNAME-2027-Legal-Summer-Internship-Program_R7536) |
 | Empower | Summer 2027 Intern – Compliance (Greenwood Village, CO) | CO Greenwood Village | \$22.00 - \$24.00 per hour | Dec 3 | [Apply](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Compliance--Greenwood-Village--CO-_R0063967) |
 | DEKA Research & Development | IP Law Internship- Summer 2027 | Manchester, NH |  | Dec 3 | [Apply](https://deka.applytojob.com/apply/7VSLIof3Fq/IP-Law-Internship-Summer-2027) |
 | [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Office of the General Counsel Legal Internship | Washington D.C. +1 | \$8,360 | Dec 3 | [Apply](https://brennancenter.applytojob.com/apply/i55jwcNz72/Summer-2027-Office-Of-The-General-Counsel-Legal-Internship) |
@@ -18,6 +19,7 @@
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Product Regulatory and Privacy Intern (Summer 2027) | New York, NY +1 | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091) |
 | Airbnb | Legal Intern, Tax | United States | \$48.00 per hour | Dec 1 | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Compliance Intern | Atlanta, GA |  | Dec 1 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Compliance-Intern_R10021169) |
+| AAA Club Alliance | Legal Intern | California - Home Teleworkers | \$29.00 | Nov 30 | [Apply](https://aaaie.wd1.myworkdayjobs.com/csaacareers/job/California---Home-Teleworkers/Legal-Intern_R8035) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Regulatory Data Analyst Co-op Intern | Chicago, IL |  | Nov 30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860) |
 | [OpenSesame](https://internscout.org/internships/at/opensesame/) | Legal Internship - Summer 2027 | Remote | Paid | Nov 25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418253?gh_jid=8418253) |
 | Superhuman | Commercial Legal Intern (New York) | Hub - New York +2 | \$38.00 | Nov 25 | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/27e71e6d-71a3-439d-8c1a-d918f6fb4917/application) |
