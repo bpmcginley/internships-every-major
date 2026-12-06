@@ -4,7 +4,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Tapestry](https://internscout.org/internships/at/tapestry/) | Summer Wholesale & Merchandising Internship | New York, New York, USA (Corporate Headquarters) | \$20/hour | Dec 4 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Wholesale---Merchandising-Internship_JR20971) |
+| [Tapestry](https://internscout.org/internships/at/tapestry/) | Summer Wholesale & Merchandising Internship | New York, New York, USA (Corporate Headquarters) | \$20/hour | Dec 3 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Wholesale---Merchandising-Internship_JR20971) |
 | [Staples](https://internscout.org/internships/at/staples/) | Print & Marketing Services Merchandising Intern - June 2027 | Framingham, MA |  | Dec 2 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Retail Technologies Intern | Atlanta, GA |  | Dec 1 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Merchandising | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Merchandising-MD-21230/1434378900/) |

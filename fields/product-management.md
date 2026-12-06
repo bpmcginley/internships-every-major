@@ -1,6 +1,6 @@
 # Product Management: Summer 2027 Internships
 
-173 open Summer 2027 product management roles, newest first (all 173). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 277 product management internships on InternScout](https://internscout.org/internships/product-management/)
+175 open Summer 2027 product management roles, newest first (all 175). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 280 product management internships on InternScout](https://internscout.org/internships/product-management/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -8,6 +8,7 @@
 | Live Nation Entertainment | Product Management Intern - Festiverse - College Associate | NYC |  | Dec 4 | [Apply](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Product-Management---Festiverse--College-Associate_JR-94753) |
 | iHeartMedia | Digital Product Management Intern | NYC |  | Dec 4 | [Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Product Management Intern | Richardson, TX |  | Dec 3 | [Apply](https://go.vansh.nyc/1RS) |
+| TE Connectivity | Product Management Intern | Middletown, PA |  | Dec 3 | [Apply](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors) |
 | Elevance Health | Behavioral Health Product Management Intern | Atlanta, GA |  | Dec 3 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Behavioral-Health-Product-Management-Intern--Summer-2027_JR211600-1) |
 | Arch Capital Group | Digital Product Management Intern | Greensboro, NC |  | Dec 2 | [Apply](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134) |
 | [State Street](https://internscout.org/internships/at/state-street/) | Liquidity Product Intern - Liquidity Product Team | Boston, MA |  | Dec 2 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Office---Liquidity-Product-Team--Summer-Internship-2027_R-801794) |
@@ -107,6 +108,7 @@
 | [Acuity](https://internscout.org/internships/at/acuity/) | Finance AI Product Management Intern | Atlanta, GA |  | Sep 29 | [Apply](https://careers.acuityinc.com/job/Atlanta-Finance-AI-Product-Management-Intern-Onsite-GA-30309/1434874300/?ats=successfactors) |
 | [UL Solutions](https://internscout.org/internships/at/ul-solutions/) | 2027 Summer Intern: Product Management Intern | Northbrook, IL +1 | \$25.50 | Sep 28 | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10625) |
 | [Tradeweb](https://internscout.org/internships/at/tradeweb/) | Market Data Product Management Intern | NYC |  | Sep 24 | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301932) |
+| [Colgate-Palmolive](https://internscout.org/internships/at/colgate-palmolive/) | Digital Product Management Intern | Overland Park, KS |  | Sep 23 | [Apply](https://jobs.colgate.com/job/Overland-Park-Digital-Product-Management-Intern-KS-66062/1433024300/?ats=successfactors) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Product Management Project Intern - Global Payment | San Jose, CA |  | Sep 22 | [Apply](https://jobs.bytedance.com/en/position/7686394581777631541/detail) |
 | [Bound](https://internscout.org/internships/at/bound/) | Product Management Intern (Summer 2027) | Ames, IA |  | Sep 21 | [Apply](https://ats.rippling.com/bound/jobs/40a62113-cdcc-4fad-a3e6-008597702316) |
 | [General Motors](https://internscout.org/internships/at/general-motors/) | Software Engineer Intern - Digital Product: Software Engineering | Austin, TX +3 |  | Sep 21 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Software-Engineering_JR-202620546) |

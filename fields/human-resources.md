@@ -1,6 +1,6 @@
 # Human Resources: Summer 2027 Internships
 
-58 open Summer 2027 human resources roles, newest first (all 58). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 131 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
+58 open Summer 2027 human resources roles, newest first (all 58). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 137 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -9,8 +9,8 @@
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Human Resources Business Partner Intern | Minneapolis, Minnesota | \$24/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4532981009) |
 | [Xometry](https://internscout.org/internships/at/xometry/) | Recruiting Intern | North Bethesda, MD | \$20.00 per hour | Dec 4 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317288007) |
 | [Xometry](https://internscout.org/internships/at/xometry/) | Talent Management Intern | North Bethesda, MD | \$20.00 per hour | Dec 4 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317278007) |
-| [Tapestry](https://internscout.org/internships/at/tapestry/) | Summer Corporate Communications, Talent Acquisition, & Human Resources Internship | New York, New York, USA (Corporate Headquarters) | \$20/hour | Dec 4 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Corporate-Communications--Talent-Acquisition---Human-Resources-Internship_JR20955) |
-| Republic Airways | Learning and Development Intern - Summer 2027 | Carmel Headquarters, IN | Paid | Dec 4 | [Apply](https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Carmel-Headquarters/Learning-and-Development-Intern---Summer-2027_JR-007956) |
+| [Tapestry](https://internscout.org/internships/at/tapestry/) | Summer Corporate Communications, Talent Acquisition, & Human Resources Internship | New York, New York, USA (Corporate Headquarters) | \$20/hour | Dec 3 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Corporate-Communications--Talent-Acquisition---Human-Resources-Internship_JR20955) |
+| Republic Airways | Learning and Development Intern - Summer 2027 | Carmel Headquarters, IN | Paid | Dec 3 | [Apply](https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Carmel-Headquarters/Learning-and-Development-Intern---Summer-2027_JR-007956) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Talent Acquisition Intern | Minneapolis, Minnesota | \$24/hr | Nov 30 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4526128009) |
 | [JPMorgan Chase](https://internscout.org/internships/at/jpmorgan-chase/) | 2027 Applied AI - HR CDAO - Summer Associate | New York, NY +1 |  | Nov 27 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806549) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Human Resources | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Human-Resources-MD-21230/1434321700/) |

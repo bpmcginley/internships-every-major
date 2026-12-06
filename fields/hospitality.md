@@ -1,11 +1,11 @@
 # Hospitality: Summer 2027 Internships
 
-67 open Summer 2027 hospitality roles, newest first (all 67). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 105 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
+67 open Summer 2027 hospitality roles, newest first (all 67). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 109 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Mary Free Bed Rehabilitation Hospital](https://internscout.org/internships/at/mary-free-bed-rehabilitation-hospital/) | Foundation Events Intern - Summer 2027 Semester | Grand Rapids, MI | \$18/hour | Dec 5 | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Grand-Rapids-MI/Foundation-Events-Intern---Summer-2027-Semester_JB103637) |
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Marketing Events Intern | San Francisco, CA - US +3 | \$30/hr | Dec 4 | [Apply](https://jobs.ashbyhq.com/Crusoe/356ee00e-82a8-4b54-9a13-12f5adf25aca/application) |
+| [Mary Free Bed Rehabilitation Hospital](https://internscout.org/internships/at/mary-free-bed-rehabilitation-hospital/) | Foundation Events Intern - Summer 2027 Semester | Grand Rapids, MI | \$18/hour | Dec 4 | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Grand-Rapids-MI/Foundation-Events-Intern---Summer-2027-Semester_JB103637) |
 | [Windstar Cruises](https://internscout.org/internships/at/windstar-cruises/) | Summer 2027 Hospitality Internships - Yellowstone National Park, WY | Yellowstone National Park, Wyoming | Paid | Nov 30 | [Apply](https://xanterra.jibeapply.com/jobs/40116) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Biomechanics | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Biomechanics-MD-21230/1434382000/) |
 | [Royal Caribbean Group](https://internscout.org/internships/at/royal-caribbean-group/) | Intern, Deployment Strategy (Summer 2027) | Miami, FL |  | Nov 25 | [Apply](https://jobs.royalcaribbeangroup.com/job/Miami-Intern%2C-Deployment-Strategy-%28Summer-2027%29-FL-33132/1453773400/) |

@@ -1,10 +1,11 @@
 # Nonprofit: Summer 2027 Internships
 
-14 open Summer 2027 nonprofit roles, newest first (all 14). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 54 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
+15 open Summer 2027 nonprofit roles, newest first (all 15). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 55 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [International](https://internscout.org/internships/at/international/) | Social Impact Intern | Lisle, Illinois | \$27–\$32 per hour | Dec 1 | [Apply](https://careers.international.com/jobs/61980) |
+| [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Community Impact | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Community-Impact-MD-21230/1434384000/) |
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, State Community Organizer, Mississippi State Office (Summer 2027) | Jackson, MS | \$18.40 per hour | Nov 19 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8955345002) |
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, Hate Prevention (Summer 2027) | Remote | \$18.40 per hour | Nov 18 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8950825002) |
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, Digital Properties and Innovation - Digital Media (Summer 2027) | Atlanta, GA +4 | \$18.40 per hour | Nov 17 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8947982002) |

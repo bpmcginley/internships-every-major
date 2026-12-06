@@ -1,6 +1,6 @@
 # Government and Public Policy: Summer 2027 Internships
 
-37 open Summer 2027 government and public policy roles, newest first (all 37). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 188 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+37 open Summer 2027 government and public policy roles, newest first (all 37). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 179 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -8,7 +8,7 @@
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Government Affairs Intern (Summer 2027) | Washington, DC | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762) |
 | Arkbluecross | Federal Employee Program Developer Intern | Little Rock, AR |  | Nov 30 | [Apply](https://go.vansh.nyc/1Mx) |
 | Dept Of Design & Construction | College Aide | New York, NY | \$17.5 - \$20.3 Hour | Nov 27 | [Apply](https://cityjobs.nyc.gov/job/811650) |
-| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Sales Development, Public Sector | Virginia - Mclean | \$28 - \$32 per hour | Nov 20 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Virginia---Mclean/Summer-2027-Intern---Sales-Development--Public-Sector_JR360458) |
+| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Sales Development, Public Sector | Virginia - Mclean | \$28 - \$32 per hour | Nov 19 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Summer-2027-Intern---Sales-Development--Public-Sector_JR360458-1) |
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, Federal Policy (Summer 2027) | Washington, D.C. | \$18.40 per hour | Nov 18 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8950751002) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | Edmonton Consulting Summer Internship, Operations - Government Solutions (May - August 2027) | Edmonton, Alberta, Canada |  | Nov 16 | [Apply](https://careers.kpmg.ca/jobs/36504) |
 | Dept Of Design & Construction | College Aide (CR) | New York, NY | \$17.5 - \$21.9 Hour | Nov 9 | [Apply](https://cityjobs.nyc.gov/job/807371) |
