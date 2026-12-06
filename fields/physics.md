@@ -1,13 +1,13 @@
 # Physics: Summer 2027 Internships
 
-23 open Summer 2027 physics roles, newest first (all 23). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 64 physics internships on InternScout](https://internscout.org/internships/physics/)
+23 open Summer 2027 physics roles, newest first (all 23). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 64 physics internships on InternScout](https://internscout.org/internships/physics/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Corning](https://internscout.org/internships/at/corning/) | R&D Intern, Optical Communications Development - Summer 2027 | Corning, NY | \$1,635.00 - \$3,185.00 | Dec 5 | [Apply](https://corningjobs.corning.com/job/Corning-R&D-Intern%2C-Optical-Communications-Development-Summer-2027-NY-14831/1448753800/) |
 | [Applied Materials](https://internscout.org/internships/at/applied-materials/) | Systems Engineering Intern - Optics | Santa Clara, CA |  | Dec 4 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526) |
 | [Corning](https://internscout.org/internships/at/corning/) | Optical Design Intern - Summer 2027 | Fairport, NY | \$1,635.00 - \$3,185.00 | Dec 3 | [Apply](https://corningjobs.corning.com/job/Fairport-Optical-Design-Intern-Summer-2027-NY-14450/1437588500/) |
-| [Anduril](https://internscout.org/internships/at/anduril/) | Optical Engineer Intern | Waltham, MA +1 |  | Dec 1 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007) |
+| [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Optical Engineer Intern | Boulder, Colorado, United States +3 | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) |
 | [Corning](https://internscout.org/internships/at/corning/) | R&D Intern, Glass Development & Optical Fiber Technologies - Summer 2027 | Corning, NY | \$1,635.00 - \$3,185.00 | Nov 26 | [Apply](https://corningjobs.corning.com/job/Corning-R&D-Intern%2C-Glass-Development-&-Optical-Fiber-Technologies-Summer-2027-NY-14831/1453977400/) |
 | [SAS](https://internscout.org/internships/at/sas/) | Quantum Research & Development Intern | Cary, NC |  | Nov 20 | [Apply](https://careers-sas.icims.com/jobs/42752/job?mobile=true&needsRedirect=false) |
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Photonics Circuit Simulation Intern | Mountain View, CA |  | Nov 18 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479849008) |

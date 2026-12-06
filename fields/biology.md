@@ -1,6 +1,6 @@
 # Biology: Summer 2027 Internships
 
-9 open Summer 2027 biology roles, newest first (all 9). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 49 biology internships on InternScout](https://internscout.org/internships/biology/)
+10 open Summer 2027 biology roles, newest first (all 10). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 50 biology internships on InternScout](https://internscout.org/internships/biology/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -13,6 +13,7 @@
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Pharmacy Operations Internship (Remote) – Summer 2027 (Undergraduate) | United States |  | Nov 3 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040155) |
 | [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Pharmaceutical Lab Internship (Crystallization) Summer 2027 | El Segundo, California, United States | \$33.00 | Oct 21 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8040897003) |
 | Emergent Holdings | Summer 2027 Intern - Pharmacy Services | United States | Paid | Oct 8 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/14811) |
+| Corbion | Food Microbiology Innovation Research Intern | Lenexa, KS |  | Dec 6 | [Apply](https://www.jobleads.com/us/job/food-microbiology-innovation-research-intern--lenexa--ead356d60c35c48fee598cb726d2ebc90?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

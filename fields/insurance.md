@@ -1,6 +1,6 @@
 # Insurance: Summer 2027 Internships
 
-24 open Summer 2027 insurance roles, newest first (all 24). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 35 insurance internships on InternScout](https://internscout.org/internships/insurance/)
+23 open Summer 2027 insurance roles, newest first (all 23). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 34 insurance internships on InternScout](https://internscout.org/internships/insurance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -26,8 +26,7 @@
 | Northmarq | Insurance Intern, Summer 2027 | Minneapolis, Minnesota, United States | \$22.00 per hour | Aug 25 | [Apply](https://job-boards.greenhouse.io/northmarq/jobs/5406134008) |
 | [National Life](https://internscout.org/internships/at/national-life/) | Actuarial Intern - Summer 2027 | Addison, TX +1 | Paid | Aug 19 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4376293009) |
 | Jencap | 2027 Summer Insurance Internship - Red Bank, NJ | Red Bank, NJ |  | Jul 29 | [Apply](https://job-boards.greenhouse.io/jencapinc/jobs/5198365007) |
-| [Liberty Mutual](https://internscout.org/internships/at/liberty-mutual/) | Surety Underwriting Internship - Summer 2027 | Denver, CO +4 |  | Dec 5, 2024 | [Apply](https://campus-libertymutual.icims.com/jobs/247778/surety-underwriting-internship---summer-2027/job) |
-| North Dakota Ag Connection | Crop Insurance Intern: Learn, Analyze & Impact in Ag | Fargo, ND |  | Dec 4 | [Apply](https://www.jobleads.com/us/job/crop-insurance-intern-learn-analyze-impact-in-ag--fargo--eed8182521851c93bc36aecc480235d11?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| [Liberty Mutual](https://internscout.org/internships/at/liberty-mutual/) | Surety Underwriting Internship - Summer 2027 | Denver, CO +4 |  | Dec 6, 2024 | [Apply](https://campus-libertymutual.icims.com/jobs/247778/surety-underwriting-internship---summer-2027/job) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

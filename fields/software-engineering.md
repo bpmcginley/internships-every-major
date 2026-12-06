@@ -1,6 +1,6 @@
 # Software Engineering: Summer 2027 Internships
 
-1,552 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,552). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 2,670 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
+1,555 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,555). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 2,676 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@
 | Colorfuel | Software Developer Intern | Minneapolis, MN |  | Dec 4 | [Apply](https://go.vansh.nyc/1Sv) |
 | [Applied Materials](https://internscout.org/internships/at/applied-materials/) | Systems Engineering Intern - Optics | Santa Clara, CA |  | Dec 4 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526) |
 | NCR Voyix | Software Engineer Intern | Atlanta, GA |  | Dec 4 | [Apply](https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3) |
-| US Foods | Application Developer Intern | Rosemont, IL |  | Dec 4 | [Apply](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447) |
+| US Foods | Application Developer Intern | Rosemont, IL +2 |  | Dec 4 | [Apply](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447) |
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Software Engineering AI & Data Intelligence Intern | Bellevue, WA |  | Dec 4 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364) |
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Software Engineer Intern | Atlanta, GA |  | Dec 4 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169) |
 | Crane Co. | Software Engineer Intern | Lynnwood, WA |  | Dec 4 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036) |
@@ -33,7 +33,7 @@
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Software Engineering Intern (Summer 2027) | Beaverton, OR |  | Dec 4 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383) |
 | Invitation Homes | Software Engineering Intern | Dallas, TX |  | Dec 4 | [Apply](https://go.vansh.nyc/1Sb) |
 | [Integration Innovation (i3)](https://internscout.org/internships/at/integration-innovation-i3/) | Software Engineering Internship | Huntsville, Alabama +1 |  | Dec 4 | [Apply](https://i3-corps.jibeapply.com/jobs/5819) |
-| Chick-fil-A | Digital Transformation & Technology Software Engineer Intern, Summer 2027 | Atlanta, Georgia +1 |  | Dec 4 | [Apply](https://careers.chick-fil-a.com/jobs/20561) |
+| Chick-fil-A | Digital Transformation & Technology Software Engineer Intern, Summer 2027 | Atlanta, Georgia +2 |  | Dec 4 | [Apply](https://careers.chick-fil-a.com/jobs/20561) |
 | [Amazon](https://internscout.org/internships/at/amazon/) | Software Engineering Intern | San Francisco, CA |  | Dec 4 | [Apply](https://go.vansh.nyc/1Sa) |
 | Scotiabank | GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 4 | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-ON/605897917/) |
 | Scotiabank | GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027 (12-16 Months) | Toronto, ON, Canada |  | Dec 4 | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/) |
@@ -56,7 +56,7 @@
 | [Jabil](https://internscout.org/internships/at/jabil/) | Software Engineer Intern - Power Electronics | St. Petersburg, FL |  | Dec 3 | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637) |
 | [Draper](https://internscout.org/internships/at/draper/) | Systems Engineer Intern | Cambridge, MA |  | Dec 3 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1) |
 | The Andersons | Application Development Intern - Information Services | Maumee, OH |  | Dec 3 | [Apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Application-Development-Intern---Information-Services--Summer-2027-_R12469) |
-| [Zebra Technologies](https://internscout.org/internships/at/zebra-technologies/) | Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing | Holtsville, NY |  | Dec 3 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933) |
+| Zebra Technologies | Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing | Holtsville, NY |  | Dec 3 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933) |
 | Oracle | OCI Intern Conversion - Undergrad Software Engineer Full-Time - Nashville, TN - Summer 2027 | Nashville, TN |  | Dec 3 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642) |
 | Northrop Grumman | Computer Systems Analyst Intern | Linthicum Heights, MD |  | Dec 3 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887) |
 | [General Dynamics Information Technology](https://internscout.org/internships/at/general-dynamics-information-technology/) | Software Development Intern | Falls Church, VA |  | Dec 3 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship--_RQ225215-1) |
@@ -65,6 +65,8 @@
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Software Engineering Intern (Summer 2027) | Austin, TX |  | Dec 3 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290087) |
 | Palantir | Software Engineer Intern, Production Infrastructure | Washington, DC |  | Dec 3 | [Apply](https://go.vansh.nyc/1PR) |
 | Palantir | Forward Deployed Software Engineer Intern, US Government | Washington, DC |  | Dec 3 | [Apply](https://go.vansh.nyc/1PQ) |
+| [Withum](https://internscout.org/internships/at/withum/) | Technology Innovation Summer Internship 2027 | Whippany +3 |  | Dec 3 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Whippany/Technology-Innovation-Summer-Internship-2027_JR-100748) |
+| Texas Capital Bank | 2027 Technology Intern | Richardson, TX |  | Dec 3 | [Apply](https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1) |
 | [Rivian and Volkswagen Group Technologies](https://internscout.org/internships/at/rivian-and-volkswagen-group-technologies/) | Software Engineering Intern, Applications, Infotainment & Mobile | Irvine, CA +1 |  | Dec 2 | [Apply](https://go.vansh.nyc/1PK) |
 | Podium | Software Engineer Intern | Lehi, UT |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8396524) |
 | [Rivian and Volkswagen Group Technologies](https://internscout.org/internships/at/rivian-and-volkswagen-group-technologies/) | Software Engineering Intern - Applications, Infotainment & Mobile (May/June - December 2027) | Irvine, California +4 |  | Dec 2 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application) |
@@ -84,10 +86,8 @@
 | [Intuitive Surgical](https://internscout.org/internships/at/intuitive-surgical/) | Embedded Software Engineer Intern | Sunnyvale, CA |  | Dec 2 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668489) |
 | JPL | Interactive / Web Development Intern (Summer 2027) | Harrisburg, PA |  | Dec 2 | [Apply](https://jpl.applytojob.com/apply/ytnDdZoKkO/Interactive-Web-Development-Intern-Summer-2027) |
 | Arkansas Blue Cross | Data Integration Developer Intern | Little Rock, AR |  | Dec 2 | [Apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897) |
-| [Withum](https://internscout.org/internships/at/withum/) | Technology Innovation Summer Internship 2027 | Whippany +3 |  | Dec 2 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Whippany/Technology-Innovation-Summer-Internship-2027_JR-100748) |
 | [RTX](https://internscout.org/internships/at/rtx/) | Engineer Intern - Agile Software Development | East Hartford, CT |  | Dec 2 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359) |
 | [Staples](https://internscout.org/internships/at/staples/) | Software Engineer Intern - Enterprise Product & Pricing Platforms | Framingham, MA |  | Dec 2 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151) |
-| Texas Capital Bank | 2027 Technology Intern | Richardson, TX |  | Dec 2 | [Apply](https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1) |
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Software Engineer Intern | Overland Park, KS |  | Dec 2 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ383981) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Software Engineer Intern - AI Inference Systems | Canada +2 |  | Dec 2 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) |
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Software Engineering Intern | Atlanta, GA |  | Dec 2 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383974) |
@@ -100,6 +100,7 @@
 | [Esri](https://internscout.org/internships/at/esri/) | Software Development Intern | Redlands, CA |  | Dec 2 | [Apply](https://go.vansh.nyc/1OW) |
 | [Hook Music](https://internscout.org/internships/at/hook-music/) | QA Intern | New York, NY |  | Dec 2 | [Apply](https://go.vansh.nyc/1OR) |
 | Verition Group | Technology Intern | Chicago, CT |  | Dec 2 | [Apply](https://go.vansh.nyc/1OY) |
+| [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Columbus, OH - Business Escrow Services - Technology | Columbus, OH | Paid | Dec 2 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Business-Escrow-Services---Technology_R14029) |
 | Proofpoint | Software Engineering Intern, Agentic Security | Sunnyvale, CA |  | Dec 1 | [Apply](https://go.vansh.nyc/1On) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Manufacturing Test and Engineering Software Intern - Manufacturing Test Engineering - Software | Palo Alto, CA +5 |  | Dec 1 | [Apply](https://www.tesla.com/careers/search/job/291706) |
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | AI Platform Engineering Intern | Atlanta, GA +1 |  | Dec 1 | [Apply](https://go.vansh.nyc/1Ok) |
@@ -108,18 +109,18 @@
 | Simons Foundation | HPC Benchmarking Intern | New York, NY |  | Dec 1 | [Apply](https://go.vansh.nyc/1O5) |
 | [Centene Corporation](https://internscout.org/internships/at/centene-corporation/) | Undergraduate Software Engineer Intern | Remote +1 |  | Dec 1 | [Apply](https://go.vansh.nyc/1O3) |
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Site Reliability Engineering Intern, Supply Chain Technology | Atlanta, GA |  | Dec 1 | [Apply](https://go.vansh.nyc/1O1) |
-| [Formlabs](https://internscout.org/internships/at/formlabs/) | Business Systems Engineer Intern | Somerville, MA |  | Dec 1 | [Apply](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) |
 | Moloco | Software Engineer Intern | Seattle, WA +1 |  | Dec 1 | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | IT Infrastructure Intern | Newark, CA |  | Dec 1 | [Apply](https://go.vansh.nyc/1NS) |
 | Rodriguez Services | Full-Stack Software Engineer Intern | Remote +1 |  | Dec 1 | [Apply](https://go.vansh.nyc/1NM) |
 | Crane Co. | Data Analytics Intern, IT Programs | Lynnwood, WA |  | Dec 1 | [Apply](https://go.vansh.nyc/1NJ) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | 2027 Summer Intern - Software Engineering - 5815 | Dallas, TX, US +2 | Paid | Dec 1 | [Apply](https://jobs.ashbyhq.com/shield/f96617c2-a120-4b3b-844d-790fcda42503/application) |
 | Genworth | Software Engineering Intern | Raleigh, NC |  | Dec 1 | [Apply](https://go.vansh.nyc/1NF) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Business Systems Engineer Intern (Summer 2027) | Somerville, MA | \$1,375 | Dec 1 | [Apply](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) |
 | [Eversource Energy](https://internscout.org/internships/at/eversource-energy/) | IT Security Intern, Artificial Intelligence | Westwood, MA |  | Dec 1 | [Apply](https://go.vansh.nyc/1Ny) |
 | Hunton Group | Building Automation System Graphics Engineer Intern | Houston, TX |  | Dec 1 | [Apply](https://go.vansh.nyc/1Pd) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Technology Operations Intern (Summer 2027) | Somerville, MA |  | Dec 1 | [Apply](https://careers.formlabs.com/job/8434614/apply/?gh_jid=8434614) |
-| Bandwidth | Data Platform Engineer Intern | Raleigh, NC |  | Dec 1 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8432223) |
 | Daycos | Software Engineer Intern | Norfolk, NE |  | Dec 1 | [Apply](https://go.vansh.nyc/1Ns) |
+| [Bandwidth](https://internscout.org/internships/at/bandwidth/) | Data Platform Engineer Intern - Summer 2027 | Raleigh, NC |  | Dec 1 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8432223) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Software Engineering Intern, iOS | Menlo Park, CA |  | Dec 1 | [Apply](https://go.vansh.nyc/1Np) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Software Engineer Intern - iOS | Menlo Park, CA |  | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735) |
 | Caterpillar | Information Technology Intern | Nashville, TN |  | Dec 1 | [Apply](https://go.vansh.nyc/1Nn) |
@@ -133,11 +134,9 @@
 | [Leidos](https://internscout.org/internships/at/leidos/) | Aviation Software Engineer Intern | Huntsville, AL |  | Dec 1 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1) |
 | Sanofi | Manufacturing Science and Technology Intern | Swiftwater, PA |  | Dec 1 | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1) |
 | West Bend Insurance | IT Intern - IT Software Engineer | Madison, WI +1 |  | Dec 1 | [Apply](https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false) |
-| [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Columbus, OH - Business Escrow Services - Technology | Columbus, OH | Paid | Dec 1 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Business-Escrow-Services---Technology_R14029) |
 | BlackRock | CUNY Sophomore Intern - Technology - Data Analytics & Modeling | NYC |  | Dec 1 | [Apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344) |
 | QTS | Software Engineering & DevOps Intern | Ashburn, VA |  | Dec 1 | [Apply](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591) |
 | Verizon Communications | Marketing Technology Engineering Intern | Basking Ridge, Bernards, NJ |  | Dec 1 | [Apply](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Marketing-Technology-Engineering-Summer-2027-Internship_R-1104284) |
-| ENFOS | Software Engineer Intern (Summer 2027) | Durham, North Carolina +3 |  | Dec 1 | [Apply](https://apply.workable.com/j/CA15908E0A/apply) |
 | [Solidigm](https://internscout.org/internships/at/solidigm/) | AI Software Engineer Intern | San Jose, CA +1 |  | Nov 30 | [Apply](https://go.vansh.nyc/1Na) |
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Embedded Software Engineering Intern, Systems | Markham, Canada |  | Nov 30 | [Apply](https://go.vansh.nyc/1MT) |
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Embedded Software Engineering Intern - Interim Engineering Intern - Systems | Markham, ON, Canada |  | Nov 30 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722433802) |
@@ -152,11 +151,11 @@
 | Thrivent | Junior Associate Software Engineer Intern | Remote +1 |  | Nov 30 | [Apply](https://go.vansh.nyc/1Mq) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | Business Systems Engineer Intern, AES | Costa Mesa, CA |  | Nov 30 | [Apply](https://go.vansh.nyc/1Mt) |
 | [Toyota Research Institute](https://internscout.org/internships/at/toyota-research-institute/) | Robotics Intern, Mobile Manipulation | Los Altos, CA |  | Nov 30 | [Apply](https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72/apply) |
-| [Anduril](https://internscout.org/internships/at/anduril/) | Business Systems Engineer Intern | Costa Mesa, CA |  | Nov 30 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007) |
 | Blacksmith | Software Engineering Intern | New York, NY |  | Nov 30 | [Apply](https://go.vansh.nyc/1MB) |
 | NJM Insurance Group | IT Workday Technical Intern | Trenton, NJ |  | Nov 30 | [Apply](https://go.vansh.nyc/1Mh) |
 | [National Information Solutions Cooperative (NISC)](https://internscout.org/internships/at/national-information-solutions-cooperative-nisc/) | Intern - Technical Application Analyst (Financials Software, SQL) | Mandan, ND |  | Nov 30 | [Apply](https://job-boards.greenhouse.io/nisc/jobs/8430969) |
 | [RTX](https://internscout.org/internships/at/rtx/) | Software Development Intern | Tewksbury, MA |  | Nov 30 | [Apply](https://go.vansh.nyc/1Mf) |
+| [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Business Systems Engineer Intern - AES | Costa Mesa, California, United States +1 | Paid | Nov 30 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Software Engineer Intern | Des Moines, IA |  | Nov 30 | [Apply](https://go.vansh.nyc/1MJ) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Software Developer Intern | Atlanta, GA |  | Nov 30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) |
 | CareSource | Software Engineer Intern | Remote |  | Nov 30 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137) |
@@ -172,9 +171,8 @@
 | Stand Insurance | Applied Science Software Engineering Intern | San Francisco, CA |  | Nov 30 | [Apply](https://go.vansh.nyc/1MG) |
 | [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Summer Internship Program 2027 - Software Engineering Intern | New York, New York +1 | \$35 per hour | Nov 30 | [Apply](https://ice.jibeapply.com/jobs/14105) |
 | [RTX](https://internscout.org/internships/at/rtx/) | Software Developer Intern | Tewksbury, MA |  | Nov 30 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492) |
-| Modernizing Medicine | Software Engineering Intern | Boca Raton, FL |  | Nov 30 | [Apply](https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148) |
 | [Intercept](https://internscout.org/internships/at/intercept/) | Solutions Engineer Co-op | Toronto, ON, Canada |  | Nov 27 | [Apply](https://intercept.bamboohr.com/careers/49/) |
-| [Atoms](https://internscout.org/internships/at/atoms/) | Software Engineer Intern | Seattle, WA +4 |  | Nov 26 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) |
+| [Atoms](https://internscout.org/internships/at/atoms/) | Software Engineering Intern - 2027 Summer Term | San Francisco, CA +5 | \$70.00 per hour | Nov 26 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) |
 | Revvity | Software Engineering Intern, In Vivo Imaging | Morrisville, NC |  | Nov 26 | [Apply](https://go.vansh.nyc/1KR) |
 | [ASML](https://internscout.org/internships/at/asml/) | Timing and Energy Software Intern | San Diego, CA |  | Nov 26 | [Apply](https://go.vansh.nyc/1KY) |
 | [ASML](https://internscout.org/internships/at/asml/) | Software Engineer Intern | San Diego, CA |  | Nov 26 | [Apply](https://go.vansh.nyc/1KQ) |
@@ -204,6 +202,8 @@
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Software Engineering Intern, Simulation Technology | Santa Clara, CA |  | Nov 25 | [Apply](https://go.vansh.nyc/1J0) |
 | Capital Blue Cross | IT Business Engineering Intern | Harrisburg, PA |  | Nov 25 | [Apply](https://go.vansh.nyc/1Kw) |
 | Carrier Global | Digital Technology Intern | Palm Beach Gardens, FL +1 |  | Nov 25 | [Apply](https://go.vansh.nyc/1RO) |
+| [Hewlett Packard Enterprise](https://internscout.org/internships/at/hewlett-packard-enterprise/) | Cloud Security Engagement Intern | Spring, TX |  | Nov 25 | [Apply](https://go.vansh.nyc/1IP) |
+| [Lunar Outpost](https://internscout.org/internships/at/lunar-outpost/) | DevOps Intern - Summer 2027 | Golden, Colorado |  | Nov 25 | [Apply](https://lunaroutpost.bamboohr.com/careers/420) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

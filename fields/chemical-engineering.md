@@ -1,6 +1,6 @@
 # Chemical Engineering: Summer 2027 Internships
 
-21 open Summer 2027 chemical engineering roles, newest first (all 21). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 55 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
+20 open Summer 2027 chemical engineering roles, newest first (all 20). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 50 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -9,7 +9,6 @@
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Process Engineering Intern | Jacksonville, Florida |  | Dec 2 | [Apply](https://haskell.jibeapply.com/jobs/6838) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Process Engineering Intern | St. Louis, Missouri |  | Dec 2 | [Apply](https://haskell.jibeapply.com/jobs/6878) |
 | [Texas Instruments](https://internscout.org/internships/at/texas-instruments/) | Plant Process Engineer Intern | Murray, KY | \$27.90 per hour | Nov 30 | [Apply](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/254368) |
-| [Corning](https://internscout.org/internships/at/corning/) | Process Engineering Intern - Summer 2027 | Painted Post, NY | \$1,635.00 - \$3,185.00 | Nov 20 | [Apply](https://corningjobs.corning.com/job/Painted-Post-Process-Engineering-Intern-Summer-2027-NY-14870/1452766100/) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Process Engineer Intern (Summer 2027) | Beaverton, OR |  | Nov 19 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11292) |
 | [Boston Scientific](https://internscout.org/internships/at/boston-scientific/) | Process Development Co-op - Summer/Fall 2027 | Arden Hills, MN |  | Nov 3 | [Apply](https://bostonscientific.eightfold.ai/careers/job/563602813554206) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Metallurgy & Process Engineering Intern - Energy & Resources (Summer 2027) | Reno, NV |  | Oct 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008551) |

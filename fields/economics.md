@@ -1,6 +1,6 @@
 # Economics: Summer 2027 Internships
 
-12 open Summer 2027 economics roles, newest first (all 12). **Updated December 5, 2026.** [Back to every major](../README.md) · [See all 22 economics internships on InternScout](https://internscout.org/internships/economics/)
+13 open Summer 2027 economics roles, newest first (all 13). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 23 economics internships on InternScout](https://internscout.org/internships/economics/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -16,6 +16,7 @@
 | [The Brattle Group](https://internscout.org/internships/at/the-brattle-group/) | Research Analyst Intern (Economics & Finance) - Summer 2027 | New York, New York, United States | \$1,850.00 per week | Sep 18 | [Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005) |
 | [GM financial](https://internscout.org/internships/at/gm-financial/) | Intern - Economic Analysis | Fort Worth, TX |  | Sep 16 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260811) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Summer Associate Intern - Corporate Finance - Quantitative Finance and Economics | SF +6 |  | Sep 7 | [Apply](https://eyglobal.yello.co/jobs/KBPFL_z8cg9IBGsgb2xYYA?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
+| Federal Reserve Bank of Richmond | Federal Reserve Summer 2027 Research Business Survey Interns | Richmond, VA | \$23.50/hour | Dec 6 | [Apply](https://edgecareerconnector.rmc.edu/jobs/federal-reserve-bank-of-richmond-federal-reserve-summer-2027-research-business-survey-interns/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 
