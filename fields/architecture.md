@@ -1,9 +1,17 @@
 # Architecture: Summer 2027 Internships
 
-62 open Summer 2027 architecture roles, newest first (all 62). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 133 architecture internships on InternScout](https://internscout.org/internships/architecture/)
+69 open Summer 2027 architecture roles, newest first (all 69). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 148 architecture internships on InternScout](https://internscout.org/internships/architecture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| U.S. Army Corps of Engineers | Student Trainee (Engineering and Architecture) | Cedar Rapids, Iowa +5 | \$35749 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895494100) |
+| [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architecture Intern | Salt Lake City, Utah |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/8218) |
+| [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architecture Intern | Jacksonville, Florida |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/8171) |
+| [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architecture Intern | Charlotte, North Carolina |  | Dec 7 | [Apply](https://careers.haskell.com/jobs/8172) |
+| [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Landscape Architecture Intern | Jacksonville, Florida |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/8206) |
+| [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architecture Intern | St. Louis, Missouri |  | Dec 7 | [Apply](https://careers.haskell.com/jobs/8205) |
+| [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architecture Intern | St Paul, Minnesota |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/8173) |
+| [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architectural Intern - Religious & Cultural | Salt Lake City, Utah |  | Dec 7 | [Apply](https://careers.haskell.com/jobs/8212) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Landscape Architecture Intern | Oakland, California | \$31.00/hr | Dec 3 | [Apply](https://careers.kimley-horn.com/jobs/30922) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Architecture Student - Buildings (Summer 2027) - 4 Month Term | Whitehorse, YT, Canada |  | Dec 2 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009112) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architecture Intern | Frisco, Texas |  | Dec 2 | [Apply](https://careers.haskell.com/jobs/8204) |
@@ -26,7 +34,6 @@
 | [WSP](https://internscout.org/internships/at/wsp/) | Architectural Intern- Summer 2027 | New York, NY |  | Nov 11 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99181) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Urban Planning Intern - Summer 2027 | New York, NY |  | Nov 6 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98916) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Urban Planning Intern - Summer 2027 | South Jordan, UT |  | Nov 6 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98842) |
-| [WSP](https://internscout.org/internships/at/wsp/) | Urban Planning Intern - Summer 2027 | New Orleans, LA +1 |  | Nov 5 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98834) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Landscape Architecture Intern | Mobile, Alabama |  | Nov 4 | [Apply](https://careers.kimley-horn.com/jobs/24855) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Recommendation Architecture AI/ML Infrastructure Engineer Intern, Data-Arch-TikTok Live | San Jose, CA |  | Nov 1 | [Apply](https://go.vansh.nyc/18h) |
 | [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Learning Architecture and Design Intern | Torrance, California, United States | Paid | Oct 29 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393542008) |

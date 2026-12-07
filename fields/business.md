@@ -1,9 +1,12 @@
 # Business: Summer 2027 Internships
 
-27 open Summer 2027 business roles, newest first (all 27). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 57 business internships on InternScout](https://internscout.org/internships/business/)
+29 open Summer 2027 business roles, newest first (all 29). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 59 business internships on InternScout](https://internscout.org/internships/business/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Commercial Fisheries Characterization Analyst Intern | Carteret County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Carteret-County-NC/Commercial-Fisheries-Characterization-Analyst-Intern_JR-129742) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Arts and Business Management Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Arts-and-Business-Management-Intern_JR-129725) |
+| [Clyde Companies](https://internscout.org/internships/at/clyde-companies/) | Enterprise Business Solutions Intern | Lindon, UT |  | Dec 7 | [Apply](https://go.vansh.nyc/1TM) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Business Process Analyst Intern | Minneapolis, Minnesota | \$24/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4532425009) |
 | [General Dynamics Information Technology](https://internscout.org/internships/at/general-dynamics-information-technology/) | Summer 2027 Business Analysis Associate Internship | Herndon, VA |  | Dec 4 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Herndon---13857-Mclearen-Road-VAS091/Summer-2027-Business-Analysis-Associate-Internship_RQ232294) |
 | [JPMorgan Chase](https://internscout.org/internships/at/jpmorgan-chase/) | 2027 Business Transformation Internship - Emerging Talent Summer Experience Program | Columbus, OH |  | Dec 3 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812061) |
@@ -26,7 +29,6 @@
 | Franklin Electric | Global Business Strategy Development Intern | Fort Wayne, IN |  | Sep 23 | [Apply](https://franklin-electric.pinpointhq.com/en/postings/a8e0afdd-63ce-4817-aaca-056018010f06?ats=pinpointhq) |
 | Force Factor | Summer 2027 MBA Internship | Boston, MA. +1 |  | Sep 17 | [Apply](https://forcefactor.com/pages/job-openings?gh_jid=6199605004) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Commercial Business Solutions Intern (Baltimore, MD) | Baltimore, Maryland |  | Sep 9 | [Apply](https://jobs.constellationenergy.com/jobs/138773) |
-| Selective Insurance | Commercial Lines Product Summer Internship – Short Hills, NJ or Hartford, CT (Hybrid) | Short Hills, New Jersey +3 | \$22.00 | Sep 8 | [Apply](https://jobs.selective.com/jobs/5709) |
 | Weatherford | USA - Weatherford Summer Business Internship | Houston, TX |  | Aug 12 | [Apply](https://fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/107149) |
 | [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Business Valuation Internship | Portland, ME | \$30 per hour | Dec 7, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4018/summer-2027-business-valuation-internship/job) |
 | McKenney's Inc. | Summer 2027 Business Analysis Co-op | Atlanta, GA |  | Nov 17 | [Apply](https://mckenneys.applytojob.com/apply/hn8EBxQ2Er/Summer-2027-Business-Analysis-Coop) |

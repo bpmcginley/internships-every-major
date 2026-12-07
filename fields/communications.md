@@ -1,12 +1,12 @@
 # Communications: Summer 2027 Internships
 
-24 open Summer 2027 communications roles, newest first (all 24). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 82 communications internships on InternScout](https://internscout.org/internships/communications/)
+24 open Summer 2027 communications roles, newest first (all 24). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 86 communications internships on InternScout](https://internscout.org/internships/communications/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Corning](https://internscout.org/internships/at/corning/) | R&D Intern, Optical Communications Development - Summer 2027 | Corning, NY | \$1,635.00 - \$3,185.00 | Dec 5 | [Apply](https://corningjobs.corning.com/job/Corning-R&D-Intern%2C-Optical-Communications-Development-Summer-2027-NY-14831/1448753800/) |
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Communications Intern | San Francisco, CA - US +3 | \$30/hr | Dec 4 | [Apply](https://jobs.ashbyhq.com/Crusoe/a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d/application) |
-| [Tapestry](https://internscout.org/internships/at/tapestry/) | Summer Corporate Communications, Talent Acquisition, & Human Resources Internship | New York, New York, USA (Corporate Headquarters) | \$20/hour | Dec 4 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Corporate-Communications--Talent-Acquisition---Human-Resources-Internship_JR20955) |
+| [Tapestry](https://internscout.org/internships/at/tapestry/) | Summer Corporate Communications, Talent Acquisition, & Human Resources Internship | New York, New York, USA (Corporate Headquarters) | \$20/hour | Dec 3 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Corporate-Communications--Talent-Acquisition---Human-Resources-Internship_JR20955) |
 | [General Dynamics Information Technology](https://internscout.org/internships/at/general-dynamics-information-technology/) | Technical Writer / Data Analytics Analyst Intern | Bossier City, LA |  | Dec 3 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Internal Communications Intern (Summer 2027) | New York, NY | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429) |
 | [International](https://internscout.org/internships/at/international/) | Communications Intern | Lisle, Illinois | \$27–\$32 per hour | Dec 1 | [Apply](https://careers.international.com/jobs/62111) |

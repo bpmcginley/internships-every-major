@@ -1,10 +1,9 @@
 # Urban Planning: Summer 2027 Internships
 
-37 open Summer 2027 urban planning roles, newest first (all 37). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 73 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
+34 open Summer 2027 urban planning roles, newest first (all 34). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 72 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Dewberry](https://internscout.org/internships/at/dewberry/) | GIS Analyst Intern | Tampa, FL |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/18352/gis-analyst-intern/job) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | GIS Intern Co-op - GIS | Denver, CO |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | GIS Intern Co-op - GIS | Philadelphia, PA |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | GIS Intern Co-op - GIS | Charlotte, NC |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009) |
@@ -22,8 +21,6 @@
 | [Eversource Energy](https://internscout.org/internships/at/eversource-energy/) | GIS Intern | Manchester, NH |  | Nov 10 | [Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Manchester-NH/XMLNAME-2027-Summer--GIS-Intern--NH-_R-032537) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Urban Planning Intern - Summer 2027 | New York, NY |  | Nov 6 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98916) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Urban Planning Intern - Summer 2027 | South Jordan, UT |  | Nov 6 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98842) |
-| [WSP](https://internscout.org/internships/at/wsp/) | Urban Planning Intern - Summer 2027 | New Orleans, LA +1 |  | Nov 5 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98834) |
-| [WSP](https://internscout.org/internships/at/wsp/) | Transportation Planning Intern - Summer 2027 | Austin, TX +2 |  | Nov 5 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98831) |
 | CAI | GIS Software Developer Intern | United States |  | Nov 3 | [Apply](https://go.vansh.nyc/1ce) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mine Planning Intern - Energy & Resources (Summer 2027) | Reno, NV |  | Oct 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008554) |
 | HNTB | GIS Intern | Tampa, FL +1 |  | Oct 29 | [Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Tampa-FL/GIS-Intern_R-32235-1) |

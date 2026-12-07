@@ -1,9 +1,10 @@
 # Sustainability: Summer 2027 Internships
 
-65 open Summer 2027 sustainability roles, newest first (all 65). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 107 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
+66 open Summer 2027 sustainability roles, newest first (all 66). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 114 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Sustainability Intern | Jacksonville, Florida |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/6937) |
 | [Mortenson](https://internscout.org/internships/at/mortenson/) | Sustainability Intern - MPI | MN | Paid | Dec 1 | [Apply](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24191) |
 | Wabash Valley Power Alliance | Energy Efficiency & Demand Response Intern - Summer 2027 | Indianapolis, IN |  | Nov 25 | [Apply](https://jobs.smartrecruiters.com/WabashValleyPowerAlliance/744000163744159) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Fluid Systems | Cranberry Township, PA | \$25.40 to \$29.00 per hour | Nov 24 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Fluid-Systems-PA-16066/1453540200/) |

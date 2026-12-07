@@ -1,9 +1,11 @@
 # Design: Summer 2027 Internships
 
-54 open Summer 2027 design roles, newest first (all 54). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 131 design internships on InternScout](https://internscout.org/internships/design/)
+56 open Summer 2027 design roles, newest first (all 56). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 136 design internships on InternScout](https://internscout.org/internships/design/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Interior Design Intern | Oklahoma City, Oklahoma |  | Dec 7 | [Apply](https://careers.haskell.com/jobs/8209) |
+| [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Interior Design Intern | Jacksonville, Florida |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/8207) |
 | [Zebra Technologies](https://internscout.org/internships/at/zebra-technologies/) | 2027 Summer Internship (US) - Interior Design | Holtsville, New York |  | Dec 4 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Interior-Design_JR104246) |
 | Hyundai Motor Company | UX Prototype Intern | Irvine, CA |  | Dec 2 | [Apply](https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-%28Internship-Summer-2027%29-CA-92618/1455403700/?ats=successfactors) |
 | [Esri](https://internscout.org/internships/at/esri/) | Product Design Internship | Redlands, CA | Paid | Dec 2 | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5313525007) |
