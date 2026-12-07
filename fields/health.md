@@ -1,6 +1,6 @@
 # Health: Summer 2027 Internships
 
-31 open Summer 2027 health roles, newest first (all 31). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 151 health internships on InternScout](https://internscout.org/internships/health/)
+29 open Summer 2027 health roles, newest first (all 29). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 147 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -33,8 +33,6 @@
 | Netsmart | Revenue Cycle Management Operations Analyst Intern - Revenue Cycle Management | Overland Park, KS |  | Sep 18 | [Apply](https://ntst.wd1.myworkdayjobs.com/careers/job/Overland-Park-KS/Revenue-Cycle-Management--RCM--Operations-Analyst-Intern-Summer-2027-Internship-_R015757) |
 | [Medpace](https://internscout.org/internships/at/medpace/) | Account Management Internship - Summer 2027 | Cincinnati, Ohio |  | Aug 20 | [Apply](https://careers.medpace.com/jobs/12957) |
 | [State of Nebraska](https://internscout.org/internships/at/state-of-nebraska/) | Public Health Internship (Summer 2027) | Lincoln, NE | \$15.000 | Dec 5 | [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Public-Health-Internship--Summer-2027-_JR2026-00029911) |
-| [State of Nebraska](https://internscout.org/internships/at/state-of-nebraska/) | Public Health Internship: Data & Outreach (Summer 2027) | Lincoln, NE |  | Dec 5 | [Apply](https://www.jobleads.com/us/job/public-health-internship-data-outreach-summer-2027--lincoln--ec653b0a6c33345b0d11a9118594ffa8d?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| Holmes Murphy | Clinical Wellbeing Intern - Summer 2027 | Minneapolis, MN | Paid | Dec 5 | [Apply](https://prosple.com/graduate-employers/holmes-murphy/jobs-internships/clinical-wellbeing-intern-summer-2027?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

@@ -1,10 +1,13 @@
 # Cybersecurity: Summer 2027 Internships
 
-202 open Summer 2027 cybersecurity roles, newest first (the 200 newest of 202). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 290 cybersecurity internships on InternScout](https://internscout.org/internships/cybersecurity/)
+205 open Summer 2027 cybersecurity roles, newest first (the 200 newest of 205). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 294 cybersecurity internships on InternScout](https://internscout.org/internships/cybersecurity/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | Frost | Security Analyst Intern | San Antonio, TX |  | Dec 6 | [Apply](https://go.vansh.nyc/1Ts) |
+| Lindsay | Cybersecurity Intern | Omaha, NE |  | Dec 5 | [Apply](https://go.vansh.nyc/1TE) |
+| Cintas | IT Intern, Security, Governance, Risk, & Compliance | Mason, OH |  | Dec 5 | [Apply](https://go.vansh.nyc/1TD) |
+| Americo: We’re in this for life! | Cybersecurity Intern | Kansas City, MO |  | Dec 5 | [Apply](https://go.vansh.nyc/1TC) |
 | North Carolina's Electric Cooperatives | Cybersecurity Intern | Raleigh, NC |  | Dec 5 | [Apply](https://go.vansh.nyc/1SR) |
 | [General Dynamics Information Technology](https://internscout.org/internships/at/general-dynamics-information-technology/) | Security Technical Intern | Windsor Mill, MD |  | Dec 5 | [Apply](https://go.vansh.nyc/1Ta) |
 | ATSG | Cybersecurity Intern, ATG | Wilmington, OH |  | Dec 4 | [Apply](https://go.vansh.nyc/1Sw) |
@@ -16,6 +19,7 @@
 | Cryptic Vector | Cyber Engineering Intern | Atlanta, GA +4 |  | Dec 2 | [Apply](https://go.vansh.nyc/1Ss) |
 | Towne Family of Companies | Information Security Intern | Suffolk, VA |  | Dec 2 | [Apply](https://go.vansh.nyc/1Rc) |
 | Bank of China USA | Information/Cybersecurity Intern, ADC/RSD | New York, NY |  | Dec 2 | [Apply](https://go.vansh.nyc/1ON) |
+| [Royal Electric Company](https://internscout.org/internships/at/royal-electric-company/) | Cybersecurity Intern | Sacramento, CA |  | Dec 2 | [Apply](https://go.vansh.nyc/1OK) |
 | Proofpoint | Software Engineering Intern, Agentic Security | Sunnyvale, CA |  | Dec 1 | [Apply](https://go.vansh.nyc/1On) |
 | [Centene Corporation](https://internscout.org/internships/at/centene-corporation/) | Undergraduate Firewall Security Engineer Intern | Remote +1 |  | Dec 1 | [Apply](https://go.vansh.nyc/1O7) |
 | [Centene Corporation](https://internscout.org/internships/at/centene-corporation/) | Undergraduate AI Security & Security Architecture Intern | Remote +1 |  | Dec 1 | [Apply](https://go.vansh.nyc/1O8) |
@@ -26,7 +30,6 @@
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Enterprise Security Intern (Summer 2027) | Menlo Park, CA | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) |
 | Blue Cross and Blue Shield of Kansas | Cyber Security/IAM Intern | Topeka, KS |  | Dec 1 | [Apply](https://go.vansh.nyc/1Nd) |
 | Blue Cross and Blue Shield of Kansas | Cyber Security Intern | Topeka, KS |  | Dec 1 | [Apply](https://go.vansh.nyc/1Ne) |
-| [Royal Electric Company](https://internscout.org/internships/at/royal-electric-company/) | Cybersecurity Intern - Summer 2027 | Sacramento, California +1 | Paid | Dec 1 | [Apply](https://apply.workable.com/j/2DD909B4EE/apply) |
 | BMO | Junior Cybersecurity Intern | Toronto, Canada |  | Nov 30 | [Apply](https://go.vansh.nyc/1NZ) |
 | [AT&T](https://internscout.org/internships/at/at-t/) | Cybersecurity Intern | Middletown, NJ +2 |  | Nov 30 | [Apply](https://go.vansh.nyc/1MC) |
 | [Signet Jewelers](https://internscout.org/internships/at/signet-jewelers/) | Information Security Intern | Akron, OH |  | Nov 30 | [Apply](https://go.vansh.nyc/1MF) |
@@ -93,8 +96,8 @@
 | Envista Forensics | Digital Forensics Intern | Morrisville, NC |  | Nov 6 | [Apply](https://go.vansh.nyc/1kg) |
 | [Intercontinental Exchange, Inc.](https://internscout.org/internships/at/intercontinental-exchange/) | Application Security Intern | Jacksonville, FL |  | Nov 6 | [Apply](https://go.vansh.nyc/1k7) |
 | [DwyerOmega](https://internscout.org/internships/at/dwyeromega/) | Cyber Resilience & Product Security Intern | Michigan City, IN |  | Nov 5 | [Apply](https://go.vansh.nyc/1kY) |
+| [PayPal](https://internscout.org/internships/at/paypal/) | Cybersecurity Intern | San Jose, CA +3 |  | Nov 5 | [Apply](https://go.vansh.nyc/1iu) |
 | [Peraton](https://internscout.org/internships/at/peraton/) | Cyber Research Intern | West Lafayette, IN +3 |  | Nov 5 | [Apply](https://careers-peraton.icims.com/jobs/170120/job?mobile=true&needsRedirect=false) |
-| [PayPal](https://internscout.org/internships/at/paypal/) | Cybersecurity Intern - Summer 2027 | San Jose, CA +3 |  | Nov 5 | [Apply](https://paypal.eightfold.ai/careers/job/274922982812) |
 | United Parcel Service (UPS) | Information Security Intern | United States |  | Nov 4 | [Apply](https://go.vansh.nyc/1g5) |
 | [LLNL](https://internscout.org/internships/at/llnl/) | Cybersecurity Undergraduate Intern, Cyber and Critical Infrastructure | Livermore, CA |  | Nov 4 | [Apply](https://go.vansh.nyc/1fR) |
 | EMC Insurance | Cybersecurity Intern | United States |  | Nov 3 | [Apply](https://go.vansh.nyc/1ei) |
@@ -126,7 +129,7 @@
 | [Astera Labs](https://internscout.org/internships/at/astera-labs/) | Cybersecurity Engineer Intern | San Jose, CA |  | Oct 28 | [Apply](https://go.vansh.nyc/1uY) |
 | [L3Harris Technologies](https://internscout.org/internships/at/l3harris-technologies/) | Information Security Systems Engineer Intern | Salt Lake City, UT |  | Oct 28 | [Apply](https://go.vansh.nyc/XU) |
 | [Ericsson](https://internscout.org/internships/at/ericsson/) | Security Analyst Intern | Plano, TX |  | Oct 28 | [Apply](https://go.vansh.nyc/1Q4) |
-| [Apple Bank](https://internscout.org/internships/at/apple-bank/) | Information Security Intern | New York, NY |  | Oct 27 | [Apply](https://go.vansh.nyc/VV) |
+| Apple Bank | Information Security Intern | New York, NY |  | Oct 27 | [Apply](https://go.vansh.nyc/VV) |
 | Bracco | Product Security Engineering Intern | Eden Prairie, MN |  | Oct 27 | [Apply](https://go.vansh.nyc/VO) |
 | [American Family Insurance Group](https://internscout.org/internships/at/american-family-insurance-group/) | Cybersecurity Intern | Madison, WI +1 |  | Oct 27 | [Apply](https://go.vansh.nyc/VN) |
 | [Ericsson](https://internscout.org/internships/at/ericsson/) | Cybersecurity Analyst Intern | Plano, TX |  | Oct 27 | [Apply](https://go.vansh.nyc/Vu) |
@@ -201,9 +204,6 @@
 | [Verkada](https://internscout.org/internships/at/verkada/) | Security Software Engineer Intern | San Mateo, CA |  | Aug 25 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5213881007) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern, Privacy and Security | San Jose, CA |  | Aug 4 | [Apply](https://go.vansh.nyc/6l) |
 | [Microsoft](https://internscout.org/internships/at/microsoft/) | Software Engineer Intern, Security & Identity | Cambridge, MA +1 |  | Aug 4 | [Apply](https://go.vansh.nyc/5J) |
-| [Appian](https://internscout.org/internships/at/appian/) | Information Security Engineer Intern | McLean, Virginia +1 | \$50.00 per hour | Jul 27 | [Apply](https://job-boards.greenhouse.io/appian/jobs/8088496) |
-| [Jane Street](https://internscout.org/internships/at/jane-street/) | Cybersecurity Analyst Intern | New York, NY |  | Jul 24 | [Apply](https://go.vansh.nyc/41) |
-| [Palantir Technologies](https://internscout.org/internships/at/palantir-technologies/) | Information Security Engineer Intern | New York, NY |  | Aug 3, 2022 | [Apply](https://go.vansh.nyc/OK) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

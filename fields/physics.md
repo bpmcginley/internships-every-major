@@ -1,6 +1,6 @@
 # Physics: Summer 2027 Internships
 
-23 open Summer 2027 physics roles, newest first (all 23). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 64 physics internships on InternScout](https://internscout.org/internships/physics/)
+23 open Summer 2027 physics roles, newest first (all 23). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 64 physics internships on InternScout](https://internscout.org/internships/physics/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

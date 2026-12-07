@@ -1,6 +1,6 @@
 # Nonprofit: Summer 2027 Internships
 
-15 open Summer 2027 nonprofit roles, newest first (all 15). **Updated December 6, 2026.** [Back to every major](../README.md) · [See all 56 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
+14 open Summer 2027 nonprofit roles, newest first (all 14). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 54 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -18,7 +18,6 @@
 | Auburn University | Advancement Internship - Fundraising | Auburn, AL | \$14.00/hour | Oct 2 | [Apply](https://jobs.auburn.edu/jobs/10540) |
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Undergraduate Intern, National Security Project | New York, NY |  | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8842752002) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Philanthropy Intern (Multiple Locations) | Baltimore, Maryland |  | Sep 14 | [Apply](https://jobs.constellationenergy.com/jobs/138724) |
-| Golf Ontario | Fundraising Assistant – 2027 Summer Intern | Uxbridge, ON | \$1,256.50 | Dec 5 | [Apply](https://sportmanagementhub.com/job/golf-ontario/fundraising-assistant-2027-summer-intern/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 
