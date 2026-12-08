@@ -1,11 +1,10 @@
 # Supply Chain: Summer 2027 Internships
 
-78 open Summer 2027 supply chain roles, newest first (all 78). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 190 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
+77 open Summer 2027 supply chain roles, newest first (all 77). **Updated December 8, 2026.** [Back to every major](../README.md) · [See all 186 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Camp Fun and Logistics Internship | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Camp-Fun-and-Logistics-Internship_JR-129610) |
-| [Staples](https://internscout.org/internships/at/staples/) | Supply Chain Intern, Ontario, CA - June 2027 | Ontario, CA |  | Dec 3 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/74728) |
+| [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Supply Chain Internship - Summer 2027 | El Segundo, California, United States |  | Dec 7 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8222826003) |
 | [Staples](https://internscout.org/internships/at/staples/) | Supply Chain and Operations Intern, Denver CO - June 2027 | Denver, CO |  | Dec 2 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78284) |
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Site Reliability Engineering Intern, Supply Chain Technology | Atlanta, GA |  | Dec 1 | [Apply](https://go.vansh.nyc/1O1) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Supply Chain Commodity Intern (Summer 2027) | Beaverton, OR |  | Dec 1 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11314) |
@@ -24,7 +23,7 @@
 | [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Logistics Analyst Internship | Niles, Illinois | Paid | Nov 11 | [Apply](https://jobportal.reyescocacola.com/jobs/39119) |
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Logistics Analyst Internship | Niles, Illinois | Paid | Nov 11 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/39119) |
 | [Coinbase](https://internscout.org/internships/at/coinbase/) | Strategic Sourcing Intern | Hybrid - New York, NY | Paid | Nov 10 | [Apply](https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084) |
-| [Formlabs](https://internscout.org/internships/at/formlabs/) | Global Sourcing Intern (Summer 2027) | Somerville, MA | \$1,575 | Nov 10 | [Apply](https://careers.formlabs.com/job/8161800/apply/?gh_jid=8161800) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Global Sourcing Intern (Summer 2027) | Somerville, MA |  | Nov 10 | [Apply](https://careers.formlabs.com/job/8161800/apply/?gh_jid=8161800) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Purchasing Intern (Summer 2027) | Anderson, SC |  | Nov 9 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279277) |
 | Ingredion | Global Supply Chain Data Science Intern | Westchester, IL |  | Nov 3 | [Apply](https://go.vansh.nyc/1do) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Procurement Intern IGT Summer 2027 | Hampton, VA |  | Nov 2 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120205) |
@@ -68,8 +67,8 @@
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Supply Chain Internship - Summer 2027 | United States |  | Aug 28 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119833) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | ISC University Relations Development Program (URDP) - ISC (Supply Chain) - Summer 2027 Intern Phoenix AZ (U.S. Person R… | Phoenix, AZ |  | Aug 27 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119972) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - PhD | Seattle, WA |  | Aug 20 | [Apply](https://lifeattiktok.com/search/7675845333947812149) |
-| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Consulting Internship - Government Procurement and Contracting | Portland, ME | \$30 per hour | Dec 7, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4066/summer-2027-consulting-internship---government-procurement-and-contracting/job) |
-| [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Supply Chain) | St Petersburg, FL |  | Dec 7, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37507/2027-summer-intern-%28supply-chain%29/job) |
+| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Consulting Internship - Government Procurement and Contracting | Portland, ME | \$30 per hour | Dec 8, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4066/summer-2027-consulting-internship---government-procurement-and-contracting/job) |
+| [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Supply Chain) | St Petersburg, FL |  | Dec 8, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37507/2027-summer-intern-%28supply-chain%29/job) |
 | [Zekelman Industries](https://internscout.org/internships/at/zekelman-industries/) | Intern, Logistics | Austin, TX +1 | Paid | Dec 5 | [Apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Austin-TX/Intern--Logistics_JR002768) |
 | [Zekelman Industries](https://internscout.org/internships/at/zekelman-industries/) | Intern, Supply Chain | Farrell, PA - Church | Paid | Dec 5 | [Apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Farrell-PA---Church/Intern--Supply-Chain_JR002844) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Purchasing Accounting Internship - Summer 2027 1 | Bellevue, WA |  | Dec 5 | [Apply](https://jobs.paccar.com/job/Bellevue-Purchasing-Accounting-Internship-Summer-2027-1-WA-98004/1463635433/) |

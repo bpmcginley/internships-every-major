@@ -1,9 +1,13 @@
 # Urban Planning: Summer 2027 Internships
 
-34 open Summer 2027 urban planning roles, newest first (all 34). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 72 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
+37 open Summer 2027 urban planning roles, newest first (all 37). **Updated December 8, 2026.** [Back to every major](../README.md) · [See all 74 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Transportation Planning Intern | Oakland, California | \$33.00/hr | Dec 8 | [Apply](https://careers.kimley-horn.com/jobs/31846) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Geographic Information System (GIS) Technician Intern | Wake County Wake, NC +1 |  | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Field Biologist and GIS Mapping Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Field-Biologist-and-GIS-Mapping-Intern_JR-129879) |
+| [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Land Planning Intern | Atlanta, Georgia |  | Dec 7 | [Apply](https://careers.kimley-horn.com/jobs/24824) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | GIS Intern Co-op - GIS | Denver, CO |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | GIS Intern Co-op - GIS | Philadelphia, PA |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | GIS Intern Co-op - GIS | Charlotte, NC |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009) |
@@ -28,14 +32,13 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Community Development (Summer 2027) | Pasadena, CA |  | Oct 27 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008346) |
 | [Nissan Global](https://internscout.org/internships/at/nissan-global/) | Aftersales Business Planning Intern | Franklin, TN |  | Oct 14 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Aftersales-Business-Planning-Intern---Summer-2027---Franklin--TN_R00214226) |
 | [Nissan Global](https://internscout.org/internships/at/nissan-global/) | Product Planning Intern | Franklin, TN |  | Oct 7 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Product-Planning-Intern---Summer-2027---Franklin--TN_R00214297) |
-| [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Masters - Transportation Planning Intern (Summer 2027!) | Hartford, Connecticut | \$41.63 | Oct 2 | [Apply](https://careers.cdmsmith.com/jobs/4693) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Planning Intern | Milwaukee, WI +1 |  | Sep 24 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309938) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Internship - Community Development (Summer 2027) | Mequon, WI |  | Sep 18 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007861) |
 | HNTB | GIS Intern - Summer 2027 | Nashville, TN |  | Sep 11 | [Apply](https://hntb.wd5.myworkdayjobs.com/hntb_university_careers/job/Nashville-TN-City-Center/GIS-Intern---Summer-2027_R-31562-2) |
 | HNTB | GIS Intern | Nashville, TN |  | Sep 11 | [Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Nashville-TN-City-Center/GIS-Intern---Summer-2027_R-31562) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Masters - Transportation Planning Intern (Summer 2027!) | Indianapolis, Indiana | \$36.20 | Sep 3 | [Apply](https://careers.cdmsmith.com/jobs/4371) |
 | [Esri](https://internscout.org/internships/at/esri/) | GIS Engineer Intern | Redlands, CA |  | Aug 25 | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217904007) |
-| [Southern Star Central Gas Pipeline](https://internscout.org/internships/at/southern-star-central-gas-pipeline/) | Intern, GIS Analyst | Owensboro, KY |  | Dec 7, 2024 | [Apply](https://careers-sscgp.icims.com/jobs/3036/intern%2c-gis-analyst/job) |
+| [Southern Star Central Gas Pipeline](https://internscout.org/internships/at/southern-star-central-gas-pipeline/) | Intern, GIS Analyst | Owensboro, KY |  | Dec 8, 2024 | [Apply](https://careers-sscgp.icims.com/jobs/3036/intern%2c-gis-analyst/job) |
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Construction Financial Planning Intern | Portland, Oregon | \$26/hr | Dec 5 | [Apply](https://jobs.jobvite.com/mckinstry/job/o8JaBfwm/apply) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Planning Intern \| Fort Lauderdale, FL | Fort Lauderdale, FL | Paid | Sep 18 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Fort-Lauderdale-FL/Planning-Intern---Fort-Lauderdale--FL_R-16509) |
 

@@ -1,17 +1,19 @@
 # Government and Public Policy: Summer 2027 Internships
 
-40 open Summer 2027 government and public policy roles, newest first (all 40). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 184 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+41 open Summer 2027 government and public policy roles, newest first (all 41). **Updated December 8, 2026.** [Back to every major](../README.md) · [See all 185 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| U.S. Army Corps of Engineers | Student Trainee (Physical Science) | Cedar Rapids, Iowa +5 | \$36464 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895497600) |
-| U.S. Army Corps of Engineers | Student Trainee (Administrative and Office Support) | Cedar Rapids, Iowa +5 | \$35048 - \$52915 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895496400) |
-| U.S. Army Corps of Engineers | Student Trainee (Engineering and Architecture) | Cedar Rapids, Iowa +5 | \$35749 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895494100) |
+| Department of Housing and Urban Development Headquarters | Student Volunteer (Intern) | Anchorage, Alaska +63 |  | Dec 8 | [Apply](https://www.usajobs.gov:443/job/895539200) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Legislative 2027 Summer Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Legislative-2027-Summer-Intern_JR-129799) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Workforce Development Policy Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Workforce-Development-Policy-Intern_JR-129771) |
+| [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Physical Science) | Cedar Rapids, Iowa +5 | \$36464 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895497600) |
+| [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Administrative and Office Support) | Cedar Rapids, Iowa +5 | \$35048 - \$52915 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895496400) |
+| [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Engineering and Architecture) | Cedar Rapids, Iowa +5 | \$35749 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895494100) |
 | Palantir | Forward Deployed Software Engineer Intern, US Government | Washington, DC |  | Dec 3 | [Apply](https://go.vansh.nyc/1PQ) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Government Affairs Intern (Summer 2027) | Washington, DC | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762) |
 | Arkbluecross | Federal Employee Program Developer Intern | Little Rock, AR |  | Nov 30 | [Apply](https://go.vansh.nyc/1Mx) |
 | Dept Of Design & Construction | College Aide | New York, NY | \$17.5 - \$20.3 Hour | Nov 27 | [Apply](https://cityjobs.nyc.gov/job/811650) |
-| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Sales Development, Public Sector | Virginia - Mclean | \$28 - \$32 per hour | Nov 19 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Summer-2027-Intern---Sales-Development--Public-Sector_JR360458-1) |
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, Federal Policy (Summer 2027) | Washington, D.C. | \$18.40 per hour | Nov 18 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8950751002) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | Edmonton Consulting Summer Internship, Operations - Government Solutions (May - August 2027) | Edmonton, Alberta, Canada |  | Nov 16 | [Apply](https://careers.kpmg.ca/jobs/36504) |
 | Dept Of Design & Construction | College Aide (CR) | New York, NY | \$17.5 - \$21.9 Hour | Nov 9 | [Apply](https://cityjobs.nyc.gov/job/807371) |
@@ -39,10 +41,9 @@
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Public Policy Intern (Kennett Square, PA) | Kennett Square, Pennsylvania |  | Sep 14 | [Apply](https://jobs.constellationenergy.com/jobs/138711) |
 | [Coinbase](https://internscout.org/internships/at/coinbase/) | Policy Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556) |
 | [Air Force Civilian Career Training](https://internscout.org/internships/at/air-force-civilian-career-training/) | Student Trainee | Clear AFB, Alaska +83 | \$36409 - \$52957 Per Year | Sep 1 | [Apply](https://www.usajobs.gov:443/job/882786200) |
-| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Consulting Internship - Government Procurement and Contracting | Portland, ME | \$30 per hour | Dec 7, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4066/summer-2027-consulting-internship---government-procurement-and-contracting/job) |
-| Federal Reserve Bank of Richmond | Federal Reserve Summer 2027 Research Business Survey Interns | Richmond, VA | \$23.50/hour | Dec 6 | [Apply](https://edgecareerconnector.rmc.edu/jobs/federal-reserve-bank-of-richmond-federal-reserve-summer-2027-research-business-survey-interns/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| Port Authority of New York and New Jersey | Interest Form, 2027 Summer Internship Program | New York, New York | Paid | Dec 2 | [Apply](https://jobs.jobvite.com/panynj/job/ozTEAfwq/apply) |
-| Port Authority of New York and New Jersey | Summer Intern, Human Capital | New York, New York | \$18.07 to \$30.31 | Dec 2 | [Apply](https://jobs.jobvite.com/panynj/job/oxcaBfwe/apply) |
+| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Consulting Internship - Government Procurement and Contracting | Portland, ME | \$30 per hour | Dec 8, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4066/summer-2027-consulting-internship---government-procurement-and-contracting/job) |
+| [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Interest Form, 2027 Summer Internship Program | New York, New York | Paid | Dec 2 | [Apply](https://jobs.jobvite.com/panynj/job/ozTEAfwq/apply) |
+| [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Human Capital | New York, New York | \$18.07 to \$30.31 | Dec 2 | [Apply](https://jobs.jobvite.com/panynj/job/oxcaBfwe/apply) |
 | [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Software Engineer (Security/Government) | California - San Francisco +4 | \$43 - \$52 per hour | Oct 25 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

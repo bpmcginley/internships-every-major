@@ -1,11 +1,12 @@
 # Chemical Engineering: Summer 2027 Internships
 
-20 open Summer 2027 chemical engineering roles, newest first (all 20). **Updated December 7, 2026.** [Back to every major](../README.md) · [See all 54 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
+21 open Summer 2027 chemical engineering roles, newest first (all 21). **Updated December 8, 2026.** [Back to every major](../README.md) · [See all 52 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Chemical Engineer Intern - Summer 2027 | East Chicago, IN | Paid | Dec 4 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166915) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Process Engineering Intern | Del Rio, TX |  | Dec 3 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120893) |
+| [Charter Manufacturing](https://internscout.org/internships/at/charter-manufacturing/) | Process Engineer Intern (Summer 2027) | Charter Steel - Cleveland, OH |  | Dec 2 | [Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Steel---Cleveland-OH/Process-Engineer-Intern--Summer-2027-_R08123) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Process Engineering Intern | Jacksonville, Florida |  | Dec 2 | [Apply](https://haskell.jibeapply.com/jobs/6838) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Process Engineering Intern | St. Louis, Missouri |  | Dec 2 | [Apply](https://haskell.jibeapply.com/jobs/6878) |
 | [Texas Instruments](https://internscout.org/internships/at/texas-instruments/) | Plant Process Engineer Intern | Murray, KY | \$27.90 per hour | Nov 30 | [Apply](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/254368) |
