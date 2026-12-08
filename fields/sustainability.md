@@ -1,12 +1,13 @@
 # Sustainability: Summer 2027 Internships
 
-68 open Summer 2027 sustainability roles, newest first (all 68). **Updated December 8, 2026.** [Back to every major](../README.md) · [See all 115 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
+69 open Summer 2027 sustainability roles, newest first (all 69). **Updated December 8, 2026.** [Back to every major](../README.md) · [See all 114 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Wildlife Conservation Program Evaluation Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Wildlife-Conservation-Program-Evaluation-Intern_JR-129649) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Archaeological Conservation Intern | Pitt County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Pitt-County-NC/Archaeological-Conservation-Intern_JR-129873) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Sustainability Intern | Wake County Wake, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Sustainability-Intern_JR-129668) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Wildlife Conservation Program Evaluation Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Wildlife-Conservation-Program-Evaluation-Intern_JR-129649) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Sustainability Intern | Jacksonville, Florida |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/6937) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Archaeological Conservation Intern | Pitt County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Pitt-County-NC/Archaeological-Conservation-Intern_JR-129873) |
 | [Mortenson](https://internscout.org/internships/at/mortenson/) | Sustainability Intern - MPI | MN | Paid | Dec 1 | [Apply](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24191) |
 | Wabash Valley Power Alliance | Energy Efficiency & Demand Response Intern - Summer 2027 | Indianapolis, IN |  | Nov 25 | [Apply](https://jobs.smartrecruiters.com/WabashValleyPowerAlliance/744000163744159) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Fluid Systems | Cranberry Township, PA | \$25.40 to \$29.00 per hour | Nov 24 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Fluid-Systems-PA-16066/1453540200/) |
@@ -48,6 +49,7 @@
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | Summer 2027 Tech Internship - Marseilles, IL (ASSOCIATE'S DEGREES ONLY) | Marseilles, Illinois | Paid | Oct 7 | [Apply](https://jobs.constellationenergy.com/jobs/139443) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Water/Wastewater Student Intern - Summer 2027 | Winnipeg, MB, Canada +1 |  | Oct 6 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008187) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Supply Intern (Warrenville, IL) | Warrenville, Illinois |  | Oct 6 | [Apply](https://jobs.constellationenergy.com/jobs/139036) |
+| [Peraton](https://internscout.org/internships/at/peraton/) | Sustainability Engineer Co-op | San Diego, CA |  | Sep 30 | [Apply](https://peraton.jibeapply.com/jobs/171537?icims=1) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | Summer 2027 Strategic/Systems Intern - Morris, IL | Morris, Illinois | Paid | Sep 30 | [Apply](https://jobs.constellationenergy.com/jobs/139584) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | Summer 2027 Nuclear Technician Internship - Oswego, NY (ASSOCIATE'S DEGREE) | Oswego, New York | Paid | Sep 30 | [Apply](https://jobs.constellationenergy.com/jobs/138600) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Advanced Energy Intern | Asheville, North Carolina | \$20.00 | Sep 25 | [Apply](https://careers.trccompanies.com/jobs/26953) |
@@ -55,7 +57,6 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Transportation Co-op/Intern - Fuel System (Summer 2027) | Portland, ME +1 |  | Sep 22 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007908) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Lighting Intern/Co-op – Buildings (Summer 2027) | Denver, CO +4 |  | Sep 21 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007844) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | Summer 2027 Radiation Protection Intern - Braceville, IL | Braceville, Illinois | Paid | Sep 18 | [Apply](https://jobs.constellationenergy.com/jobs/139332) |
-| [UL Solutions](https://internscout.org/internships/at/ul-solutions/) | 2027 Summer Intern: Renewables Intern | Northbrook, IL +1 | \$23.00-\$25.00 | Sep 18 | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10867) |
 | [Arcadis](https://internscout.org/internships/at/arcadis/) | Water/Wastewater Intern - Summer 2027 | Clifton Park, NY | \$24.96 - \$37.44 | Sep 17 | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/44423) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | Summer 2027 Nuclear Technician Internship - Ontario, NY (ASSOCIATE'S DEGREE ONLY) | Ontario, New York | Paid | Sep 16 | [Apply](https://jobs.constellationenergy.com/jobs/139260) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Supply Intern (Kennett Square, PA) | Kennett Square, Pennsylvania |  | Sep 14 | [Apply](https://jobs.constellationenergy.com/jobs/138725) |

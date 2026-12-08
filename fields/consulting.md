@@ -1,6 +1,6 @@
 # Consulting: Summer 2027 Internships
 
-73 open Summer 2027 consulting roles, newest first (all 73). **Updated December 8, 2026.** [Back to every major](../README.md) · [See all 118 consulting internships on InternScout](https://internscout.org/internships/consulting/)
+71 open Summer 2027 consulting roles, newest first (all 71). **Updated December 8, 2026.** [Back to every major](../README.md) · [See all 116 consulting internships on InternScout](https://internscout.org/internships/consulting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -9,7 +9,6 @@
 | Lazard | 2027 Data Governance Summer Internship | New York +2 |  | Dec 4 | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Data Governance Intern | Atlanta, GA |  | Dec 4 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042) |
 | Chick-fil-A | Digital Transformation & Technology Business Analyst Intern, Summer 2027 | Atlanta, Georgia |  | Dec 4 | [Apply](https://careers.chick-fil-a.com/jobs/20559) |
-| [Withum](https://internscout.org/internships/at/withum/) | Valuation Consulting Summer Internship 2027 | Boston | \$25 to \$30 | Dec 3 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Boston/Valuation-Consulting-Summer-Internship-2027_JR-100529) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | Montréal Consultant, Internship (Summer '27) | Montreal, Quebec, Canada |  | Dec 3 | [Apply](https://careers.kpmg.ca/jobs/39007) |
 | Planview | Strategy Analyst Intern | Austin, Texas |  | Dec 3 | [Apply](https://careers.planview.com/jobs/5141) |
 | Klick | Associate Data Solutions Consultant Intern | Toronto, ON, Canada +1 |  | Dec 2 | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164669430) |
@@ -39,7 +38,6 @@
 | [Hunt Oil Company](https://internscout.org/internships/at/hunt-oil-company/) | IT Business Analyst Intern - Summer 2027 | Dallas, TX |  | Oct 30 | [Apply](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1100) |
 | [Highmark Health](https://internscout.org/internships/at/highmark-health/) | Enterprise Data Governance Intern | Pittsburgh, PA |  | Oct 26 | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Governance-enGen-Undergraduate-Internship_J289807) |
 | [Amazon](https://internscout.org/internships/at/amazon/) | Associate Delivery Consultant Intern - AWS Professional Services | Arlington County, Arlington, VA +1 |  | Oct 23 | [Apply](https://amazon.jobs/en/jobs/10585774/associate-delivery-consultant-intern-aws-professional-services) |
-| [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Summer Internship Program 2027 - Product Strategy Intern | Jacksonville, Florida |  | Oct 23 | [Apply](https://ice.jibeapply.com/jobs/14086) |
 | [Rivian](https://internscout.org/internships/at/rivian/) | Business and Administrative Intern - Strategy Analyst | Palo Alto, California | \$25.00hr | Oct 22 | [Apply](https://careers.rivian.com/jobs/34575) |
 | [Danaher Corporation](https://internscout.org/internships/at/danaher-corporation/) | CCM Data Governance Intern | Logan, UT |  | Oct 15 | [Apply](https://go.vansh.nyc/9F) |
 | [Danaher](https://internscout.org/internships/at/danaher-corporation/) | Data Governance Intern - CCM | Logan, UT |  | Oct 15 | [Apply](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Logan-Utah-United-States/CCM-Data-Governance---Intern-Summer-2027_R1318977) |

@@ -1,15 +1,15 @@
 # Government and Public Policy: Summer 2027 Internships
 
-41 open Summer 2027 government and public policy roles, newest first (all 41). **Updated December 8, 2026.** [Back to every major](../README.md) · [See all 185 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+41 open Summer 2027 government and public policy roles, newest first (all 41). **Updated December 8, 2026.** [Back to every major](../README.md) · [See all 183 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | Department of Housing and Urban Development Headquarters | Student Volunteer (Intern) | Anchorage, Alaska +63 |  | Dec 8 | [Apply](https://www.usajobs.gov:443/job/895539200) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Legislative 2027 Summer Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Legislative-2027-Summer-Intern_JR-129799) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Workforce Development Policy Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Workforce-Development-Policy-Intern_JR-129771) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Physical Science) | Cedar Rapids, Iowa +5 | \$36464 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895497600) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Administrative and Office Support) | Cedar Rapids, Iowa +5 | \$35048 - \$52915 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895496400) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Engineering and Architecture) | Cedar Rapids, Iowa +5 | \$35749 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895494100) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Legislative 2027 Summer Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Legislative-2027-Summer-Intern_JR-129799) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Workforce Development Policy Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Workforce-Development-Policy-Intern_JR-129771) |
 | Palantir | Forward Deployed Software Engineer Intern, US Government | Washington, DC |  | Dec 3 | [Apply](https://go.vansh.nyc/1PQ) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Government Affairs Intern (Summer 2027) | Washington, DC | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762) |
 | Arkbluecross | Federal Employee Program Developer Intern | Little Rock, AR |  | Nov 30 | [Apply](https://go.vansh.nyc/1Mx) |

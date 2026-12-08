@@ -4,9 +4,9 @@
 
 **6,114 open Summer 2027 internships, co-ops and research roles.**
 
-Explore 52 fields at 1,339 employers in the US and Canada. Free to browse. Apply directly on employer sites.
+Explore 52 fields at 1,343 employers in the US and Canada. Free to browse. Apply directly on employer sites.
 
-**Updated December 8, 2026.** Other start terms, or roles near you? [Search all 12,679 open roles on InternScout](https://internscout.org), free, no account.
+**Updated December 8, 2026.** Other start terms, or roles near you? [Search all 12,673 open roles on InternScout](https://internscout.org), free, no account.
 
 Star this repository to follow updates.
 
@@ -14,137 +14,145 @@ Star this repository to follow updates.
 
 ## Contents
 
-- [New this week](#new-this-week) (791)
+- [New this week](#new-this-week) (821)
 - [About this list](#about-this-list)
 
 | Field | Summer 2027 roles | Full list |
 |---|---:|---|
-| [Accounting](#accounting) | 81 | [fields/accounting.md](fields/accounting.md) |
+| [Accounting](#accounting) | 89 | [fields/accounting.md](fields/accounting.md) |
 | [Aerospace Engineering](#aerospace-engineering) | 26 | [fields/aerospace-engineering.md](fields/aerospace-engineering.md) |
-| [Agriculture](#agriculture) | 5 | [fields/agriculture.md](fields/agriculture.md) |
-| [Architecture](#architecture) | 69 | [fields/architecture.md](fields/architecture.md) |
+| [Agriculture](#agriculture) | 6 | [fields/agriculture.md](fields/agriculture.md) |
+| [Architecture](#architecture) | 67 | [fields/architecture.md](fields/architecture.md) |
 | [Arts](#arts) | 8 | [fields/arts.md](fields/arts.md) |
 | [Biology](#biology) | 12 | [fields/biology.md](fields/biology.md) |
-| [Business](#business) | 28 | [fields/business.md](fields/business.md) |
+| [Business](#business) | 27 | [fields/business.md](fields/business.md) |
 | [Chemical Engineering](#chemical-engineering) | 21 | [fields/chemical-engineering.md](fields/chemical-engineering.md) |
 | [Chemistry](#chemistry) | 15 | [fields/chemistry.md](fields/chemistry.md) |
-| [Civil Engineering](#civil-engineering) | 271 | [fields/civil-engineering.md](fields/civil-engineering.md) |
-| [Communications](#communications) | 26 | [fields/communications.md](fields/communications.md) |
-| [Consulting](#consulting) | 73 | [fields/consulting.md](fields/consulting.md) |
-| [Cybersecurity](#cybersecurity) | 214 | [fields/cybersecurity.md](fields/cybersecurity.md) |
-| [Data Science and Analytics](#data-science-and-analytics) | 594 | [fields/data-science.md](fields/data-science.md) |
-| [Design](#design) | 60 | [fields/design.md](fields/design.md) |
+| [Civil Engineering](#civil-engineering) | 273 | [fields/civil-engineering.md](fields/civil-engineering.md) |
+| [Communications](#communications) | 29 | [fields/communications.md](fields/communications.md) |
+| [Consulting](#consulting) | 71 | [fields/consulting.md](fields/consulting.md) |
+| [Cybersecurity](#cybersecurity) | 215 | [fields/cybersecurity.md](fields/cybersecurity.md) |
+| [Data Science and Analytics](#data-science-and-analytics) | 596 | [fields/data-science.md](fields/data-science.md) |
+| [Design](#design) | 57 | [fields/design.md](fields/design.md) |
 | [Economics](#economics) | 14 | [fields/economics.md](fields/economics.md) |
 | [Education](#education) | 36 | [fields/education.md](fields/education.md) |
 | [Electrical Engineering](#electrical-engineering) | 178 | [fields/electrical-engineering.md](fields/electrical-engineering.md) |
-| [Engineering](#engineering) | 389 | [fields/engineering.md](fields/engineering.md) |
-| [Environmental Science and Engineering](#environmental-science-and-engineering) | 162 | [fields/environmental.md](fields/environmental.md) |
+| [Engineering](#engineering) | 386 | [fields/engineering.md](fields/engineering.md) |
+| [Environmental Science and Engineering](#environmental-science-and-engineering) | 164 | [fields/environmental.md](fields/environmental.md) |
 | [Film](#film) | 10 | [fields/film.md](fields/film.md) |
 | [Finance](#finance) | 195 | [fields/finance.md](fields/finance.md) |
 | [Government and Public Policy](#government-and-public-policy) | 41 | [fields/government.md](fields/government.md) |
-| [Hardware Engineering](#hardware-engineering) | 287 | [fields/hardware-engineering.md](fields/hardware-engineering.md) |
+| [Hardware Engineering](#hardware-engineering) | 286 | [fields/hardware-engineering.md](fields/hardware-engineering.md) |
 | [Health](#health) | 28 | [fields/health.md](fields/health.md) |
-| [Hospitality](#hospitality) | 67 | [fields/hospitality.md](fields/hospitality.md) |
-| [Human Resources](#human-resources) | 66 | [fields/human-resources.md](fields/human-resources.md) |
+| [Hospitality](#hospitality) | 68 | [fields/hospitality.md](fields/hospitality.md) |
+| [Human Resources](#human-resources) | 68 | [fields/human-resources.md](fields/human-resources.md) |
 | [Industrial Engineering](#industrial-engineering) | 133 | [fields/industrial-engineering.md](fields/industrial-engineering.md) |
 | [Insurance](#insurance) | 23 | [fields/insurance.md](fields/insurance.md) |
 | [Journalism](#journalism) | 5 | [fields/journalism.md](fields/journalism.md) |
 | [Lab Research](#lab-research) | 22 | [fields/lab-research.md](fields/lab-research.md) |
-| [Law and Legal](#law-and-legal) | 88 | [fields/law.md](fields/law.md) |
+| [Law and Legal](#law-and-legal) | 86 | [fields/law.md](fields/law.md) |
 | [Machine Learning and AI](#machine-learning-and-ai) | 604 | [fields/machine-learning-ai.md](fields/machine-learning-ai.md) |
 | [Marketing](#marketing) | 143 | [fields/marketing.md](fields/marketing.md) |
 | [Materials Science](#materials-science) | 10 | [fields/materials-science.md](fields/materials-science.md) |
 | [Math](#math) | 7 | [fields/math.md](fields/math.md) |
-| [Mechanical Engineering](#mechanical-engineering) | 178 | [fields/mechanical-engineering.md](fields/mechanical-engineering.md) |
+| [Mechanical Engineering](#mechanical-engineering) | 176 | [fields/mechanical-engineering.md](fields/mechanical-engineering.md) |
 | [Media](#media) | 41 | [fields/media.md](fields/media.md) |
 | [Nonprofit](#nonprofit) | 14 | [fields/nonprofit.md](fields/nonprofit.md) |
-| [Nursing](#nursing) | 10 | [fields/nursing.md](fields/nursing.md) |
-| [Operations](#operations) | 198 | [fields/operations.md](fields/operations.md) |
-| [Physics](#physics) | 25 | [fields/physics.md](fields/physics.md) |
+| [Nursing](#nursing) | 9 | [fields/nursing.md](fields/nursing.md) |
+| [Operations](#operations) | 200 | [fields/operations.md](fields/operations.md) |
+| [Physics](#physics) | 24 | [fields/physics.md](fields/physics.md) |
 | [Product Management](#product-management) | 177 | [fields/product-management.md](fields/product-management.md) |
 | [Publishing](#publishing) | 7 | [fields/publishing.md](fields/publishing.md) |
-| [Quantitative Finance](#quantitative-finance) | 106 | [fields/quantitative-finance.md](fields/quantitative-finance.md) |
+| [Quantitative Finance](#quantitative-finance) | 108 | [fields/quantitative-finance.md](fields/quantitative-finance.md) |
 | [Retail](#retail) | 85 | [fields/retail.md](fields/retail.md) |
-| [Sales](#sales) | 137 | [fields/sales.md](fields/sales.md) |
-| [Software Engineering](#software-engineering) | 1,550 | [fields/software-engineering.md](fields/software-engineering.md) |
+| [Sales](#sales) | 138 | [fields/sales.md](fields/sales.md) |
+| [Software Engineering](#software-engineering) | 1,547 | [fields/software-engineering.md](fields/software-engineering.md) |
 | [Sports](#sports) | 5 | [fields/sports.md](fields/sports.md) |
-| [Supply Chain](#supply-chain) | 77 | [fields/supply-chain.md](fields/supply-chain.md) |
-| [Sustainability](#sustainability) | 68 | [fields/sustainability.md](fields/sustainability.md) |
-| [Urban Planning](#urban-planning) | 37 | [fields/urban-planning.md](fields/urban-planning.md) |
+| [Supply Chain](#supply-chain) | 76 | [fields/supply-chain.md](fields/supply-chain.md) |
+| [Sustainability](#sustainability) | 69 | [fields/sustainability.md](fields/sustainability.md) |
+| [Urban Planning](#urban-planning) | 34 | [fields/urban-planning.md](fields/urban-planning.md) |
 
 ## New this week
 
-791 Summer 2027 roles found in the last 7 days; the 50 newest are below. [Every role found this week, of any start term](https://internscout.org/internships/new/).
+821 Summer 2027 roles found in the last 7 days; the 50 newest are below. [Every role found this week, of any start term](https://internscout.org/internships/new/).
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Banner Engineering | Electrical Engineer Intern | Plymouth, MN |  | Dec 8 | [Apply](https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2) |
+| Kroll Bond Rating Agency | Quantitative Modeling Intern | NYC |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002) |
+| [National Life](https://internscout.org/internships/at/national-life/) | Data Science Intern - Summer 2027 | Montpelier, VT +1 |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009) |
+| Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel, NJ +1 |  | Dec 8 | [Apply](https://go.vansh.nyc/1UY) |
+| Innovative Defense Technologies | Tactical Software Engineer Intern | Mt Laurel, NJ |  | Dec 8 | [Apply](https://go.vansh.nyc/1UX) |
+| [Samsung Semiconductor](https://internscout.org/internships/at/samsung-semiconductor/) | Generative AI Software Engineer Intern | San Jose, CA |  | Dec 8 | [Apply](https://go.vansh.nyc/1UO) |
 | [ViaSat](https://internscout.org/internships/at/viasat/) | Cybersecurity Software Engineer Intern | Carlsbad, CA |  | Dec 8 | [Apply](https://go.vansh.nyc/1UL) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Software Engineer Intern, Infrastructure Distributed Storage | San Jose, CA |  | Dec 8 | [Apply](https://go.vansh.nyc/1UD) |
 | [Synopsys](https://internscout.org/internships/at/synopsys/) | R&D Intern - AI-Driven FPGA | Sunnyvale, CA |  | Dec 8 | [Apply](https://synopsys.avature.net/careers/JobDetail/20005) |
 | Smartsheet Job Ads | Software Engineering Intern, Vsactual | Bellevue, WA |  | Dec 8 | [Apply](https://go.vansh.nyc/1UF) |
 | [Smartsheet](https://internscout.org/internships/at/smartsheet/) | Software Engineering Intern - Vsactual | Bellevue, WA |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760) |
+| [Medpace](https://internscout.org/internships/at/medpace/) | Software Development Co-Op - Summer 2027 | Cincinnati, Ohio +1 |  | Dec 8 | [Apply](https://careers.medpace.com/jobs/14082) |
+| [Haskell](https://internscout.org/internships/at/haskell/) | System Analytics Intern | Atlanta, GA |  | Dec 8 | [Apply](https://go.vansh.nyc/1UR) |
+| Marmon Holdings | AI Development Intern - Data Services | Chicago, IL |  | Dec 8 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1) |
+| [Paccar](https://internscout.org/internships/at/paccar/) | Summer Internship 2027 - Materials Analysis | Mount Vernon, WA | \$25.00/hour | Dec 8 | [Apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Materials-Analysis-WA-98273-9671/1464372233/) |
+| [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Accounts Payable/Receivable Internship | Niles, Illinois | Paid | Dec 8 | [Apply](https://jobportal.reyescocacola.com/jobs/42965) |
+| [S&C Electric Company](https://internscout.org/internships/at/s-c-electric-company/) | Health & Safety Intern | Chicago, IL | \$22 - 30 per hour | Dec 8 | [Apply](https://ejia.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/107376) |
+| [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Accounts Payable/Receivable Internship | Niles, Illinois | Paid | Dec 8 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/42965) |
+| [International](https://internscout.org/internships/at/international/) | IT Security Intern | Lisle, Illinois | \$27–\$32 per hour | Dec 8 | [Apply](https://careers.international.com/jobs/60661) |
+| [WSP](https://internscout.org/internships/at/wsp/) | Civil Engineering Students - Summer 2027 | Edmonton, AB, Canada +1 |  | Dec 8 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99748) |
+| [Stantec](https://internscout.org/internships/at/stantec/) | Structural Engineering Internship (Summer 2027) | Cincinnati, OH | Paid | Dec 8 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009203) |
+| Scotiabank | Global Banking and Markets - Global Analytic Financial Engineering (GAFE) Intern/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 8 | [Apply](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-%28GAFE%29-InternCo-op-Summer-2027-ON/608771917/) |
+| [WSP](https://internscout.org/internships/at/wsp/) | Traffic Engineering Intern- Summer 2027 | Virginia Beach, VA | Paid | Dec 8 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100511) |
+| OCLC | Software Engineer Intern | Dublin, OH |  | Dec 8 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996) |
+| [WSP](https://internscout.org/internships/at/wsp/) | Stagiaire en caractérisation et réhabilitation de terrain contaminé - été 2027 | Montreal, QC, Canada |  | Dec 8 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100861) |
+| [International](https://internscout.org/internships/at/international/) | AI/ML Intern | Lisle, Illinois +1 | \$27–\$32 per hour | Dec 8 | [Apply](https://careers.international.com/jobs/60456) |
+| [Withum](https://internscout.org/internships/at/withum/) | 2027 Investment Banking Summer Analyst | San Diego | \$25-\$30 per hour | Dec 8 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/San-Diego/Investment-Banking-Summer-Internship_JR-100738) |
+| Marmon Holdings | ERP Data Reporting Intern | Chicago, IL |  | Dec 8 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1) |
+| ConocoPhillips | Information Technology Intern | Bartlesville, OK +2 |  | Dec 8 | [Apply](https://go.vansh.nyc/1UQ) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | Sacramento, California | \$30.00/hr | Dec 8 | [Apply](https://careers.kimley-horn.com/jobs/30988) |
 | Department of Housing and Urban Development Headquarters | Student Volunteer (Intern) | Anchorage, Alaska +63 |  | Dec 8 | [Apply](https://www.usajobs.gov:443/job/895539200) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Transportation Planning Intern | Oakland, California | \$33.00/hr | Dec 8 | [Apply](https://careers.kimley-horn.com/jobs/31846) |
 | [Panasonic Holdings](https://internscout.org/internships/at/panasonic-holdings/) | HR Intern | Sparks, Nevada |  | Dec 8 | [Apply](https://careers.na.panasonic.com/jobs/54989) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Digital 2027 Summer Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Digital-2027-Summer-Intern_JR-129823) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Legislative 2027 Summer Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Legislative-2027-Summer-Intern_JR-129799) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Delivery 2027 Summer Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Delivery-2027-Summer-Intern_JR-129770) |
-| Torch Technologies | Electrical Engineering Intern – Summer 2027 – Returning Interns Only | Huntsville, AL |  | Dec 8 | [Apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2255) |
-| [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Phoenix, AZ - Credit Intelligence | Phoenix, AZ | Paid | Dec 8 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---Credit-Intelligence_R13708) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | First Lady's 2027 Summer Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/First-Lady-s-2027-Summer-Intern_JR-129794) |
-| [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Phoenix, AZ - Investor Relations | Phoenix, AZ | Paid | Dec 8 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---Investor-Relations_R13758) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Mountain Area Field Biologist Intern | Buncombe County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Buncombe-County-NC/Mountain-Area-Field-Biologist-Intern_JR-129965) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Wildlife Conservation Program Evaluation Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Wildlife-Conservation-Program-Evaluation-Intern_JR-129649) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Energy & Infrastructure Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Energy---Infrastructure-Intern_JR-129893) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | NCcareers.org Communications Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/NCcareersorg-Communications-Intern_JR-129896) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Economic Research Intern | Wake County, NC +1 | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Economic-Research-Intern_JR-129894) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | General Counsel 2027 Summer Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/General-Counsel-2027-Summer-Intern_JR-129795) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Human Resources Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Human-Resources-Intern_JR-129864) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Workforce Development Policy Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Workforce-Development-Policy-Intern_JR-129771) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Living Conservatory and Arthropod Zoo Internship | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Living-Conservatory-and-Arthropod-Zoo-Internship_JR-129748-1) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Summer Legal Intern | Wake County Wake, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Summer-Legal-Intern_JR-129915) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Education Intern | Dare County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Dare-County-NC/Education-Intern_JR-129598) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Environmental Program Supervisor II Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Environmental-Program-Supervisor-II-Intern_JR-129746) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Commercial Fisheries Characterization Analyst Intern | Carteret County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Carteret-County-NC/Commercial-Fisheries-Characterization-Analyst-Intern_JR-129742) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Archaeological Conservation Intern | Pitt County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Pitt-County-NC/Archaeological-Conservation-Intern_JR-129873) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | American Indian Archival Access Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/American-Indian-Archival-Access-Intern_JR-129663) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Assessment and Management of Coastal Fisheries Resources on the Outer Banks Intern | Dare County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Dare-County-NC/Assessment-and-Management-of-Coastal-Fisheries-Resources-on-the-Outer-Banks-Intern_JR-129709) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Summer 2027 State Archives Preservation Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Summer-2027-State-Archives-Preservation-Intern_JR-129688) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Marine Fisheries Recreational Finfish Intern | Carteret County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Carteret-County-NC/Marine-Fisheries-Recreational-Finfish-Intern_JR-129702) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | OSHA Safety and Health Compliance Intern | Wake County, NC +1 | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/OSHA-Safety-and-Health-Compliance-Intern_JR-129594) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Groundwater Quality Data & Visualization Intern | Raleigh Wake, NC +1 |  | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Incarcerated Labor and the Creation of the NC Governor’s Mansion Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Incarcerated-Labor-and-the-Creation-of-the-NC-Governor-s-Mansion-Intern_JR-129677) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | RRO Environmental Specialist Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/RRO-Environmental-Specialist-Intern_JR-129754) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Curriculum Development for Wastewater Operators Intern | Raleigh Wake, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Curriculum-Development-for-Wastewater-Operators-Intern_JR-129719) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Summer Camp & Family Programs Intern | Dare County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Dare-County-NC/Summer-Camp---Family-Programs-Intern_JR-129655) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Shellfish Growing Area Management Researcher Intern | Carteret County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Carteret-County-NC/Shellfish-Growing-Area-Management-Researcher-Intern_JR-129730-1) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | County Records Processing Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/County-Records-Processing-Intern_JR-129693) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Town Creek Indian Mound Interpretation Plan Intern | Montgomery County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Montgomery-County-NC/Town-Creek-Indian-Mound-Interpretation-Plan-Intern_JR-129784) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Policy Research - Post- Closure Care for Solid Waste Management Facilities Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Policy-Research---Post--Closure-Care-for-Solid-Waste-Management-Facilities-Intern_JR-129728) |
-| Wells Fargo | 2027 COO Chief Administrative Office Summer Internship - Early Careers | CHARLOTTE, NC |  | Dec 8 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/XMLNAME-2027-COO-Chief-Administrative-Office-Summer-Internship---Early-Careers_R-556474) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Digital Exhibit Curation Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Digital-Exhibit-Curation-Intern_JR-129672) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Total Rewards in Human Resources Intern | Raleigh Wake, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Total-Rewards-in-Human-Resources-Intern_JR-129691) |
-| [Rabobank](https://internscout.org/internships/at/rabobank/) | GEM Summer Commodities Intern | New York, NY +1 | \$49.50/hour | Dec 8 | [Apply](https://wd3.myworkdaysite.com/recruiting/rabobank/jobs/job/New-York-NY/GEM-Summer-Commodities-Intern_JR_00146162) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Geographic Information System (GIS) Technician Intern | Wake County Wake, NC +1 |  | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | License Program Presales Customer Liaison Intern | Carteret County, NC +1 | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Carteret-County-NC/License-Program-Presales-Customer-Liaison-Intern_JR-129722) |
+| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Field Services Mechanical Engineering | Chattanooga, TN +1 | \$25.40 to \$29.00 per hour | Dec 8 | [Apply](https://careers.westinghousenuclear.com/job/Chattanooga-Summer-Intern-Field-Services-Mechanical-Engineering-TN-37401/1429252100/) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Sustainability Intern | Wake County Wake, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Sustainability-Intern_JR-129668) |
+| [Trace3](https://internscout.org/internships/at/trace3/) | Software Engineer Intern | Colorado Springs, CO |  | Dec 7 | [Apply](https://go.vansh.nyc/1Up) |
+| University of Phoenix | Application Engineer Intern | Remote |  | Dec 7 | [Apply](https://uop.avature.net/careers/JobDetail/26100) |
+| [Smartsheet](https://internscout.org/internships/at/smartsheet/) | Software Engineer Intern - Find Team | Bellevue, WA |  | Dec 7 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665) |
+| Smartsheet Job Ads | Software Engineer Intern, Find Team | Bellevue, WA |  | Dec 7 | [Apply](https://go.vansh.nyc/1UE) |
+| Financial Technology Partners | 2027 Special Executions Group Summer Analyst | New York | \$100,000/year | Dec 7 | [Apply](https://job-boards.greenhouse.io/financialtechnologypartners/jobs/8975523002) |
+| XPENG Motors | Research Scientist Intern, Foundation Models, World Models, and Closed-Loop RL | Santa Clara, CA |  | Dec 7 | [Apply](https://go.vansh.nyc/1Ul) |
+| MerQube | Financial Engineering Intern | NYC +1 |  | Dec 7 | [Apply](https://job-boards.greenhouse.io/merqube/jobs/4734604006) |
+| [Crusoe](https://internscout.org/internships/at/crusoe/) | Marketing Events Intern | San Francisco, CA - US +3 | \$30/hr | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/356ee00e-82a8-4b54-9a13-12f5adf25aca/application) |
+| Lanteris Space | Quality Engineering Intern, AI Integration & Data Analytics | San Jose, CA +1 |  | Dec 7 | [Apply](https://go.vansh.nyc/1Um) |
+| Veolia | Manufacturing Software Engineer Intern | Boulder, CO |  | Dec 7 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165849499) |
+| [Crusoe](https://internscout.org/internships/at/crusoe/) | Digital Design Intern | San Francisco, CA - US +1 | \$30/hr | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/904d72f0-abf2-4c83-9819-8deb52f9c8a8/application) |
+| [Crusoe](https://internscout.org/internships/at/crusoe/) | Communications Intern | San Francisco, CA - US +3 | \$30/hr | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d/application) |
+| [Nebo](https://internscout.org/internships/at/nebo/) | Full Stack Engineering Intern | Atlanta, GA |  | Dec 7 | [Apply](https://go.vansh.nyc/1Uf) |
+| [Parspec](https://internscout.org/internships/at/parspec/) | Application Engineer Intern | Hybrid - San Mateo, California +2 |  | Dec 7 | [Apply](https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application) |
+| AbbVie | RDQA External Partner Oversight Intern | North Chicago, IL |  | Dec 7 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017292445) |
 
 ## Accounting
 
-81 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/accounting.md) · [See all 188 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+89 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/accounting.md) · [See all 195 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Accounts Payable/Receivable Internship | Niles, Illinois | Paid | Dec 8 | [Apply](https://jobportal.reyescocacola.com/jobs/42965) |
+| [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Accounts Payable/Receivable Internship | Niles, Illinois | Paid | Dec 8 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/42965) |
+| [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | New York - Tax JD - Intern - Summer 2027 | NY-New York | \$29.25 - \$48.00 | Dec 7 | [Apply](https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/NY-New-York/New-York---Tax-JD---Intern---Summer-2027_6122612EIB-1) |
+| [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | Boston - Tax JD - Intern - Summer 2027 | MA-Boston |  | Dec 7 | [Apply](https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/MA-Boston/Boston---Tax-JD---Intern---Summer-2027_612262EIB-1) |
+| [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | Chicago - Tax JD - Intern - Summer 2027 | IL-Chicago | \$29.25 - \$48.00 | Dec 7 | [Apply](https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/IL-Chicago/Chicago---Tax-JD---Intern---Summer-2027_612263EIB-1) |
+| [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | San Francisco - Tax JD - Intern - Summer 2027 | CA-San Francisco |  | Dec 7 | [Apply](https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/CA-San-Francisco/San-Francisco---Tax-JD---Intern---Summer-2027_6122616EIB-1) |
+| [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | Sacramento - Tax JD - Intern - Summer 2027 | CA-Sacramento |  | Dec 7 | [Apply](https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/CA-Sacramento/Sacramento---Tax-JD---Intern---Summer-2027_6122615EIB-1) |
+| [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | Los Angeles - Tax JD - Intern - Summer 2027 | CA-Los Angeles |  | Dec 7 | [Apply](https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/CA-Los-Angeles/Los-Angeles---Tax-JD---Intern---Summer-2027_6122610EIB-1) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | Sudbury Office - Opportunities in Audit - Intern - Summer 2027 | Sudbury, Ontario, Canada | \$41,000 to \$65,000 | Dec 7 | [Apply](https://careers.kpmg.ca/jobs/41250) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Accounting Intern | Minneapolis, Minnesota | \$24/hr | Dec 2 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4528752009) |
-| PricewaterhouseCoopers (PwC) | Data Engineering Intern, State and Local Tax (SALT) | Rosemont, IL +5 |  | Dec 1 | [Apply](https://go.vansh.nyc/1NH) |
+| [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | Data Engineering Intern, State and Local Tax (SALT) | Rosemont, IL +5 |  | Dec 1 | [Apply](https://go.vansh.nyc/1NH) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Internal Audit Intern (Summer 2027) | Chicago, IL +1 | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547) |
 | Airbnb | Legal Intern, Tax | United States | \$48.00 per hour | Dec 1 | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
 | PricewaterhouseCoopers | Data Engineering Intern, State and Local Tax (SALT) | Rosemont, IL |  | Dec 1 | [Apply](https://go.vansh.nyc/1QZ) |
-| PricewaterhouseCoopers (PwC) | State and Local Tax Intern - Salt - Data Engineering | Houston, TX +5 |  | Dec 1 | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD) |
+| [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | State and Local Tax Intern - Salt - Data Engineering | Houston, TX +5 |  | Dec 1 | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Data Science Analyst Co-op Intern - Audit AI & Analytics | Toronto, ON, Canada +1 |  | Nov 30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932) |
-| [Crowe](https://internscout.org/internships/at/crowe/) | Audit Intern Summer 2027 | Chicago IL USA +22 | \$27.00 - \$42.00 per hour | Nov 26 | [Apply](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Audit-Intern-Summer-2027_R-51071) |
 | [OpenSesame](https://internscout.org/internships/at/opensesame/) | Accounting & Finance Internship - Summer 2027 | Remote | Paid | Nov 25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418223?gh_jid=8418223) |
+| [Crowe](https://internscout.org/internships/at/crowe/) | Audit Intern Summer 2027 | Chicago IL USA +22 | \$27.00 - \$42.00 per hour | Nov 25 | [Apply](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Audit-Intern-Summer-2027_R-51071) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Accounting AI Solution Engineer Intern | Canada +2 |  | Nov 25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Finance and Accounting | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Finance-and-Accounting-MD-21230/1434330100/) |
 | [PPL](https://internscout.org/internships/at/ppl/) | Rhode Island Energy - Summer 2027 Accounting or Finance Intern | Johnston, Rhode Island |  | Nov 24 | [Apply](https://careers.pplweb.com/jobs/16234) |
@@ -158,8 +166,8 @@ Star this repository to follow updates.
 | [Integration Innovation (i3)](https://internscout.org/internships/at/integration-innovation-i3/) | Accounting Summer Internship | Huntsville, Alabama |  | Nov 16 | [Apply](https://i3-corps.jibeapply.com/jobs/5590) |
 | [ICONIQ Capital](https://internscout.org/internships/at/iconiq-capital/) | 2027 Tax Intern | New York, New York | \$45 per hour | Nov 15 | [Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391969) |
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Accounting & Controllership Intern | New York, NY, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507797009) |
-| Realty Income | Accounting & Finance Intern - Multiple Opportunities | San Diego, California | \$21.00 – \$25.00 | Nov 14 | [Apply](https://realtyincome.wd108.myworkdayjobs.com/realty_income_careers/job/San-Diego-California/Accounting---Finance-Intern---Multiple-Opportunities_R-100332) |
 | [Schonfeld](https://internscout.org/internships/at/schonfeld/) | 2027 Compensation Accounting Intern | New York, New York, United States | \$100,000 | Nov 13 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8171705) |
+| Realty Income | Accounting & Finance Intern - Multiple Opportunities | San Diego, California | \$21.00 – \$25.00 | Nov 13 | [Apply](https://realtyincome.wd108.myworkdayjobs.com/realty_income_careers/job/San-Diego-California/Accounting---Finance-Intern---Multiple-Opportunities_R-100332) |
 | [HF Sinclair](https://internscout.org/internships/at/hf-sinclair/) | Accounting Intern | Dallas, TX |  | Nov 12 | [Apply](https://careers.hfsinclair.com/job/Dallas-Accounting-Intern-TX-75219/1430072000/) |
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Summer 2027: Accounting Intern (May through August) | Needham, MA, United States |  | Nov 10 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727347006) |
 | [GCM Grosvenor](https://internscout.org/internships/at/gcm-grosvenor/) | 2027 Fund Accounting Summer Intern | Chicago, Illinois, United States | \$65,000 | Nov 6 | [Apply](https://job-boards.greenhouse.io/gcmgrosvenor/jobs/7989281003) |
@@ -167,14 +175,6 @@ Star this repository to follow updates.
 | [Trilogy Health Services](https://internscout.org/internships/at/trilogy-health-services/) | Accounting Intern | Louisville, Kentucky | Paid | Oct 30 | [Apply](https://jobs.trilogyhs.com/jobs/213299) |
 | [Trilogy Health Services](https://internscout.org/internships/at/trilogy-health-services/) | Internal Audit - Intern | Louisville, Kentucky |  | Oct 30 | [Apply](https://jobs.trilogyhs.com/jobs/213295) |
 | First Citizens BancShares | 2027 Summer Intern – Enterprise Controls Assurance (Raleigh, NC) | Raleigh, North Carolina |  | Oct 27 | [Apply](https://firstcitizens.jibeapply.com/jobs/36259) |
-| Federal Home Loan Bank of Dallas | Accounting Tech Solutions Intern | Irving, TX |  | Oct 26 | [Apply](https://fhlb.wd1.myworkdayjobs.com/FHLB_Careers/job/Irving-TX/Accounting-Tech-Solutions-Intern_REQ-444) |
-| [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Audit Analytics Intern | Atlanta, GA |  | Oct 23 | [Apply](https://careers-ice.icims.com/jobs/14069/job?mobile=true&needsRedirect=false) |
-| [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Summer Internship Program 2027 - Audit Analytics Intern | Atlanta, Georgia +1 |  | Oct 23 | [Apply](https://ice.jibeapply.com/jobs/14069) |
-| [Scout Clean Energy](https://internscout.org/internships/at/scout-clean-energy/) | Accounting Intern - Summer 2027 | Boulder, Colorado | \$25-30/hour | Oct 7 | [Apply](https://apply.workable.com/j/DFBEEB7A59/apply) |
-| [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Tax Intern - Other Tax - Americas Tax Technology Group | Nashville, TN +3 |  | Oct 5 | [Apply](https://eyglobal.yello.co/jobs/yUI0hOKgEZ86mkIsV-EUdw?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
-| [The Aerospace Corporation](https://internscout.org/internships/at/aerospace-corporation/) | Software Engineering Intern - Software Tools and Assurance | El Segundo, CA |  | Sep 28 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Engineering-Grad-Intern_R016753) |
-| [Internal Revenue Service](https://internscout.org/internships/at/internal-revenue-service/) | Summer Intern (Legal Administrative Specialist) (Non-Tax) | Los Angeles, California +6 | \$65271 - \$100315 Per Year | Sep 28 | [Apply](https://www.usajobs.gov:443/job/886641800) |
-| [Kinder Morgan](https://internscout.org/internships/at/kinder-morgan/) | 2027 BOLT Intern- Human Resources (Payroll/Benefits) | HOUSTON, Texas |  | Sep 24 | [Apply](https://careers.kindermorgan.com/jobs/6310) |
 
 [Back to contents](#contents)
 
@@ -215,13 +215,14 @@ Star this repository to follow updates.
 
 ## Agriculture
 
-5 Summer 2027 roles, all of them below. [One page with all of them](fields/agriculture.md) · [See all 31 agriculture internships on InternScout](https://internscout.org/internships/agriculture/)
+6 Summer 2027 roles, all of them below. [One page with all of them](fields/agriculture.md) · [See all 32 agriculture internships on InternScout](https://internscout.org/internships/agriculture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Wildlife Conservation Program Evaluation Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Wildlife-Conservation-Program-Evaluation-Intern_JR-129649) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Archaeological Conservation Intern | Pitt County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Pitt-County-NC/Archaeological-Conservation-Intern_JR-129873) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Wildlife Conservation Program Evaluation Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Wildlife-Conservation-Program-Evaluation-Intern_JR-129649) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Archaeological Conservation Intern | Pitt County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Pitt-County-NC/Archaeological-Conservation-Intern_JR-129873) |
 | Ruekert & Mielke | Agricultural Engineering Student Intern (Summer 2027) | Madison, Wisconsin |  | Nov 20 | [Apply](https://ruekertmielke.bamboohr.com/careers/310) |
+| The Mosaic Company | Mosaic Biosciences Agronomy Co-Op/Intern – Summer 2027 | Remote |  | Nov 18 | [Apply](https://mosaic.wd5.myworkdayjobs.com/mosaic/job/Virtual---US/Co-op-Student-Admin_65109) |
 | [The Marzetti Company](https://internscout.org/internships/at/the-marzetti-company/) | R&D Innovation, Culinary and Sensory Intern - Summer 2027 | Lewis Center, Ohio |  | Sep 21 | [Apply](https://careers.marzetticompany.com/jobs/8082) |
 | [Hormel Foods](https://internscout.org/internships/at/hormel-foods/) | Food Safety & Quality Intern - Summer 2027 - Campus Recruiting (Multiple Locations) | Austin, MN +11 |  | Sep 4 | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35738) |
 
@@ -229,11 +230,10 @@ Star this repository to follow updates.
 
 ## Architecture
 
-69 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/architecture.md) · [See all 146 architecture internships on InternScout](https://internscout.org/internships/architecture/)
+67 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/architecture.md) · [See all 144 architecture internships on InternScout](https://internscout.org/internships/architecture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Thomas Day Architecture Story Map Intern | Caswell County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Caswell-County-NC/Thomas-Day-Architecture-Story-Map-Intern_JR-129866) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Engineering and Architecture) | Cedar Rapids, Iowa +5 | \$35749 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895494100) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architecture Intern | Salt Lake City, Utah |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/8218) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architecture Intern | Jacksonville, Florida |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/8171) |
@@ -241,6 +241,7 @@ Star this repository to follow updates.
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Landscape Architecture Intern | Jacksonville, Florida |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/8206) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architecture Intern | St. Louis, Missouri |  | Dec 7 | [Apply](https://careers.haskell.com/jobs/8205) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architecture Intern | St Paul, Minnesota |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/8173) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Thomas Day Architecture Story Map Intern | Caswell County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Caswell-County-NC/Thomas-Day-Architecture-Story-Map-Intern_JR-129866) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architectural Intern - Religious & Cultural | Salt Lake City, Utah |  | Dec 7 | [Apply](https://careers.haskell.com/jobs/8212) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Landscape Architecture Intern | Atlanta, Georgia |  | Dec 7 | [Apply](https://careers.kimley-horn.com/jobs/24822) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Landscape Architecture Intern | Oakland, California | \$31.00/hr | Dec 3 | [Apply](https://careers.kimley-horn.com/jobs/30922) |
@@ -263,8 +264,6 @@ Star this repository to follow updates.
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern-Naval Architecture Engineering | Pascagoula, Mississippi |  | Nov 12 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-NAVAL-ARCHITECTURE-ENGINEERING-Miss/1430055600/) |
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Chip Architecture Intern | Boston, MA +1 |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5468924008) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Architectural Intern- Summer 2027 | New York, NY |  | Nov 11 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99181) |
-| [WSP](https://internscout.org/internships/at/wsp/) | Urban Planning Intern - Summer 2027 | New York, NY |  | Nov 6 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98916) |
-| [WSP](https://internscout.org/internships/at/wsp/) | Urban Planning Intern - Summer 2027 | South Jordan, UT |  | Nov 6 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98842) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Landscape Architecture Intern | Mobile, Alabama |  | Nov 4 | [Apply](https://careers.kimley-horn.com/jobs/24855) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Recommendation Architecture AI/ML Infrastructure Engineer Intern, Data-Arch-TikTok Live | San Jose, CA |  | Nov 1 | [Apply](https://go.vansh.nyc/18h) |
 | [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Learning Architecture and Design Intern | Torrance, California, United States | Paid | Oct 29 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393542008) |
@@ -273,6 +272,8 @@ Star this repository to follow updates.
 | [Adobe](https://internscout.org/internships/at/adobe/) | AI & Architecture Intern | San Jose, CA |  | Oct 19 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Landscape Architecture + Planning (Summer 2027) | New Haven, Connecticut, United States |  | Oct 16 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451447009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Landscape Architecture + Planning (Summer 2027) | Parsippany, NJ |  | Oct 16 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4438858009) |
+| [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Landscape Architecture + Planning (Summer 2027) | Boston, MA |  | Oct 16 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451484009) |
+| [Tenstorrent](https://internscout.org/internships/at/tenstorrent/) | Systems Intern, Validation, Software, Design, Architecture & Packaging | Austin, TX +1 |  | Oct 14 | [Apply](https://go.vansh.nyc/gg) |
 
 [Back to contents](#contents)
 
@@ -299,10 +300,10 @@ Star this repository to follow updates.
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Mountain Area Field Biologist Intern | Buncombe County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Buncombe-County-NC/Mountain-Area-Field-Biologist-Intern_JR-129965) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Field Biologist and GIS Mapping Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Field-Biologist-and-GIS-Mapping-Intern_JR-129879) |
 | [Bristol Myers Squibb](https://internscout.org/internships/at/bristol-myers-squibb/) | Deep Learning & Foundation Models for Drug Discovery Intern | Cambridge, MA |  | Dec 7 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297) |
 | [Bristol Myers Squibb](https://internscout.org/internships/at/bristol-myers-squibb/) | Data Science Intern - Data Science - Pharmacometric Programming | Cambridge, MA +1 |  | Dec 7 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Mountain Area Field Biologist Intern | Buncombe County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Buncombe-County-NC/Mountain-Area-Field-Biologist-Intern_JR-129965) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Field Biologist and GIS Mapping Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Field-Biologist-and-GIS-Mapping-Intern_JR-129879) |
 | AbbVie | Biologics Analytical R&D Intern - Multiple Teams | North Chicago, IL |  | Dec 2 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017189496) |
 | Genentech | Summer Intern - AI for Drug Discovery | NYC |  | Dec 2 | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Technical Marketing Engineering Intern, Digital Biology and Scientific Computing | Santa Clara, CA |  | Nov 21 | [Apply](https://go.vansh.nyc/1Gd) |
@@ -316,17 +317,16 @@ Star this repository to follow updates.
 
 ## Business
 
-28 Summer 2027 roles, all of them below. [One page with all of them](fields/business.md) · [See all 56 business internships on InternScout](https://internscout.org/internships/business/)
+27 Summer 2027 roles, all of them below. [One page with all of them](fields/business.md) · [See all 55 business internships on InternScout](https://internscout.org/internships/business/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Commercial Fisheries Characterization Analyst Intern | Carteret County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Carteret-County-NC/Commercial-Fisheries-Characterization-Analyst-Intern_JR-129742) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Commercial Fisheries Characterization Analyst Intern | Carteret County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Carteret-County-NC/Commercial-Fisheries-Characterization-Analyst-Intern_JR-129742) |
 | [Clyde Companies](https://internscout.org/internships/at/clyde-companies/) | Enterprise Business Solutions Intern | Lindon, UT |  | Dec 7 | [Apply](https://go.vansh.nyc/1TM) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Business Process Analyst Intern | Minneapolis, Minnesota | \$24/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4532425009) |
 | [JPMorgan Chase](https://internscout.org/internships/at/jpmorgan-chase/) | 2027 Business Transformation Internship - Emerging Talent Summer Experience Program | Columbus, OH |  | Dec 3 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812061) |
 | [Panasonic Holdings](https://internscout.org/internships/at/panasonic-holdings/) | Intern - Business Strategy | Bridgeton, Missouri |  | Dec 2 | [Apply](https://careers.na.panasonic.com/jobs/50680) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | Business Systems Intern | Rock Hill, SC |  | Nov 25 | [Apply](https://jobs.nucor.com/job/Rock-Hill-Business-Systems-Intern-SC-29730/1453767400/) |
-| Alexion | Business Partner Intern - Business Partner | Boston, MA |  | Nov 24 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Intern---Business-Partner_R-264992) |
 | [Cell Signaling Technology](https://internscout.org/internships/at/cell-signaling-technology/) | Commercial Internship | DANVERS, MA |  | Nov 22 | [Apply](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731457006) |
 | [GlobalFoundries](https://internscout.org/internships/at/globalfoundries/) | Tapeout Engineering Business Products & Engineering Intern | Austin, TX |  | Nov 17 | [Apply](https://go.vansh.nyc/1Bc) |
 | [Duetti](https://internscout.org/internships/at/duetti/) | 2027 Summer Internship (MBA) - Product | New York, NY +1 | Paid | Nov 16 | [Apply](https://jobs.lever.co/duetti/cbc1ad6f-ec3d-42d8-8a53-9cd2712787b2/apply) |
@@ -343,9 +343,9 @@ Star this repository to follow updates.
 | Franklin Electric | Global Business Strategy Development Intern | Fort Wayne, IN |  | Sep 23 | [Apply](https://franklin-electric.pinpointhq.com/en/postings/a8e0afdd-63ce-4817-aaca-056018010f06?ats=pinpointhq) |
 | Force Factor | Summer 2027 MBA Internship | Boston, MA. +1 |  | Sep 17 | [Apply](https://forcefactor.com/pages/job-openings?gh_jid=6199605004) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Commercial Business Solutions Intern (Baltimore, MD) | Baltimore, Maryland |  | Sep 9 | [Apply](https://jobs.constellationenergy.com/jobs/138773) |
+| [Honeywell](https://internscout.org/internships/at/honeywell/) | Business Management – Summer 2027 Intern | United States |  | Aug 27 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155593) |
 | Weatherford | USA - Weatherford Summer Business Internship | Houston, TX |  | Aug 12 | [Apply](https://fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/107149) |
 | [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Business Valuation Internship | Portland, ME | \$30 per hour | Dec 8, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4018/summer-2027-business-valuation-internship/job) |
-| Chatham Financial | 2027 Business Intern- Centennial, CO | Denver | \$30 hour | Dec 8 | [Apply](https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Denver/XMLNAME-2027-Business-Intern--Centennial--CO_R-100345) |
 | McKenney's Inc. | Summer 2027 Business Analysis Co-op | Atlanta, GA |  | Nov 17 | [Apply](https://mckenneys.applytojob.com/apply/hn8EBxQ2Er/Summer-2027-Business-Analysis-Coop) |
 | [AAR](https://internscout.org/internships/at/aar/) | Product Line Intern - Business & General Aviation | Chicago, Illinois | \$22/hr | Nov 16 | [Apply](https://aarcorp.taleo.net/careersection/aar_mobile/jobdetail.ftl?job=18992) |
 
@@ -353,7 +353,7 @@ Star this repository to follow updates.
 
 ## Chemical Engineering
 
-21 Summer 2027 roles, all of them below. [One page with all of them](fields/chemical-engineering.md) · [See all 52 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
+21 Summer 2027 roles, all of them below. [One page with all of them](fields/chemical-engineering.md) · [See all 54 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -375,7 +375,7 @@ Star this repository to follow updates.
 | [Stantec](https://internscout.org/internships/at/stantec/) | Process/Chemical Engineering Intern - Water (Summer 2027) | Alpharetta, GA |  | Oct 1 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008117) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Interns - Process Engineer - Whitehall, MI (Summer 2027) | Whitehall, MI |  | Sep 29 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119672) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Process Engineering Intern/Co-op - Buildings (Summer 2027) | Burlington, MA +1 |  | Sep 29 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008045) |
-| [Freeform](https://internscout.org/internships/at/freeform/) | Process Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) |  | Aug 19 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895787003) |
+| [Freeform](https://internscout.org/internships/at/freeform/) | Process Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) | \$30/hour | Aug 19 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895787003) |
 | [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Process Engineer (Summer 2027) | Nampa, ID |  | Oct 17 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Nampa-ID/Intern---Process-Engineer--Summer-2027-_R040433) |
 | Mondelez International | Manufacturing- Process Engineering Co-Op(For Naperville, IL Local Candidates Only) | Naperville, Illinois, United States | \$1,000 - \$1,300, | Sep 18 | [Apply](https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Naperville-Illinois-United-States/Manufacturing--Process-Engineering-Co-Op-For-Naperville--IL-Local-Candidates-Only-_R-176632) |
 
@@ -407,10 +407,13 @@ Star this repository to follow updates.
 
 ## Civil Engineering
 
-271 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/civil-engineering.md) · [See all 527 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
+273 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/civil-engineering.md) · [See all 526 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [WSP](https://internscout.org/internships/at/wsp/) | Civil Engineering Students - Summer 2027 | Edmonton, AB, Canada +1 |  | Dec 8 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99748) |
+| [Stantec](https://internscout.org/internships/at/stantec/) | Structural Engineering Internship (Summer 2027) | Cincinnati, OH | Paid | Dec 8 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009203) |
+| [WSP](https://internscout.org/internships/at/wsp/) | Traffic Engineering Intern- Summer 2027 | Virginia Beach, VA | Paid | Dec 8 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100511) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | Sacramento, California | \$30.00/hr | Dec 8 | [Apply](https://careers.kimley-horn.com/jobs/30988) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Structural Intern | Roseville, California | \$30.00/hr | Dec 7 | [Apply](https://careers.kimley-horn.com/jobs/31714) |
 | Tighe & Bond | Traffic / Transportation Engineering Internship - Roadway - Summer 2027 | Westfield, MA | \$21.00 | Dec 7 | [Apply](https://careers-tighebond.icims.com/jobs/1888/traffic---transportation-engineering-internship---roadway---summer-2027/job) |
@@ -435,35 +438,32 @@ Star this repository to follow updates.
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Community Development (Summer 2027) | Honolulu, HI |  | Dec 2 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009068) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | Franklin, Tennessee |  | Dec 2 | [Apply](https://careers.kimley-horn.com/jobs/24932) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | Memphis, Tennessee |  | Dec 2 | [Apply](https://careers.kimley-horn.com/jobs/24915) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Structural Engineering Intern \| Naperville, IL/Chicago, IL | Naperville, IL +1 | \$22.50–\$24.50 per hour | Dec 2 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Naperville-IL/Structural-Engineering-Intern---Naperville--IL_R-16480) |
-| City of Charlotte | Construction Inspection Internship | Charlotte-Mecklenburg Government Center, NC | \$21.50 - \$23.10 | Dec 1 | [Apply](https://charlottenc.wd12.myworkdayjobs.com/citgov/job/Charlotte-Mecklenburg-Government-Center/Construction-Inspection-Internship_JR104982) |
-| [Verdantas](https://internscout.org/internships/at/verdantas/) | Civil Engineer Intern | Wilmington DE | \$20.00 - \$22.00 | Dec 1 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Civil-Engineer-Intern_R-101317-1) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | Savannah, Georgia |  | Dec 1 | [Apply](https://careers.kimley-horn.com/jobs/24806) |
+| [IMEG](https://internscout.org/internships/at/imeg/) | Structural Engineering Intern \| Naperville, IL/Chicago, IL | Naperville, IL +1 | \$22.50–\$24.50 per hour | Dec 1 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Naperville-IL/Structural-Engineering-Intern---Naperville--IL_R-16480) |
+| City of Charlotte | Construction Inspection Internship | Charlotte-Mecklenburg Government Center, NC | \$21.50 - \$23.10 | Nov 30 | [Apply](https://charlottenc.wd12.myworkdayjobs.com/citgov/job/Charlotte-Mecklenburg-Government-Center/Construction-Inspection-Internship_JR104982) |
+| [Verdantas](https://internscout.org/internships/at/verdantas/) | Civil Engineer Intern | Wilmington DE | \$20.00 - \$22.00 | Nov 30 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Civil-Engineer-Intern_R-101317-1) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Site/Civil Engineering Intern | Daphne, AL |  | Nov 30 | [Apply](https://careers-dewberry.icims.com/jobs/17890/site-civil-engineering-intern/job) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Civil Engineering Intern - Summer 2027 | Irvine, CA | \$24.76 - \$32.22 | Nov 30 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96186) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Water (Summer 2027) | Phoenix, AZ |  | Nov 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008990) |
-| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Civil / Structural Engineering | Rock Hill, SC | \$25.40 to \$29.00 per hour | Nov 26 | [Apply](https://careers.westinghousenuclear.com/job/Rock-Hill-Summer-Intern-Civil-Structural-Engineering-SC-29730/1425159200/) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Bridge Inspection Intern- Summer 2027 | Baltimore, MD | Paid | Nov 25 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99738) |
 | [M/I Homes](https://internscout.org/internships/at/m-i-homes/) | Construction Internship - Columbus Summer 2027 | Columbus, Ohio |  | Nov 24 | [Apply](https://apply.workable.com/j/D2155C8742/apply) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Construction Management Intern | Rancho Cordova, CA | \$18.75/hour | Nov 23 | [Apply](https://careers-dewberry.icims.com/jobs/17428/construction-management-intern/job) |
 | [Clyde Companies](https://internscout.org/internships/at/clyde-companies/) | Construction Intern | Orem, Utah | Paid | Nov 23 | [Apply](https://careers.clydeinc.com/jobs/23976) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | Austin, Texas |  | Nov 19 | [Apply](https://careers.kimley-horn.com/jobs/24774) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Infrastructure (Summer 2027) | Charleston, SC |  | Nov 19 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008995) |
-| [WSP](https://internscout.org/internships/at/wsp/) | Civil Engineering Intern- Summer 2027 | Cincinnati, OH |  | Nov 19 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99798) |
-| [WSP](https://internscout.org/internships/at/wsp/) | Civil Engineering Intern- Summer 2027 | Onalaska, WI |  | Nov 19 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99676) |
 
 [Back to contents](#contents)
 
 ## Communications
 
-26 Summer 2027 roles, all of them below. [One page with all of them](fields/communications.md) · [See all 83 communications internships on InternScout](https://internscout.org/internships/communications/)
+29 Summer 2027 roles, all of them below. [One page with all of them](fields/communications.md) · [See all 81 communications internships on InternScout](https://internscout.org/internships/communications/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | NCcareers.org Communications Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/NCcareersorg-Communications-Intern_JR-129896) |
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Communications Intern | San Francisco, CA - US +3 | \$30/hr | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d/application) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | NCcareers.org Communications Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/NCcareersorg-Communications-Intern_JR-129896) |
 | [Corning](https://internscout.org/internships/at/corning/) | R&D Intern, Optical Communications Development - Summer 2027 | Corning, NY | \$1,635.00 - \$3,185.00 | Dec 5 | [Apply](https://corningjobs.corning.com/job/Corning-R&D-Intern%2C-Optical-Communications-Development-Summer-2027-NY-14831/1448753800/) |
-| [Tapestry](https://internscout.org/internships/at/tapestry/) | Summer Corporate Communications, Talent Acquisition, & Human Resources Internship | New York, New York, USA (Corporate Headquarters) | \$20/hour | Dec 4 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Corporate-Communications--Talent-Acquisition---Human-Resources-Internship_JR20955) |
+| [Tapestry](https://internscout.org/internships/at/tapestry/) | Summer Corporate Communications, Talent Acquisition, & Human Resources Internship | New York, New York, USA (Corporate Headquarters) | \$20/hour | Dec 3 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Corporate-Communications--Talent-Acquisition---Human-Resources-Internship_JR20955) |
 | [General Dynamics Information Technology](https://internscout.org/internships/at/general-dynamics-information-technology/) | Technical Writer / Data Analytics Analyst Intern | Bossier City, LA |  | Dec 3 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Internal Communications Intern (Summer 2027) | New York, NY | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429) |
 | [International](https://internscout.org/internships/at/international/) | Communications Intern | Lisle, Illinois | \$27–\$32 per hour | Dec 1 | [Apply](https://careers.international.com/jobs/62111) |
@@ -473,6 +473,7 @@ Star this repository to follow updates.
 | [DTCC](https://internscout.org/internships/at/dtcc/) | Marketing & Communications Intern \[2027 Internship Program\] | Jersey City, NJ |  | Nov 20 | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215290) |
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, Public & Media Relations (Summer 2027) | Atlanta, GA | \$18.40 per hour | Nov 19 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8954805002) |
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Brand and Communications - Summer 2027 Intern | New York, New York, United States | \$43.50 per hour | Nov 19 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8949799002) |
+| [L3Harris Technologies](https://internscout.org/internships/at/l3harris-technologies/) | Intern, Communications | Huntsville, AL |  | Nov 18 | [Apply](https://jobs.l3harris.com/job/Huntsville-Intern%2C-Communications-AL-35806/1451657100/) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Marketing Communications Intern | Kirkland, WA | Paid | Nov 18 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Marketing-Communications-Intern-WA-98033/1449526133/) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern - Communications | Pascagoula, Mississippi |  | Nov 12 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-COMMUNICATIONS-Miss/1430056000/) |
 | OTTO Engineering | Embedded Software Intern, Communications | Carpentersville, IL |  | Oct 30 | [Apply](https://go.vansh.nyc/122) |
@@ -484,6 +485,8 @@ Star this repository to follow updates.
 | [Mom's Meals](https://internscout.org/internships/at/mom-s-meals/) | Marketing Communications Intern | Ankeny, IA |  | Oct 14 | [Apply](https://jobs.lever.co/momsmeals/c5ce94ba-f7a4-4fad-bb91-c0c97355d534/apply) |
 | [Worthington Enterprises](https://internscout.org/internships/at/worthington-enterprises/) | Corporate Communications Intern | Columbus, OH |  | Oct 2 | [Apply](https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43366) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Communications Intern (Baltimore, MD) | Baltimore, Maryland |  | Sep 12 | [Apply](https://jobs.constellationenergy.com/jobs/138732) |
+| Hyster-Yale Materials Handling | Summer 2027 Human Resource & Communications Intern | HY US Greenville, NC (Headquarters) |  | Dec 8 | [Apply](https://hysteryale.wd1.myworkdayjobs.com/hyster-yalecareers/job/HY-US-Greenville-NC-Headquarters/Summer-2027-Human-Resource---Communications-Intern_R8537) |
+| Hyster-Yale Materials Handling | Summer 2027 Business Marketing & Communications Intern | HY US Greenville, NC (Headquarters) |  | Dec 8 | [Apply](https://hysteryale.wd1.myworkdayjobs.com/hyster-yalecareers/job/HY-US-Greenville-NC-Headquarters/Summer-2027-Business-Marketing---Communications-Intern_R8540) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Strategy & Operations, Corporate Communications | Boston, MA | \$23.00 – 27.00 | Dec 4 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Strategy---Operations--Corporate-Communications_REQ-31402) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Technical Writer Intern | Morristown, New Jersey | Paid | Nov 10 | [Apply](https://se.jibeapply.com/jobs/141894) |
 
@@ -491,7 +494,7 @@ Star this repository to follow updates.
 
 ## Consulting
 
-73 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/consulting.md) · [See all 118 consulting internships on InternScout](https://internscout.org/internships/consulting/)
+71 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/consulting.md) · [See all 116 consulting internships on InternScout](https://internscout.org/internships/consulting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -500,7 +503,6 @@ Star this repository to follow updates.
 | Lazard | 2027 Data Governance Summer Internship | New York +2 |  | Dec 4 | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Data Governance Intern | Atlanta, GA |  | Dec 4 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042) |
 | Chick-fil-A | Digital Transformation & Technology Business Analyst Intern, Summer 2027 | Atlanta, Georgia |  | Dec 4 | [Apply](https://careers.chick-fil-a.com/jobs/20559) |
-| [Withum](https://internscout.org/internships/at/withum/) | Valuation Consulting Summer Internship 2027 | Boston | \$25 to \$30 | Dec 3 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Boston/Valuation-Consulting-Summer-Internship-2027_JR-100529) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | Montréal Consultant, Internship (Summer '27) | Montreal, Quebec, Canada |  | Dec 3 | [Apply](https://careers.kpmg.ca/jobs/39007) |
 | Planview | Strategy Analyst Intern | Austin, Texas |  | Dec 3 | [Apply](https://careers.planview.com/jobs/5141) |
 | Klick | Associate Data Solutions Consultant Intern | Toronto, ON, Canada +1 |  | Dec 2 | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164669430) |
@@ -530,21 +532,23 @@ Star this repository to follow updates.
 | [Hunt Oil Company](https://internscout.org/internships/at/hunt-oil-company/) | IT Business Analyst Intern - Summer 2027 | Dallas, TX |  | Oct 30 | [Apply](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1100) |
 | [Highmark Health](https://internscout.org/internships/at/highmark-health/) | Enterprise Data Governance Intern | Pittsburgh, PA |  | Oct 26 | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Governance-enGen-Undergraduate-Internship_J289807) |
 | [Amazon](https://internscout.org/internships/at/amazon/) | Associate Delivery Consultant Intern - AWS Professional Services | Arlington County, Arlington, VA +1 |  | Oct 23 | [Apply](https://amazon.jobs/en/jobs/10585774/associate-delivery-consultant-intern-aws-professional-services) |
-| [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Summer Internship Program 2027 - Product Strategy Intern | Jacksonville, Florida |  | Oct 23 | [Apply](https://ice.jibeapply.com/jobs/14086) |
 | [Rivian](https://internscout.org/internships/at/rivian/) | Business and Administrative Intern - Strategy Analyst | Palo Alto, California | \$25.00hr | Oct 22 | [Apply](https://careers.rivian.com/jobs/34575) |
 | [Danaher Corporation](https://internscout.org/internships/at/danaher-corporation/) | CCM Data Governance Intern | Logan, UT |  | Oct 15 | [Apply](https://go.vansh.nyc/9F) |
 | [Danaher](https://internscout.org/internships/at/danaher-corporation/) | Data Governance Intern - CCM | Logan, UT |  | Oct 15 | [Apply](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Logan-Utah-United-States/CCM-Data-Governance---Intern-Summer-2027_R1318977) |
 | [Nissan](https://internscout.org/internships/at/nissan/) | Cross Car Line Feature Strategy Intern | Franklin, TN |  | Oct 15 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Cross-Car-Line-Feature-Strategy-Intern---Summer-2027---Franklin--TN_R00214296) |
+| [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce Governance | Seattle, WA |  | Oct 14 | [Apply](https://lifeattiktok.com/search/7694366551807265029) |
+| [The Toro Company](https://internscout.org/internships/at/the-toro-company/) | IT Business Analyst Intern, Ditch Witch | Perry, OK |  | Oct 13 | [Apply](https://go.vansh.nyc/8Q) |
 
 [Back to contents](#contents)
 
 ## Cybersecurity
 
-214 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/cybersecurity.md) · [See all 304 cybersecurity internships on InternScout](https://internscout.org/internships/cybersecurity/)
+215 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/cybersecurity.md) · [See all 307 cybersecurity internships on InternScout](https://internscout.org/internships/cybersecurity/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [ViaSat](https://internscout.org/internships/at/viasat/) | Cybersecurity Software Engineer Intern | Carlsbad, CA |  | Dec 8 | [Apply](https://go.vansh.nyc/1UL) |
+| [International](https://internscout.org/internships/at/international/) | IT Security Intern | Lisle, Illinois | \$27–\$32 per hour | Dec 8 | [Apply](https://careers.international.com/jobs/60661) |
 | HeartFlow | Information Security Analyst Intern | San Francisco, CA |  | Dec 7 | [Apply](https://go.vansh.nyc/1U4) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | Cyber Security Intern, Risk Services | Montreal, Canada |  | Dec 7 | [Apply](https://go.vansh.nyc/1TV) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | Cybersecurity Incident Response Intern | Montreal, Canada +1 |  | Dec 7 | [Apply](https://go.vansh.nyc/1TZ) |
@@ -567,7 +571,6 @@ Star this repository to follow updates.
 | Cryptic Vector | Cyber Engineering Intern | Atlanta, GA +4 |  | Dec 2 | [Apply](https://go.vansh.nyc/1Ss) |
 | Towne Family of Companies | Information Security Intern | Suffolk, VA |  | Dec 2 | [Apply](https://go.vansh.nyc/1Rc) |
 | Bank of China USA | Information/Cybersecurity Intern, ADC/RSD | New York, NY |  | Dec 2 | [Apply](https://go.vansh.nyc/1ON) |
-| [Royal Electric Company](https://internscout.org/internships/at/royal-electric-company/) | Cybersecurity Intern | Sacramento, CA |  | Dec 2 | [Apply](https://go.vansh.nyc/1OK) |
 | Proofpoint | Software Engineering Intern, Agentic Security | Sunnyvale, CA |  | Dec 1 | [Apply](https://go.vansh.nyc/1On) |
 | [Centene Corporation](https://internscout.org/internships/at/centene-corporation/) | Undergraduate Firewall Security Engineer Intern | Remote +1 |  | Dec 1 | [Apply](https://go.vansh.nyc/1O7) |
 | [Centene Corporation](https://internscout.org/internships/at/centene-corporation/) | Undergraduate AI Security & Security Architecture Intern | Remote +1 |  | Dec 1 | [Apply](https://go.vansh.nyc/1O8) |
@@ -578,24 +581,28 @@ Star this repository to follow updates.
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Enterprise Security Intern (Summer 2027) | Menlo Park, CA | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) |
 | Blue Cross and Blue Shield of Kansas | Cyber Security/IAM Intern | Topeka, KS |  | Dec 1 | [Apply](https://go.vansh.nyc/1Nd) |
 | Blue Cross and Blue Shield of Kansas | Cyber Security Intern | Topeka, KS |  | Dec 1 | [Apply](https://go.vansh.nyc/1Ne) |
+| [Royal Electric Company](https://internscout.org/internships/at/royal-electric-company/) | Cybersecurity Intern - Summer 2027 | Sacramento, California +1 | Paid | Dec 1 | [Apply](https://apply.workable.com/j/2DD909B4EE/apply) |
 | BMO | Junior Cybersecurity Intern | Toronto, Canada |  | Nov 30 | [Apply](https://go.vansh.nyc/1NZ) |
 | AT&T | Cybersecurity Intern | Middletown, NJ +2 |  | Nov 30 | [Apply](https://go.vansh.nyc/1MC) |
 | [Signet Jewelers](https://internscout.org/internships/at/signet-jewelers/) | Information Security Intern | Akron, OH |  | Nov 30 | [Apply](https://go.vansh.nyc/1MF) |
 | [Jabil](https://internscout.org/internships/at/jabil/) | Cybersecurity Incident Response (CIRT) Intern | St. Petersburg, FL +1 |  | Nov 30 | [Apply](https://go.vansh.nyc/1Ml) |
 | Nightwing | Cyber Engineering Intern | Greenville, SC |  | Nov 30 | [Apply](https://go.vansh.nyc/1Mj) |
-| [Panasonic Holdings](https://internscout.org/internships/at/panasonic-holdings/) | Security & Risk Intern | De Soto, Kansas |  | Nov 30 | [Apply](https://careers.na.panasonic.com/jobs/51294) |
 
 [Back to contents](#contents)
 
 ## Data Science and Analytics
 
-594 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/data-science.md) · [See all 972 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
+596 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/data-science.md) · [See all 972 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Groundwater Quality Data & Visualization Intern | Raleigh Wake, NC +1 |  | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687) |
+| [National Life](https://internscout.org/internships/at/national-life/) | Data Science Intern - Summer 2027 | Montpelier, VT +1 |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009) |
+| [Haskell](https://internscout.org/internships/at/haskell/) | System Analytics Intern | Atlanta, GA |  | Dec 8 | [Apply](https://go.vansh.nyc/1UR) |
+| Marmon Holdings | AI Development Intern - Data Services | Chicago, IL |  | Dec 8 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1) |
+| Marmon Holdings | ERP Data Reporting Intern | Chicago, IL |  | Dec 8 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1) |
 | Lanteris Space | Quality Engineering Intern, AI Integration & Data Analytics | San Jose, CA +1 |  | Dec 7 | [Apply](https://go.vansh.nyc/1Um) |
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Data Governance Intern - Engineering and Analytics | NYC +1 |  | Dec 7 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002) |
+| Takeda | Process Data Engineer Intern | Lexington, MA |  | Dec 7 | [Apply](https://go.vansh.nyc/1UP) |
 | [AeroVironment](https://internscout.org/internships/at/aerovironment/) | Data Analytics and Generative AI Intern | Simi Valley, CA |  | Dec 7 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513) |
 | [AeroVironment](https://internscout.org/internships/at/aerovironment/) | Data Analytics and GenAI Intern | Albuquerque, NM |  | Dec 7 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515) |
 | Northrop Grumman | AI and Data Analyst Intern | Falls Church, VA |  | Dec 7 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262) |
@@ -604,6 +611,7 @@ Star this repository to follow updates.
 | [Bristol Myers Squibb](https://internscout.org/internships/at/bristol-myers-squibb/) | Data Science Intern - Data Science - Pharmacometric Programming | Cambridge, MA +1 |  | Dec 7 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303) |
 | Underwriters Laboratories | Data Science Intern | Remote +1 |  | Dec 7 | [Apply](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Recovery Court Data Support Intern | North Carolina |  | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Recovery-Court-Data-Support_JR-129901) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Groundwater Quality Data & Visualization Intern | Raleigh Wake, NC +1 |  | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687) |
 | [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Summer Internship Program 2027 - Agentic AI Data Science Intern | Jacksonville, Florida +1 |  | Dec 7 | [Apply](https://ice.jibeapply.com/jobs/14070) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 System Analytics Intern | Atlanta, Georgia |  | Dec 7 | [Apply](https://careers.haskell.com/jobs/8219) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Analytics Internship (Wisconsin Health Plan)-Freshman Or Sophomore | WI +1 |  | Dec 7 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040143) |
@@ -628,17 +636,12 @@ Star this repository to follow updates.
 | Lazard | 2027 Data Governance Summer Internship | New York +2 |  | Dec 4 | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894) |
 | Parsons | Data Science Intern | Huntsville, AL |  | Dec 4 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304) |
 | Skanska | Data Intern | Charlotte, NC |  | Dec 4 | [Apply](https://go.vansh.nyc/1SZ) |
-| [RaceTrac](https://internscout.org/internships/at/racetrac/) | Data Governance Intern | Atlanta, GA |  | Dec 4 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042) |
-| [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Quality Analytics Internship (Massachusetts) – Summer 2027 (Undergraduate) | United States |  | Dec 4 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040154) |
-| [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Electronic Data Interchange Intern(Remote) – Summer 2027 (Undergraduate) | United States +1 |  | Dec 4 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040156) |
-| [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Data Science Intern | Irvine, CA +1 |  | Dec 3 | [Apply](https://go.vansh.nyc/1RT) |
-| Tolmar | MF Data Analytics and Digital Transformation Intern | Windsor, CO |  | Dec 3 | [Apply](https://go.vansh.nyc/1Su) |
 
 [Back to contents](#contents)
 
 ## Design
 
-60 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/design.md) · [See all 137 design internships on InternScout](https://internscout.org/internships/design/)
+57 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/design.md) · [See all 132 design internships on InternScout](https://internscout.org/internships/design/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -655,6 +658,7 @@ Star this repository to follow updates.
 | [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \| Graphic Designer - Lifeway Kids | Remote | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27225/summer-internship-%7c-graphic-designer---lifeway-kids/job) |
 | [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \| Graphic Designer - Books Marketing | Remote | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27224/summer-internship-%7c-graphic-designer---books-marketing/job) |
 | AFL | Web Design/Development Intern | Duncan, SC |  | Nov 20 | [Apply](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=f8bbce67-bdc3-4356-8e17-d3b6b4e71a80) |
+| [State Farm](https://internscout.org/internships/at/state-farm/) | Summer 2027 Intern - Administrative Services - Designer | Bloomington, Illinois | \$24.00/hour | Nov 20 | [Apply](https://jobs.statefarm.com/jobs/46991) |
 | [Sigma Computing](https://internscout.org/internships/at/sigma-computing/) | Product Design Graduate Intern (Summer 2027) | San Francisco, CA | \$50.00 per hour | Nov 18 | [Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/8208914003) |
 | [Zoox](https://internscout.org/internships/at/zoox/) | UX Designer Intern \[Summer 2027\] | Foster City, CA |  | Nov 17 | [Apply](https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93/apply) |
 | [Garmin](https://internscout.org/internships/at/garmin/) | Product Designer Intern | Olathe, Kansas |  | Nov 17 | [Apply](https://careers.garmin.com/jobs/22511) |
@@ -681,7 +685,6 @@ Star this repository to follow updates.
 | [Patreon](https://internscout.org/internships/at/patreon/) | Product Design Intern - Summer 2027 | New York +4 | Paid | Oct 20 | [Apply](https://jobs.ashbyhq.com/patreon/b492a008-4218-4ec8-91dc-0fb512027849/application) |
 | [Amplify](https://internscout.org/internships/at/amplify/) | Summer 2027: Product Design Intern | Remote |  | Oct 19 | [Apply](https://jobs.ashbyhq.com/amplify/0b593144-07c5-45be-b979-6c37879e6300/application) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | UI/UX Design Intern | Delaware, OH +2 |  | Oct 13 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20281371) |
-| [National Life](https://internscout.org/internships/at/national-life/) | Graphic Design Intern – Summer 2027 | Addison, TX +1 |  | Sep 28 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4404976009) |
 
 [Back to contents](#contents)
 
@@ -691,7 +694,7 @@ Star this repository to follow updates.
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Economic Research Intern | Wake County, NC +1 | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Economic-Research-Intern_JR-129894) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Economic Research Intern | Wake County, NC +1 | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Economic-Research-Intern_JR-129894) |
 | [Illumio](https://internscout.org/internships/at/illumio/) | Product Management Intern, Solution Economics | Sunnyvale, California - HQ +2 |  | Nov 23 | [Apply](https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101/application) |
 | [The Brattle Group](https://internscout.org/internships/at/the-brattle-group/) | Research Analyst Intern (Economics & Finance) - Summer 2027 | Chicago, Illinois, United States | \$1,850.00 per week | Nov 20 | [Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4757511005) |
 | [Amazon](https://internscout.org/internships/at/amazon/) | PhD Economics Intern - Finance, Macroeconomics, And Forecasting | Seattle, WA +3 |  | Oct 27 | [Apply](https://amazon.jobs/en/jobs/10590600/phd-economics-intern-finance-macroeconomics-and-forecasting-summer-2027) |
@@ -710,14 +713,14 @@ Star this repository to follow updates.
 
 ## Education
 
-36 Summer 2027 roles, all of them below. [One page with all of them](fields/education.md) · [See all 176 education internships on InternScout](https://internscout.org/internships/education/)
+36 Summer 2027 roles, all of them below. [One page with all of them](fields/education.md) · [See all 175 education internships on InternScout](https://internscout.org/internships/education/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Education Intern | Dare County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Dare-County-NC/Education-Intern_JR-129598) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Curriculum Development for Wastewater Operators Intern | Raleigh Wake, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Curriculum-Development-for-Wastewater-Operators-Intern_JR-129719) |
 | [Draper](https://internscout.org/internships/at/draper/) | Systems Integration & Test Intern | Cambridge, MA |  | Dec 7 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156) |
-| [University Corporation for Atmospheric Research](https://internscout.org/internships/at/university-corporation-for-atmospheric-research/) | 2027 NSF Unidata Student Intern | Boulder, CO +1 | \$23.41/hr | Dec 5 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Education Intern | Dare County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Dare-County-NC/Education-Intern_JR-129598) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Curriculum Development for Wastewater Operators Intern | Raleigh Wake, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Curriculum-Development-for-Wastewater-Operators-Intern_JR-129719) |
+| [University Corporation for Atmospheric Research](https://internscout.org/internships/at/university-corporation-for-atmospheric-research/) | Student Intern | Remote +1 |  | Dec 4 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1) |
 | [Draper](https://internscout.org/internships/at/draper/) | Machine Intelligence Intern | Cambridge, MA +3 |  | Dec 4 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212) |
 | [Atlantic Health System](https://internscout.org/internships/at/atlantic-health-system/) | Education & Service Excellence Intern | Morristown, NJ |  | Dec 3 | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34935) |
 | [Johns Hopkins Applied Physics Laboratory](https://internscout.org/internships/at/johns-hopkins-applied-physics-laboratory/) | 2027 Internship - Material Sciences | Laurel, Maryland | \$22.60 Hour | Dec 1 | [Apply](https://careers.jhuapl.edu/jobs/60857) |
@@ -755,15 +758,16 @@ Star this repository to follow updates.
 
 ## Electrical Engineering
 
-178 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/electrical-engineering.md) · [See all 384 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
+178 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/electrical-engineering.md) · [See all 383 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Torch Technologies | Electrical Engineering Intern – Summer 2027 – Returning Interns Only | Huntsville, AL |  | Dec 8 | [Apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2255) |
+| Banner Engineering | Electrical Engineer Intern | Plymouth, MN |  | Dec 8 | [Apply](https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2) |
 | [Austin Sensing Company](https://internscout.org/internships/at/austin-sensing-company/) | Electrical Engineering Intern | Austin, TX +1 | Paid | Dec 7 | [Apply](https://jobs.ashbyhq.com/austinsensing/b0945ce8-1064-40c1-9715-2ea9cee12e4f/application) |
 | Boston Dynamics | Platform Electrical Engineer Co-op | Waltham, MA |  | Dec 7 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465) |
 | [KLA](https://internscout.org/internships/at/kla/) | Electrical Engineer Intern | Milpitas, CA |  | Dec 7 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Electrical-Engineering-Intern_2643759) |
 | Firefly Aerospace | Electrical Engineer Intern | Cedar Park, TX |  | Dec 7 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493) |
+| Torch Technologies | Electrical Engineering Intern – Summer 2027 – Returning Interns Only | Huntsville, AL |  | Dec 7 | [Apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2255) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Electrical Engineering Intern | Charlotte, North Carolina |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/7138) |
 | [Zebra Technologies](https://internscout.org/internships/at/zebra-technologies/) | 2027 Summer Internship (US) - Electrical Engineer | Holtsville, New York |  | Dec 4 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer_JR103658) |
 | Coherent | Electrical Engineer Intern | Fremont, CA |  | Dec 4 | [Apply](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016423) |
@@ -774,19 +778,18 @@ Star this repository to follow updates.
 | [Jabil](https://internscout.org/internships/at/jabil/) | Software Engineer Intern - Power Electronics | St. Petersburg, FL |  | Dec 3 | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637) |
 | Moog | Electrical Engineer Intern - FPGA Design | East Aurora, NY |  | Dec 3 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering---FPGA-Design_R-26-21620) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Electrical Engineering Intern - Water (Summer 2027) | Phoenix, AZ |  | Dec 3 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007852) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Electrical Design Intern \| Madison, WI | Madison, WI | \$22.50 - \$24.50 per hour | Dec 3 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Madison-WI/Electrical-Engineering-Intern---Madison--WI_R-16460) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | 2027 June Co-op - Electrical Engineering, Hardware Test - 6382 | Seattle, WA, US +2 |  | Dec 2 | [Apply](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application) |
 | [Charter Manufacturing](https://internscout.org/internships/at/charter-manufacturing/) | Electrical Controls Engineer Intern (Summer 2027) | Charter Wire - 81st Street - Milwaukee, WI |  | Dec 2 | [Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Wire---81st-Street---Milwaukee-WI/Electrical-Controls-Engineer-Intern_R08114) |
 | Boston Dynamics | Electrical Engineer Co-op | Waltham, MA |  | Dec 2 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Electrical-Engineer-Co-Op_R3432) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering (Substation) Intern - Summer 2027 | Hailey, ID |  | Dec 2 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100501) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Electrical Engineering Intern | St. Louis, Missouri |  | Dec 2 | [Apply](https://careers.haskell.com/jobs/7242) |
+| [IMEG](https://internscout.org/internships/at/imeg/) | Electrical Design Intern \| Madison, WI | Madison, WI | \$22.50 - \$24.50 per hour | Dec 2 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Madison-WI/Electrical-Engineering-Intern---Madison--WI_R-16460) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Electrical Design Engineer Intern - Battery Electronics | Palo Alto, CA |  | Dec 1 | [Apply](https://www.tesla.com/careers/search/job/291586) |
 | [CACI](https://internscout.org/internships/at/caci/) | Digital Signal Processing Intern | Sterling, VA |  | Dec 1 | [Apply](https://go.vansh.nyc/1NI) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Electrical Validation Engineering Intern | Mount Vernon, WA |  | Nov 30 | [Apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/?ats=successfactors) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | NSMEM 2027 Electrical Summer Intern Program | Memphis, TN |  | Nov 30 | [Apply](https://jobs.nucor.com/job/Memphis-NSMEM-2027-Electrical-Summer-Intern-Program-TN-38109/1454609800/) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer Internship 2027 - Electrical Validation Engineer | Mount Vernon, WA | \$25.00/hour | Nov 30 | [Apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/) |
 | [Hershey](https://internscout.org/internships/at/hershey/) | Future Opportunities Electrical Controls Co-Op (Summer 2027) | Hershey, PA |  | Nov 29 | [Apply](https://careers.thehersheycompany.com/job/Hershey-Future-Opportunities-Electrical-Controls-Co-Op-%28Summer-2027%29-PA-17033/1436178400/) |
-| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern -Electrical Engineering | Rock Hill, SC | \$25.40 to \$29.00 per hour | Nov 26 | [Apply](https://careers.westinghousenuclear.com/job/Rock-Hill-Summer-Intern-Electrical-Engineering-SC-29730/1425168400/) |
 | [SambaNova Systems](https://internscout.org/internships/at/sambanova-systems/) | Physical Design Engineer Intern | Austin, TX +1 |  | Nov 25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271338004) |
 | [SambaNova](https://internscout.org/internships/at/sambanova/) | Physical Design Engineer Intern | Austin, TX +1 |  | Nov 25 | [Apply](https://go.vansh.nyc/1JK) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Electrical Engineering Intern - Buildings (Summer 2027) | Lynnwood, WA |  | Nov 25 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009013) |
@@ -797,34 +800,32 @@ Star this repository to follow updates.
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Power Electronics Control Engineer Intern, Summer 2027 | Newark, CA |  | Nov 20 | [Apply](https://lucidmotors.com/careers/search/5290949007?gh_jid=5290949007) |
 | [Pacific Fusion](https://internscout.org/internships/at/pacific-fusion/) | Summer 2027 Controls Electrical Engineer Internship | San Leandro, CA | Paid | Nov 20 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4505719009) |
 | Sierra Space | Electrical Engineering Intern - Electrical Engineering | Madison, WI +4 |  | Nov 20 | [Apply](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Electrical-Engineering_R26563-1) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Electrical Engineering Intern \| Independence, OH | Cleveland, OH | \$22.00/hour | Nov 20 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Cleveland-OH/Electrical-Engineering-Intern---Independence--OH_R-17031) |
+| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern -Electrical Engineering | Cranberry Township, PA +1 | \$25.40 to \$29.00 per hour | Nov 19 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Electrical-Engineering-PA-16066/1422604000/) |
 | Motorola Solutions | Electrical Engineer Intern | Plantation, FL |  | Nov 19 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Electrical-Engineering-Intern-Summer-2027_R70793-1) |
 
 [Back to contents](#contents)
 
 ## Engineering
 
-389 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/engineering.md) · [See all 950 engineering internships on InternScout](https://internscout.org/internships/engineering/)
+386 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/engineering.md) · [See all 941 engineering internships on InternScout](https://internscout.org/internships/engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [OATEY](https://internscout.org/internships/at/oatey/) | Reliability Engineering Intern | Omaha, NE (Manufacturing) |  | Dec 8 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Reliability-Engineering-Intern_R7315) |
 | University of Phoenix | Application Engineer Intern | Remote |  | Dec 7 | [Apply](https://uop.avature.net/careers/JobDetail/26100) |
 | MerQube | Financial Engineering Intern | NYC +1 |  | Dec 7 | [Apply](https://job-boards.greenhouse.io/merqube/jobs/4734604006) |
 | [Parspec](https://internscout.org/internships/at/parspec/) | Application Engineer Intern | Hybrid - San Mateo, California +2 |  | Dec 7 | [Apply](https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application) |
 | [Austin Sensing Company](https://internscout.org/internships/at/austin-sensing-company/) | R&D Special Projects Engineering Intern | Austin, TX +1 | Paid | Dec 7 | [Apply](https://jobs.ashbyhq.com/austinsensing/abaff9ac-1f80-49de-b56d-fd776b74e3e6/application) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Automation Engineering Intern (Summer 2027!) | Atlanta, Georgia | \$42.21 | Dec 7 | [Apply](https://careers.cdmsmith.com/jobs/7905) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Intern, Transmission Line Engineering - Summer 2027 - 8 Months | Toronto, ON, Canada |  | Dec 7 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100443) |
-| [OATEY](https://internscout.org/internships/at/oatey/) | Design Engineering Intern | Shakopee, MN (Manufacturing) | \$20.00 | Dec 5 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Shakopee-MN-Manufacturing/Design-Engineering-Intern_R7272) |
+| [OATEY](https://internscout.org/internships/at/oatey/) | Reliability Engineering Intern | Omaha, NE (Manufacturing) |  | Dec 7 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Reliability-Engineering-Intern_R7315) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA |  | Dec 4 | [Apply](https://www.tesla.com/careers/search/job/292179) |
-| HeartFlow | System Test Intern (Summer 2027) | San Francisco, California | \$45 to \$60 | Dec 4 | [Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6279613004) |
 | [Antares Nuclear](https://internscout.org/internships/at/antares-nuclear/) | Nuclear Engineering Intern (MS/PhD) - Summer 2027 | Los Angeles +1 |  | Dec 4 | [Apply](https://jobs.ashbyhq.com/Antares/749bf6f3-b376-4a5c-84d6-949691d194f8/application) |
 | [University Corporation for Atmospheric Research](https://internscout.org/internships/at/university-corporation-for-atmospheric-research/) | 2027 EOL Summer Undergraduate Program for Engineering Research (SUPER) Internship | Boulder, CO +1 | \$23.41 | Dec 4 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship_REQ-2026-254-1) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Bridge Engineering Intern, Summer 2027 | Louisville, KY |  | Dec 4 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310260) |
 | CareBridge | Engineering Graduate Intern | Indianapolis, IN +4 |  | Dec 4 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082-2) |
 | CareBridge | Engineering Intern | Indianapolis, IN +4 |  | Dec 4 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2) |
-| [University Corporation for Atmospheric Research](https://internscout.org/internships/at/university-corporation-for-atmospheric-research/) | 2027 EOL Summer Undergraduate Program for Engineering Research (SUPER) Internship - Benchmark Application Programming I… | Boulder, CO | \$23.41 | Dec 4 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2) |
 | United Launch Alliance | Weld Engineering Internship - Summer 2027 | Decatur, AL |  | Dec 4 | [Apply](https://jobs.ulalaunch.com/job/Decatur-Weld-Engineering-Internship-Summer-2027-AL-35601/1427397200/) |
+| [OATEY](https://internscout.org/internships/at/oatey/) | Design Engineering Intern | Shakopee, MN (Manufacturing) | \$20.00 | Dec 4 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Shakopee-MN-Manufacturing/Design-Engineering-Intern_R7272) |
 | [Starfish Space](https://internscout.org/internships/at/starfish-space/) | Guidance, Navigation and Control (GNC) Engineering Intern | Tukwila, Washington +1 | \$1,200/week | Dec 3 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/0ec96f1b-710f-4109-b08a-028defb755fe/application) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Launch Engineering Intern | Del Rio, TX |  | Dec 3 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120894) |
 | [Analog Devices](https://internscout.org/internships/at/analog-devices/) | Design Evaluation Engineer Intern - Summer 2027 | Wilmington, MA |  | Dec 3 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern---Summer-2027_R268555) |
@@ -848,28 +849,32 @@ Star this repository to follow updates.
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Engineering Intern Summer 2027 - HSC | Hampton, VA |  | Dec 2 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120814) |
 | [Skyworks](https://internscout.org/internships/at/skyworks/) | Component Engineering Co-op | Irvine, CA |  | Dec 1 | [Apply](https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1454901000/?ats=successfactors) |
 | UCAR - The University Corporation for Atmospheric Research | Undergraduate Program for Engineering Research (SUPER) Intern, EOL | Boulder, CO +1 |  | Dec 1 | [Apply](https://go.vansh.nyc/1RP) |
+| [ASML](https://internscout.org/internships/at/asml/) | Operational Efficiency Engineer Intern | San Diego, CA |  | Dec 1 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669) |
+| [Ralliant](https://internscout.org/internships/at/ralliant/) | Applications Engineering Intern (Summer 2027) | Beaverton, OR |  | Dec 1 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11313) |
 
 [Back to contents](#contents)
 
 ## Environmental Science and Engineering
 
-162 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/environmental.md) · [See all 318 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+164 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/environmental.md) · [See all 317 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Environmental Program Supervisor II Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Environmental-Program-Supervisor-II-Intern_JR-129746) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | OSHA Safety and Health Compliance Intern | Wake County, NC +1 | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/OSHA-Safety-and-Health-Compliance-Intern_JR-129594) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | RRO Environmental Specialist Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/RRO-Environmental-Specialist-Intern_JR-129754) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Geographic Information System (GIS) Technician Intern | Wake County Wake, NC +1 |  | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Environmental Science Intern | Wake County, NC +1 |  | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Environmental-Science-Intern_JR-129650) |
+| [S&C Electric Company](https://internscout.org/internships/at/s-c-electric-company/) | Health & Safety Intern | Chicago, IL | \$22 - 30 per hour | Dec 8 | [Apply](https://ejia.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/107376) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Sustainability Intern | Wake County Wake, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Sustainability-Intern_JR-129668) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Geographic Information System Intern | North Carolina |  | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Geographic-Information-System-GIS-Intern_JR-129706) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Environmental Program Supervisor II Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Environmental-Program-Supervisor-II-Intern_JR-129746) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Sustainability Intern | Jacksonville, Florida |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/6937) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | OSHA Safety and Health Compliance Intern | Wake County, NC +1 | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/OSHA-Safety-and-Health-Compliance-Intern_JR-129594) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | RRO Environmental Specialist Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/RRO-Environmental-Specialist-Intern_JR-129754) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Geographic Information System (GIS) Technician Intern | Wake County Wake, NC +1 |  | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Environmental Science Intern | Wake County, NC +1 |  | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Environmental-Science-Intern_JR-129650) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Environmental Intern (Summer 2027) | Farmington Hills, MI |  | Dec 3 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009181) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Archaeology Co-op Student – Environmental Services (Summer 2027) | Whitehorse, YT, Canada |  | Dec 3 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009160) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Surface Water Resources Co-op Student - Environmental Services (Summer 2027) – 4 or 8 Month Term | Whitehorse, YT, Canada |  | Dec 3 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009164) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Environmental Engineering Intern - Water Services (Summer 2027!) | Chicago, Illinois | \$38.72 | Dec 3 | [Apply](https://careers.cdmsmith.com/jobs/4794) |
-| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Environmental, Health & Safety (Summer 2027) | Neenah, WI |  | Dec 3 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Environmental--Health---Safety--Summer-2027-_R044184) |
 | [Olsson](https://internscout.org/internships/at/olsson/) | Student Internship - Environmental Sciences | Denver, CO | \$22.75 | Dec 2 | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5499141008) |
+| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Environmental, Health & Safety (Summer 2027) | Neenah, WI |  | Dec 2 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Environmental--Health---Safety--Summer-2027-_R044184) |
 | [Mortenson](https://internscout.org/internships/at/mortenson/) | Sustainability Intern - MPI | MN | Paid | Dec 1 | [Apply](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24191) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | EHS Specialist Intern | Keene, NH |  | Dec 1 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11174) |
 | [Corning](https://internscout.org/internships/at/corning/) | Environmental Health & Safety Intern - Summer 2027 | Wilmington, NC +2 | \$1,635.00 - \$3,185.00 | Dec 1 | [Apply](https://corningjobs.corning.com/job/Wilmington-Environmental-Health-&-Safety-Intern-Summer-2027-NC-28405/1454886600/) |
@@ -895,8 +900,6 @@ Star this repository to follow updates.
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Environmental Intern | Waltham, Massachusetts | \$20.00 | Nov 19 | [Apply](https://careers.trccompanies.com/jobs/29623) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Environmental Intern | Lowell, Massachusetts | \$20.00 | Nov 19 | [Apply](https://careers.trccompanies.com/jobs/29622) |
 | [Hershey](https://internscout.org/internships/at/hershey/) | Future Opportunity Intern Environmental Health & Safety - Reese Plant (Summer 2027) | Hershey, PA |  | Nov 19 | [Apply](https://careers.thehersheycompany.com/job/Hershey-Future-Opportunity-Intern-Environmental-Health-&-Safety-Reese-Plant-%28Summer-2027%29-PA-17033/1442458800/) |
-| [Stantec](https://internscout.org/internships/at/stantec/) | Civil/Environmental Engineering Co-op/Intern – Water (Summer 2027) | Richmond, VA +2 |  | Nov 17 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008928) |
-| [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Environmental Health & Safety Engineer Intern-Afton Texas | Afton, Texas |  | Nov 16 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6262681004) |
 
 [Back to contents](#contents)
 
@@ -921,20 +924,21 @@ Star this repository to follow updates.
 
 ## Finance
 
-195 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/finance.md) · [See all 337 finance internships on InternScout](https://internscout.org/internships/finance/)
+195 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/finance.md) · [See all 334 finance internships on InternScout](https://internscout.org/internships/finance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Phoenix, AZ - Credit Intelligence | Phoenix, AZ | Paid | Dec 8 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---Credit-Intelligence_R13708) |
-| [Rabobank](https://internscout.org/internships/at/rabobank/) | GEM Summer Commodities Intern | New York, NY +1 | \$49.50/hour | Dec 8 | [Apply](https://wd3.myworkdaysite.com/recruiting/rabobank/jobs/job/New-York-NY/GEM-Summer-Commodities-Intern_JR_00146162) |
-| Realty Income | Asset Management Intern | Phoenix, Arizona | \$21.00 - \$25.00 | Dec 8 | [Apply](https://realtyincome.wd108.myworkdayjobs.com/realty_income_careers/job/Phoenix-Arizona/Asset-Management-Intern_R-100338) |
+| Scotiabank | Global Banking and Markets - Global Analytic Financial Engineering (GAFE) Intern/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 8 | [Apply](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-%28GAFE%29-InternCo-op-Summer-2027-ON/608771917/) |
+| [Withum](https://internscout.org/internships/at/withum/) | 2027 Investment Banking Summer Analyst | San Diego | \$25-\$30 per hour | Dec 8 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/San-Diego/Investment-Banking-Summer-Internship_JR-100738) |
 | Financial Technology Partners | 2027 Special Executions Group Summer Analyst | New York | \$100,000/year | Dec 7 | [Apply](https://job-boards.greenhouse.io/financialtechnologypartners/jobs/8975523002) |
+| [Rabobank](https://internscout.org/internships/at/rabobank/) | GEM Summer Commodities Intern | New York, NY +1 | \$49.50/hour | Dec 7 | [Apply](https://wd3.myworkdaysite.com/recruiting/rabobank/jobs/job/New-York-NY/GEM-Summer-Commodities-Intern_JR_00146162) |
+| Realty Income | Asset Management Intern | Phoenix, Arizona | \$21.00 - \$25.00 | Dec 7 | [Apply](https://realtyincome.wd108.myworkdayjobs.com/realty_income_careers/job/Phoenix-Arizona/Asset-Management-Intern_R-100338) |
 | [Starfish Space](https://internscout.org/internships/at/starfish-space/) | Finance Intern | Tukwila, Washington +1 | Paid | Dec 5 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/d717d2d4-a0a4-4e11-922d-e81bfe7eaf19/application) |
 | [TerraPower](https://internscout.org/internships/at/terrapower/) | AI Developer Intern - Finance | Bellevue, WA |  | Dec 4 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) |
-| [Capital One](https://internscout.org/internships/at/capital-one/) | Intern, Financial Analyst - Summer 2027 (4 Month) | Toronto, ON | \$50,000 - \$75,000 | Dec 4 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Financial-Analyst---Summer-2027--4-Month-_R1006509) |
-| [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - San Diego, CA - Commercial Banking | San Diego, CA | \$21.50 | Dec 4 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/San-Diego-CA/Summer-2027-Internship---San-Diego--CA---Commercial-Banking_R14190) |
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Pre-Investments Technology Intern | NYC |  | Dec 3 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002) |
+| [Capital One](https://internscout.org/internships/at/capital-one/) | Intern, Financial Analyst - Summer 2027 (4 Month) | Toronto, ON | \$50,000 - \$75,000 | Dec 3 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Financial-Analyst---Summer-2027--4-Month-_R1006509) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Finance Intern - Corp FP&A (Summer 2027) | Westerville, OH |  | Dec 3 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20289931) |
+| [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - San Diego, CA - Commercial Banking | San Diego, CA | \$21.50 | Dec 3 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/San-Diego-CA/Summer-2027-Internship---San-Diego--CA---Commercial-Banking_R14190) |
 | [Staples](https://internscout.org/internships/at/staples/) | Software Engineer Intern - Enterprise Product & Pricing Platforms | Framingham, MA |  | Dec 2 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151) |
 | [Mom's Meals](https://internscout.org/internships/at/mom-s-meals/) | Finance Intern | Ankeny, IA |  | Dec 2 | [Apply](https://jobs.lever.co/momsmeals/5152eb2f-0035-4519-9756-7c8edf946161/apply) |
 | [Amplify](https://internscout.org/internships/at/amplify/) | Summer 2027: Finance Intern | Remote |  | Dec 1 | [Apply](https://jobs.ashbyhq.com/amplify/57fd7a69-c4d7-49c1-83e8-27414ab7f853/application) |
@@ -943,16 +947,16 @@ Star this repository to follow updates.
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Enterprise Risk Management Intern (Summer 2027) | Washington, DC | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Capital Markets Intern (Summer 2027) | New York, NY | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Corporate Treasury Operations Intern (Summer 2027) | New York, NY +1 | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835) |
-| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Product Solutions & Strategy: Financial Services | California - San Francisco | \$54 - \$57 per hour | Dec 1 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852) |
 | The Hartford | Model & AI Risk Management Intern | Hartford, CT |  | Dec 1 | [Apply](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Supply Chain Commodity Intern (Summer 2027) | Beaverton, OR |  | Dec 1 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11314) |
 | [State Street](https://internscout.org/internships/at/state-street/) | Enterprise Risk Management Intern - Centralized Modeling, Analytics and Operations | Boston, MA |  | Dec 1 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735) |
 | [State Street](https://internscout.org/internships/at/state-street/) | Enterprise Risk Management – Interest Rate Risk Intern | Boston, MA |  | Dec 1 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Interest-Rate-Risk-Internship---Summer-2027_R-801738) |
-| [Conning](https://internscout.org/internships/at/conning/) | Investment Data Analyst Intern (Summer 2027) | Hartford, CT |  | Dec 1 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Finance Intern | Minneapolis, Minnesota | \$24/hr | Nov 30 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4526676009) |
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Client Management, Wealth Managers - Summer 2027 Intern | New York, New York, United States | \$43.50 per hour | Nov 30 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8956525002) |
 | General Atlantic | 2027 Summer Analyst, Class of 2028, Wavebreak | New York - Park Avenue | \$4,580 | Nov 30 | [Apply](https://job-boards.greenhouse.io/generalatlantic/jobs/6274493004) |
+| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Product Solutions & Strategy: Financial Services | California - San Francisco | \$54 - \$57 per hour | Nov 30 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852-1) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Global Markets Technical Analyst Intern | New York, NY |  | Nov 30 | [Apply](https://go.vansh.nyc/1N1) |
+| [Conning](https://internscout.org/internships/at/conning/) | Investment Data Analyst Intern | Hartford, CT |  | Nov 30 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136) |
 | S&T Bank | Analytics Intern - Commercial Banking | United States |  | Nov 30 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801) |
 | S&T Bank | Analytics Intern - Consumer Banking | United States |  | Nov 30 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802) |
 | [Panasonic Holdings](https://internscout.org/internships/at/panasonic-holdings/) | Security & Risk Intern | De Soto, Kansas |  | Nov 30 | [Apply](https://careers.na.panasonic.com/jobs/51294) |
@@ -964,22 +968,21 @@ Star this repository to follow updates.
 | Principal Financial Group | Intern - Client Experience (Investment Ops) | Des Moines, Iowa | \$21 - \$21 / hour | Nov 24 | [Apply](https://careers.principal.com/jobs/56949) |
 | [PPL](https://internscout.org/internships/at/ppl/) | Rhode Island Energy - Summer 2027 Accounting or Finance Intern | Johnston, Rhode Island |  | Nov 24 | [Apply](https://careers.pplweb.com/jobs/16234) |
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Investment Due Diligence - Summer 2027 Intern | New York, New York, United States | \$43.50 per hour | Nov 23 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8959236002) |
-| [GoFundMe](https://internscout.org/internships/at/gofundme/) | Finance Intern, Summer 2027 | San Francisco, CA | \$30.00 | Nov 23 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8379980) |
 
 [Back to contents](#contents)
 
 ## Government and Public Policy
 
-41 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/government.md) · [See all 185 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+41 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/government.md) · [See all 183 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | Department of Housing and Urban Development Headquarters | Student Volunteer (Intern) | Anchorage, Alaska +63 |  | Dec 8 | [Apply](https://www.usajobs.gov:443/job/895539200) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Legislative 2027 Summer Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Legislative-2027-Summer-Intern_JR-129799) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Workforce Development Policy Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Workforce-Development-Policy-Intern_JR-129771) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Physical Science) | Cedar Rapids, Iowa +5 | \$36464 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895497600) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Administrative and Office Support) | Cedar Rapids, Iowa +5 | \$35048 - \$52915 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895496400) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Engineering and Architecture) | Cedar Rapids, Iowa +5 | \$35749 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895494100) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Legislative 2027 Summer Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Legislative-2027-Summer-Intern_JR-129799) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Workforce Development Policy Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Workforce-Development-Policy-Intern_JR-129771) |
 | Palantir | Forward Deployed Software Engineer Intern, US Government | Washington, DC |  | Dec 3 | [Apply](https://go.vansh.nyc/1PQ) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Government Affairs Intern (Summer 2027) | Washington, DC | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762) |
 | Arkbluecross | Federal Employee Program Developer Intern | Little Rock, AR |  | Nov 30 | [Apply](https://go.vansh.nyc/1Mx) |
@@ -1019,7 +1022,7 @@ Star this repository to follow updates.
 
 ## Hardware Engineering
 
-287 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/hardware-engineering.md) · [See all 663 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
+286 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/hardware-engineering.md) · [See all 667 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -1068,7 +1071,7 @@ Star this repository to follow updates.
 
 ## Health
 
-28 Summer 2027 roles, all of them below. [One page with all of them](fields/health.md) · [See all 139 health internships on InternScout](https://internscout.org/internships/health/)
+28 Summer 2027 roles, all of them below. [One page with all of them](fields/health.md) · [See all 142 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -1105,13 +1108,14 @@ Star this repository to follow updates.
 
 ## Hospitality
 
-67 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/hospitality.md) · [See all 104 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
+68 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/hospitality.md) · [See all 105 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Marketing Events Intern | San Francisco, CA - US +3 | \$30/hr | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/356ee00e-82a8-4b54-9a13-12f5adf25aca/application) |
-| [Mary Free Bed Rehabilitation Hospital](https://internscout.org/internships/at/mary-free-bed-rehabilitation-hospital/) | Foundation Events Intern - Summer 2027 Semester | Grand Rapids, MI | \$18/hour | Dec 5 | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Grand-Rapids-MI/Foundation-Events-Intern---Summer-2027-Semester_JB103637) |
+| [Mary Free Bed Rehabilitation Hospital](https://internscout.org/internships/at/mary-free-bed-rehabilitation-hospital/) | Foundation Events Intern - Summer 2027 Semester | Grand Rapids, MI | \$18/hour | Dec 4 | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Grand-Rapids-MI/Foundation-Events-Intern---Summer-2027-Semester_JB103637) |
 | [Windstar Cruises](https://internscout.org/internships/at/windstar-cruises/) | Summer 2027 Hospitality Internships - Yellowstone National Park, WY | Yellowstone National Park, Wyoming | Paid | Nov 30 | [Apply](https://xanterra.jibeapply.com/jobs/40116) |
+| [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Biomechanics | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Biomechanics-MD-21230/1434382000/) |
 | [Royal Caribbean Group](https://internscout.org/internships/at/royal-caribbean-group/) | Intern, Deployment Strategy (Summer 2027) | Miami, FL |  | Nov 25 | [Apply](https://jobs.royalcaribbeangroup.com/job/Miami-Intern%2C-Deployment-Strategy-%28Summer-2027%29-FL-33132/1453773400/) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Product Line Management | Baltimore, MD | \$23 per hour | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Product-Line-Management-MD-21230/1434387800/) |
 | [Royal Caribbean Group](https://internscout.org/internships/at/royal-caribbean-group/) | Intern, Newbuild Solutions (Summer 2027) | Miami, FL |  | Nov 18 | [Apply](https://jobs.royalcaribbeangroup.com/job/Miami-Intern%2C-Newbuild-Solutions-%28Summer-2027%29-FL-33132/1441986900/) |
@@ -1148,24 +1152,23 @@ Star this repository to follow updates.
 | [Lettuce Entertain You](https://internscout.org/internships/at/lettuce-entertain-you/) | Las Vegas Restaurant Management Internship Level 1 | Chicago, Illinois | \$15.00 | Sep 14 | [Apply](https://leye.jibeapply.com/jobs/2072) |
 | [Lettuce Entertain You](https://internscout.org/internships/at/lettuce-entertain-you/) | Chicago Culinary BOH Internship Level 1 | Chicago, Illinois | \$16.00 | Sep 14 | [Apply](https://leye.jibeapply.com/jobs/2140) |
 | [Lettuce Entertain You](https://internscout.org/internships/at/lettuce-entertain-you/) | Maryland Restaurant Management Internship Level 1 | Chicago, Illinois | \$15.00 | Sep 14 | [Apply](https://leye.jibeapply.com/jobs/2134) |
-| [Lettuce Entertain You](https://internscout.org/internships/at/lettuce-entertain-you/) | Austin Restaurant Management Internship Level 1 | Chicago, IL | \$20.00 /Hr | Sep 14 | [Apply](https://careers-leye.icims.com/jobs/2137/austin-restaurant-management-internship-level-1/job) |
 
 [Back to contents](#contents)
 
 ## Human Resources
 
-66 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/human-resources.md) · [See all 145 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
+68 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/human-resources.md) · [See all 148 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Panasonic Holdings](https://internscout.org/internships/at/panasonic-holdings/) | HR Intern | Sparks, Nevada |  | Dec 8 | [Apply](https://careers.na.panasonic.com/jobs/54989) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Human Resources Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Human-Resources-Intern_JR-129864) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Total Rewards in Human Resources Intern | Raleigh Wake, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Total-Rewards-in-Human-Resources-Intern_JR-129691) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Human Resources Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Human-Resources-Intern_JR-129864) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Total Rewards in Human Resources Intern | Raleigh Wake, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Total-Rewards-in-Human-Resources-Intern_JR-129691) |
 | [TerraPower](https://internscout.org/internships/at/terrapower/) | AI Developer Intern - HR Technology & Workforce Intelligence | Bellevue, WA |  | Dec 4 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009) |
 | [TerraPower](https://internscout.org/internships/at/terrapower/) | AI Developer Intern, HR Technology and Workforce Intelligence | Bellevue, WA |  | Dec 4 | [Apply](https://go.vansh.nyc/1SX) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Human Resources Business Partner Intern | Minneapolis, Minnesota | \$24/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4532981009) |
-| [Tapestry](https://internscout.org/internships/at/tapestry/) | Summer Corporate Communications, Talent Acquisition, & Human Resources Internship | New York, New York, USA (Corporate Headquarters) | \$20/hour | Dec 4 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Corporate-Communications--Talent-Acquisition---Human-Resources-Internship_JR20955) |
-| Republic Airways | Learning and Development Intern - Summer 2027 | Carmel Headquarters, IN | Paid | Dec 4 | [Apply](https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Carmel-Headquarters/Learning-and-Development-Intern---Summer-2027_JR-007956) |
+| [Tapestry](https://internscout.org/internships/at/tapestry/) | Summer Corporate Communications, Talent Acquisition, & Human Resources Internship | New York, New York, USA (Corporate Headquarters) | \$20/hour | Dec 3 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Corporate-Communications--Talent-Acquisition---Human-Resources-Internship_JR20955) |
+| Republic Airways | Learning and Development Intern - Summer 2027 | Carmel Headquarters, IN | Paid | Dec 3 | [Apply](https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Carmel-Headquarters/Learning-and-Development-Intern---Summer-2027_JR-007956) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Talent Acquisition Intern | Minneapolis, Minnesota | \$24/hr | Nov 30 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4526128009) |
 | [JPMorgan Chase](https://internscout.org/internships/at/jpmorgan-chase/) | 2027 Applied AI - HR CDAO - Summer Associate | New York, NY +1 |  | Nov 27 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806549) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Human Resources | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Human-Resources-MD-21230/1434321700/) |
@@ -1298,7 +1301,7 @@ Star this repository to follow updates.
 
 ## Lab Research
 
-22 Summer 2027 roles, all of them below. [One page with all of them](fields/lab-research.md) · [See all 88 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
+22 Summer 2027 roles, all of them below. [One page with all of them](fields/lab-research.md) · [See all 87 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -1308,8 +1311,8 @@ Star this repository to follow updates.
 | Genentech | Software Engineer Intern, Robotics Lab Automation | South San Francisco, CA |  | Nov 24 | [Apply](https://go.vansh.nyc/1KV) |
 | [FM Global](https://internscout.org/internships/at/fm-global/) | Summer Research Intern: Equipment Risk | Norwood, Massachusetts | \$26.00 to \$39.00 per hour | Nov 24 | [Apply](https://careers.fm.com/jobs/5217) |
 | [Cell Signaling Technology](https://internscout.org/internships/at/cell-signaling-technology/) | Lab Internship | DANVERS, MA |  | Nov 22 | [Apply](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4730880006) |
-| [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | AI Engineer Intern - Mission Innovation Lab (Summer 2027) | Pittsburgh, PA |  | Nov 17 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1) |
 | [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | AI Engineer Intern, Mission Innovation Lab | Pittsburgh, PA |  | Nov 16 | [Apply](https://go.vansh.nyc/1Az) |
+| [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | AI Engineer Intern - Mission Innovation Lab (Summer 2027) | Pittsburgh, PA |  | Nov 16 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1) |
 | [Hewlett Packard Enterprise](https://internscout.org/internships/at/hewlett-packard-enterprise/) | Research Associate Intern, Systems Architecture Lab | Milpitas, CA |  | Nov 12 | [Apply](https://go.vansh.nyc/1w1) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Research Scientist Intern - Video and Edge - Multimedia Lab | San Jose, CA |  | Oct 30 | [Apply](https://jobs.bytedance.com/en/position/7702155940239264005/detail) |
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Lab Chemist Intern - Summer 2027 | Waynoka, OK | Paid | Oct 30 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/168059) |
@@ -1329,18 +1332,17 @@ Star this repository to follow updates.
 
 ## Law and Legal
 
-88 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/law.md) · [See all 155 law and legal internships on InternScout](https://internscout.org/internships/law/)
+86 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/law.md) · [See all 149 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | General Counsel 2027 Summer Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/General-Counsel-2027-Summer-Intern_JR-129795) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Workforce Development Policy Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Workforce-Development-Policy-Intern_JR-129771) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Summer Legal Intern | Wake County Wake, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Summer-Legal-Intern_JR-129915) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | OSHA Safety and Health Compliance Intern | Wake County, NC +1 | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/OSHA-Safety-and-Health-Compliance-Intern_JR-129594) |
-| [OATEY](https://internscout.org/internships/at/oatey/) | Compliance Intern (Quality & EHSS) | Omaha, NE (Manufacturing) |  | Dec 8 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Compliance--Intern--Quality---EHSS-_R7305) |
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Legal Intern | Denver, CO - US +1 | \$45/hour | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/ffe60cf3-0ddc-4227-9f51-72794e36f4e6/application) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | General Counsel 2027 Summer Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/General-Counsel-2027-Summer-Intern_JR-129795) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Workforce Development Policy Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Workforce-Development-Policy-Intern_JR-129771) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | OSHA Safety and Health Compliance Intern | Wake County, NC +1 | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/OSHA-Safety-and-Health-Compliance-Intern_JR-129594) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | QC- Risk Services - Intern Governance, Risk and Compliance Services \| 2027 | Montreal, Quebec, Canada |  | Dec 7 | [Apply](https://careers.kpmg.ca/jobs/40393) |
-| Empower | Summer 2027 Intern – Compliance (Greenwood Village, CO) | CO Greenwood Village | \$22.00 - \$24.00 per hour | Dec 4 | [Apply](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Compliance--Greenwood-Village--CO-_R0063967) |
+| [OATEY](https://internscout.org/internships/at/oatey/) | Compliance Intern (Quality & EHSS) | Omaha, NE (Manufacturing) |  | Dec 7 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Compliance--Intern--Quality---EHSS-_R7305) |
+| Empower | Summer 2027 Intern – Compliance (Greenwood Village, CO) | CO Greenwood Village | \$22.00 - \$24.00 per hour | Dec 3 | [Apply](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Compliance--Greenwood-Village--CO-_R0063967) |
 | DEKA Research & Development | IP Law Internship- Summer 2027 | Manchester, NH |  | Dec 3 | [Apply](https://deka.applytojob.com/apply/7VSLIof3Fq/IP-Law-Internship-Summer-2027) |
 | [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Office of the General Counsel Legal Internship | Washington D.C. +1 | \$8,360 | Dec 3 | [Apply](https://brennancenter.applytojob.com/apply/i55jwcNz72/Summer-2027-Office-Of-The-General-Counsel-Legal-Internship) |
 | First Citizens BancShares | 2027 Summer Intern - Trust & Compliance (Raleigh, NC) | Raleigh, North Carolina |  | Dec 3 | [Apply](https://firstcitizens.jibeapply.com/jobs/39990) |
@@ -1371,18 +1373,23 @@ Star this repository to follow updates.
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Compliance Specialist Intern - Summer 2027 | Dugway, UT | Paid | Nov 9 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/168515) |
 | [Securities and Exchange Commission](https://internscout.org/internships/at/securities-and-exchange-commission/) | Summer 2027 SEC Scholars Legal Program- RO (1L, 2L, 3L, or LL.M.) (Volunteer) | Los Angeles, California +9 |  | Nov 9 | [Apply](https://www.usajobs.gov:443/job/891904500) |
 | [Securities and Exchange Commission](https://internscout.org/internships/at/securities-and-exchange-commission/) | Summer 2027 SEC Scholars Legal Program- HQ (1L, 2L, 3L, or LL.M.) (Volunteer) | Washington, District of Columbia |  | Nov 9 | [Apply](https://www.usajobs.gov:443/job/891903400) |
-| [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Trone Center for Justice and Equality | Remote/Hybrid- Washington D.C. |  | Nov 5 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8932353002) |
+| [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Trone Center for Justice and Equality | Remote/Hybrid- Washington D.C. | \$24/hour | Nov 5 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8932353002) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Software Engineer Intern, Global Payment - Risk & Compliance | San Jose, CA |  | Nov 1 | [Apply](https://go.vansh.nyc/14k) |
+| [Strada Education Foundation](https://internscout.org/internships/at/strada-education-foundation/) | Strada Education Foundation Internship: Policy Intern | Washington, DC | \$22.75/hour | Oct 28 | [Apply](https://jobs.lever.co/stradaeducation/a5d0b720-c67c-466d-829e-bd3cc72d1339/apply) |
 
 [Back to contents](#contents)
 
 ## Machine Learning and AI
 
-604 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/machine-learning-ai.md) · [See all 1,187 machine learning and AI internships on InternScout](https://internscout.org/internships/machine-learning-ai/)
+604 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/machine-learning-ai.md) · [See all 1,189 machine learning and AI internships on InternScout](https://internscout.org/internships/machine-learning-ai/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel, NJ +1 |  | Dec 8 | [Apply](https://go.vansh.nyc/1UY) |
+| [Samsung Semiconductor](https://internscout.org/internships/at/samsung-semiconductor/) | Generative AI Software Engineer Intern | San Jose, CA |  | Dec 8 | [Apply](https://go.vansh.nyc/1UO) |
 | [Synopsys](https://internscout.org/internships/at/synopsys/) | R&D Intern - AI-Driven FPGA | Sunnyvale, CA |  | Dec 8 | [Apply](https://synopsys.avature.net/careers/JobDetail/20005) |
+| Marmon Holdings | AI Development Intern - Data Services | Chicago, IL |  | Dec 8 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1) |
+| [International](https://internscout.org/internships/at/international/) | AI/ML Intern | Lisle, Illinois +1 | \$27–\$32 per hour | Dec 8 | [Apply](https://careers.international.com/jobs/60456) |
 | XPENG Motors | Research Scientist Intern, Foundation Models, World Models, and Closed-Loop RL | Santa Clara, CA |  | Dec 7 | [Apply](https://go.vansh.nyc/1Ul) |
 | Lanteris Space | Quality Engineering Intern, AI Integration & Data Analytics | San Jose, CA +1 |  | Dec 7 | [Apply](https://go.vansh.nyc/1Um) |
 | Intuitive Surgical | Computer Vision Engineer Intern | Sunnyvale, CA |  | Dec 7 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000165830379) |
@@ -1390,6 +1397,7 @@ Star this repository to follow updates.
 | [Smartsheet](https://internscout.org/internships/at/smartsheet/) | Product Management Intern - AI Experiences Team | Bellevue, WA |  | Dec 7 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) |
 | GRVTY | AI Scientist Intern | Cambridge, MA |  | Dec 7 | [Apply](https://go.vansh.nyc/1Ub) |
 | [Pinterest](https://internscout.org/internships/at/pinterest/) | Software Engineer Intern, AI Enablement | San Francisco, CA +1 |  | Dec 7 | [Apply](https://go.vansh.nyc/1U7) |
+| [FieldPulse](https://internscout.org/internships/at/fieldpulse/) | AI Product Manager Internship | Dallas, TX |  | Dec 7 | [Apply](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) |
 | [AeroVironment](https://internscout.org/internships/at/aerovironment/) | Data Analytics and Generative AI Intern | Simi Valley, CA |  | Dec 7 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513) |
 | [AeroVironment](https://internscout.org/internships/at/aerovironment/) | Data Analytics and GenAI Intern | Albuquerque, NM |  | Dec 7 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515) |
 | Northrop Grumman | AI and Data Analyst Intern | Falls Church, VA |  | Dec 7 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262) |
@@ -1417,34 +1425,28 @@ Star this repository to follow updates.
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | AI/ML Research Intern - Autonomous Agents | Markham, ON, Canada +1 |  | Dec 3 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722470696) |
 | The Andersons | AI Development Intern - Information Services | Maumee, OH |  | Dec 3 | [Apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472) |
 | Cambridge Associates | Data Science & AI Engineer Intern | Boston, MA |  | Dec 3 | [Apply](https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493) |
-| [Zebra Technologies](https://internscout.org/internships/at/zebra-technologies/) | Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing | Holtsville, NY |  | Dec 3 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933) |
-| [Waters Corporation](https://internscout.org/internships/at/waters-corporation/) | IT Intern, AI Center of Excellence | Milford, MA |  | Dec 3 | [Apply](https://uscareers-waters.icims.com/jobs/30398/2026-30398/job) |
-| [Idaho National Laboratory](https://internscout.org/internships/at/idaho-national-laboratory/) | Computational Science and AI/SI Intern | Idaho Falls, ID |  | Dec 3 | [Apply](https://go.vansh.nyc/1Rs) |
-| [Johns Hopkins Applied Physics Laboratory](https://internscout.org/internships/at/johns-hopkins-applied-physics-laboratory/) | 2027 Internship - Artificial Intelligence and Complex Systems | Laurel, Maryland +1 | \$22.60 Hour | Dec 3 | [Apply](https://careers.jhuapl.edu/jobs/60935) |
-| Lazard | 2027 AI Engineer Summer Internship | New York +2 |  | Dec 3 | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6606) |
 
 [Back to contents](#contents)
 
 ## Marketing
 
-143 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/marketing.md) · [See all 365 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+143 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/marketing.md) · [See all 357 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | NCcareers.org Communications Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/NCcareersorg-Communications-Intern_JR-129896) |
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Marketing Events Intern | San Francisco, CA - US +3 | \$30/hr | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/356ee00e-82a8-4b54-9a13-12f5adf25aca/application) |
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Content and Social Media Marketing Intern | San Francisco, CA - US +1 | \$30/hour | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/c73e5d49-fcc0-4a27-97aa-020183b9002c/application) |
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Communications Intern | San Francisco, CA - US +3 | \$30/hr | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d/application) |
 | [KnowBe4](https://internscout.org/internships/at/knowbe4/) | Brand Marketing Summer Internship (Hybrid) | Arlington, Virginia | Paid | Dec 7 | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8974960002) |
 | Iridium Communications | Product Management (Sales & Marketing) Intern | McLean, VA |  | Dec 7 | [Apply](https://go.vansh.nyc/1Uh) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | NCcareers.org Communications Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/NCcareersorg-Communications-Intern_JR-129896) |
 | [Corning](https://internscout.org/internships/at/corning/) | R&D Intern, Optical Communications Development - Summer 2027 | Corning, NY | \$1,635.00 - \$3,185.00 | Dec 5 | [Apply](https://corningjobs.corning.com/job/Corning-R&D-Intern%2C-Optical-Communications-Development-Summer-2027-NY-14831/1448753800/) |
 | Xometry | Marketing Analytics Intern | Lexington, KY +1 |  | Dec 4 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
-| [Tapestry](https://internscout.org/internships/at/tapestry/) | Summer Corporate Communications, Talent Acquisition, & Human Resources Internship | New York, New York, USA (Corporate Headquarters) | \$20/hour | Dec 4 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Corporate-Communications--Talent-Acquisition---Human-Resources-Internship_JR20955) |
-| [Tapestry](https://internscout.org/internships/at/tapestry/) | Summer Marketing Internship | New York, New York, USA (Corporate Headquarters) | \$20/hour | Dec 4 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Marketing-Internship_JR20970) |
 | Neighbor | Local Growth Intern – Marketing Operations (Part-Time, Full-Time in Summer) | Lehi, UT | Paid | Dec 3 | [Apply](https://jobs.lever.co/neighbor/9921fdd1-c773-430f-a8fc-4b2b1b409032/apply) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Product & Marketing Intern | Boston, MA +1 |  | Dec 3 | [Apply](https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us) |
 | Podium Automation | Sales & Marketing Intern (Summer 2027) | New York City +1 | Paid | Dec 3 | [Apply](https://jobs.ashbyhq.com/podium-automation/4a3dcaeb-a406-4942-922c-692c4fa346a0/application) |
-| [Atlantic Health System](https://internscout.org/internships/at/atlantic-health-system/) | Transformation & Consumer Insights Intern | Morristown, NJ |  | Dec 3 | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34934) |
+| [Tapestry](https://internscout.org/internships/at/tapestry/) | Summer Corporate Communications, Talent Acquisition, & Human Resources Internship | New York, New York, USA (Corporate Headquarters) | \$20/hour | Dec 3 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Corporate-Communications--Talent-Acquisition---Human-Resources-Internship_JR20955) |
+| [Tapestry](https://internscout.org/internships/at/tapestry/) | Summer Marketing Internship | New York, New York, USA (Corporate Headquarters) | \$20/hour | Dec 3 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Marketing-Internship_JR20970) |
 | 7-Eleven | Customer Insights Intern | Irving, TX |  | Dec 2 | [Apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Customer-Insights-Intern_R26_6025) |
 | JPL | Digital Marketing Intern (Summer 2027) | Harrisburg, PA |  | Dec 2 | [Apply](https://jpl.applytojob.com/apply/xrJ6FyLEGV/Digital-Marketing-Intern-Summer-2027) |
 | Revelyst | Marketing Analyst Intern | Irvine, CA |  | Dec 2 | [Apply](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1) |
@@ -1471,6 +1473,7 @@ Star this repository to follow updates.
 | [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \| PR Communications | Remote | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27223/summer-internship-%7c-pr-communications/job) |
 | [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \| NextGen Marketing | Remote | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27222/summer-internship-%7c-nextgen-marketing/job) |
 | [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \| Books Product Marketing | Remote | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27230/summer-internship-%7c-books-product-marketing/job) |
+| [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \| Women's Marketing | Remote | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27221/summer-internship-%7c-women%27s-marketing/job) |
 
 [Back to contents](#contents)
 
@@ -1487,7 +1490,7 @@ Star this repository to follow updates.
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Interns - Materials Engineer - Whitehall, MI (Summer 2027) | Whitehall, MI |  | Sep 29 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119675) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | PhD Intern - Materials Science (Summer 2027) | Somerville, MA |  | Sep 17 | [Apply](https://careers.formlabs.com/job/8212694/apply/?gh_jid=8212694) |
 | [Olsson](https://internscout.org/internships/at/olsson/) | Student Internship - Construction Materials Testing | Olathe, KS |  | Aug 25 | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5396195008) |
-| [Freeform](https://internscout.org/internships/at/freeform/) | Materials Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) +1 |  | Aug 19 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7907965003) |
+| [Freeform](https://internscout.org/internships/at/freeform/) | Materials Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) +1 | \$30/hour | Aug 19 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7907965003) |
 | [Kairos Power](https://internscout.org/internships/at/kairos-power/) | Chemical and Materials Engineering Internship - Summer 2027 | Alameda, CA +2 | Paid | Jul 22 | [Apply](https://job-boards.greenhouse.io/kairospower/jobs/6122803004) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Materials Engineering | Jersey City, New Jersey | \$18.07 to \$30.31 | Dec 4 | [Apply](https://jobs.jobvite.com/panynj/job/oxZ9Bfw0/apply) |
 
@@ -1495,7 +1498,7 @@ Star this repository to follow updates.
 
 ## Math
 
-7 Summer 2027 roles, all of them below. [One page with all of them](fields/math.md) · [See all 15 math internships on InternScout](https://internscout.org/internships/math/)
+7 Summer 2027 roles, all of them below. [One page with all of them](fields/math.md) · [See all 16 math internships on InternScout](https://internscout.org/internships/math/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -1511,11 +1514,11 @@ Star this repository to follow updates.
 
 ## Mechanical Engineering
 
-178 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/mechanical-engineering.md) · [See all 422 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
+176 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/mechanical-engineering.md) · [See all 412 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [OATEY](https://internscout.org/internships/at/oatey/) | Mechanical Engineering Intern | Omaha, NE (Manufacturing) |  | Dec 8 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Mechanical-Engineering-Intern_R7306-1) |
+| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Field Services Mechanical Engineering | Chattanooga, TN +1 | \$25.40 to \$29.00 per hour | Dec 8 | [Apply](https://careers.westinghousenuclear.com/job/Chattanooga-Summer-Intern-Field-Services-Mechanical-Engineering-TN-37401/1429252100/) |
 | Veolia | Manufacturing Software Engineer Intern | Boulder, CO |  | Dec 7 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165849499) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mechanical Engineering Co-op Student - Summer 2027 - 12-16 Months | Toronto, ON, Canada +1 |  | Dec 7 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009141) |
 | [ViaSat](https://internscout.org/internships/at/viasat/) | Mechanical Engineer Intern | Tempe, Arizona | \$20.91 - \$56.97 / hour | Dec 7 | [Apply](https://careers.viasat.com/jobs/11270) |
@@ -1523,6 +1526,7 @@ Star this repository to follow updates.
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Mechanical Engineering Intern | St. Louis, Missouri |  | Dec 7 | [Apply](https://careers.haskell.com/jobs/8216) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Mechanical Engineering Intern- Summer 2027 | Washington, DC | Paid | Dec 7 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100518) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Mechanical Engineering Intern | Frisco, Texas |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/8217) |
+| [OATEY](https://internscout.org/internships/at/oatey/) | Mechanical Engineering Intern | Omaha, NE (Manufacturing) |  | Dec 7 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Mechanical-Engineering-Intern_R7306-1) |
 | [Rivian and Volkswagen Group Technologies](https://internscout.org/internships/at/rivian-and-volkswagen-group-technologies/) | Mechanical Lab Engineering Intern (May/June - December 2027) | Palo Alto, California +2 |  | Dec 4 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61/application) |
 | [Peak Energy](https://internscout.org/internships/at/peak-energy/) | Mechanical Design Intern (Summer 2027) | Burlingame, California | \$35/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/peakenergy/jobs/5317339007) |
 | [Starfish Space](https://internscout.org/internships/at/starfish-space/) | Mechanical Engineering Intern | Tukwila, Washington +1 | \$1,200/week | Dec 3 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/9b4ba138-abe7-44a4-90e9-50fab227bd9d/application) |
@@ -1530,26 +1534,25 @@ Star this repository to follow updates.
 | [WSP](https://internscout.org/internships/at/wsp/) | Mechanical Engineering Intern - Summer 2027 | Milwaukee, WI | \$23.03 - \$29.96 | Dec 3 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/94617) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Mechanical Engineering Intern | Jacksonville, Florida |  | Dec 2 | [Apply](https://haskell.jibeapply.com/jobs/6916) |
 | Blue Robotics | Mechanical Design Co-op (Summer 2027) | Victoria, Canada | \$62,400 | Dec 2 | [Apply](https://ats.rippling.com/blue-robotics/jobs/7630c8c4-2dd7-4ff0-ad16-677db3ed7bd0) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Mechanical Engineering Intern \| Minneapolis, MN | Minneapolis, MN | \$22.00 - \$24.00 per hour | Dec 2 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Minneapolis-MN/Mechanical-Engineering-Intern---Minneapolis--MN_R-16463) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Manufacturing Test Engineering Intern | Houston, TX +2 |  | Dec 1 | [Apply](https://www.tesla.com/careers/search/job/291709) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Manufacturing Test and Engineering Software Intern - Manufacturing Test Engineering - Software | Palo Alto, CA +5 |  | Dec 1 | [Apply](https://www.tesla.com/careers/search/job/291706) |
+| [IMEG](https://internscout.org/internships/at/imeg/) | Mechanical Engineering Intern \| Minneapolis, MN | Minneapolis, MN | \$22.00 - \$24.00 per hour | Dec 1 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Minneapolis-MN/Mechanical-Engineering-Intern---Minneapolis--MN_R-16463) |
 | [Corning](https://internscout.org/internships/at/corning/) | Product Development Engineer Intern - Summer 2027 | Kennebunk, ME | \$1,635.00 - \$3,185.00 | Dec 1 | [Apply](https://corningjobs.corning.com/job/Kennebunk-Product-Development-Engineer-Intern-Summer-2027-ME-04043/1446890900/) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Mechanical Engineering Intern \| Columbus, OH | Columbus +2 | \$22.00–\$24.00 per hour | Dec 1 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Columbus--North-High-Street/Mechanical-Engineering-Intern---Columbus--OH_R-16494) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | NSMEM 2027 Mechanical Engineer Summer Intern | Memphis, TN |  | Nov 30 | [Apply](https://jobs.nucor.com/job/Memphis-NSMEM-2027-Mechanical-Engineer-Summer-Intern-TN-38109/1454609500/) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer Internship 2027 - Thermal Management Technician | Mount Vernon, WA | \$25.00/hour | Nov 30 | [Apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Thermal-Management-Technician-WA-98273-9671/1461904333/) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Process & Manufacturing Engineering Intern (Summer 2027) | Springfield, VA |  | Nov 30 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11308) |
+| [IMEG](https://internscout.org/internships/at/imeg/) | Mechanical Engineering Intern \| Columbus, OH | Columbus +2 | \$22.00–\$24.00 per hour | Nov 30 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Columbus--North-High-Street/Mechanical-Engineering-Intern---Columbus--OH_R-16494) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Reactor Core Thermal Hydraulic Design | Cranberry Township, PA | \$25.40 to \$29.00 per hour | Nov 26 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reactor-Core-Thermal-Hydraulic-Design-PA-16066/1444646300/) |
-| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Mechanical Engineering | Rock Hill, SC | \$25.40 to \$29.00 per hour | Nov 26 | [Apply](https://careers.westinghousenuclear.com/job/Rock-Hill-Summer-Intern-Mechanical-Engineering-SC-29730/1425166700/) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mechanical Engineering Intern - Buildings (Summer 2027) | Seattle, WA |  | Nov 25 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009026) |
 | [Apex Technology, Inc.](https://internscout.org/internships/at/apex-technology-inc/) | Mechanical Ground Systems Engineering Internship (Summer 2027) | Los Angeles +1 | \$100k | Nov 24 | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/e34724bd-0db2-4433-9352-7ad49d37e627/application) |
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Summer 2027 - Mechanical Engineering Internship | El Segundo, CA |  | Nov 20 | [Apply](https://jobs.lever.co/CesiumAstro/6bbaaee4-2d16-4fcf-89ba-f6791960a099/apply) |
 | [Pacific Fusion](https://internscout.org/internships/at/pacific-fusion/) | Summer 2027 Mechanical Engineering - Precision Positioning and Alignment Internship | San Leandro, CA | Paid | Nov 20 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4515017009) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Manufacturing Engineering Intern (Summer 2027) | Pelzer, SC |  | Nov 20 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279361) |
-| [WSP](https://internscout.org/internships/at/wsp/) | Mechanical Engineering Intern - Summer 2027 | Greenville, SC |  | Nov 20 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99351) |
 | [PTC](https://internscout.org/internships/at/ptc/) | Full-Stack Engineering Intern, Cloud Data Management (CAD) | Boston, MA |  | Nov 19 | [Apply](https://go.vansh.nyc/1EX) |
 | Scout Space | Mechanical Engineering Intern (Summer 2027) | Reston, VA | \$30/hour | Nov 19 | [Apply](https://job-boards.greenhouse.io/scoutspace/jobs/5489237008) |
 | [PTC](https://internscout.org/internships/at/ptc/) | Full-Stack Engineer Intern - Cloud Data Management - CAD | Boston, MA |  | Nov 19 | [Apply](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Mechanical Engineering Intern | Charlotte, North Carolina |  | Nov 19 | [Apply](https://careers.haskell.com/jobs/7676) |
+| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Mechanical Engineering | Cranberry Township, PA +1 | \$25.40 to \$29.00 per hour | Nov 19 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Mechanical-Engineering-PA-16066/1422602200/) |
 | [Mom's Meals](https://internscout.org/internships/at/mom-s-meals/) | Production Intern (Mechanical Engineering) | Oklahoma City, OK |  | Nov 18 | [Apply](https://jobs.lever.co/momsmeals/ff278459-9abf-43af-9898-2d16cfb0ac74/apply) |
 | Astronics | Manufacturing Engineering Intern - Summer 2027 | Redmond, Washington, United States | \$30 per hour | Nov 16 | [Apply](https://job-boards.greenhouse.io/astronicscorporation/jobs/4508864009) |
 | [Pacific Fusion](https://internscout.org/internships/at/pacific-fusion/) | Summer 2027 Nuclear Diagnostics Mechanical Engineering Internship | San Leandro, CA | Paid | Nov 16 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4505884009) |
@@ -1560,14 +1563,14 @@ Star this repository to follow updates.
 
 ## Media
 
-41 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/media.md) · [See all 115 media internships on InternScout](https://internscout.org/internships/media/)
+41 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/media.md) · [See all 116 media internships on InternScout](https://internscout.org/internships/media/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Health Network (Creative Roles), Summer 2027 | New York - Midtown +1 | \$18 – \$22 | Dec 4 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Midtown/Summer-Internship-Program--Health-Network--Creative-Roles---Summer-2027_JR0102200) |
-| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (General Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 4 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--General-Roles---Summer-2027_JR0102202) |
-| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (Creative Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 4 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--Creative-Roles---Summer-2027_JR0102201-1) |
 | United Launch Alliance | Video Editing Internship Summer 2027 | Centennial, CO | \$23.10 - \$37.95 | Dec 4 | [Apply](https://jobs.ulalaunch.com/job/Centennial-Video-Editing-Internship-Summer-2027-CO-80112/1427399000/) |
+| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Health Network (Creative Roles), Summer 2027 | New York - Midtown +1 | \$18 – \$22 | Dec 3 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Midtown/Summer-Internship-Program--Health-Network--Creative-Roles---Summer-2027_JR0102200) |
+| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (General Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 3 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--General-Roles---Summer-2027_JR0102202) |
+| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (Creative Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 3 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--Creative-Roles---Summer-2027_JR0102201-1) |
 | [IPConfigure](https://internscout.org/internships/at/ipconfigure/) | Quality Assurance Intern, Browser-based Video Surveillance System | Norfolk, VA |  | Dec 2 | [Apply](https://go.vansh.nyc/1OT) |
 | [Sony Music](https://internscout.org/internships/at/sony-music/) | Summer 2027 Essential Worship/Music Publishing (Creative or Publishing Admin) Internship, Nashville, TN - Onsite | United States, Tennessee, Nashville | Paid | Dec 1 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966008002) |
 | [Sony Music](https://internscout.org/internships/at/sony-music/) | Summer 2027 Internship, Miami - Onsite | United States, Florida, Miami | Paid | Dec 1 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966002002) |
@@ -1609,7 +1612,7 @@ Star this repository to follow updates.
 
 ## Nonprofit
 
-14 Summer 2027 roles, all of them below. [One page with all of them](fields/nonprofit.md) · [See all 57 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
+14 Summer 2027 roles, all of them below. [One page with all of them](fields/nonprofit.md) · [See all 50 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -1625,18 +1628,18 @@ Star this repository to follow updates.
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Nebraska Health Plan) – Summer 2027 (Undergraduate) | NE |  | Nov 4 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040148) |
 | [EQT Corporation](https://internscout.org/internships/at/eqt-corporation/) | Community Relations Intern | Canonsburg, PA |  | Oct 9 | [Apply](https://job-boards.greenhouse.io/eqtcorporation/jobs/5448044008) |
 | Auburn University | Advancement Internship - Fundraising | Auburn, AL | \$14.00/hour | Oct 2 | [Apply](https://jobs.auburn.edu/jobs/10540) |
-| [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Undergraduate Intern, National Security Project | New York, NY |  | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8842752002) |
+| [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Undergraduate Intern, National Security Project | New York, NY | \$20/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8842752002) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Philanthropy Intern (Multiple Locations) | Baltimore, Maryland |  | Sep 14 | [Apply](https://jobs.constellationenergy.com/jobs/138724) |
 
 [Back to contents](#contents)
 
 ## Nursing
 
-10 Summer 2027 roles, all of them below. [One page with all of them](fields/nursing.md) · [See all 31 nursing internships on InternScout](https://internscout.org/internships/nursing/)
+9 Summer 2027 roles, all of them below. [One page with all of them](fields/nursing.md) · [See all 34 nursing internships on InternScout](https://internscout.org/internships/nursing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Brown University Health](https://internscout.org/internships/at/brown-university-health/) | Student Nurse Intern | Brown University Health, RI | \$18.00-\$25.82 | Dec 2 | [Apply](https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Brown-University-Health/Student-Nurse-Intern_JR-105370) |
+| [Brown University Health](https://internscout.org/internships/at/brown-university-health/) | Student Nurse Intern | Brown University Health, RI | \$18.00-\$25.82 | Dec 1 | [Apply](https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Brown-University-Health/Student-Nurse-Intern_JR-105370) |
 | [Atlantic Health System](https://internscout.org/internships/at/atlantic-health-system/) | Atlantic Health Newton & Hackettstown Medical Center 2027 Summer Nurse Externship Program | Newton, NJ +1 | \$18.50/hour | Nov 20 | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34622) |
 | [Atlantic Health System](https://internscout.org/internships/at/atlantic-health-system/) | Atlantic Medical Group 2027 Summer Nurse Externship | Morristown, NJ |  | Nov 20 | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34615) |
 | [Atlantic Health System](https://internscout.org/internships/at/atlantic-health-system/) | Atlantic Health Chilton Medical Center 2027 Summer Nurse Externship Program | Pompton Plains, NJ | \$18.50/hour | Nov 18 | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34538) |
@@ -1645,31 +1648,30 @@ Star this repository to follow updates.
 | [Mayo Clinic](https://internscout.org/internships/at/mayo-clinic/) | SEMN Summer Student Nurse Internship - SNI | Austin, MN |  | Nov 2 | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/394338) |
 | [Mayo Clinic](https://internscout.org/internships/at/mayo-clinic/) | SEMN Summer Student Nurse Internship - SNI | Cannon Falls, MN |  | Nov 2 | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/394337) |
 | [Mayo Clinic](https://internscout.org/internships/at/mayo-clinic/) | Summer III Student Nurse Internship | Rochester, MN |  | Nov 2 | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/394566) |
-| [Mayo Clinic](https://internscout.org/internships/at/mayo-clinic/) | NWWI Summer Student Nurse Internship - SNI | Eau Claire, WI | Paid | Nov 2 | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/394619) |
 
 [Back to contents](#contents)
 
 ## Operations
 
-198 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/operations.md) · [See all 514 operations internships on InternScout](https://internscout.org/internships/operations/)
+200 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/operations.md) · [See all 523 operations internships on InternScout](https://internscout.org/internships/operations/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Policy Research - Post- Closure Care for Solid Waste Management Facilities Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Policy-Research---Post--Closure-Care-for-Solid-Waste-Management-Facilities-Intern_JR-129728) |
-| Wells Fargo | 2027 COO Chief Administrative Office Summer Internship - Early Careers | CHARLOTTE, NC |  | Dec 8 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/XMLNAME-2027-COO-Chief-Administrative-Office-Summer-Internship---Early-Careers_R-556474) |
-| [OATEY](https://internscout.org/internships/at/oatey/) | Compliance Intern (Quality & EHSS) | Omaha, NE (Manufacturing) |  | Dec 8 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Compliance--Intern--Quality---EHSS-_R7305) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | QC- Deal Advisory - Intern Operations Mergers & Acquisitions- 2027 | Montreal, Quebec, Canada |  | Dec 7 | [Apply](https://careers.kpmg.ca/jobs/40400) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Policy Research - Post- Closure Care for Solid Waste Management Facilities Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Policy-Research---Post--Closure-Care-for-Solid-Waste-Management-Facilities-Intern_JR-129728) |
+| Wells Fargo | 2027 COO Chief Administrative Office Summer Internship - Early Careers | CHARLOTTE, NC |  | Dec 7 | [Apply](https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/XMLNAME-2027-COO-Chief-Administrative-Office-Summer-Internship---Early-Careers_R-556474) |
+| [OATEY](https://internscout.org/internships/at/oatey/) | Compliance Intern (Quality & EHSS) | Omaha, NE (Manufacturing) |  | Dec 7 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Compliance--Intern--Quality---EHSS-_R7305) |
 | [Philips](https://internscout.org/internships/at/philips/) | Service Operations Intern | Bedford, MA |  | Dec 6 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Service-Operations---Bedford--MA---Summer-2027_596710) |
 | [TerraPower](https://internscout.org/internships/at/terrapower/) | Operations Technical Data Intern | Everett, WA |  | Dec 5 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Product Operations Project Intern - Search Model Data | San Jose, CA |  | Dec 4 | [Apply](https://lifeattiktok.com/search/7715241627905100037) |
 | Lux Aeterna | Software Engineering Intern, Ground & Operations | Denver, CO |  | Dec 4 | [Apply](https://go.vansh.nyc/1SB) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | Operations Management Internship (Summer 2027) | St. Louis, MO | \$27.00/hr | Dec 4 | [Apply](https://jobs.nucor.com/job/St_-Louis-Operations-Management-Internship-%28Summer-2027%29-MO-63102/1423595700/) |
 | Neighbor | Local Growth Intern – Marketing Operations (Part-Time, Full-Time in Summer) | Lehi, UT | Paid | Dec 3 | [Apply](https://jobs.lever.co/neighbor/9921fdd1-c773-430f-a8fc-4b2b1b409032/apply) |
-| [Withum](https://internscout.org/internships/at/withum/) | Project Management Innovation Summer Internship 2027 | Whippany +1 |  | Dec 3 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Whippany/Project-Management-Innovation-Summer-Internship-2027_JR-100749) |
-| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Operations Leadership (Summer 2027) | Neenah, WI |  | Dec 3 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Operations-Leadership-Co-Op--Jan---Aug-2027-_R040314) |
 | [Eaton](https://internscout.org/internships/at/eaton/) | Software Quality Assurance Intern | Brossard, Canada |  | Dec 2 | [Apply](https://go.vansh.nyc/1Pn) |
+| [Withum](https://internscout.org/internships/at/withum/) | Project Management Innovation Summer Internship 2027 | Whippany +1 |  | Dec 2 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Whippany/Project-Management-Innovation-Summer-Internship-2027_JR-100749) |
 | [Staples](https://internscout.org/internships/at/staples/) | Supply Chain and Operations Intern, Denver CO - June 2027 | Denver, CO |  | Dec 2 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78284) |
 | [IPConfigure](https://internscout.org/internships/at/ipconfigure/) | Quality Assurance Intern, Browser-based Video Surveillance System | Norfolk, VA |  | Dec 2 | [Apply](https://go.vansh.nyc/1OT) |
+| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Operations Leadership (Summer 2027) | Neenah, WI |  | Dec 2 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Operations-Leadership-Co-Op--Jan---Aug-2027-_R040314) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Technology Operations Intern (Summer 2027) | Somerville, MA |  | Dec 1 | [Apply](https://careers.formlabs.com/job/8434614/apply/?gh_jid=8434614) |
 | AutoNation | Security Architecture, Engineering and Operations Intern | United States |  | Dec 1 | [Apply](https://go.vansh.nyc/1Nm) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Corporate Treasury Operations Intern (Summer 2027) | New York, NY +1 | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835) |
@@ -1679,6 +1681,7 @@ Star this repository to follow updates.
 | Uber Freight | TM Operations Intern - Summer 2027 | Exton, PA 19341, United States | Paid | Nov 30 | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5497041008) |
 | [Panasonic Holdings](https://internscout.org/internships/at/panasonic-holdings/) | Facilities Intern | De Soto, Kansas |  | Nov 30 | [Apply](https://careers.na.panasonic.com/jobs/51292) |
 | [OpenSesame](https://internscout.org/internships/at/opensesame/) | Sales Operations Internship - Summer 2027 | Remote | Paid | Nov 25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8417908?gh_jid=8417908) |
+| Digital Control | Quality Control Intern | Kent, Washington | \$24 - 27 per hour | Nov 25 | [Apply](https://apply.workable.com/j/A481153EA8/apply) |
 | [W.W. Grainger](https://internscout.org/internships/at/w-w-grainger/) | Sales Support Operations Intern - Summer 2027 | GREEN BAY, WI | Paid | Nov 25 | [Apply](https://jobs.grainger.com/ImperialSupplies/job/GREEN-BAY-Sales-Support-Operations-Intern-Summer-2027-WI-54304-5677/1434548100/) |
 | [National Interstate Insurance](https://internscout.org/internships/at/national-interstate-insurance/) | Quality Assurance Intern | Cincinnati, OH |  | Nov 24 | [Apply](https://go.vansh.nyc/1Iy) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Summer 2027 Intern-Marketing Operations | Detroit, MI |  | Nov 24 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15206) |
@@ -1694,13 +1697,12 @@ Star this repository to follow updates.
 | Scout Space | Mission Assurance/Quality Intern (Summer 2027) | Reston, VA - Remote | \$30/hour | Nov 19 | [Apply](https://job-boards.greenhouse.io/scoutspace/jobs/5489234008) |
 | Carnival Corporation | BI Report Developer Intern, Crew Operations | Seattle, WA |  | Nov 19 | [Apply](https://go.vansh.nyc/1CV) |
 | [International](https://internscout.org/internships/at/international/) | Supplier Quality Intern | Lisle, Illinois | \$27–\$32 per hour | Nov 19 | [Apply](https://careers.international.com/jobs/59946) |
-| [Zoox](https://internscout.org/internships/at/zoox/) | Process Improvement Intern (L) \[Summer 2027\] | Foster City, CA |  | Nov 18 | [Apply](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f/apply) |
 
 [Back to contents](#contents)
 
 ## Physics
 
-25 Summer 2027 roles, all of them below. [One page with all of them](fields/physics.md) · [See all 67 physics internships on InternScout](https://internscout.org/internships/physics/)
+24 Summer 2027 roles, all of them below. [One page with all of them](fields/physics.md) · [See all 67 physics internships on InternScout](https://internscout.org/internships/physics/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -1708,8 +1710,7 @@ Star this repository to follow updates.
 | [Corning](https://internscout.org/internships/at/corning/) | R&D Intern, Optical Communications Development - Summer 2027 | Corning, NY | \$1,635.00 - \$3,185.00 | Dec 5 | [Apply](https://corningjobs.corning.com/job/Corning-R&D-Intern%2C-Optical-Communications-Development-Summer-2027-NY-14831/1448753800/) |
 | [Applied Materials](https://internscout.org/internships/at/applied-materials/) | Systems Engineering Intern - Optics | Santa Clara, CA |  | Dec 4 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526) |
 | [Corning](https://internscout.org/internships/at/corning/) | Optical Design Intern - Summer 2027 | Fairport, NY | \$1,635.00 - \$3,185.00 | Dec 3 | [Apply](https://corningjobs.corning.com/job/Fairport-Optical-Design-Intern-Summer-2027-NY-14450/1437588500/) |
-| [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Optical Engineer Intern | Boulder, Colorado, United States +3 | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) |
-| [Corning](https://internscout.org/internships/at/corning/) | Science & Technology Intern - Optical Modeling - Summer 2027 | Corning, NY | \$1,635.00 - \$3,185.00 | Dec 1 | [Apply](https://corningjobs.corning.com/job/Corning-Science-&-Technology-Intern-Optical-Modeling-Summer-2027-NY-14831/1446852900/) |
+| [Anduril](https://internscout.org/internships/at/anduril/) | Optical Engineer Intern | Waltham, MA +1 |  | Dec 1 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007) |
 | [Corning](https://internscout.org/internships/at/corning/) | R&D Intern, Glass Development & Optical Fiber Technologies - Summer 2027 | Corning, NY | \$1,635.00 - \$3,185.00 | Nov 26 | [Apply](https://corningjobs.corning.com/job/Corning-R&D-Intern%2C-Glass-Development-&-Optical-Fiber-Technologies-Summer-2027-NY-14831/1453977400/) |
 | [SAS](https://internscout.org/internships/at/sas/) | Quantum Research & Development Intern | Cary, NC |  | Nov 20 | [Apply](https://careers-sas.icims.com/jobs/42752/job?mobile=true&needsRedirect=false) |
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Photonics Circuit Simulation Intern | Mountain View, CA |  | Nov 18 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479849008) |
@@ -1734,11 +1735,12 @@ Star this repository to follow updates.
 
 ## Product Management
 
-177 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/product-management.md) · [See all 277 product management internships on InternScout](https://internscout.org/internships/product-management/)
+177 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/product-management.md) · [See all 278 product management internships on InternScout](https://internscout.org/internships/product-management/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Smartsheet](https://internscout.org/internships/at/smartsheet/) | Product Management Intern - AI Experiences Team | Bellevue, WA |  | Dec 7 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) |
+| [FieldPulse](https://internscout.org/internships/at/fieldpulse/) | AI Product Manager Internship | Dallas, TX |  | Dec 7 | [Apply](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) |
 | Iridium Communications | Product Management (Sales & Marketing) Intern | McLean, VA |  | Dec 7 | [Apply](https://go.vansh.nyc/1Uh) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Product Management MBA Intern | Canada +2 |  | Dec 7 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) |
 | CoStar Group | Product Intern | Richmond, VA |  | Dec 7 | [Apply](https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900-1) |
@@ -1777,7 +1779,6 @@ Star this repository to follow updates.
 | [Highmark Health](https://internscout.org/internships/at/highmark-health/) | Product Management and Development Intern | Washington +49 |  | Nov 19 | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Product-Management-and-Development-Intern_J287159) |
 | Fiskars Group | Product Management Intern | Middleton, WI |  | Nov 19 | [Apply](https://fiskars.wd3.myworkdayjobs.com/FiskarsGroup/job/Middleton/Product-Management-Intern--Summer-2027-_JR-009520) |
 | Uber | Product Management Intern | SF |  | Nov 17 | [Apply](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304983) |
-| Lumentum | SW Developer Support Intern, Program Management Office | San Jose, CA |  | Nov 17 | [Apply](https://go.vansh.nyc/1BA) |
 
 [Back to contents](#contents)
 
@@ -1799,13 +1800,13 @@ Star this repository to follow updates.
 
 ## Quantitative Finance
 
-106 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/quantitative-finance.md) · [See all 140 quantitative finance internships on InternScout](https://internscout.org/internships/quantitative-finance/)
+108 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/quantitative-finance.md) · [See all 141 quantitative finance internships on InternScout](https://internscout.org/internships/quantitative-finance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Kroll Bond Rating Agency | Quantitative Modeling Intern | NYC |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002) |
 | [JPMorgan Chase](https://internscout.org/internships/at/jpmorgan-chase/) | 2027 Quantitative Research – Markets – Summer Internship - Analyst – United States | New York, NY +1 |  | Dec 7 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774038) |
 | Teza Technologies | Teza 2027 "Quantitative Research" Internship | Yerevan, TX +3 |  | Dec 4 | [Apply](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application) |
-| Capula | Trading and Research Intern | New York, NY |  | Dec 4 | [Apply](https://go.vansh.nyc/1S9) |
 | [Citi](https://internscout.org/internships/at/citi/) | Markets Analyst Intern - Quantitative Analysis | NYC +1 |  | Nov 28 | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Markets---Quantitative-Analysis--Summer-Analyst---New-York-City---US--2027_25928747) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | AI and Quant Devtech Engineering Intern | Canada +2 |  | Nov 25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517) |
 | Barclays | Markets Quantitative Analyst Intern | New York, NY |  | Nov 23 | [Apply](https://go.vansh.nyc/1LV) |
@@ -1814,7 +1815,7 @@ Star this repository to follow updates.
 | [Piper Sandler](https://internscout.org/internships/at/piper-sandler/) | Equities Trading Technology Intern | Greenwich, CT |  | Nov 20 | [Apply](https://go.vansh.nyc/1G3) |
 | All Options | Graduate Quantitative Trader Intern | Austin, TX |  | Nov 17 | [Apply](https://alloptions.bamboohr.com/careers/85/) |
 | State of Maryland | Quantitative Analyst Intern | Baltimore, MD |  | Nov 13 | [Apply](https://go.vansh.nyc/1zI) |
-| Arrowstreet Capital | Quantitative Developer Intern, Summer 2027 | Boston +1 |  | Nov 12 | [Apply](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Developer-Intern--Summer-2027_R1506) |
+| [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Sales and Trading Internships - NYC | New York | \$55/hr | Nov 3 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6242350004) |
 | [JPMorgan Chase](https://internscout.org/internships/at/jpmorgan-chase/) | 2027 Machine Learning Center of Excellence (Quant AI) - Summer Associate | Palo Alto, CA |  | Oct 26 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803936) |
 | [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Quantitative Financial Analytics Intern | Atlanta, GA |  | Oct 23 | [Apply](https://careers-ice.icims.com/jobs/14055/job?mobile=true&needsRedirect=false) |
 | [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Quantitative Research Intern | Atlanta, GA |  | Oct 23 | [Apply](https://careers-ice.icims.com/jobs/14057/job?mobile=true&needsRedirect=false) |
@@ -1852,10 +1853,10 @@ Star this repository to follow updates.
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Tapestry](https://internscout.org/internships/at/tapestry/) | Summer Wholesale & Merchandising Internship | New York, New York, USA (Corporate Headquarters) | \$20/hour | Dec 4 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Wholesale---Merchandising-Internship_JR20971) |
+| Nestle | Ecommerce Intern | NYC |  | Dec 4 | [Apply](https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors) |
+| [Tapestry](https://internscout.org/internships/at/tapestry/) | Summer Wholesale & Merchandising Internship | New York, New York, USA (Corporate Headquarters) | \$20/hour | Dec 3 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Wholesale---Merchandising-Internship_JR20971) |
 | [Staples](https://internscout.org/internships/at/staples/) | Print & Marketing Services Merchandising Intern - June 2027 | Framingham, MA |  | Dec 2 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Retail Technologies Intern | Atlanta, GA |  | Dec 1 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046) |
-| [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Merchandising | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Merchandising-MD-21230/1434378900/) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Design (Apparel and Footwear) | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Design-%28Apparel-and-Footwear%29-MD-21230/1434389000/) |
 | [CVS Health](https://internscout.org/internships/at/cvs-health/) | Store Brands Corporate Internship | Woonsocket, RI |  | Nov 18 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Store-Brands-Corporate-Internship---Summer-2027_R1106847) |
 | Costco | Software Engineer Intern, IT Retail Media | Issaquah, WA |  | Nov 2 | [Apply](https://go.vansh.nyc/1bB) |
@@ -1897,7 +1898,7 @@ Star this repository to follow updates.
 
 ## Sales
 
-137 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/sales.md) · [See all 252 sales internships on InternScout](https://internscout.org/internships/sales/)
+138 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/sales.md) · [See all 250 sales internships on InternScout](https://internscout.org/internships/sales/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -1937,8 +1938,8 @@ Star this repository to follow updates.
 | [Southern States, LLC](https://internscout.org/internships/at/southern-states-llc/) | Summer 2027 Sales Intern | Hampton, GA |  | Nov 15 | [Apply](https://southernstatesllc.applytojob.com/apply/gsPt2Ti7s0/Summer-2027-Sales-Intern) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 Management and Sales Intern (Chicago Metro - North Suburbs) | Schaumburg, IL +26 |  | Nov 13 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2621827) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | Sales Development Intern (Summer 2027) | Cincinnati, OH |  | Nov 12 | [Apply](https://jobs.nucor.com/job/Cincinnati-Sales-Development-Intern-%28Summer-2027%29-OH-45202/1420213000/) |
-| FedEx Freight | Sales Internship: Summer 2027 | FCC-US/USA/44286-9077/FCC Highlander Pkwy |  | Nov 11 | [Apply](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FCC-USUSA44286-9077FCC-Highlander-Pkwy/Sales-Internship--Summer-2027_RC6199) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 Management and Sales Summer Internship (Twin Cities) | Burnsville, MN +12 |  | Nov 11 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2620824) |
+| FedEx Freight | Sales Internship: Summer 2027 | FCC-US/USA/44286-9077/FCC Highlander Pkwy |  | Nov 10 | [Apply](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FCC-USUSA44286-9077FCC-Highlander-Pkwy/Sales-Internship--Summer-2027_RC6199) |
 | [Texas Instruments](https://internscout.org/internships/at/texas-instruments/) | Sales Subsidiary Intern - Summer 2027 | Chicago, IL | \$23.00 per hour | Nov 10 | [Apply](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/254263) |
 | [Keysight Technologies](https://internscout.org/internships/at/keysight-technologies/) | Intern - Optics Customer Success | Sacramento, California +3 | \$37.10 | Nov 10 | [Apply](https://jobs.keysight.com/jobs/55188) |
 
@@ -1946,17 +1947,21 @@ Star this repository to follow updates.
 
 ## Software Engineering
 
-1,550 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/software-engineering.md) · [See all 2,661 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
+1,547 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/software-engineering.md) · [See all 2,658 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel, NJ +1 |  | Dec 8 | [Apply](https://go.vansh.nyc/1UY) |
+| Innovative Defense Technologies | Tactical Software Engineer Intern | Mt Laurel, NJ |  | Dec 8 | [Apply](https://go.vansh.nyc/1UX) |
+| [Samsung Semiconductor](https://internscout.org/internships/at/samsung-semiconductor/) | Generative AI Software Engineer Intern | San Jose, CA |  | Dec 8 | [Apply](https://go.vansh.nyc/1UO) |
 | [ViaSat](https://internscout.org/internships/at/viasat/) | Cybersecurity Software Engineer Intern | Carlsbad, CA |  | Dec 8 | [Apply](https://go.vansh.nyc/1UL) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Software Engineer Intern, Infrastructure Distributed Storage | San Jose, CA |  | Dec 8 | [Apply](https://go.vansh.nyc/1UD) |
 | Smartsheet Job Ads | Software Engineering Intern, Vsactual | Bellevue, WA |  | Dec 8 | [Apply](https://go.vansh.nyc/1UF) |
 | [Smartsheet](https://internscout.org/internships/at/smartsheet/) | Software Engineering Intern - Vsactual | Bellevue, WA |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Energy & Infrastructure Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Energy---Infrastructure-Intern_JR-129893) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Application Development Intern | Wake County, NC +2 | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Application-Development-Intern_JR-129759) |
-| [Withum](https://internscout.org/internships/at/withum/) | Technology Innovation Summer Internship 2027 | Whippany +3 |  | Dec 8 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Whippany/Technology-Innovation-Summer-Internship-2027_JR-100748) |
+| [Medpace](https://internscout.org/internships/at/medpace/) | Software Development Co-Op - Summer 2027 | Cincinnati, Ohio +1 |  | Dec 8 | [Apply](https://careers.medpace.com/jobs/14082) |
+| [International](https://internscout.org/internships/at/international/) | IT Security Intern | Lisle, Illinois | \$27–\$32 per hour | Dec 8 | [Apply](https://careers.international.com/jobs/60661) |
+| OCLC | Software Engineer Intern | Dublin, OH |  | Dec 8 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996) |
+| ConocoPhillips | Information Technology Intern | Bartlesville, OK +2 |  | Dec 8 | [Apply](https://go.vansh.nyc/1UQ) |
 | [Trace3](https://internscout.org/internships/at/trace3/) | Software Engineer Intern | Colorado Springs, CO |  | Dec 7 | [Apply](https://go.vansh.nyc/1Up) |
 | [Smartsheet](https://internscout.org/internships/at/smartsheet/) | Software Engineer Intern - Find Team | Bellevue, WA |  | Dec 7 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665) |
 | Smartsheet Job Ads | Software Engineer Intern, Find Team | Bellevue, WA |  | Dec 7 | [Apply](https://go.vansh.nyc/1UE) |
@@ -1972,34 +1977,30 @@ Star this repository to follow updates.
 | [Textron](https://internscout.org/internships/at/textron/) | Software Engineer 1 Intern | Hunt Valley, MD +1 |  | Dec 7 | [Apply](https://go.vansh.nyc/1U1) |
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Quality Assurance - Summer 2027 Intern | New York, New York, United States | \$55.00 per hour | Dec 7 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958724002) |
 | Boston Dynamics | Platform Electrical Engineer Co-op | Waltham, MA |  | Dec 7 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465) |
-| OCLC | Software Engineer Intern | Dublin, OH |  | Dec 7 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003986-1) |
 | [RAVE Aerospace](https://internscout.org/internships/at/rave-aerospace/) | Software Engineering Intern, Test Automation | Laramie, WY |  | Dec 7 | [Apply](https://go.vansh.nyc/1Uz) |
 | [Zebra Technologies](https://internscout.org/internships/at/zebra-technologies/) | Firmware / Software Engineer Intern | Lincolnshire, IL |  | Dec 7 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265) |
 | Ally Financial | Technology Intern - Software Engineering | Detroit, MI +1 |  | Dec 7 | [Apply](https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501) |
 | Smartsheet Job Ads | Software Engineering Intern, Table Team | Bellevue, WA |  | Dec 7 | [Apply](https://go.vansh.nyc/1Ue) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Energy & Infrastructure Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Energy---Infrastructure-Intern_JR-129893) |
 | Firefly Aerospace | Software Engineering Intern | Cedar Park, TX |  | Dec 7 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491) |
 | [Nokia](https://internscout.org/internships/at/nokia/) | Bell Labs Platform & ASIC Research Intern | United States +1 |  | Dec 7 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Application Development Intern | Wake County, NC +2 | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Application-Development-Intern_JR-129759) |
 | Chick-fil-A | Digital Transformation & Technology Software Engineer Intern, Summer 2027 | Atlanta, Georgia +2 |  | Dec 7 | [Apply](https://careers.chick-fil-a.com/jobs/20561) |
+| [Withum](https://internscout.org/internships/at/withum/) | Technology Innovation Summer Internship 2027 | Whippany +3 |  | Dec 7 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Whippany/Technology-Innovation-Summer-Internship-2027_JR-100748) |
 | Proofpoint | Software Engineer Intern | Toronto, ON, Canada +2 |  | Dec 7 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) |
 | Squarepoint Capital | Software Developer Intern | Montreal, Canada |  | Dec 6 | [Apply](https://go.vansh.nyc/1Tw) |
 | RGA Reinsurance Company | Global Technology Intern | Creve Coeur, MO |  | Dec 6 | [Apply](https://go.vansh.nyc/1Tr) |
 | Black Diamond Group | Software Engineer Intern | Calgary, Canada |  | Dec 5 | [Apply](https://go.vansh.nyc/1TN) |
-| [Starfish Space](https://internscout.org/internships/at/starfish-space/) | Software Engineering Intern | Tukwila, Washington +2 | Paid | Dec 5 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application) |
-| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Customer Solutions Engineering | Warrendale, PA | \$25.40 to \$29.00 per hour | Dec 5 | [Apply](https://careers.westinghousenuclear.com/job/Warrendale-Summer-Intern-Customer-Solutions-Engineering-PA-15086/1438393400/) |
-| Saab | Systems Engineering Co-op | East Syracuse, NY |  | Dec 4 | [Apply](https://go.vansh.nyc/1TL) |
-| [McKinstry](https://internscout.org/internships/at/mckinstry/) | Software Development Intern, AI | Seattle, WA |  | Dec 4 | [Apply](https://go.vansh.nyc/1SL) |
-| Lux Aeterna | Software Engineering Intern, Ground & Operations | Denver, CO |  | Dec 4 | [Apply](https://go.vansh.nyc/1SB) |
-| [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Salesforce Software Engineer Intern | Minneapolis, MN |  | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009) |
 
 [Back to contents](#contents)
 
 ## Sports
 
-5 Summer 2027 roles, all of them below. [One page with all of them](fields/sports.md) · [See all 31 sports internships on InternScout](https://internscout.org/internships/sports/)
+5 Summer 2027 roles, all of them below. [One page with all of them](fields/sports.md) · [See all 33 sports internships on InternScout](https://internscout.org/internships/sports/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Marine Fisheries Recreational Finfish Intern | Carteret County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Carteret-County-NC/Marine-Fisheries-Recreational-Finfish-Intern_JR-129702) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Marine Fisheries Recreational Finfish Intern | Carteret County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Carteret-County-NC/Marine-Fisheries-Recreational-Finfish-Intern_JR-129702) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Team Sports/Sales | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Team-SportsSales-MD-21230/1434355500/) |
 | [Windstar Cruises](https://internscout.org/internships/at/windstar-cruises/) | Summer 2027 Golf and Groundskeeping Internship - Oasis at Death Valley | Death Valley, California | \$17.65 per hour | Nov 6 | [Apply](https://www.xanterrajobs.com/jobs/40115) |
 | Nex | Software Engineer Intern - Sports & Fitness - Game Development | San Jose, CA |  | Nov 3 | [Apply](https://job-boards.greenhouse.io/nex/jobs/5421056008) |
@@ -2009,7 +2010,7 @@ Star this repository to follow updates.
 
 ## Supply Chain
 
-77 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/supply-chain.md) · [See all 186 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
+76 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/supply-chain.md) · [See all 187 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -2027,12 +2028,11 @@ Star this repository to follow updates.
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | 2027 (Summer) Marketing Events Logistics Intern | Somerville, MA | \$1,050 | Nov 20 | [Apply](https://careers.formlabs.com/job/8400561/apply/?gh_jid=8400561) |
 | [Panasonic Holdings](https://internscout.org/internships/at/panasonic-holdings/) | Supply Chain Management Intern | Sparks, Nevada |  | Nov 20 | [Apply](https://careers.na.panasonic.com/jobs/51640) |
 | [International](https://internscout.org/internships/at/international/) | Supplier Quality Intern | Lisle, Illinois | \$27–\$32 per hour | Nov 19 | [Apply](https://careers.international.com/jobs/59946) |
-| [Mom's Meals](https://internscout.org/internships/at/mom-s-meals/) | New Product Development/Strategic Sourcing Intern | Ankeny, IA |  | Nov 18 | [Apply](https://jobs.lever.co/momsmeals/5fb89117-7ce8-4dff-a46f-e9610a3af13d/apply) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 Summer College Intern - Supply Chain Management | Pascagoula, Mississippi |  | Nov 12 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-SUPPLY-CHAIN-MANAGEMENT-Miss/1430057300/) |
 | [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Logistics Analyst Internship | Niles, Illinois | Paid | Nov 11 | [Apply](https://jobportal.reyescocacola.com/jobs/39119) |
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Logistics Analyst Internship | Niles, Illinois | Paid | Nov 11 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/39119) |
 | [Coinbase](https://internscout.org/internships/at/coinbase/) | Strategic Sourcing Intern | Hybrid - New York, NY | Paid | Nov 10 | [Apply](https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084) |
-| [Formlabs](https://internscout.org/internships/at/formlabs/) | Global Sourcing Intern (Summer 2027) | Somerville, MA |  | Nov 10 | [Apply](https://careers.formlabs.com/job/8161800/apply/?gh_jid=8161800) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Global Sourcing Intern (Summer 2027) | Somerville, MA | \$1,575 | Nov 10 | [Apply](https://careers.formlabs.com/job/8161800/apply/?gh_jid=8161800) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Purchasing Intern (Summer 2027) | Anderson, SC |  | Nov 9 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279277) |
 | Ingredion | Global Supply Chain Data Science Intern | Westchester, IL |  | Nov 3 | [Apply](https://go.vansh.nyc/1do) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Procurement Intern IGT Summer 2027 | Hampton, VA |  | Nov 2 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120205) |
@@ -2053,18 +2053,20 @@ Star this repository to follow updates.
 | Midland States Bank | Associate Solutions Engineer Intern - Data Warehouse | St. Louis, MO +1 |  | Oct 5 | [Apply](https://midlandsb.wd1.myworkdayjobs.com/msbcareers/job/Effingham-IL/Intern---Associate-Solutions-Engineer---Data-Warehouse_JR1462) |
 | [RF-SMART](https://internscout.org/internships/at/rf-smart/) | Supply Chain Analyst Internship- Summer 2027 | Highlands Ranch, Colorado, United States | \$25 per Hour | Sep 30 | [Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5437729008) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Supply Chain & Procurement Intern - Summer 2027 | Plainville, CT |  | Sep 29 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10679) |
+| [Saronic](https://internscout.org/internships/at/saronic/) | Supply Chain Intern (Summer 2027) | Austin, TX +3 |  | Sep 26 | [Apply](https://jobs.ashbyhq.com/saronic/fe4b7026-42a9-4774-b223-fff882a39bc8/application) |
 
 [Back to contents](#contents)
 
 ## Sustainability
 
-68 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/sustainability.md) · [See all 115 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
+69 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/sustainability.md) · [See all 114 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Wildlife Conservation Program Evaluation Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Wildlife-Conservation-Program-Evaluation-Intern_JR-129649) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Archaeological Conservation Intern | Pitt County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Pitt-County-NC/Archaeological-Conservation-Intern_JR-129873) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Sustainability Intern | Wake County Wake, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Sustainability-Intern_JR-129668) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Wildlife Conservation Program Evaluation Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Wildlife-Conservation-Program-Evaluation-Intern_JR-129649) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Sustainability Intern | Jacksonville, Florida |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/6937) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Archaeological Conservation Intern | Pitt County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Pitt-County-NC/Archaeological-Conservation-Intern_JR-129873) |
 | [Mortenson](https://internscout.org/internships/at/mortenson/) | Sustainability Intern - MPI | MN | Paid | Dec 1 | [Apply](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24191) |
 | Wabash Valley Power Alliance | Energy Efficiency & Demand Response Intern - Summer 2027 | Indianapolis, IN |  | Nov 25 | [Apply](https://jobs.smartrecruiters.com/WabashValleyPowerAlliance/744000163744159) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Fluid Systems | Cranberry Township, PA | \$25.40 to \$29.00 per hour | Nov 24 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Fluid-Systems-PA-16066/1453540200/) |
@@ -2101,20 +2103,19 @@ Star this repository to follow updates.
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | Summer 2027 Power Technical Internship - Darlington, MD (ASSOCIATE'S DEGREE ONLY) | Darlington, Maryland | Paid | Oct 15 | [Apply](https://jobs.constellationenergy.com/jobs/140014) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | BIM Technician Intern - Buildings (Summer 2027) | Denver, CO +2 |  | Oct 15 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008294) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | BIM Technician Intern - Buildings (Summer 2027) | Los Angeles, CA +2 |  | Oct 14 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008295) |
-| [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | Summer 2027 Nuclear Technical Internship - Pottstown, PA (ASSOCIATE'S DEGREES ONLY) | Pottstown, Pennsylvania | Paid | Oct 13 | [Apply](https://jobs.constellationenergy.com/jobs/138604) |
 
 [Back to contents](#contents)
 
 ## Urban Planning
 
-37 Summer 2027 roles, all of them below. [One page with all of them](fields/urban-planning.md) · [See all 74 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
+34 Summer 2027 roles, all of them below. [One page with all of them](fields/urban-planning.md) · [See all 71 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Transportation Planning Intern | Oakland, California | \$33.00/hr | Dec 8 | [Apply](https://careers.kimley-horn.com/jobs/31846) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Geographic Information System (GIS) Technician Intern | Wake County Wake, NC +1 |  | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Field Biologist and GIS Mapping Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Field-Biologist-and-GIS-Mapping-Intern_JR-129879) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Land Planning Intern | Atlanta, Georgia |  | Dec 7 | [Apply](https://careers.kimley-horn.com/jobs/24824) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Geographic Information System (GIS) Technician Intern | Wake County Wake, NC +1 |  | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Field Biologist and GIS Mapping Intern | Wake County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Field-Biologist-and-GIS-Mapping-Intern_JR-129879) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | GIS Intern Co-op - GIS | Denver, CO |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | GIS Intern Co-op - GIS | Philadelphia, PA |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | GIS Intern Co-op - GIS | Charlotte, NC |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009) |
@@ -2130,12 +2131,9 @@ Star this repository to follow updates.
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | GIS Intern | Lakewood, Colorado +6 | \$20.00 | Nov 11 | [Apply](https://careers.trccompanies.com/jobs/28698) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Climate Resiliency and Planning Intern (Summer 2027!) | Denver, Colorado | \$36.44 | Nov 11 | [Apply](https://careers.cdmsmith.com/jobs/4825) |
 | [Eversource Energy](https://internscout.org/internships/at/eversource-energy/) | GIS Intern | Manchester, NH |  | Nov 10 | [Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Manchester-NH/XMLNAME-2027-Summer--GIS-Intern--NH-_R-032537) |
-| [WSP](https://internscout.org/internships/at/wsp/) | Urban Planning Intern - Summer 2027 | New York, NY |  | Nov 6 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98916) |
-| [WSP](https://internscout.org/internships/at/wsp/) | Urban Planning Intern - Summer 2027 | South Jordan, UT |  | Nov 6 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98842) |
 | CAI | GIS Software Developer Intern | United States |  | Nov 3 | [Apply](https://go.vansh.nyc/1ce) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mine Planning Intern - Energy & Resources (Summer 2027) | Reno, NV |  | Oct 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008554) |
 | HNTB | GIS Intern | Tampa, FL +1 |  | Oct 29 | [Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Tampa-FL/GIS-Intern_R-32235-1) |
-| [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Internship - Community Development (Summer 2027) | Minneapolis, MN +1 |  | Oct 27 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008526) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Community Development (Summer 2027) | Pasadena, CA |  | Oct 27 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008346) |
 | [Nissan Global](https://internscout.org/internships/at/nissan-global/) | Aftersales Business Planning Intern | Franklin, TN |  | Oct 14 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Aftersales-Business-Planning-Intern---Summer-2027---Franklin--TN_R00214226) |
 | [Nissan Global](https://internscout.org/internships/at/nissan-global/) | Product Planning Intern | Franklin, TN |  | Oct 7 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Product-Planning-Intern---Summer-2027---Franklin--TN_R00214297) |
