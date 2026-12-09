@@ -1,12 +1,14 @@
 # Education: Summer 2027 Internships
 
-36 open Summer 2027 education roles, newest first (all 36). **Updated December 8, 2026.** [Back to every major](../README.md) · [See all 175 education internships on InternScout](https://internscout.org/internships/education/)
+38 open Summer 2027 education roles, newest first (all 38). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 175 education internships on InternScout](https://internscout.org/internships/education/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Education Intern | DMF-Manteo Field Office Dare, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/DMF-Manteo-Field-Office-Dare/Education-Intern_JR-129923) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Environmental Education and Communications Intern | Raleigh Wake, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Environmental-Education-and-Communications-Intern_JR-129913) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Education Intern | Dare County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Dare-County-NC/Education-Intern_JR-129598) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Curriculum Development for Wastewater Operators Intern | Raleigh Wake, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Curriculum-Development-for-Wastewater-Operators-Intern_JR-129719) |
 | [Draper](https://internscout.org/internships/at/draper/) | Systems Integration & Test Intern | Cambridge, MA |  | Dec 7 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Education Intern | Dare County, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Dare-County-NC/Education-Intern_JR-129598) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Curriculum Development for Wastewater Operators Intern | Raleigh Wake, NC | Paid | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Curriculum-Development-for-Wastewater-Operators-Intern_JR-129719) |
 | [University Corporation for Atmospheric Research](https://internscout.org/internships/at/university-corporation-for-atmospheric-research/) | Student Intern | Remote +1 |  | Dec 4 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1) |
 | [Draper](https://internscout.org/internships/at/draper/) | Machine Intelligence Intern | Cambridge, MA +3 |  | Dec 4 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212) |
 | [Atlantic Health System](https://internscout.org/internships/at/atlantic-health-system/) | Education & Service Excellence Intern | Morristown, NJ |  | Dec 3 | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34935) |

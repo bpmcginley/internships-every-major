@@ -1,11 +1,10 @@
 # Hospitality: Summer 2027 Internships
 
-68 open Summer 2027 hospitality roles, newest first (all 68). **Updated December 8, 2026.** [Back to every major](../README.md) · [See all 105 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
+65 open Summer 2027 hospitality roles, newest first (all 65). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 101 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Marketing Events Intern | San Francisco, CA - US +3 | \$30/hr | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/356ee00e-82a8-4b54-9a13-12f5adf25aca/application) |
-| [Mary Free Bed Rehabilitation Hospital](https://internscout.org/internships/at/mary-free-bed-rehabilitation-hospital/) | Foundation Events Intern - Summer 2027 Semester | Grand Rapids, MI | \$18/hour | Dec 4 | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Grand-Rapids-MI/Foundation-Events-Intern---Summer-2027-Semester_JB103637) |
 | [Windstar Cruises](https://internscout.org/internships/at/windstar-cruises/) | Summer 2027 Hospitality Internships - Yellowstone National Park, WY | Yellowstone National Park, Wyoming | Paid | Nov 30 | [Apply](https://xanterra.jibeapply.com/jobs/40116) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Biomechanics | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Biomechanics-MD-21230/1434382000/) |
 | [Royal Caribbean Group](https://internscout.org/internships/at/royal-caribbean-group/) | Intern, Deployment Strategy (Summer 2027) | Miami, FL |  | Nov 25 | [Apply](https://jobs.royalcaribbeangroup.com/job/Miami-Intern%2C-Deployment-Strategy-%28Summer-2027%29-FL-33132/1453773400/) |
@@ -15,14 +14,12 @@
 | [Windstar Cruises](https://internscout.org/internships/at/windstar-cruises/) | Summer 2027 Culinary Internships - Grand Canyon South Rim | GRAND CANYON, Arizona | \$16.05 per hour | Nov 6 | [Apply](https://www.xanterrajobs.com/jobs/40113) |
 | [Windstar Cruises](https://internscout.org/internships/at/windstar-cruises/) | Summer 2027 Hospitality Internships - Lodging - Grand Canyon South Rim | GRAND CANYON, Arizona | Paid | Nov 6 | [Apply](https://www.xanterrajobs.com/jobs/40112) |
 | [Windstar Cruises](https://internscout.org/internships/at/windstar-cruises/) | Summer 2027 Hospitality Internship - Oasis at Death Valley | Death Valley, California | \$16.65 per hour | Nov 6 | [Apply](https://www.xanterrajobs.com/jobs/40114) |
-| [Hearst](https://internscout.org/internships/at/hearst/) | Food & Events Intern - Summer 2027 | Dallas, TX, United States |  | Oct 26 | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4466385009) |
 | [CarGurus](https://internscout.org/internships/at/cargurus/) | Events Intern | Boston, Massachusetts, United States | Paid | Sep 30 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230745) |
 | [Lettuce Entertain You](https://internscout.org/internships/at/lettuce-entertain-you/) | Dallas Restaurant Management Internship Level 1 | Chicago, IL | \$20.00 /Hr | Sep 25 | [Apply](https://careers-leye.icims.com/jobs/2138/dallas-restaurant-management-internship-level-1/job) |
 | [Lettuce Entertain You](https://internscout.org/internships/at/lettuce-entertain-you/) | Dallas Culinary BOH Internship Level 1 | Chicago, IL | \$20.00 /Hr | Sep 25 | [Apply](https://careers-leye.icims.com/jobs/2149/dallas-culinary-boh-internship-level-1/job) |
 | [Lettuce Entertain You](https://internscout.org/internships/at/lettuce-entertain-you/) | Dallas Culinary BOH Internship Level 1 | Chicago, Illinois | \$20.00 /Hr | Sep 25 | [Apply](https://leye.jibeapply.com/jobs/2149) |
 | [Lettuce Entertain You](https://internscout.org/internships/at/lettuce-entertain-you/) | Dallas Restaurant Management Internship Level 1 | Chicago, Illinois | \$20.00 /Hr | Sep 25 | [Apply](https://leye.jibeapply.com/jobs/2138) |
 | [Hearst](https://internscout.org/internships/at/hearst/) | Food & Events Intern - Summer 2027 | Dallas, TX |  | Sep 23 | [Apply](https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2027546) |
-| [Esri](https://internscout.org/internships/at/esri/) | Events Internship | Redlands, CA | Paid | Sep 22 | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5246047007) |
 | [The Marzetti Company](https://internscout.org/internships/at/the-marzetti-company/) | R&D Innovation, Culinary and Sensory Intern - Summer 2027 | Lewis Center, Ohio |  | Sep 21 | [Apply](https://careers.marzetticompany.com/jobs/8082) |
 | [Lettuce Entertain You](https://internscout.org/internships/at/lettuce-entertain-you/) | Orlando Restaurant Management Internship Level 1 | Chicago, IL | \$12.00 | Sep 14 | [Apply](https://careers-leye.icims.com/jobs/2136/orlando-restaurant-management-internship-level-1/job) |
 | [Lettuce Entertain You](https://internscout.org/internships/at/lettuce-entertain-you/) | Maryland Restaurant Management Internship Level 1 | Chicago, IL | \$15.00 | Sep 14 | [Apply](https://careers-leye.icims.com/jobs/2134/maryland-restaurant-management-internship-level-1/job) |
