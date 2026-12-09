@@ -1,6 +1,6 @@
 # Sales: Summer 2027 Internships
 
-121 open Summer 2027 sales roles, newest first (all 121). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 206 sales internships on InternScout](https://internscout.org/internships/sales/)
+120 open Summer 2027 sales roles, newest first (all 120). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 205 sales internships on InternScout](https://internscout.org/internships/sales/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -35,17 +35,16 @@
 | [Southern States, LLC](https://internscout.org/internships/at/southern-states-llc/) | Summer 2027 Sales Intern | Hampton, GA |  | Nov 15 | [Apply](https://southernstatesllc.applytojob.com/apply/gsPt2Ti7s0/Summer-2027-Sales-Intern) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 Management and Sales Intern (Chicago Metro - North Suburbs) | Schaumburg, IL +26 |  | Nov 13 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2621827) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | Sales Development Intern (Summer 2027) | Cincinnati, OH |  | Nov 12 | [Apply](https://jobs.nucor.com/job/Cincinnati-Sales-Development-Intern-%28Summer-2027%29-OH-45202/1420213000/) |
-| FedEx Freight | Sales Internship: Summer 2027 | FCC-US/USA/44286-9077/FCC Highlander Pkwy |  | Nov 11 | [Apply](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FCC-USUSA44286-9077FCC-Highlander-Pkwy/Sales-Internship--Summer-2027_RC6199) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 Management and Sales Summer Internship (Twin Cities) | Burnsville, MN +12 |  | Nov 11 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2620824) |
+| FedEx Freight | Sales Internship: Summer 2027 | FCC-US/USA/44286-9077/FCC Highlander Pkwy |  | Nov 10 | [Apply](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FCC-USUSA44286-9077FCC-Highlander-Pkwy/Sales-Internship--Summer-2027_RC6199) |
 | [Texas Instruments](https://internscout.org/internships/at/texas-instruments/) | Sales Subsidiary Intern - Summer 2027 | Chicago, IL | \$23.00 per hour | Nov 10 | [Apply](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/254263) |
 | [Keysight Technologies](https://internscout.org/internships/at/keysight-technologies/) | Intern - Optics Customer Success | Sacramento, California +3 | \$37.10 | Nov 10 | [Apply](https://jobs.keysight.com/jobs/55188) |
 | [Datadog](https://internscout.org/internships/at/datadog/) | Sales Development Representative - Summer 2027 Graduates (Denver) | Denver, Colorado, USA | \$50,000 | Nov 5 | [Apply](https://careers.datadoghq.com/detail/8285486/?gh_jid=8285486) |
-| CrowdStrike | Sales Data Analytics Intern | Arlington County, Arlington, VA +1 |  | Nov 5 | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Sales-Data-Analytics-Intern_R30801) |
+| [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Sales and Trading Internships - NYC | New York | \$55/hr | Nov 3 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6242350004) |
 | [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Sales Instructional Design Internship | IRVINE, California | Paid | Oct 30 | [Apply](https://jobportal.reyescocacola.com/jobs/38125) |
 | [Symbotic](https://internscout.org/internships/at/symbotic/) | Customer Success Intern | Wilmington, MA |  | Oct 30 | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234) |
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Sales Instructional Design Internship | IRVINE, California | Paid | Oct 30 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/38125) |
 | Uline | Sales Analyst Intern | Waukegan, IL +4 |  | Oct 29 | [Apply](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Sales-Analyst-Internship---Summer-2027_R268774) |
-| [W.W. Grainger](https://internscout.org/internships/at/w-w-grainger/) | Sales Support Operations Intern - Summer 2027 | GREEN BAY, WI | Paid | Oct 27 | [Apply](https://jobs.grainger.com/ImperialSupplies/job/GREEN-BAY-Sales-Support-Operations-Intern-Summer-2027-WI-54301-5160/1434547300/) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Summer 2027 Intern - Sales Over 1000 | Detroit, MI +1 |  | Oct 27 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15035) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | Management and Sales Summer 2027 Internship (Arkansas District) | Little Rock, AR +2 |  | Oct 22 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2627296) |
 | [Datadog](https://internscout.org/internships/at/datadog/) | Sales Development Representative - Summer 2027 Graduates (Boston) | Boston, Massachusetts, USA | \$50,000 | Oct 20 | [Apply](https://careers.datadoghq.com/detail/8287316/?gh_jid=8287316) |

@@ -1,16 +1,12 @@
 # Education: Summer 2027 Internships
 
-38 open Summer 2027 education roles, newest first (all 38). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 175 education internships on InternScout](https://internscout.org/internships/education/)
+32 open Summer 2027 education roles, newest first (all 32). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 189 education internships on InternScout](https://internscout.org/internships/education/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Education Intern | DMF-Manteo Field Office Dare, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/DMF-Manteo-Field-Office-Dare/Education-Intern_JR-129923) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Environmental Education and Communications Intern | Raleigh Wake, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Environmental-Education-and-Communications-Intern_JR-129913) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Education Intern | Dare County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Dare-County-NC/Education-Intern_JR-129598) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Curriculum Development for Wastewater Operators Intern | Raleigh Wake, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Curriculum-Development-for-Wastewater-Operators-Intern_JR-129719) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Curriculum Development for Wastewater Operators Intern | Raleigh Wake, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Curriculum-Development-for-Wastewater-Operators-Intern_JR-129719) |
 | [Draper](https://internscout.org/internships/at/draper/) | Systems Integration & Test Intern | Cambridge, MA |  | Dec 7 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156) |
 | [University Corporation for Atmospheric Research](https://internscout.org/internships/at/university-corporation-for-atmospheric-research/) | Student Intern | Remote +1 |  | Dec 4 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1) |
-| [Draper](https://internscout.org/internships/at/draper/) | Machine Intelligence Intern | Cambridge, MA +3 |  | Dec 4 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212) |
 | [Atlantic Health System](https://internscout.org/internships/at/atlantic-health-system/) | Education & Service Excellence Intern | Morristown, NJ |  | Dec 3 | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34935) |
 | [Johns Hopkins Applied Physics Laboratory](https://internscout.org/internships/at/johns-hopkins-applied-physics-laboratory/) | 2027 Internship - Material Sciences | Laurel, Maryland | \$22.60 Hour | Dec 1 | [Apply](https://careers.jhuapl.edu/jobs/60857) |
 | [Draper](https://internscout.org/internships/at/draper/) | Operational Analysis Intern - Summer 2027 | Cambridge, MA |  | Nov 20 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Operational-Analysis-Intern--Summer-2027-_JR003182) |
@@ -35,8 +31,6 @@
 | Auburn University | Advancement Internship - Events & Experience | Auburn, AL | \$14.00/hour | Oct 9 | [Apply](https://jobs.auburn.edu/jobs/10541) |
 | Auburn University | Student Summer Intern - Alabama Extension | Auburn University, AL |  | Oct 5 | [Apply](https://jobs.auburn.edu/jobs/10556) |
 | [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Sales Instructional Design Internship | Caledonia, Michigan | Paid | Sep 30 | [Apply](https://jobportal.reyescocacola.com/jobs/36655) |
-| [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Leadership Instructional Design Internship | IRVINE, California | Paid | Sep 30 | [Apply](https://jobportal.reyescocacola.com/jobs/36762) |
-| [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Leadership Instructional Design Internship | IRVINE, California | Paid | Sep 30 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/36762) |
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Sales Instructional Design Internship | Caledonia, Michigan | Paid | Sep 30 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/36655) |
 | [University Corporation for Atmospheric Research](https://internscout.org/internships/at/university-corporation-for-atmospheric-research/) | 2027 SIParCS Undergraduate Student Internships | Boulder, CO | \$23.41/hr | Dec 8 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-SIParCS-Undergraduate-Student-Internships_REQ-2026-231-1) |
 | [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | Malware Analysis Intern - Summer 2027 | Pittsburgh, PA |  | Nov 24 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Malware-Analysis-Intern---Summer-2027_2025185-1) |

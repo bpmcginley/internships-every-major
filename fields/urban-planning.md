@@ -4,11 +4,11 @@
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Geographic Information System (GIS) Technician Intern | Wake County Wake, NC +1 |  | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Field Biologist and GIS Mapping Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Field-Biologist-and-GIS-Mapping-Intern_JR-129879) |
 | [Eversource Energy](https://internscout.org/internships/at/eversource-energy/) | GIS Intern | Springfield, MA |  | Dec 8 | [Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/East-Springfield-MA/XMLNAME-2027-Summer--GIS-Intern--Western-MA-_R-032636) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Environmental Planning Intern - Summer 2027 | Honolulu, HI | \$22.60 - \$29.38 per hour | Dec 8 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100726) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Transportation Planning Intern | Oakland, California | \$33.00/hr | Dec 8 | [Apply](https://careers.kimley-horn.com/jobs/31846) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Geographic Information System (GIS) Technician Intern | Wake County Wake, NC +1 |  | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Field Biologist and GIS Mapping Intern | Wake County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Field-Biologist-and-GIS-Mapping-Intern_JR-129879) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Land Planning Intern | Atlanta, Georgia |  | Dec 7 | [Apply](https://careers.kimley-horn.com/jobs/24824) |
 | Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Denver, CO |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009) |
 | Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Philadelphia, PA |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) |

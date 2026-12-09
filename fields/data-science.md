@@ -1,20 +1,27 @@
 # Data Science and Analytics: Summer 2027 Internships
 
-590 open Summer 2027 data science and analytics roles, newest first (the 200 newest of 590). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 944 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
+590 open Summer 2027 data science and analytics roles, newest first (the 200 newest of 590). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 947 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Groundwater Quality Data & Visualization Intern | Raleigh Wake, NC +1 | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687) |
+| Bayesian Health | Data Science Intern | Remote +1 | \$30 per hour | Dec 9 | [Apply](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application) |
+| Iridium | Data Engineering Intern | Chandler, AZ |  | Dec 9 | [Apply](https://go.vansh.nyc/1W4) |
+| Sanofi | Operational Excellence Digital Analytics Co-op | Framingham, MA |  | Dec 9 | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1) |
+| Elevance Health | Undergraduate Clinical Analytics Intern | Chicago, IL |  | Dec 9 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/IL-CHICAGO-8600-W-BRYN-MAWR-AVE-10th--11th-FL/Undergraduate-Clinical-Analytics-Intern--Summer-2027_JR210774-2) |
+| Elevance Health | Graduate Clinical Analytics Intern | Richmond, VA |  | Dec 9 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Graduate-Clinical-Analytics-Intern--Summer-2027_JR210775-2) |
+| [Post Holdings](https://internscout.org/internships/at/post-holdings/) | Applied Analytics Intern | Saint Louis, Missouri | Paid | Dec 9 | [Apply](https://jobs.postholdings.com/jobs/39005) |
+| EPRI | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote +1 |  | Dec 9 | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) |
 | Viking Forest Products | Business Analytics Intern - Trading Operations | Eden Prairie, MN |  | Dec 8 | [Apply](https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern) |
 | [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Business Analytics Intern - Commercial Sales | Phoenix, AZ |  | Dec 8 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=0b98575b-143b-4a47-b337-ee3c7a330e07) |
 | [Keysight Technologies](https://internscout.org/internships/at/keysight-technologies/) | AI and Business Analytics Intern | Santa Rosa, CA |  | Dec 8 | [Apply](https://go.vansh.nyc/1Ve) |
 | Virginia Green | Applications & Analytics Intern | Corporate- Richmond, VA +1 |  | Dec 8 | [Apply](https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd/apply) |
 | National Life | Data Science Intern - Summer 2027 | Montpelier, VT +1 |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009) |
+| [The Aerospace Corporation](https://internscout.org/internships/at/the-aerospace-corporation/) | Data Engineer Intern | Chantilly, VA |  | Dec 8 | [Apply](https://go.vansh.nyc/1Vz) |
 | Baxter International | Data Science Intern | Round Lake, IL |  | Dec 8 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1) |
-| [The Aerospace Corporation](https://internscout.org/internships/at/aerospace-corporation/) | Data Engineer Intern | Chantilly, VA |  | Dec 8 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | System Analytics Intern | Atlanta, GA |  | Dec 8 | [Apply](https://go.vansh.nyc/1UR) |
 | Marmon Holdings | AI Development Intern - Data Services | Chicago, IL |  | Dec 8 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1) |
 | Marmon Holdings | ERP Data Reporting Intern | Chicago, IL |  | Dec 8 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Groundwater Quality Data & Visualization Intern | Raleigh Wake, NC +1 |  | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687) |
 | Lanteris Space | Quality Engineering Intern, AI Integration & Data Analytics | San Jose, CA +1 |  | Dec 7 | [Apply](https://go.vansh.nyc/1Um) |
 | Takeda | R&D Quality Data Science Intern | Lexington, MA |  | Dec 7 | [Apply](https://go.vansh.nyc/1V2) |
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Data Governance Intern - Engineering and Analytics | NYC +1 |  | Dec 7 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002) |
@@ -36,7 +43,6 @@
 | Black Diamond Group | Data Analyst Intern | Calgary, Canada |  | Dec 5 | [Apply](https://go.vansh.nyc/1TI) |
 | [TerraPower](https://internscout.org/internships/at/terrapower/) | Operations Technical Data Intern | Everett, WA |  | Dec 5 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) |
 | North Carolina's Electric Cooperatives | Data Analyst Intern | Raleigh, NC |  | Dec 5 | [Apply](https://go.vansh.nyc/1T6) |
-| [TikTok](https://internscout.org/internships/at/tiktok/) | Product Operations Project Intern - Search Model Data | San Jose, CA |  | Dec 4 | [Apply](https://lifeattiktok.com/search/7715241627905100037) |
 | Kawartha Dairy | Sales Analytics Student Intern - Sales Strategy & Business Analytics | Kawartha Lakes, ON, Canada |  | Dec 4 | [Apply](https://kawartha.bamboohr.com/careers/694/) |
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Data Science Intern | Niles, IL +1 |  | Dec 4 | [Apply](https://go.vansh.nyc/1Sz) |
 | Tactile Medical | Data Analytics Intern - Enablement | Minneapolis, MN |  | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009) |
@@ -45,7 +51,6 @@
 | Capcom | Data Science & Business Analytics Intern | San Francisco, CA +2 |  | Dec 4 | [Apply](https://go.vansh.nyc/1Sh) |
 | Reyes Coca-Cola Bottling | Data Science Intern | Niles, IL +1 |  | Dec 4 | [Apply](https://go.vansh.nyc/1Te) |
 | Roche | Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution | Santa Clara, CA |  | Dec 4 | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-129666) |
-| First Financial Bank | Advanced Analytics & Product Delivery Intern | Cincinnati, OH |  | Dec 4 | [Apply](https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461) |
 | Jones Lang LaSalle | Data Analytics Intern | Atlanta, GA |  | Dec 4 | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413) |
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Software Engineering AI & Data Intelligence Intern | Bellevue, WA |  | Dec 4 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364) |
 | Lazard | 2027 Data Governance Summer Internship | New York +2 |  | Dec 4 | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894) |
@@ -61,7 +66,6 @@
 | Motorola Solutions | Data Scientist Intern | Schaumburg, IL |  | Dec 3 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024) |
 | [General Dynamics Information Technology](https://internscout.org/internships/at/general-dynamics-information-technology/) | Technical Writer / Data Analytics Analyst Intern | Bossier City, LA |  | Dec 3 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170) |
 | [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Data Science Internship | Niles, Illinois +1 | Paid | Dec 3 | [Apply](https://jobportal.reyescocacola.com/jobs/42962) |
-| CME Group | Data & Analytics Intern | Chicago, IL |  | Dec 3 | [Apply](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094) |
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Data Science Internship | Niles, Illinois | Paid | Dec 3 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/42962) |
 | Cambridge Associates | Data Science & AI Engineer Intern | Boston, MA |  | Dec 3 | [Apply](https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493) |
 | [GlobalFoundries](https://internscout.org/internships/at/globalfoundries/) | Commercial Data & Insights Intern | Austin, TX +1 |  | Dec 3 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230) |
@@ -71,17 +75,16 @@
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Data Science Internship | IRVINE, California | Paid | Dec 3 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/42963) |
 | [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Data Science Internship | IRVINE, California +1 | Paid | Dec 3 | [Apply](https://jobportal.reyescocacola.com/jobs/42963) |
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Data Science Intern | Frisco, TX +1 |  | Dec 3 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Data-Science-Internship_REQ384028) |
-| [Tapestry](https://internscout.org/internships/at/tapestry/) | Data Analyst Intern | Jacksonville, Florida, USA (Jacksonville) +1 | \$20/hr | Dec 3 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) |
 | [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Data Science Intern - Workforce Intelligence | Phoenix, AZ |  | Dec 2 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df) |
 | Eli Lilly and Company | Customer Insights & Analytics Data Engineering Intern | Indianapolis, IN |  | Dec 2 | [Apply](https://go.vansh.nyc/1Pg) |
 | Klick | Associate Data Solutions Consultant Intern | Toronto, ON, Canada +1 |  | Dec 2 | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164669430) |
 | [Atlassian](https://internscout.org/internships/at/atlassian/) | Financial Data Analyst Intern | SF +1 |  | Dec 2 | [Apply](https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job) |
 | Arkansas Blue Cross | Data Integration Developer Intern | Little Rock, AR |  | Dec 2 | [Apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897) |
 | W.R. Berkley | Data Science Intern | Chesterfield, MO |  | Dec 2 | [Apply](https://go.vansh.nyc/1Pu) |
+| [Tapestry](https://internscout.org/internships/at/tapestry/) | Data Analyst Intern | Jacksonville, Florida, USA (Jacksonville) +1 | \$20/hr | Dec 2 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Operation Data and Analytics Intern | Atlanta, GA |  | Dec 2 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034) |
 | Vibrantz Technologies | Business Intelligence Intern | Houston, TX |  | Dec 2 | [Apply](https://go.vansh.nyc/1Pb) |
 | [John Deere](https://internscout.org/internships/at/john-deere/) | Part-Time Student Intern, Data Science and Analytics | Urbandale, IA +1 |  | Dec 2 | [Apply](https://go.vansh.nyc/1P0) |
-| [State of Wisconsin Investment Board](https://internscout.org/internships/at/state-of-wisconsin-investment-board/) | Data Scientist Intern | Madison Wisconsin +1 | Paid | Dec 2 | [Apply](https://swib.wd12.myworkdayjobs.com/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331) |
 | [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Sales Analytics Intern | Phoenix, AZ |  | Dec 1 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=e5a6d7aa-444c-42e3-bfa9-402bbce503bf) |
 | [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Produce Analytics Intern | Phoenix, AZ |  | Dec 1 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=478bcd6d-2767-41e9-8488-2169115664ea) |
 | [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Data Analytics Engineer Intern | Phoenix, AZ |  | Dec 1 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef) |
@@ -92,17 +95,18 @@
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Applied AI & Analytics Intern | Needham, MA |  | Dec 1 | [Apply](https://go.vansh.nyc/1NC) |
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Applied AI and Analytics Intern | Miami, FL +1 |  | Dec 1 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) |
 | [Bandwidth](https://internscout.org/internships/at/bandwidth/) | Data Platform Engineer Intern - Summer 2027 | Raleigh, NC |  | Dec 1 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8432223) |
-| [GoFundMe](https://internscout.org/internships/at/gofundme/) | Decision Science Intern | SF |  | Dec 1 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488) |
 | PricewaterhouseCoopers | Data Engineering Intern, State and Local Tax (SALT) | Rosemont, IL |  | Dec 1 | [Apply](https://go.vansh.nyc/1QZ) |
 | Breeze Airways | Data Science Intern | Cottonwood Heights, UT |  | Dec 1 | [Apply](https://go.vansh.nyc/1Or) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Data Science Intern | Atlanta, GA |  | Dec 1 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1) |
 | [W.W. Grainger](https://internscout.org/internships/at/w-w-grainger/) | Data Science Intern (Summer 2027) | LAKE FOREST, IL +1 | \$34.50 per hour | Dec 1 | [Apply](https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-%28Summer-2027%29-IL-60045-5202/1454939400/) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Enterprise Analytics Intern | Atlanta, GA |  | Dec 1 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Enterprise-Analytics-Intern_R10021040) |
+| [State of Wisconsin Investment Board](https://internscout.org/internships/at/state-of-wisconsin-investment-board/) | Data Scientist Intern | Madison Wisconsin +1 | Paid | Dec 1 | [Apply](https://swib.wd12.myworkdayjobs.com/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331) |
 | [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | State and Local Tax Intern - Salt - Data Engineering | Houston, TX +5 |  | Dec 1 | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Fuels and Energy Data and AI Intern | Atlanta, GA |  | Dec 1 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038) |
 | BlackRock | CUNY Sophomore Intern - Technology - Data Analytics & Modeling | NYC |  | Dec 1 | [Apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344) |
 | [State Street](https://internscout.org/internships/at/state-street/) | Enterprise Risk Management Intern - Centralized Modeling, Analytics and Operations | Boston, MA |  | Dec 1 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735) |
 | MarshBerry | Data Analyst Intern | Beachwood, OH |  | Nov 30 | [Apply](https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e) |
+| [GoFundMe](https://internscout.org/internships/at/gofundme/) | Data Science Intern, Summer 2027 | San Francisco, CA +1 |  | Nov 30 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488) |
 | [Zoox](https://internscout.org/internships/at/zoox/) | PhD Data Scientist Intern \[Summer 2027\] | Foster City, CA +1 |  | Nov 30 | [Apply](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d/apply) |
 | PatientPoint | Data Governance Engineer Intern | Cincinnati, OH |  | Nov 30 | [Apply](https://go.vansh.nyc/1N5) |
 | SPLC | Development Intern - Systems & Data Integrity | Atlanta, GA +1 |  | Nov 30 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002) |
@@ -111,8 +115,8 @@
 | [KLA](https://internscout.org/internships/at/kla/) | Engineering AI Analytics for Robotics Intern | Milpitas, CA |  | Nov 30 | [Apply](https://go.vansh.nyc/1N3) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Data Science Analyst Co-op Intern - Audit AI & Analytics | Toronto, ON, Canada +1 |  | Nov 30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Payment Analytics Intern | Atlanta, GA |  | Nov 30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043) |
-| [The Aerospace Corporation](https://internscout.org/internships/at/aerospace-corporation/) | Data Engineer Intern | Colorado Springs, CO |  | Nov 30 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343) |
-| [Conning](https://internscout.org/internships/at/conning/) | Investment Data Analyst Intern | Hartford, CT |  | Nov 30 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136) |
+| [The Aerospace Corporation](https://internscout.org/internships/at/the-aerospace-corporation/) | Data Engineer Intern | Colorado Springs, CO |  | Nov 30 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343) |
+| [Conning](https://internscout.org/internships/at/conning/) | Investment Data Analyst Intern (Summer 2027) | Hartford, CT |  | Nov 30 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Regulatory Data Analyst Co-op Intern | Chicago, IL |  | Nov 30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860) |
 | S&T Bank | Analytics Intern - Commercial Banking | United States |  | Nov 30 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801) |
 | S&T Bank | Analytics Intern - Consumer Banking | United States |  | Nov 30 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802) |
@@ -125,7 +129,6 @@
 | [Capital Blue Cross](https://internscout.org/internships/at/capital-blue-cross/) | Data Engineering Intern | Harrisburg, PA |  | Nov 25 | [Apply](https://go.vansh.nyc/1Kv) |
 | [Capital Blue Cross](https://internscout.org/internships/at/capital-blue-cross/) | Data Science, Analytics & AI Intern | Harrisburg, PA |  | Nov 25 | [Apply](https://go.vansh.nyc/1Ku) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Product Management MBA Intern - GenAI Data Strategy | Canada +2 |  | Nov 25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639) |
-| Elevance Health | Clinical Analytics Intern | Richmond, VA |  | Nov 25 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Graduate-Clinical-Analytics-Intern--Summer-2027_JR210775) |
 | PatientPoint | Data Engineer Intern | Cincinnati, OH |  | Nov 24 | [Apply](https://go.vansh.nyc/1J3) |
 | Nasdaq | Data Engineering Intern | Denver, CO |  | Nov 24 | [Apply](https://go.vansh.nyc/1Jl) |
 | [Samsung](https://internscout.org/internships/at/samsung/) | Data Engineer Intern | Plano, TX |  | Nov 24 | [Apply](https://go.vansh.nyc/1L3) |
@@ -166,7 +169,6 @@
 | TransUnion | Data Science & Analytics Intern | Chicago, IL |  | Nov 20 | [Apply](https://go.vansh.nyc/1Ea) |
 | [CAS](https://internscout.org/internships/at/cas/) | Cheminformatics Scientist Intern | Columbus, OH |  | Nov 20 | [Apply](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=2225e962-d694-4585-a937-82c9c01b6337) |
 | [CAS](https://internscout.org/internships/at/cas/) | Technology Intern, Business Data Governance | Columbus, OH |  | Nov 20 | [Apply](https://go.vansh.nyc/1E6) |
-| [iA](https://internscout.org/internships/at/ia/) | Software Data Engineer Intern | Indianapolis, IN |  | Nov 20 | [Apply](https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1) |
 | Nelnet | Data Analytics Intern | Lincoln, NE |  | Nov 20 | [Apply](https://go.vansh.nyc/1Ev) |
 | [Constellation Brands](https://internscout.org/internships/at/constellation-brands/) | Data Science Intern | Rochester, NY |  | Nov 20 | [Apply](https://go.vansh.nyc/1DX) |
 | Southern Mississippi Trading | AI and Business Analytics Intern | Waynesboro, MS |  | Nov 20 | [Apply](https://go.vansh.nyc/1DV) |
@@ -187,7 +189,6 @@
 | [Publicis Groupe](https://internscout.org/internships/at/publicis-groupe/) | Identity Analytics Intern - Summer 2027 | Chicago, Illinois +1 | \$27.00 | Nov 19 | [Apply](https://publicisgroupe.jibeapply.com/jobs/182970) |
 | [Zoox](https://internscout.org/internships/at/zoox/) | Data Scientist Intern | Foster City, CA |  | Nov 18 | [Apply](https://go.vansh.nyc/1QL) |
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Data Solutions Intern | NYC |  | Nov 18 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8945261002) |
-| DriveWealth | AI Consulting Associate Program (AI CAP) People Analytics Intern, Summer 2027 | Chicago, IL +5 | \$35-40 per hour | Nov 18 | [Apply](https://jobs.ashbyhq.com/drivewealth/85147395-3dfa-4c16-880f-8c7522a538ec/application) |
 | [National Interstate Insurance](https://internscout.org/internships/at/national-interstate-insurance/) | Data Engineer Developer Intern | Cincinnati, OH |  | Nov 18 | [Apply](https://go.vansh.nyc/1Ek) |
 | Sallie Mae | Data Lifecycle and Governance Intern | Newark, DE |  | Nov 18 | [Apply](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Data-Lifecycle-and-Governance-Intern_R26_000697) |
 | Camping World | BI & AI Analyst Intern | Chicago, IL |  | Nov 18 | [Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/BI---AI-Analyst-Intern_26_09294) |
@@ -203,7 +204,6 @@
 | [Constellation Brands](https://internscout.org/internships/at/constellation-brands/) | Data and AI Enablement Intern | Rochester, NY +1 |  | Nov 16 | [Apply](https://go.vansh.nyc/1Bp) |
 | Octaura | Data Engineer Intern | NYC +1 |  | Nov 16 | [Apply](https://job-boards.greenhouse.io/octaura/jobs/4662934007) |
 | [ICONIQ Capital](https://internscout.org/internships/at/iconiq-capital/) | Data & Analytics Intern | NYC +1 |  | Nov 16 | [Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391973) |
-| [ICONIQ Capital](https://internscout.org/internships/at/iconiq-capital/) | Data Science Intern | San Francisco, CA |  | Nov 16 | [Apply](https://go.vansh.nyc/1KN) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

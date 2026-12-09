@@ -1,12 +1,11 @@
 # Architecture: Summer 2027 Internships
 
-62 open Summer 2027 architecture roles, newest first (all 62). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 137 architecture internships on InternScout](https://internscout.org/internships/architecture/)
+61 open Summer 2027 architecture roles, newest first (all 61). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 137 architecture internships on InternScout](https://internscout.org/internships/architecture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Tesla](https://internscout.org/internships/at/tesla/) | Systems Architecture Engineer Intern - LV Architecture | Palo Alto, CA |  | Dec 8 | [Apply](https://www.tesla.com/careers/search/job/291573) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Landscape Architecture Intern | San Jose, California | \$31.00/hr | Dec 8 | [Apply](https://careers.kimley-horn.com/jobs/32045) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Thomas Day Architecture Story Map Intern | Caswell County, NC | Paid | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Caswell-County-NC/Thomas-Day-Architecture-Story-Map-Intern_JR-129866) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Engineering and Architecture) | Cedar Rapids, Iowa +5 | \$35749 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895494100) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architecture Intern | Salt Lake City, Utah |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/8218) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architecture Intern | Jacksonville, Florida |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/8171) |
@@ -55,7 +54,7 @@
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Architecture Intern | Danville, VA | \$18.75/hour | Sep 8 | [Apply](https://careers-dewberry.icims.com/jobs/16342/architecture-intern/job) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Landscape Architect Intern | Raleigh, NC |  | Sep 3 | [Apply](https://careers-dewberry.icims.com/jobs/16323/landscape-architect-intern/job) |
 | [Textron](https://internscout.org/internships/at/textron/) | 2027 Intern - Naval Architecture Engineer (Marine) - New Orleans, LA | New Orleans, Louisiana |  | Sep 1 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342579) |
-| [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Architectural Engineering | Los Angeles, CA |  | Aug 26 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5377117008) |
+| [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Architectural Engineering | Los Angeles, CA | \$28–\$40 per hour | Aug 26 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5377117008) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure | Seattle, WA +1 |  | Aug 20 | [Apply](https://lifeattiktok.com/search/7672926068681951493) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - TikTok Search Architecture | San Jose, CA |  | Aug 20 | [Apply](https://lifeattiktok.com/search/7675517686256863541) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Deep Learning Computer Architecture Intern | Santa Clara, CA |  | Aug 19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning-Computer-Architecture_JR2023491) |

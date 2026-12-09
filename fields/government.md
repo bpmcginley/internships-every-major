@@ -1,12 +1,12 @@
 # Government and Public Policy: Summer 2027 Internships
 
-37 open Summer 2027 government and public policy roles, newest first (all 37). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 187 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+37 open Summer 2027 government and public policy roles, newest first (all 37). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 191 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Communications & Public Affairs Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Communications---Public-Affairs-Intern_JR-129898) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Legislative 2027 Summer Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Legislative-2027-Summer-Intern_JR-129799) |
 | Department of Housing and Urban Development Headquarters | Student Volunteer (Intern) | Anchorage, Alaska +63 |  | Dec 8 | [Apply](https://www.usajobs.gov:443/job/895539200) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Legislative 2027 Summer Intern | Wake County, NC |  | Dec 8 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Legislative-2027-Summer-Intern_JR-129799) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Physical Science) | Cedar Rapids, Iowa +5 | \$36464 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895497600) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Administrative and Office Support) | Cedar Rapids, Iowa +5 | \$35048 - \$52915 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895496400) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Engineering and Architecture) | Cedar Rapids, Iowa +5 | \$35749 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895494100) |

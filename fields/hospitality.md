@@ -1,6 +1,6 @@
 # Hospitality: Summer 2027 Internships
 
-65 open Summer 2027 hospitality roles, newest first (all 65). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 101 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
+66 open Summer 2027 hospitality roles, newest first (all 66). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 99 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -62,6 +62,7 @@
 | [Cvent](https://internscout.org/internships/at/cvent/) | SDET Intern (Summer 2027) | Tysons Corner, Virginia | \$41.00 per hour | Aug 31 | [Apply](https://careers.cvent.com/jobs/10761) |
 | [Cvent](https://internscout.org/internships/at/cvent/) | Scrum Master Intern (Summer 2027) | Tysons Corner, Virginia | \$28.00 per hour | Aug 31 | [Apply](https://careers.cvent.com/jobs/10740) |
 | [Cvent](https://internscout.org/internships/at/cvent/) | Client Services Intern (Summer 2027) | Tysons Corner, Virginia | \$15.00 per hour | Aug 26 | [Apply](https://careers.cvent.com/jobs/10710) |
+| [westernalliancebank](https://internscout.org/internships/at/westernalliancebank/) | Summer 2027 Internship - Phoenix, AZ - Hotel Franchise Finance | Phoenix, AZ |  | Dec 9 | [Apply](https://westernalliancebank.wd5.myworkdayjobs.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---Hotel-Franchise-Finance_R13954) |
 | Norfolk County | Economic Development and Tourism Ambassador Summer Student (SS.27.03) | Simcoe, ON | \$19.75 per hour | Dec 8 | [Apply](https://ca.prosple.com/graduate-employers/norfolk-county/jobs-internships/economic-development-and-tourism-ambassador-summer-student-ss2703?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Hyatt](https://internscout.org/internships/at/hyatt/) | Turf Internship – The Club at Spruce Peak – Summer 2027 | Stowe, Vermont | \$25 per hour | Dec 4 | [Apply](https://hyatt.taleo.net/careersection/10780/jobdetail.ftl?job=STO000948) |
 | [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Phoenix, AZ - Hotel Franchise Finance | Phoenix, AZ | Paid | Sep 28 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---Hotel-Franchise-Finance_R13954) |
