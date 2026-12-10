@@ -1,6 +1,6 @@
 # Supply Chain: Summer 2027 Internships
 
-75 open Summer 2027 supply chain roles, newest first (all 75). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 173 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
+73 open Summer 2027 supply chain roles, newest first (all 73). **Updated December 10, 2026.** [Back to every major](../README.md) · [See all 170 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -12,8 +12,7 @@
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Site Reliability Engineering Intern, Supply Chain Technology | Atlanta, GA |  | Dec 1 | [Apply](https://go.vansh.nyc/1O1) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Supply Chain Commodity Intern (Summer 2027) | Beaverton, OR |  | Dec 1 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11314) |
 | [Corning](https://internscout.org/internships/at/corning/) | Global Supply Chain Intern - Summer 2027 | Corning, NY | \$1,635.00 - \$3,185.00 | Dec 1 | [Apply](https://corningjobs.corning.com/job/Corning-Global-Supply-Chain-Intern-Summer-2027-NY-14831/1454703100/) |
-| [VITAL LYFE](https://internscout.org/internships/at/vital-lyfe/) | Supply Chain Engineer Internship - Summer 2027 | Los Angeles, California |  | Nov 26 | [Apply](https://jobs.ashbyhq.com/vital-lyfe/0a604bb1-8230-45fa-8f65-5101e5774a8c/application) |
-| Plastipak | Manufacturing Operations & Logistics Intern – Summer 2027 | Plastipak - Garland, TX |  | Nov 25 | [Apply](https://plastipak.wd1.myworkdayjobs.com/Plastipak/job/Plastipak---Garland-TX/Manufacturing-Operations---Logistics-Intern---Summer-2027_REQ25022) |
+| VITAL LYFE | Supply Chain Engineer Internship - Summer 2027 | Los Angeles, California |  | Nov 26 | [Apply](https://jobs.ashbyhq.com/vital-lyfe/0a604bb1-8230-45fa-8f65-5101e5774a8c/application) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | Supply Chain Intern | Everett, WA |  | Nov 25 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10873) |
 | [Pivotal Software](https://internscout.org/internships/at/pivotal-software/) | Internship, Supply Chain Analyst (Summer 2027) | Palo Alto, CA |  | Nov 21 | [Apply](https://jobs.lever.co/pivotal/711d6c44-a1f9-4ab4-943f-b6e8d53194be/apply) |
 | [Zoox](https://internscout.org/internships/at/zoox/) | Supply Chain AI Intern \[Summer 2027\] | Foster City, CA |  | Nov 20 | [Apply](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8/apply) |
@@ -41,7 +40,6 @@
 | Astronics | Supply Chain Internship - Summer 2027 | Redmond, Washington, United States | \$30 per hour | Oct 19 | [Apply](https://job-boards.greenhouse.io/astronicscorporation/jobs/4458283009) |
 | [Emerson Electric](https://internscout.org/internships/at/emerson-electric/) | Material Planning and Inventory Intern Summer 2027 | Knoxville, TN +1 |  | Oct 15 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010043) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM / Agent | Seattle, WA |  | Oct 14 | [Apply](https://lifeattiktok.com/search/7694365861943953717) |
-| [Nissan Global](https://internscout.org/internships/at/nissan-global/) | Purchasing Aftersales Intern | Franklin, TN |  | Oct 12 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Purchasing-Aftersales-Intern---Summer-2027---Franklin--TN_R00214278) |
 | [Rivian](https://internscout.org/internships/at/rivian/) | Supply Chain, Purchasing, Procurement and Logistics - Summer 2027 Internships | Normal, Illinois | \$24-\$51.00 per hour | Oct 9 | [Apply](https://careers.rivian.com/jobs/34297) |
 | [The Marzetti Company](https://internscout.org/internships/at/the-marzetti-company/) | Supply Chain Finance intern - Summer 2027 | Horse Cave, Kentucky |  | Oct 6 | [Apply](https://careers.marzetticompany.com/jobs/8163) |
 | Midland States Bank | Associate Solutions Engineer Intern - Data Warehouse | St. Louis, MO +1 |  | Oct 5 | [Apply](https://midlandsb.wd1.myworkdayjobs.com/msbcareers/job/Effingham-IL/Intern---Associate-Solutions-Engineer---Data-Warehouse_JR1462) |
@@ -65,8 +63,8 @@
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Supply Chain Internship - Summer 2027 | United States |  | Aug 28 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119833) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | ISC University Relations Development Program (URDP) - ISC (Supply Chain) - Summer 2027 Intern Phoenix AZ (U.S. Person R… | Phoenix, AZ |  | Aug 27 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119972) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - PhD | Seattle, WA |  | Aug 20 | [Apply](https://lifeattiktok.com/search/7675845333947812149) |
-| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Consulting Internship - Government Procurement and Contracting | Portland, ME | \$30 per hour | Dec 9, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4066/summer-2027-consulting-internship---government-procurement-and-contracting/job) |
-| [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Supply Chain) | St Petersburg, FL |  | Dec 9, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37507/2027-summer-intern-%28supply-chain%29/job) |
+| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Consulting Internship - Government Procurement and Contracting | Portland, ME | \$30 per hour | Dec 10, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4066/summer-2027-consulting-internship---government-procurement-and-contracting/job) |
+| [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Supply Chain) | St Petersburg, FL |  | Dec 10, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37507/2027-summer-intern-%28supply-chain%29/job) |
 | [Zekelman Industries](https://internscout.org/internships/at/zekelman-industries/) | Intern, Logistics | Austin, TX +1 | Paid | Dec 5 | [Apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Austin-TX/Intern--Logistics_JR002768) |
 | [Zekelman Industries](https://internscout.org/internships/at/zekelman-industries/) | Intern, Supply Chain | Farrell, PA - Church | Paid | Dec 5 | [Apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Farrell-PA---Church/Intern--Supply-Chain_JR002844) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Purchasing Accounting Internship - Summer 2027 1 | Bellevue, WA |  | Dec 5 | [Apply](https://jobs.paccar.com/job/Bellevue-Purchasing-Accounting-Internship-Summer-2027-1-WA-98004/1463635433/) |

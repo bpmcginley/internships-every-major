@@ -1,12 +1,16 @@
 # Nonprofit: Summer 2027 Internships
 
-9 open Summer 2027 nonprofit roles, newest first (all 9). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 43 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
+13 open Summer 2027 nonprofit roles, newest first (all 13). **Updated December 10, 2026.** [Back to every major](../README.md) · [See all 47 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | NC Guardian ad Litem Volunteer Engagement Intern | Wake County Wake, NC +3 | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/NC-Guardian-ad-Litem-Volunteer-Engagement-Intern_JR-129895) |
+| [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Philanthropy: Bookstore & Book Access | Palo Alto, CA +1 | Paid | Dec 2 | [Apply](https://jobs.lever.co/emersoncollective/1159c957-99bb-4c63-8c29-2d8e9f3c8725/apply) |
 | [International](https://internscout.org/internships/at/international/) | Social Impact Intern | Lisle, Illinois | \$27–\$32 per hour | Dec 1 | [Apply](https://careers.international.com/jobs/61980) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Community Impact | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Community-Impact-MD-21230/1434384000/) |
+| [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Sycamore & Oak: Community Engagement | Washington, D.C. | Paid | Nov 24 | [Apply](https://jobs.lever.co/emersoncollective/73162d3f-5cfa-4b56-970f-13089f6ebad7/apply) |
+| [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Philanthropy: Social Innovation | Palo Alto, CA +1 | Paid | Nov 24 | [Apply](https://jobs.lever.co/emersoncollective/6220d8eb-2b44-4d95-849e-08fd92a273c1/apply) |
+| [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Philanthropy: Global Health & Opportunity | Palo Alto, CA +1 | Paid | Nov 24 | [Apply](https://jobs.lever.co/emersoncollective/d2f7f2b4-6d41-4da0-802a-b823c2f32c1c/apply) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Wisconsin Health Plan) – Summer 2027 (Undergraduate) | WI |  | Nov 17 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040147) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Nebraska Health Plan) – Summer 2027 (Undergraduate) | NE |  | Nov 4 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040148) |
 | [EQT Corporation](https://internscout.org/internships/at/eqt-corporation/) | Community Relations Intern | Canonsburg, PA |  | Oct 9 | [Apply](https://job-boards.greenhouse.io/eqtcorporation/jobs/5448044008) |

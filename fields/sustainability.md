@@ -1,12 +1,15 @@
 # Sustainability: Summer 2027 Internships
 
-65 open Summer 2027 sustainability roles, newest first (all 65). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 111 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
+69 open Summer 2027 sustainability roles, newest first (all 69). **Updated December 10, 2026.** [Back to every major](../README.md) · [See all 111 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Wildlife Conservation Program Evaluation Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Wildlife-Conservation-Program-Evaluation-Intern_JR-129649) |
+| [Stantec](https://internscout.org/internships/at/stantec/) | Stagiaire, Énergie (été 2027) | Montreal, QC, Canada |  | Dec 9 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009266) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Archaeological Conservation Intern | Pitt County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Pitt-County-NC/Archaeological-Conservation-Intern_JR-129873) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Environmental Education and Communications Intern | Raleigh Wake, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Environmental-Education-and-Communications-Intern_JR-129913) |
 | [Entergy](https://internscout.org/internships/at/entergy/) | Student, Intern, Production Technician, Summer 2027 | Lake Charles, Louisiana |  | Dec 9 | [Apply](https://jobs.entergy.com/job/Lake-Charles-Student%2C-Intern%2C-Production-Technician%2C-Summer-2027-Loui/1439246500/) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Nuclear Design | Cranberry Township, PA | \$25.40 to \$29.00 per hour | Dec 8 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Nuclear-Design-PA-16066/1456943600/) |
+| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Invoice Support Specialist | Madison, PA | \$23.00 to \$26.30 per hour | Dec 8 | [Apply](https://careers.westinghousenuclear.com/job/Madison-Summer-Intern-Invoice-Support-Specialist-PA-15663/1429688500/) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Sustainability Intern | Jacksonville, Florida |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/6937) |
 | [Mortenson](https://internscout.org/internships/at/mortenson/) | Sustainability Intern - MPI | MN | Paid | Dec 1 | [Apply](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24191) |
 | Wabash Valley Power Alliance | Energy Efficiency & Demand Response Intern - Summer 2027 | Indianapolis, IN |  | Nov 25 | [Apply](https://jobs.smartrecruiters.com/WabashValleyPowerAlliance/744000163744159) |
@@ -16,6 +19,7 @@
 | The Allen Institute for AI | Research Intern - Climate Modeling | Seattle, WA |  | Nov 20 | [Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Advanced Energy Intern | Richmond, Virginia | \$20.00 | Nov 20 | [Apply](https://careers.trccompanies.com/jobs/29953) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Advanced Energy Intern | Clifton Park, New York | \$20.00 | Nov 20 | [Apply](https://careers.trccompanies.com/jobs/29952) |
+| [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Policy & Government Affairs: Climate and Energy | Washington, D.C. | Paid | Nov 19 | [Apply](https://jobs.lever.co/emersoncollective/8d604cbf-9a73-42b8-ad5c-d5558809d260/apply) |
 | [Entergy](https://internscout.org/internships/at/entergy/) | Student, Intern, Capital Projects, Summer 2027 | Rayville, Louisiana |  | Nov 18 | [Apply](https://jobs.entergy.com/job/Rayville-Student%2C-Intern%2C-Capital-Projects%2C-Summer-2027-Loui/1441853600/) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Advanced Energy Intern | New York, New York | \$20.00 | Nov 13 | [Apply](https://careers.trccompanies.com/jobs/28995) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Advanced Energy Intern | Oakland, California | \$20.00 | Nov 13 | [Apply](https://careers.trccompanies.com/jobs/28863) |
@@ -66,7 +70,7 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Transportation Roadway Intern (Summer 2027) | Minneapolis, MN |  | Sep 8 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007528) |
 | [Kinder Morgan](https://internscout.org/internships/at/kinder-morgan/) | 2027 BOLT Intern -Permitting | HOUSTON, Texas |  | Sep 2 | [Apply](https://careers.kindermorgan.com/jobs/6174) |
 | Tarrant Regional Water District | Energy Intern | Fort Worth, TX |  | Sep 1 | [Apply](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Energy-Intern--T047-_JR100217) |
-| [Shure](https://internscout.org/internships/at/shure/) | Data Driven Sustainability Intern | Niles, IL | \$23-\$43 per hour | Dec 9, 2024 | [Apply](https://careersus-shure.icims.com/jobs/4979/data-driven-sustainability-intern/job) |
+| [Shure](https://internscout.org/internships/at/shure/) | Data Driven Sustainability Intern | Niles, IL | \$23-\$43 per hour | Dec 10, 2024 | [Apply](https://careersus-shure.icims.com/jobs/4979/data-driven-sustainability-intern/job) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Sustainability & Energy Engineering Intern | St. Louis, MO +3 | \$22.00–\$24.00 per hour | Sep 18 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/St-Louis-MO/Sustainability---Energy-Engineering-Intern_R-16761) |
 | [Aramco Americas](https://internscout.org/internships/at/aramco-americas/) | Technical Services - 2027 Summer Student Program | Houston, TX |  | Sep 18 | [Apply](https://aramcoservices.applytojob.com/apply/KVQYkcqzGr/Technical-Services-2027-Summer-Student-Program) |
 

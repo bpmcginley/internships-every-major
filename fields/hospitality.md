@@ -1,9 +1,10 @@
 # Hospitality: Summer 2027 Internships
 
-66 open Summer 2027 hospitality roles, newest first (all 66). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 99 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
+67 open Summer 2027 hospitality roles, newest first (all 67). **Updated December 10, 2026.** [Back to every major](../README.md) · [See all 96 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Public Science Events Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Public-Science-Events-Intern_JR-129666) |
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Marketing Events Intern | San Francisco, CA - US +3 | \$30/hr | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/356ee00e-82a8-4b54-9a13-12f5adf25aca/application) |
 | [Windstar Cruises](https://internscout.org/internships/at/windstar-cruises/) | Summer 2027 Hospitality Internships - Yellowstone National Park, WY | Yellowstone National Park, Wyoming | Paid | Nov 30 | [Apply](https://xanterra.jibeapply.com/jobs/40116) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Biomechanics | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Biomechanics-MD-21230/1434382000/) |
@@ -62,8 +63,8 @@
 | [Cvent](https://internscout.org/internships/at/cvent/) | SDET Intern (Summer 2027) | Tysons Corner, Virginia | \$41.00 per hour | Aug 31 | [Apply](https://careers.cvent.com/jobs/10761) |
 | [Cvent](https://internscout.org/internships/at/cvent/) | Scrum Master Intern (Summer 2027) | Tysons Corner, Virginia | \$28.00 per hour | Aug 31 | [Apply](https://careers.cvent.com/jobs/10740) |
 | [Cvent](https://internscout.org/internships/at/cvent/) | Client Services Intern (Summer 2027) | Tysons Corner, Virginia | \$15.00 per hour | Aug 26 | [Apply](https://careers.cvent.com/jobs/10710) |
+| Dallas City Hall | Paid Tourism & Hospitality Internship (Summer 2027) | Dallas, TX | Paid | Dec 10 | [Apply](https://www.jobleads.com/us/job/paid-tourism-hospitality-internship-summer-2027--dallas--e2606d31caf8e050d816ab16788b2f642?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [westernalliancebank](https://internscout.org/internships/at/westernalliancebank/) | Summer 2027 Internship - Phoenix, AZ - Hotel Franchise Finance | Phoenix, AZ |  | Dec 9 | [Apply](https://westernalliancebank.wd5.myworkdayjobs.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---Hotel-Franchise-Finance_R13954) |
-| Norfolk County | Economic Development and Tourism Ambassador Summer Student (SS.27.03) | Simcoe, ON | \$19.75 per hour | Dec 8 | [Apply](https://ca.prosple.com/graduate-employers/norfolk-county/jobs-internships/economic-development-and-tourism-ambassador-summer-student-ss2703?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Hyatt](https://internscout.org/internships/at/hyatt/) | Turf Internship – The Club at Spruce Peak – Summer 2027 | Stowe, Vermont | \$25 per hour | Dec 4 | [Apply](https://hyatt.taleo.net/careersection/10780/jobdetail.ftl?job=STO000948) |
 | [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Phoenix, AZ - Hotel Franchise Finance | Phoenix, AZ | Paid | Sep 28 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---Hotel-Franchise-Finance_R13954) |
 | [Hyatt](https://internscout.org/internships/at/hyatt/) | Summer 2027 - Food and Beverage Corporate Internship Program | United States | \$17.00 to \$21.00 per hour | Sep 18 | [Apply](https://hyatt.taleo.net/careersection/10780/jobdetail.ftl?job=UNI002289) |

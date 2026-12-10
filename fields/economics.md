@@ -1,6 +1,6 @@
 # Economics: Summer 2027 Internships
 
-10 open Summer 2027 economics roles, newest first (all 10). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 19 economics internships on InternScout](https://internscout.org/internships/economics/)
+9 open Summer 2027 economics roles, newest first (all 9). **Updated December 10, 2026.** [Back to every major](../README.md) · [See all 18 economics internships on InternScout](https://internscout.org/internships/economics/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -13,7 +13,6 @@
 | The Brattle Group | Energy Analyst Intern - Economics - Multiple Teams | Toronto, ON, Canada |  | Sep 18 | [Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4736066005) |
 | [GM financial](https://internscout.org/internships/at/gm-financial/) | Intern - Economic Analysis | Fort Worth, TX |  | Sep 16 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260811) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Summer Associate Intern - Corporate Finance - Quantitative Finance and Economics | SF +6 |  | Sep 7 | [Apply](https://eyglobal.yello.co/jobs/KBPFL_z8cg9IBGsgb2xYYA?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
-| Norfolk County | Economic Development and Tourism Ambassador Summer Student (SS.27.03) | Simcoe, ON | \$19.75 per hour | Dec 8 | [Apply](https://ca.prosple.com/graduate-employers/norfolk-county/jobs-internships/economic-development-and-tourism-ambassador-summer-student-ss2703?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

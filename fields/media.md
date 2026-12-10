@@ -1,6 +1,6 @@
 # Media: Summer 2027 Internships
 
-30 open Summer 2027 media roles, newest first (all 30). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 97 media internships on InternScout](https://internscout.org/internships/media/)
+32 open Summer 2027 media roles, newest first (all 32). **Updated December 10, 2026.** [Back to every major](../README.md) · [See all 97 media internships on InternScout](https://internscout.org/internships/media/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -10,6 +10,8 @@
 | [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (General Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 3 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--General-Roles---Summer-2027_JR0102202) |
 | [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (Creative Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 3 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--Creative-Roles---Summer-2027_JR0102201-1) |
 | [IPConfigure](https://internscout.org/internships/at/ipconfigure/) | Quality Assurance Intern, Browser-based Video Surveillance System | Norfolk, VA |  | Dec 2 | [Apply](https://go.vansh.nyc/1OT) |
+| [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Brand Creative Studio: Production & Operations | Los Angeles, CA | Paid | Dec 1 | [Apply](https://jobs.lever.co/emersoncollective/ce4fe650-722f-4b66-8c09-dbef5f7c7247/apply) |
+| [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Brand Creative Studio: Creative & Brand Insights | Los Angeles, CA | Paid | Dec 1 | [Apply](https://jobs.lever.co/emersoncollective/89650721-83c9-45a6-8f39-92fd082d1fa6/apply) |
 | Roto | Creative Developer Intern | Dublin, OH |  | Nov 25 | [Apply](https://go.vansh.nyc/1Kx) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Video Content Creator Intern (Summer 2027) | Somerville, MA |  | Nov 18 | [Apply](https://careers.formlabs.com/job/8395549/apply/?gh_jid=8395549) |
 | [Publicis Groupe](https://internscout.org/internships/at/publicis-groupe/) | Publicis Media Summer 2027 Internship - Remote | New York, New York | \$17.00 | Nov 16 | [Apply](https://careers.publicisgroupe.com/jobs/182838) |

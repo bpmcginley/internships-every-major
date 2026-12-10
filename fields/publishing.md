@@ -1,9 +1,10 @@
 # Publishing: Summer 2027 Internships
 
-5 open Summer 2027 publishing roles, newest first (all 5). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 10 publishing internships on InternScout](https://internscout.org/internships/publishing/)
+6 open Summer 2027 publishing roles, newest first (all 6). **Updated December 10, 2026.** [Back to every major](../README.md) · [See all 10 publishing internships on InternScout](https://internscout.org/internships/publishing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Philanthropy: Bookstore & Book Access | Palo Alto, CA +1 | Paid | Dec 2 | [Apply](https://jobs.lever.co/emersoncollective/1159c957-99bb-4c63-8c29-2d8e9f3c8725/apply) |
 | [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \|Editor - Magazine & Devotionals | Remote | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27227/summer-internship-%7ceditor---magazine-%26-devotionals/job) |
 | [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \| Books Product Marketing | Remote | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27230/summer-internship-%7c-books-product-marketing/job) |
 | [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \| Graphic Designer - Books Marketing | Remote | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27224/summer-internship-%7c-graphic-designer---books-marketing/job) |

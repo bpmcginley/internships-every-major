@@ -1,10 +1,12 @@
 # Agriculture: Summer 2027 Internships
 
-5 open Summer 2027 agriculture roles, newest first (all 5). **Updated December 9, 2026.** [Back to every major](../README.md) · [See all 31 agriculture internships on InternScout](https://internscout.org/internships/agriculture/)
+7 open Summer 2027 agriculture roles, newest first (all 7). **Updated December 10, 2026.** [Back to every major](../README.md) · [See all 32 agriculture internships on InternScout](https://internscout.org/internships/agriculture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Wildlife Conservation Program Evaluation Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Wildlife-Conservation-Program-Evaluation-Intern_JR-129649) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Wildlife Rehabilitation Intern | NC ZOO Randolph | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/NC-ZOO-Randolph/Wildlife-Rehabilitation-Internship_JR-129962-1) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Archaeological Conservation Intern | Pitt County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Pitt-County-NC/Archaeological-Conservation-Intern_JR-129873) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Museum Veterinary Medicine Internship (Mentorship Program) | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Museum-of-Veterinary-Medicine-Internship--Mentorship-Program-_JR-129615) |
 | Ruekert & Mielke | Agricultural Engineering Student Intern (Summer 2027) | Madison, Wisconsin |  | Nov 20 | [Apply](https://ruekertmielke.bamboohr.com/careers/310) |
 | [Kentucky Farm Bureau](https://internscout.org/internships/at/kentucky-farm-bureau/) | Field Services & Young Farm Division Intern | Louisville, KY | \$5,000, | Oct 20 | [Apply](https://careers-kyfb.icims.com/jobs/2398/field-services-%26-young-farm-division-intern/job) |
 | [The Marzetti Company](https://internscout.org/internships/at/the-marzetti-company/) | R&D Innovation, Culinary and Sensory Intern - Summer 2027 | Lewis Center, Ohio |  | Sep 21 | [Apply](https://careers.marzetticompany.com/jobs/8082) |
