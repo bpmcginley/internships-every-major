@@ -1,16 +1,16 @@
 # Education: Summer 2027 Internships
 
-35 open Summer 2027 education roles, newest first (all 35). **Updated December 10, 2026.** [Back to every major](../README.md) · [See all 186 education internships on InternScout](https://internscout.org/internships/education/)
+35 open Summer 2027 education roles, newest first (all 35). **Updated December 11, 2026.** [Back to every major](../README.md) · [See all 189 education internships on InternScout](https://internscout.org/internships/education/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Atlantic Health System](https://internscout.org/internships/at/atlantic-health-system/) | Data Management (Clinical Education) Intern | Morristown, NJ |  | Dec 10 | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35132) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Education Intern | Dare County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Dare-County-NC/Education-Intern_JR-129598) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Tribal Heritage and Education Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Tribal-Heritage-and-Education-Intern_JR-129720) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Education Intern | DMF-Manteo Field Office Dare, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/DMF-Manteo-Field-Office-Dare/Education-Intern_JR-129923) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Environmental Education and Communications Intern | Raleigh Wake, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Environmental-Education-and-Communications-Intern_JR-129913) |
 | [Draper](https://internscout.org/internships/at/draper/) | Systems Integration & Test Intern | Cambridge, MA |  | Dec 7 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156) |
 | [University Corporation for Atmospheric Research](https://internscout.org/internships/at/university-corporation-for-atmospheric-research/) | Student Intern | Remote +1 |  | Dec 4 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1) |
-| [Atlantic Health System](https://internscout.org/internships/at/atlantic-health-system/) | Education & Service Excellence Intern | Morristown, NJ |  | Dec 3 | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34935) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, XQ Institute: Education Programming | Oakland, CA | Paid | Dec 2 | [Apply](https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e/apply) |
 | [Johns Hopkins Applied Physics Laboratory](https://internscout.org/internships/at/johns-hopkins-applied-physics-laboratory/) | 2027 Internship - Material Sciences | Laurel, Maryland | \$22.60 Hour | Dec 1 | [Apply](https://careers.jhuapl.edu/jobs/60857) |
 | [Draper](https://internscout.org/internships/at/draper/) | Operational Analysis Intern - Summer 2027 | Cambridge, MA |  | Nov 20 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Operational-Analysis-Intern--Summer-2027-_JR003182) |

@@ -1,6 +1,6 @@
 # Agriculture: Summer 2027 Internships
 
-7 open Summer 2027 agriculture roles, newest first (all 7). **Updated December 10, 2026.** [Back to every major](../README.md) · [See all 32 agriculture internships on InternScout](https://internscout.org/internships/agriculture/)
+7 open Summer 2027 agriculture roles, newest first (all 7). **Updated December 11, 2026.** [Back to every major](../README.md) · [See all 31 agriculture internships on InternScout](https://internscout.org/internships/agriculture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
