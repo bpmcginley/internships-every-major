@@ -1,14 +1,11 @@
 # Health: Summer 2027 Internships
 
-35 open Summer 2027 health roles, newest first (all 35). **Updated December 11, 2026.** [Back to every major](../README.md) · [See all 164 health internships on InternScout](https://internscout.org/internships/health/)
+25 open Summer 2027 health roles, newest first (all 25). **Updated December 12, 2026.** [Back to every major](../README.md) · [See all 155 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Atlantic Health System](https://internscout.org/internships/at/atlantic-health-system/) | Data Management (Clinical Education) Intern | Morristown, NJ |  | Dec 10 | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35132) |
 | AstraZeneca | Research Assistant Intern - AI Drug Discovery in Preclinical Hematology | Cambridge, MA |  | Dec 9 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232) |
 | AbbVie | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL |  | Dec 8 | [Apply](https://go.vansh.nyc/1Vc) |
-| [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Analytics Internship (Wisconsin Health Plan)-Freshman Or Sophomore | WI +1 |  | Dec 7 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040143) |
-| [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Patient Services Intern | Minneapolis, Minnesota | \$24/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4535008009) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Quality Analytics Internship (Massachusetts) – Summer 2027 (Undergraduate) | MA |  | Dec 4 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040154) |
 | Blue Cross Blue Shield of Massachusetts | Healthcare Data Analytics & Cost Reporting Intern | Hingham, MA |  | Dec 3 | [Apply](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) |
 | Emergent Holdings | Patient Experience Intern | Detroit, MI |  | Nov 30 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065) |
@@ -32,13 +29,6 @@
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Epidemiology / Biostatistics Intern | Detroit, MI |  | Oct 6 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14949) |
 | [Medpace](https://internscout.org/internships/at/medpace/) | Account Management Internship - Summer 2027 | Cincinnati, Ohio |  | Aug 20 | [Apply](https://careers.medpace.com/jobs/12957) |
 | [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Clinical Science | Remote | \$24/hr | Dec 11 | [Apply](https://jobs.jobvite.com/biomarin/job/odicBfw2/apply) |
-| Dallas City Hall | Paid Tourism & Hospitality Internship (Summer 2027) | Dallas, TX | Paid | Dec 10 | [Apply](https://www.jobleads.com/us/job/paid-tourism-hospitality-internship-summer-2027--dallas--e2606d31caf8e050d816ab16788b2f642?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Pharmacology/Pharmacometrics | Boston, MA |  | Dec 10 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Pharmacology-Pharmacometrics_REQ-31404) |
-| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Patient and Site Engagement | Boston, MA |  | Dec 9 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Patient-and-Site-Engagement_REQ-31415) |
-| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Epidemiology (Remote) | Boston, MA | \$35.00 – 50.00 | Dec 9 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Epidemiology--Remote-_REQ-31418-2) |
-| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Monitoring | Boston, MA | \$23.00 – 27.00 | Dec 7 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Monitoring_REQ-31414) |
-| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Biometrics & Real World Evidence | Boston, MA |  | Dec 7 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Biometrics---Real-World-Evidence_REQ-31412-2) |
-| [State of Nebraska](https://internscout.org/internships/at/state-of-nebraska/) | Public Health Internship (Summer 2027) | Lincoln, NE | \$15.000 | Dec 5 | [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Public-Health-Internship--Summer-2027-_JR2026-00029911) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 
