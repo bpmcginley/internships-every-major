@@ -1,11 +1,12 @@
 # Health: Summer 2027 Internships
 
-25 open Summer 2027 health roles, newest first (all 25). **Updated December 12, 2026.** [Back to every major](../README.md) · [See all 155 health internships on InternScout](https://internscout.org/internships/health/)
+26 open Summer 2027 health roles, newest first (all 26). **Updated December 12, 2026.** [Back to every major](../README.md) · [See all 155 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | AstraZeneca | Research Assistant Intern - AI Drug Discovery in Preclinical Hematology | Cambridge, MA |  | Dec 9 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232) |
 | AbbVie | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL |  | Dec 8 | [Apply](https://go.vansh.nyc/1Vc) |
+| [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Patient Services Intern | Minneapolis, Minnesota | \$24/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4535008009) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Quality Analytics Internship (Massachusetts) – Summer 2027 (Undergraduate) | MA |  | Dec 4 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040154) |
 | Blue Cross Blue Shield of Massachusetts | Healthcare Data Analytics & Cost Reporting Intern | Hingham, MA |  | Dec 3 | [Apply](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) |
 | Emergent Holdings | Patient Experience Intern | Detroit, MI |  | Nov 30 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065) |
