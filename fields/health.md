@@ -1,6 +1,6 @@
 # Health: Summer 2027 Internships
 
-26 open Summer 2027 health roles, newest first (all 26). **Updated December 12, 2026.** [Back to every major](../README.md) · [See all 155 health internships on InternScout](https://internscout.org/internships/health/)
+26 open Summer 2027 health roles, newest first (all 26). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 161 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

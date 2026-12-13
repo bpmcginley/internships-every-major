@@ -1,6 +1,6 @@
 # Math: Summer 2027 Internships
 
-7 open Summer 2027 math roles, newest first (all 7). **Updated December 12, 2026.** [Back to every major](../README.md) · [See all 17 math internships on InternScout](https://internscout.org/internships/math/)
+7 open Summer 2027 math roles, newest first (all 7). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 16 math internships on InternScout](https://internscout.org/internships/math/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

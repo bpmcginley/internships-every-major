@@ -1,6 +1,6 @@
 # Accounting: Summer 2027 Internships
 
-76 open Summer 2027 accounting roles, newest first (all 76). **Updated December 12, 2026.** [Back to every major](../README.md) · [See all 182 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+78 open Summer 2027 accounting roles, newest first (all 78). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 183 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -15,6 +15,7 @@
 | [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Accounts Payable/Receivable Internship | Niles, Illinois | Paid | Dec 8 | [Apply](https://jobportal.reyescocacola.com/jobs/42965) |
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Accounts Payable/Receivable Internship | Niles, Illinois | Paid | Dec 8 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/42965) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | Sudbury Office - Opportunities in Audit - Intern - Summer 2027 | Sudbury, Ontario, Canada | \$41,000 to \$65,000 | Dec 7 | [Apply](https://careers.kpmg.ca/jobs/41250) |
+| [Xometry](https://internscout.org/internships/at/xometry/) | SEC Reporting & Technical Accounting Intern | North Bethesda, MD | \$22.00 per hour | Dec 4 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317427007) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Accounting Intern | Minneapolis, Minnesota | \$24/hr | Dec 2 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4528752009) |
 | PricewaterhouseCoopers (PwC) | Data Engineering Intern, State and Local Tax (SALT) | Rosemont, IL +5 |  | Dec 1 | [Apply](https://go.vansh.nyc/1NH) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Internal Audit Intern (Summer 2027) | Chicago, IL +1 | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547) |
@@ -48,7 +49,7 @@
 | [Kinder Morgan](https://internscout.org/internships/at/kinder-morgan/) | 2027 BOLT Intern- Human Resources (Payroll/Benefits) | HOUSTON, Texas |  | Sep 24 | [Apply](https://careers.kindermorgan.com/jobs/6310) |
 | [Coinbase](https://internscout.org/internships/at/coinbase/) | Tax Information Reporting Intern | Hybrid - New York, NY | Paid | Sep 21 | [Apply](https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241) |
 | [Coinbase](https://internscout.org/internships/at/coinbase/) | Internal Audit Analytics Intern | Hybrid - New York, NY | Paid | Sep 21 | [Apply](https://www.coinbase.com/careers/positions/8221238?gh_jid=8221238) |
-| [Waters Corporation](https://internscout.org/internships/at/waters-corporation/) | Accounting Intern | Milford, MA +1 | \$22-25 per hour | Sep 21 | [Apply](https://uscareers-waters.icims.com/jobs/27743/accounting-intern/job) |
+| [Waters Corporation](https://internscout.org/internships/at/waters-corporation/) | Accounting Intern | Milford, MA +1 | \$22-25 per hour | Sep 21 | [Apply](https://uscareers-waters.icims.com/jobs/27743/2026-27743/job) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Intern – Financial Accounting Services (FAS) | Pittsburgh, PA | \$20- \$22 per hour | Sep 21 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119524) |
 | [UL Solutions](https://internscout.org/internships/at/ul-solutions/) | 2027 Summer Intern: Finance/Accounting/Tax Intern | Northbrook, IL +1 | \$25.00 | Sep 18 | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10627) |
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Finance & Accounting Internship - Summer 2027 | San Diego, CA |  | Sep 18 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721159170) |
@@ -65,8 +66,9 @@
 | [Kinder Morgan](https://internscout.org/internships/at/kinder-morgan/) | 2027-BOLT Intern-Accounting (Corporate Controller Group) | HOUSTON, Texas |  | Sep 2 | [Apply](https://careers.kindermorgan.com/jobs/6134) |
 | [Andersen](https://internscout.org/internships/at/andersen/) | Intern – Tax Services – Summer 2027 – (Hybrid) | Costa Mesa, California | \$36.00 to \$42.00 per hour | Aug 24 | [Apply](https://careers.andersen.com/jobs/7020) |
 | [Andersen](https://internscout.org/internships/at/andersen/) | Intern – Tax Services – Summer 2027 – (Hybrid) | Los Angeles, California | \$36.00 to \$45.00 per hour | Aug 24 | [Apply](https://careers.andersen.com/jobs/7255) |
-| [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Accounting) | St Petersburg, FL |  | Dec 12, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37666/2027-summer-intern-%28accounting%29/job) |
-| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Internship - Technology Assurance | Portland, ME | \$30 per hour | Dec 12, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4021/summer-2027-internship---technology-assurance/job) |
+| [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Accounting) | St Petersburg, FL |  | Dec 13, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37666/2027-summer-intern-%28accounting%29/job) |
+| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Internship - Technology Assurance | Portland, ME | \$30 per hour | Dec 13, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4021/summer-2027-internship---technology-assurance/job) |
+| PCL Construction | Accounting Student Summer Intern 2027 | Phoenix, AZ |  | Dec 13 | [Apply](https://careers.pcl.com/job/Phoenix-Accounting-Student-Summer-Intern-2027-AZ-85001/1419701800/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Accounts Payable | Jersey City, New Jersey | \$18.07 to \$30.31 | Dec 7 | [Apply](https://jobs.jobvite.com/panynj/job/oo4bBfwY/apply) |
 | [Novogradac](https://internscout.org/internships/at/novogradac/) | 2027 Summer Staff Accountant Intern | Dover, OH | \$27/hr | Dec 5 | [Apply](https://novoco.wd108.myworkdayjobs.com/Novogradac/job/Dover-OH/XMLNAME-2027-Summer-Staff-Accountant-Intern_JR100354) |
 | [Withum](https://internscout.org/internships/at/withum/) | Audit Summer Internship 2027 | Irvine, CA +16 | \$25-38 per hour | Dec 5 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Princeton/Audit-Summer-Internship-2027_JR-100355) |

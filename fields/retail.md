@@ -1,6 +1,6 @@
 # Retail: Summer 2027 Internships
 
-91 open Summer 2027 retail roles, newest first (all 91). **Updated December 12, 2026.** [Back to every major](../README.md) · [See all 148 retail internships on InternScout](https://internscout.org/internships/retail/)
+92 open Summer 2027 retail roles, newest first (all 92). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 149 retail internships on InternScout](https://internscout.org/internships/retail/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -91,6 +91,7 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - Data Search Recommendation Global E-Commerce | Seattle, WA |  | Aug 4 | [Apply](https://lifeattiktok.com/search/7668383643375257909) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Backend Software Engineer Intern - Global E-Commerce | San Jose, CA +1 |  | Aug 4 | [Apply](https://lifeattiktok.com/search/7668834837268138293) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Data Architecture - E-commerce | Seattle, WA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7668582146236631349) |
+| [TikTok](https://internscout.org/internships/at/tiktok/) | Research Scientist Intern-E-commerce Recommendation - LLM Applications | Seattle, WA |  | Jun 15 | [Apply](https://lifeattiktok.com/search/7629188397976586501) |
 | [L.L.Bean](https://internscout.org/internships/at/l-l-bean/) | Fulfillment Intern (Summer 2027) | Freeport, ME |  | Dec 12 | [Apply](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Fulfillment-Intern--Summer-2027-_JR11276) |
 | [L.L.Bean](https://internscout.org/internships/at/l-l-bean/) | Wholesale Intern (Summer 2027) | Freeport, ME |  | Dec 12 | [Apply](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Wholesale-Intern--Summer-2027-_JR11261) |
 | [L.L.Bean](https://internscout.org/internships/at/l-l-bean/) | Merchandising Graphic Design Intern (Summer 2027) | Freeport, ME |  | Dec 12 | [Apply](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Merchandising-Graphic-Design-Intern--Summer-2027-_JR11269) |

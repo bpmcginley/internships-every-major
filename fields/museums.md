@@ -1,6 +1,6 @@
 # Museums: Summer 2027 Internships
 
-6 open Summer 2027 museums roles, newest first (all 6). **Updated December 12, 2026.** [Back to every major](../README.md) · [See all 11 museums internships on InternScout](https://internscout.org/internships/museums/)
+6 open Summer 2027 museums roles, newest first (all 6). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 11 museums internships on InternScout](https://internscout.org/internships/museums/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
