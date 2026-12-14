@@ -1,10 +1,9 @@
 # Supply Chain: Summer 2027 Internships
 
-87 open Summer 2027 supply chain roles, newest first (all 87). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 192 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
+85 open Summer 2027 supply chain roles, newest first (all 85). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 191 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [HF Sinclair](https://internscout.org/internships/at/hf-sinclair/) | Procurement Intern | Tulsa, OK |  | Dec 11 | [Apply](https://careers.hfsinclair.com/job/Tulsa-Procurement-Intern-OK-74107/1430070600/) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 Summer College Intern - Supply Chain Management | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-SUPPLY-CHAIN-MANAGEMENT-Miss/1430057300/) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Supply Chain - Summer 2027 | Phoenix, AZ |  | Dec 9 | [Apply](https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Supply Chain - Summer 2027 | Newark, CA |  | Dec 9 | [Apply](https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007) |
@@ -27,7 +26,6 @@
 | [Panasonic Holdings](https://internscout.org/internships/at/panasonic-holdings/) | Supply Chain Management Intern | Sparks, Nevada |  | Nov 20 | [Apply](https://careers.na.panasonic.com/jobs/51640) |
 | [International](https://internscout.org/internships/at/international/) | Supplier Quality Intern | Lisle, Illinois | \$27–\$32 per hour | Nov 19 | [Apply](https://careers.international.com/jobs/59946) |
 | [The American Housing Corporation](https://internscout.org/internships/at/the-american-housing-corporation/) | Supply Chain Internship (Summer 2027) | Austin +1 |  | Nov 17 | [Apply](https://jobs.ashbyhq.com/american-housing/f621171f-158b-437e-afa8-2f9e61413bea/application) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Supply Chain Internship - Summer 2027 | Mountain View, CA | Paid | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5475089008?gh_jid=5475089008) |
 | [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Logistics Analyst Internship | Niles, Illinois | Paid | Nov 11 | [Apply](https://jobportal.reyescocacola.com/jobs/39119) |
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Logistics Analyst Internship | Niles, Illinois | Paid | Nov 11 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/39119) |
 | [Coinbase](https://internscout.org/internships/at/coinbase/) | Strategic Sourcing Intern | Hybrid - New York, NY | Paid | Nov 10 | [Apply](https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084) |

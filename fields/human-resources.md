@@ -1,6 +1,6 @@
 # Human Resources: Summer 2027 Internships
 
-56 open Summer 2027 human resources roles, newest first (all 56). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 141 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
+57 open Summer 2027 human resources roles, newest first (all 57). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 139 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -8,6 +8,7 @@
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern- Human Resources | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-HUMAN-RESOURCES-Miss/1430053000/) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 HR Intern - Bowling Green, KY | Bowling Green, KY |  | Dec 10 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625377) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | HR Information Systems Intern | Saint Louis, Missouri | Paid | Dec 9 | [Apply](https://jobs.postholdings.com/jobs/38875) |
+| [TerraPower](https://internscout.org/internships/at/terrapower/) | AI Developer Intern - HR Technology & Workforce Intelligence | Bellevue, WA |  | Dec 4 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009) |
 | [TerraPower](https://internscout.org/internships/at/terrapower/) | AI Developer Intern, HR Technology and Workforce Intelligence | Bellevue, WA |  | Dec 4 | [Apply](https://go.vansh.nyc/1SX) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Human Resources Business Partner Intern | Minneapolis, Minnesota | \$24/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4532981009) |
 | [Xometry](https://internscout.org/internships/at/xometry/) | Recruiting Intern | North Bethesda, MD | \$22.00 per hour | Dec 4 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317288007) |

@@ -1,6 +1,6 @@
 # Accounting: Summer 2027 Internships
 
-78 open Summer 2027 accounting roles, newest first (all 78). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 183 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+77 open Summer 2027 accounting roles, newest first (all 77). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 184 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -32,7 +32,6 @@
 | [Legend Biotech](https://internscout.org/internships/at/legend-biotech/) | Accounting Intern | Bridgewater, New Jersey, United States |  | Nov 18 | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4755557005) |
 | [Burns Engineering](https://internscout.org/internships/at/burns-engineering/) | Accounting & Finance Intern - Summer 2027 | Philadelphia, PA |  | Nov 17 | [Apply](https://www.burns-group.com/careers/current-openings/?gh_jid=4510491009) |
 | [Integration Innovation (i3)](https://internscout.org/internships/at/integration-innovation-i3/) | Accounting Summer Internship | Huntsville, Alabama |  | Nov 16 | [Apply](https://i3-corps.jibeapply.com/jobs/5590) |
-| [ICONIQ Capital](https://internscout.org/internships/at/iconiq-capital/) | 2027 Tax Intern | New York, New York | \$45 per hour | Nov 15 | [Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391969) |
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Accounting & Controllership Intern | New York, NY, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507797009) |
 | [Schonfeld](https://internscout.org/internships/at/schonfeld/) | 2027 Compensation Accounting Intern | New York, New York, United States | \$100,000 | Nov 13 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8171705) |
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Summer 2027: Accounting Intern (May through August) | Needham, MA, United States |  | Nov 10 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727347006) |

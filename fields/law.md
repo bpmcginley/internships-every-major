@@ -1,6 +1,6 @@
 # Law and Legal: Summer 2027 Internships
 
-90 open Summer 2027 law and legal roles, newest first (all 90). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 158 law and legal internships on InternScout](https://internscout.org/internships/law/)
+89 open Summer 2027 law and legal roles, newest first (all 89). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 158 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -22,7 +22,6 @@
 | Brennan Center for Justice | Summer 2027 Office of the General Counsel Legal Internship | Washington D.C. +1 | \$8,360 | Dec 3 | [Apply](https://brennancenter.applytojob.com/apply/i55jwcNz72/Summer-2027-Office-Of-The-General-Counsel-Legal-Internship) |
 | First Citizens BancShares | 2027 Summer Intern - Trust & Compliance (Raleigh, NC) | Raleigh, North Carolina |  | Dec 3 | [Apply](https://firstcitizens.jibeapply.com/jobs/39990) |
 | [National Life](https://internscout.org/internships/at/national-life/) | Law & Compliance Intern – Summer 2027 | Addison, TX +1 | Paid | Dec 2 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4521767009) |
-| Wikimedia Foundation | Legal Fellow (Summer 2027) | Remote | \$36.29 | Dec 2 | [Apply](https://job-boards.greenhouse.io/wikimedia/jobs/8430554) |
 | Airbnb | Legal Intern, Privacy | United States | Paid | Dec 1 | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
 | Airbnb | Legal Intern, General Counsel | United States | Paid | Dec 1 | [Apply](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
 | [Sony Music](https://internscout.org/internships/at/sony-music/) | Summer 2027 Business & Legal Affairs Internship, New York City - Onsite | United States, New York, New York | Paid | Dec 1 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966372002) |
@@ -45,7 +44,7 @@
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Compliance Specialist Intern - Summer 2027 | Dugway, UT | Paid | Nov 9 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/168515) |
 | Securities and Exchange Commission | Summer 2027 SEC Scholars Legal Program- RO (1L, 2L, 3L, or LL.M.) (Volunteer) | Los Angeles, California +9 |  | Nov 9 | [Apply](https://www.usajobs.gov:443/job/891904500) |
 | Securities and Exchange Commission | Summer 2027 SEC Scholars Legal Program- HQ (1L, 2L, 3L, or LL.M.) (Volunteer) | Washington, District of Columbia |  | Nov 9 | [Apply](https://www.usajobs.gov:443/job/891903400) |
-| [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Trone Center for Justice and Equality | Remote/Hybrid- Washington D.C. |  | Nov 5 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8932353002) |
+| [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Trone Center for Justice and Equality | Remote/Hybrid- Washington D.C. | \$24/hour | Nov 5 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8932353002) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Software Engineer Intern, Global Payment - Risk & Compliance | San Jose, CA |  | Nov 1 | [Apply](https://go.vansh.nyc/14k) |
 | [Strada Education Foundation](https://internscout.org/internships/at/strada-education-foundation/) | Strada Education Foundation Internship: Policy Intern | Washington, DC | \$22.75/hour | Oct 28 | [Apply](https://jobs.lever.co/stradaeducation/a5d0b720-c67c-466d-829e-bd3cc72d1339/apply) |
 | [Strada Education Foundation](https://internscout.org/internships/at/strada-education-foundation/) | Strada Education Foundation Internship: Legal Intern | Indianapolis, Indiana +1 | \$22.75/hour | Oct 28 | [Apply](https://jobs.lever.co/stradaeducation/cf1023bd-5d9f-4caa-a6ed-270bd965eb25/apply) |
@@ -59,7 +58,7 @@
 | Brennan Center for Justice | Summer 2027 Liberty and National Security Legal Internship - NYC and DC | New York, NY | \$8,360 | Oct 3 | [Apply](https://brennancenter.applytojob.com/apply/n9gOj5sxRx/Summer-2027-Liberty-And-National-Security-Legal-Internship-NYC-And-DC) |
 | [Muon Space](https://internscout.org/internships/at/muon-space/) | Legal Intern (Summer 2027) | Remote | \$50/hour | Sep 30 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5253395007) |
 | [Internal Revenue Service](https://internscout.org/internships/at/internal-revenue-service/) | Summer Intern (Legal Administrative Specialist) | Birmingham, Alabama +45 | \$61722 - \$100315 Per Year | Sep 29 | [Apply](https://www.usajobs.gov:443/job/886742000) |
-| [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Voting Rights Project | Hybrid-New York City +1 |  | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8853159002) |
+| [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Voting Rights Project | Hybrid-New York City +1 | \$24/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8853159002) |
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Reproductive Freedom Project | Remote/Hybrid-New York, NY | \$24/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8853145002) |
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, LGBTQ & HIV Project | Remote/Hybrid- New York, NY | \$24/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8853077002) |
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Capital Punishment Project | Hybrid-Durham, North Carolina | \$24/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8843536002) |
@@ -67,7 +66,7 @@
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Human Rights Program | Hybrid - New York, NY | \$24/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8842911002) |
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, SCOTUS Docket | Hybrid-New York, NY +2 | \$24/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8843060002) |
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Program on Freedom of Religion and Belief | Washington D.C. | \$24/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8843601002) |
-| [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Women's Rights Project | Remote/Hybrid-New York City |  | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8846084002) |
+| [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Women's Rights Project | Remote/Hybrid-New York City | \$24/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8846084002) |
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, National Security Project | Hybrid-New York City | \$24/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8846143002) |
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Immigrants' Rights Project- New York | Remote/Hybrid- New York | \$24/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8843576002) |
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Racial Justice Program | Remote/Hybrid-New York, NY | \$24/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8846186002) |

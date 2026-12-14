@@ -1,6 +1,6 @@
 # Civil Engineering: Summer 2027 Internships
 
-277 open Summer 2027 civil engineering roles, newest first (the 200 newest of 277). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 531 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
+277 open Summer 2027 civil engineering roles, newest first (the 200 newest of 277). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 532 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -48,7 +48,7 @@
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Site/Civil Engineering Intern | Daphne, AL |  | Nov 30 | [Apply](https://careers-dewberry.icims.com/jobs/17890/site-civil-engineering-intern/job) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Civil Engineering Intern - Summer 2027 | Irvine, CA | \$24.76 - \$32.22 | Nov 30 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96186) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Water (Summer 2027) | Phoenix, AZ |  | Nov 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008990) |
-| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Civil / Structural Engineering | Rock Hill, SC +1 | \$25.40 to \$29.00 per hour | Nov 26 | [Apply](https://careers.westinghousenuclear.com/job/Rock-Hill-Summer-Intern-Civil-Structural-Engineering-SC-29730/1425159200/) |
+| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Civil / Structural Engineering | Rock Hill, SC | \$25.40 to \$29.00 per hour | Nov 26 | [Apply](https://careers.westinghousenuclear.com/job/Rock-Hill-Summer-Intern-Civil-Structural-Engineering-SC-29730/1425159200/) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Bridge Inspection Intern- Summer 2027 | Baltimore, MD | Paid | Nov 25 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99738) |
 | [M/I Homes](https://internscout.org/internships/at/m-i-homes/) | Construction Internship - Columbus Summer 2027 | Columbus, Ohio |  | Nov 24 | [Apply](https://apply.workable.com/j/D2155C8742/apply) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Construction Management Intern | Rancho Cordova, CA | \$18.75/hour | Nov 23 | [Apply](https://careers-dewberry.icims.com/jobs/17428/construction-management-intern/job) |

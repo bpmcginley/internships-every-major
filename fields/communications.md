@@ -1,6 +1,6 @@
 # Communications: Summer 2027 Internships
 
-32 open Summer 2027 communications roles, newest first (all 32). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 88 communications internships on InternScout](https://internscout.org/internships/communications/)
+30 open Summer 2027 communications roles, newest first (all 30). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 85 communications internships on InternScout](https://internscout.org/internships/communications/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -8,7 +8,6 @@
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Applied Restoration Ecologist – Program Development and Communications Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Applied-Restoration-Ecologist---Program-Development-and-Communications-Intern_JR-129916) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Environmental Education and Communications Intern | Raleigh Wake, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Environmental-Education-and-Communications-Intern_JR-129913) |
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Communications Intern | San Francisco, CA - US +3 | \$30/hr | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d/application) |
-| [Smartsheet Job Ads](https://internscout.org/internships/at/smartsheet-job-ads/) | Communications Internship | Bellevue, WA, USA | \$30.00 | Dec 7 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457744) |
 | [Corning](https://internscout.org/internships/at/corning/) | R&D Intern, Optical Communications Development - Summer 2027 | Corning, NY | \$1,635.00 - \$3,185.00 | Dec 5 | [Apply](https://corningjobs.corning.com/job/Corning-R&D-Intern%2C-Optical-Communications-Development-Summer-2027-NY-14831/1448753800/) |
 | [General Dynamics Information Technology](https://internscout.org/internships/at/general-dynamics-information-technology/) | Technical Writer / Data Analytics Analyst Intern | Bossier City, LA |  | Dec 3 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Internal Communications Intern (Summer 2027) | New York, NY | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429) |
@@ -25,7 +24,6 @@
 | [L3Harris Technologies](https://internscout.org/internships/at/l3harris-technologies/) | Intern, Communications | Huntsville, AL |  | Nov 18 | [Apply](https://jobs.l3harris.com/job/Huntsville-Intern%2C-Communications-AL-35806/1451657100/) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Marketing Communications Intern | Kirkland, WA | Paid | Nov 18 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Marketing-Communications-Intern-WA-98033/1449526133/) |
 | OTTO Engineering | Embedded Software Intern, Communications | Carpentersville, IL |  | Oct 30 | [Apply](https://go.vansh.nyc/122) |
-| [Together AI](https://internscout.org/internships/at/together-ai/) | Technical Writer Intern, Developer Experience (Summer 2027) | San Francisco |  | Oct 26 | [Apply](https://job-boards.greenhouse.io/togetherai/jobs/5271149007) |
 | [Ursa Major](https://internscout.org/internships/at/ursa-major/) | 2027 Summer Marketing & Communications Intern | Berthoud, Colorado |  | Oct 19 | [Apply](https://ursamajor.com/careers/?gh_jid=4744833005) |
 | [Sigma Computing](https://internscout.org/internships/at/sigma-computing/) | Technical Writer Intern (Summer 2027) | New York, NY | \$36.00 - \$42.00 per hour | Oct 14 | [Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/8034205003) |
 | [Sigma Computing](https://internscout.org/internships/at/sigma-computing/) | Technical Writer Intern (Summer 2027) | San Francisco, CA | \$36.00 - \$42.00 per hour | Oct 14 | [Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/8034168003) |

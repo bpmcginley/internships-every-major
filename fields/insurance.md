@@ -1,6 +1,6 @@
 # Insurance: Summer 2027 Internships
 
-22 open Summer 2027 insurance roles, newest first (all 22). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 35 insurance internships on InternScout](https://internscout.org/internships/insurance/)
+20 open Summer 2027 insurance roles, newest first (all 20). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 32 insurance internships on InternScout](https://internscout.org/internships/insurance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -20,11 +20,9 @@
 | AXA | Summer 2027 - Claims Intern, Canada Casualty | TORONTO, Canada | Paid | Oct 19 | [Apply](https://careers.axa.com/jobs/25496) |
 | AXA | Summer 2027 - Underwriting Intern | NEW YORK +4 | \$25.00/hr | Sep 29 | [Apply](https://careers.axa.com/jobs/25551) |
 | [SCOR](https://internscout.org/internships/at/scor/) | Actuarial Intern | Charlotte, North Carolina |  | Sep 25 | [Apply](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5435) |
-| Northmarq | Insurance Intern, Summer 2027 | Minneapolis, Minnesota, United States | \$22.00 per hour | Aug 25 | [Apply](https://job-boards.greenhouse.io/northmarq/jobs/5406134008) |
 | [National Life](https://internscout.org/internships/at/national-life/) | Actuarial Intern - Summer 2027 | Addison, TX +1 | Paid | Aug 19 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4376293009) |
 | Jencap | 2027 Summer Insurance Internship - Red Bank, NJ | Red Bank, NJ |  | Jul 29 | [Apply](https://job-boards.greenhouse.io/jencapinc/jobs/5198365007) |
 | [Liberty Mutual](https://internscout.org/internships/at/liberty-mutual/) | Surety Underwriting Internship - Summer 2027 | Denver, CO +4 |  | Dec 13, 2024 | [Apply](https://campus-libertymutual.icims.com/jobs/247778/surety-underwriting-internship---summer-2027/job) |
-| Corebridge Financial | 2027 Corebridge Financial Summer Internship Program - Actuary | TX-Houston +2 | \$20.00 per hour | Dec 13 | [Apply](https://corebridgefinancial.wd1.myworkdayjobs.com/CorebridgeFinancial/job/TX-Houston/XMLNAME-2027-Corebridge-Summer-Internship-Program---Actuary_JR2600796) |
 | The Cincinnati Insurance Companies | Student Opportunities - Underwriting Internships - Summer 2027 (Hybrid) | Gilbert, AZ | \$18 per hour | Dec 13 | [Apply](https://www.indeed.com/viewjob?jk=37de05a3b5849426&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

@@ -1,6 +1,6 @@
 # Government and Public Policy: Summer 2027 Internships
 
-42 open Summer 2027 government and public policy roles, newest first (all 42). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 194 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+42 open Summer 2027 government and public policy roles, newest first (all 42). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 193 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
