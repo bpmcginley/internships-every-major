@@ -1,9 +1,10 @@
 # Sustainability: Summer 2027 Internships
 
-70 open Summer 2027 sustainability roles, newest first (all 70). **Updated December 15, 2026.** [Back to every major](../README.md) · [See all 110 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
+70 open Summer 2027 sustainability roles, newest first (all 70). **Updated December 15, 2026.** [Back to every major](../README.md) · [See all 114 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Aramco Americas](https://internscout.org/internships/at/aramco-americas/) | Technical Services - 2027 Summer Student Program | Houston, TX |  | Dec 15 | [Apply](https://aramcoservices.applytojob.com/apply/KVQYkcqzGr/Technical-Services-2027-Summer-Student-Program) |
 | [Entergy](https://internscout.org/internships/at/entergy/) | Student Intern, Project Delivery, Summer 2027 | New Orleans, Louisiana |  | Dec 14 | [Apply](https://jobs.entergy.com/job/New-Orleans-Student-Intern%2C-Project-Delivery%2C-Summer-2027-Loui/1458527700/) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Stagiaire, Électricité du bâtiment, Été 2027 | Montreal, QC, Canada +1 |  | Dec 14 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009330) |
 | [Tiffany & Co.](https://internscout.org/internships/at/tiffany-co/) | Internship - Sustainability | New York, NY | \$25 per hour | Dec 14 | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64144) |
@@ -73,7 +74,6 @@
 | Tarrant Regional Water District | Energy Intern | Fort Worth, TX |  | Sep 1 | [Apply](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Energy-Intern--T047-_JR100217) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Climate Resilience & Sustainable Design | New York, New York | \$18.07 to \$30.31 | Dec 11 | [Apply](https://jobs.jobvite.com/panynj/job/oWUcBfwn/apply) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Sustainability & Energy Engineering Intern | St. Louis, MO +3 | \$22.00–\$24.00 per hour | Sep 18 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/St-Louis-MO/Sustainability---Energy-Engineering-Intern_R-16761) |
-| [Aramco Americas](https://internscout.org/internships/at/aramco-americas/) | Technical Services - 2027 Summer Student Program | Houston, TX |  | Sep 18 | [Apply](https://aramcoservices.applytojob.com/apply/KVQYkcqzGr/Technical-Services-2027-Summer-Student-Program) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

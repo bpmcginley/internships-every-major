@@ -1,6 +1,6 @@
 # Consulting: Summer 2027 Internships
 
-69 open Summer 2027 consulting roles, newest first (all 69). **Updated December 15, 2026.** [Back to every major](../README.md) · [See all 117 consulting internships on InternScout](https://internscout.org/internships/consulting/)
+73 open Summer 2027 consulting roles, newest first (all 73). **Updated December 15, 2026.** [Back to every major](../README.md) · [See all 124 consulting internships on InternScout](https://internscout.org/internships/consulting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -11,6 +11,8 @@
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, AI Strategy and Governance, Summer 2027 | Newark, CA | \$53 to \$72 | Dec 8 | [Apply](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) |
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Data Governance Intern - Engineering and Analytics | NYC +1 |  | Dec 7 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | QC- Risk Services - Intern Governance, Risk and Compliance Services \| 2027 | Montreal, Quebec, Canada |  | Dec 7 | [Apply](https://careers.kpmg.ca/jobs/40393) |
+| [Scotiabank](https://internscout.org/internships/at/scotiabank/) | GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 4 | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-ON/605897917/) |
+| [Scotiabank](https://internscout.org/internships/at/scotiabank/) | GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027 (12-16 Months) | Toronto, ON, Canada |  | Dec 4 | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/) |
 | Lazard | 2027 Data Governance Summer Internship | New York +2 |  | Dec 4 | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Data Governance Intern | Atlanta, GA |  | Dec 4 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | Montréal Consultant, Internship (Summer '27) | Montreal, Quebec, Canada |  | Dec 3 | [Apply](https://careers.kpmg.ca/jobs/39007) |
@@ -68,11 +70,13 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Backend Software Engineer Intern - LIVE Foundation Governance Engineering | San Jose, CA |  | Aug 4 | [Apply](https://lifeattiktok.com/search/7667935150530840837) |
 | Akuna Capital University | Quantitative Development & Strategy Intern | Chicago, IL |  | Jul 13 | [Apply](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481) |
 | Akunacapital | Quantitative Development & Strategy Intern, Summer 2027 | Chicago, IL | \$150,000 | Jul 13 | [Apply](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481) |
-| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Consulting Internship - Government Procurement and Contracting | Portland, ME | \$30 per hour | Dec 14, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4066/summer-2027-consulting-internship---government-procurement-and-contracting/job) |
-| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Consulting Internship - Organizational Excellence, Medicaid | Portland, ME | \$30 per hour | Dec 14, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/3980/summer-2027-consulting-internship---organizational-excellence%2c-medicaid/job) |
-| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Consulting Internship - Medicaid Policy | Kapolei, HI | \$30 per hour | Dec 14, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/3978/summer-2027-consulting-internship---medicaid-policy/job) |
-| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Consulting Internship - Medicaid | Kapolei, HI | \$30 per hour | Dec 14, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/3976/summer-2027-consulting-internship---medicaid/job) |
-| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Consulting Internship - Medicaid | Portland, ME | \$30 per hour | Dec 14, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/3975/summer-2027-consulting-internship---medicaid/job) |
+| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Consulting Internship - Government Procurement and Contracting | Portland, ME | \$30 per hour | Dec 15, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4066/summer-2027-consulting-internship---government-procurement-and-contracting/job) |
+| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Consulting Internship - Medicaid | Kapolei, HI | \$30 per hour | Dec 15, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/3976/summer-2027-consulting-internship---medicaid/job) |
+| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Consulting Internship - Organizational Excellence, Medicaid | Portland, ME | \$30 per hour | Dec 15, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/3980/summer-2027-consulting-internship---organizational-excellence%2c-medicaid/job) |
+| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Consulting Internship - Medicaid Policy | Kapolei, HI | \$30 per hour | Dec 15, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/3978/summer-2027-consulting-internship---medicaid-policy/job) |
+| KPMG Canada | Calgary Summer Internship, Consulting (May - August 2027) | Calgary, AB |  | Dec 15 | [Apply](https://careers.kpmg.ca/students/jobs/36503?lang=en-us&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| Enterprise Mobility | Management Trainee Intern -Summer 2027 | Calgary, AB | \$19.00/hr | Dec 15 | [Apply](https://www.enterprisemobility.ca/en/careers/job.html/565201/calgary/management-trainee-intern-summer-2027?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| EY | 2027 Consulting - Indigenous Summer Internship - Canada\|2027 Consulta tion - Canada - Stage d'été | Calgary, AB (+1 other) |  | Dec 15 | [Apply](https://ca.talent.com/view?id=636510687759042116&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

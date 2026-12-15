@@ -1,6 +1,6 @@
 # Architecture: Summer 2027 Internships
 
-71 open Summer 2027 architecture roles, newest first (all 71). **Updated December 15, 2026.** [Back to every major](../README.md) · [See all 145 architecture internships on InternScout](https://internscout.org/internships/architecture/)
+70 open Summer 2027 architecture roles, newest first (all 70). **Updated December 15, 2026.** [Back to every major](../README.md) · [See all 143 architecture internships on InternScout](https://internscout.org/internships/architecture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -35,7 +35,6 @@
 | [Samsung Semiconductor](https://internscout.org/internships/at/samsung-semiconductor/) | Architecture Research Engineer Intern, MoE Placement for Serving at Scale | San Jose, CA |  | Nov 18 | [Apply](https://go.vansh.nyc/1Cm) |
 | [The American Housing Corporation](https://internscout.org/internships/at/the-american-housing-corporation/) | Architecture Internship (Summer 2027) | Austin +1 |  | Nov 17 | [Apply](https://jobs.ashbyhq.com/american-housing/951b27c0-38ce-42aa-8cd1-ca7c1db4c0c4/application) |
 | [Micron Technology](https://internscout.org/internships/at/micron-technology/) | Enterprise SSD Architecture Intern | Boise, ID |  | Nov 13 | [Apply](https://go.vansh.nyc/1yL) |
-| [WSP](https://internscout.org/internships/at/wsp/) | Urban Planning Intern - Summer 2027 | Buffalo, NY +1 |  | Nov 13 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98919) |
 | [Hewlett Packard Enterprise](https://internscout.org/internships/at/hewlett-packard-enterprise/) | Research Associate Intern, Systems Architecture Lab | Milpitas, CA |  | Nov 12 | [Apply](https://go.vansh.nyc/1w1) |
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Chip Architecture Intern | Boston, MA +1 |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5468924008) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Landscape Architecture Intern | Mobile, Alabama |  | Nov 4 | [Apply](https://careers.kimley-horn.com/jobs/24855) |

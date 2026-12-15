@@ -1,6 +1,6 @@
 # Biology: Summer 2027 Internships
 
-19 open Summer 2027 biology roles, newest first (all 19). **Updated December 15, 2026.** [Back to every major](../README.md) · [See all 59 biology internships on InternScout](https://internscout.org/internships/biology/)
+21 open Summer 2027 biology roles, newest first (all 21). **Updated December 15, 2026.** [Back to every major](../README.md) · [See all 60 biology internships on InternScout](https://internscout.org/internships/biology/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -21,6 +21,8 @@
 | [Vizient](https://internscout.org/internships/at/vizient/) | Pharmacy Aggregation Intern | Washington, DC +7 |  | Nov 4 | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Pharmacy-Aggregation_35995R-1) |
 | [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Pharmaceutical Lab Internship (Crystallization) Summer 2027 | El Segundo, California, United States | \$33.00 | Oct 21 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8040897003) |
 | Emergent Holdings | Summer 2027 Intern - Pharmacy Services | United States | Paid | Oct 8 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/14811) |
+| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Pharmacology/Pharmacometrics | Boston, MA | \$30.00 – 50.00 | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Pharmacology-Pharmacometrics_REQ-31404) |
+| [Genentech](https://internscout.org/internships/at/genentech/) | Summer Biotech Lab Internship for Community College Students | South San Francisco, CA | Paid | Dec 15 | [Apply](https://www.jobleads.com/us/job/summer-biotech-lab-internship-for-community-college-students--south-san-francisco--e2be687c4714ad989eefbbd7ecc74e6ab?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Genomics Core | San Rafael, California | \$24/hr | Dec 12 | [Apply](https://jobs.jobvite.com/biomarin/job/ovXdBfw0/apply) |
 | [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Genomics | San Rafael, California | \$24/hr | Dec 11 | [Apply](https://jobs.jobvite.com/biomarin/job/oa3dBfwL/apply) |
 

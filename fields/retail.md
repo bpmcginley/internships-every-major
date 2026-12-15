@@ -1,9 +1,12 @@
 # Retail: Summer 2027 Internships
 
-90 open Summer 2027 retail roles, newest first (all 90). **Updated December 15, 2026.** [Back to every major](../README.md) · [See all 153 retail internships on InternScout](https://internscout.org/internships/retail/)
+94 open Summer 2027 retail roles, newest first (all 94). **Updated December 15, 2026.** [Back to every major](../README.md) · [See all 157 retail internships on InternScout](https://internscout.org/internships/retail/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Avis Budget Group | Ecommerce Intern | Parsippany-Troy Hills, NJ |  | Dec 15 | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) |
+| sephora.com | eCommerce Engineering Intern | San Francisco, CA |  | Dec 14 | [Apply](https://go.vansh.nyc/21k) |
+| Global Partners | IT Retail Level 2 Support Intern | Newton, MA |  | Dec 14 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1) |
 | [Foot Locker](https://internscout.org/internships/at/foot-locker/) | Technology, Merchandising - Intern | New York, New York +2 | \$25 to \$28 per hour | Dec 14 | [Apply](https://careers.footlocker.com/jobs/75800) |
 | [Tiffany & Co.](https://internscout.org/internships/at/tiffany-co/) | Internship - Global Retail Client Experience | New York, NY +1 | \$25 per hour | Dec 14 | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | FSQ Intern - Summer 2027 | Wakefield, Nebraska |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39536) |
@@ -13,6 +16,7 @@
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | SAP Programming/ABAP Intern - Summer 2027 | Hopkins, Minnesota +1 |  | Dec 9 | [Apply](https://jobs.postholdings.com/jobs/39071) |
 | [Staples](https://internscout.org/internships/at/staples/) | Print & Marketing Services Merchandising Intern - June 2027 | Framingham, MA |  | Dec 2 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Retail Technologies Intern | Atlanta, GA |  | Dec 1 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046) |
+| [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, eCommerce Product Intern | Fort Lauderdale, FL | Paid | Nov 30 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Merchandising | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Merchandising-MD-21230/1434378900/) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Design (Apparel and Footwear) | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Design-%28Apparel-and-Footwear%29-MD-21230/1434389000/) |
 | [CVS Health](https://internscout.org/internships/at/cvs-health/) | Store Brands Corporate Internship | Woonsocket, RI |  | Nov 18 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Store-Brands-Corporate-Internship---Summer-2027_R1106847) |

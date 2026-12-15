@@ -1,6 +1,6 @@
 # Arts: Summer 2027 Internships
 
-9 open Summer 2027 arts roles, newest first (all 9). **Updated December 15, 2026.** [Back to every major](../README.md) · [See all 21 arts internships on InternScout](https://internscout.org/internships/arts/)
+9 open Summer 2027 arts roles, newest first (all 9). **Updated December 15, 2026.** [Back to every major](../README.md) · [See all 22 arts internships on InternScout](https://internscout.org/internships/arts/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
