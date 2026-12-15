@@ -1,6 +1,6 @@
 # Business: Summer 2027 Internships
 
-30 open Summer 2027 business roles, newest first (all 30). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 57 business internships on InternScout](https://internscout.org/internships/business/)
+31 open Summer 2027 business roles, newest first (all 31). **Updated December 15, 2026.** [Back to every major](../README.md) · [See all 55 business internships on InternScout](https://internscout.org/internships/business/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -12,6 +12,7 @@
 | Amgen | R&D Business Insights & Performance Intern | Remote |  | Dec 8 | [Apply](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---R-D-Business-Insights---Performance--Summer-2027-_R-263375) |
 | [Kentucky Farm Bureau](https://internscout.org/internships/at/kentucky-farm-bureau/) | Business Research Assistant Intern | Louisville, KY | \$15.00 per hour | Dec 8 | [Apply](https://careers-kyfb.icims.com/jobs/2485/business-research-assistant-intern/job) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Business Process Analyst Intern | Minneapolis, Minnesota | \$24/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4532425009) |
+| [Illinois Housing Development Authority](https://internscout.org/internships/at/illinois-housing-development-authority/) | Business System Analyst Intern | Chicago, IL | \$18.00–\$20.00 per hour | Dec 4 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&ccId=19000101_000001&jobId=526647&lang=en_US) |
 | [JPMorgan Chase](https://internscout.org/internships/at/jpmorgan-chase/) | 2027 Business Transformation Internship - Emerging Talent Summer Experience Program | Columbus, OH |  | Dec 3 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812061) |
 | [Elk Valley Resources](https://internscout.org/internships/at/elk-valley-resources/) | May 2027 Business Administration (Maintenance Excellence) Co-op | Sparwood, BC +1 |  | Nov 26 | [Apply](https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6/apply) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | Business Systems Intern | Rock Hill, SC |  | Nov 25 | [Apply](https://jobs.nucor.com/job/Rock-Hill-Business-Systems-Intern-SC-29730/1453767400/) |
@@ -20,7 +21,7 @@
 | [Duetti](https://internscout.org/internships/at/duetti/) | 2027 Summer Internship (MBA) - Product | New York, NY +1 | Paid | Nov 16 | [Apply](https://jobs.lever.co/duetti/cbc1ad6f-ec3d-42d8-8a53-9cd2712787b2/apply) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Go-to-Market MBA Intern (Summer 2027) | Somerville, MA | \$2,750 | Nov 16 | [Apply](https://careers.formlabs.com/job/8385574/apply/?gh_jid=8385574) |
 | [GlobalFoundries](https://internscout.org/internships/at/globalfoundries/) | Tapeout Engineering Business Products & Engineer Intern | Austin, TX |  | Nov 16 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926) |
-| [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 MBA Internship - Partnerships & Licensing Intern | Los Angeles, CA, United States |  | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507489009) |
+| [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 MBA Internship - Partnerships & Licensing Intern | Los Angeles, CA, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507489009) |
 | [Duetti](https://internscout.org/internships/at/duetti/) | 2027 Summer Internship (MBA) - Catalog Management | New York, NY | Paid | Nov 12 | [Apply](https://jobs.lever.co/duetti/f1d90507-8448-4fc7-9e8c-feca03d6c35e/apply) |
 | Securities and Exchange Commission | Summer 2027 SEC Scholars Business Program- RO (Volunteer) | Los Angeles, California +9 |  | Nov 9 | [Apply](https://www.usajobs.gov:443/job/891900000) |
 | Securities and Exchange Commission | Summer 2027 SEC Scholars Business Program- HQ (Volunteer) | Washington, District of Columbia |  | Nov 9 | [Apply](https://www.usajobs.gov:443/job/891901100) |
@@ -30,7 +31,7 @@
 | Force Factor | Summer 2027 MBA Internship | Boston, MA. +1 |  | Sep 17 | [Apply](https://forcefactor.com/pages/job-openings?gh_jid=6199605004) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Commercial Business Solutions Intern (Baltimore, MD) | Baltimore, Maryland |  | Sep 9 | [Apply](https://jobs.constellationenergy.com/jobs/138773) |
 | Weatherford | USA - Weatherford Summer Business Internship | Houston, TX |  | Aug 12 | [Apply](https://fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/107149) |
-| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Business Valuation Internship | Portland, ME | \$30 per hour | Dec 13, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4018/summer-2027-business-valuation-internship/job) |
+| [BerryDunn](https://internscout.org/internships/at/berrydunn/) | Summer 2027 Business Valuation Internship | Portland, ME | \$30 per hour | Dec 14, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4018/summer-2027-business-valuation-internship/job) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, EWR Properties & Commercial Development | Newark, New Jersey | \$18.07 to \$30.31 | Dec 10 | [Apply](https://jobs.jobvite.com/panynj/job/oxbcBfwf/apply) |
 | McKenney's Inc. | Summer 2027 Business Analysis Co-op | Atlanta, GA |  | Nov 17 | [Apply](https://mckenneys.applytojob.com/apply/hn8EBxQ2Er/Summer-2027-Business-Analysis-Coop) |
 | [AAR](https://internscout.org/internships/at/aar/) | Product Line Intern - Business & General Aviation | Chicago, Illinois | \$22/hr | Nov 16 | [Apply](https://aarcorp.taleo.net/careersection/aar_mobile/jobdetail.ftl?job=18992) |

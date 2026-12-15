@@ -1,16 +1,22 @@
 # Hardware Engineering: Summer 2027 Internships
 
-296 open Summer 2027 hardware engineering roles, newest first (the 200 newest of 296). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 665 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
+298 open Summer 2027 hardware engineering roles, newest first (the 200 newest of 298). **Updated December 15, 2026.** [Back to every major](../README.md) · [See all 668 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| 7-Eleven | Robotics Engineer Intern | Irving, TX |  | Dec 14 | [Apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977) |
+| [Tesla](https://internscout.org/internships/at/tesla/) | Embedded Software Engineer Intern - High Voltage Systems | Palo Alto, CA |  | Dec 14 | [Apply](https://www.tesla.com/careers/search/job/283996) |
+| [Tesla](https://internscout.org/internships/at/tesla/) | Content Integration Engineer Intern - Vehicle Firmware | Palo Alto, CA |  | Dec 14 | [Apply](https://www.tesla.com/careers/search/job/292993) |
+| Xscape Photonics | Firmware Development Intern | Santa Clara, CA |  | Dec 14 | [Apply](https://go.vansh.nyc/20m) |
+| [Rockwell Automation](https://internscout.org/internships/at/rockwell-automation/) | Robotics Research Co-op, Physical AI | Waterloo, Canada |  | Dec 14 | [Apply](https://go.vansh.nyc/1Zx) |
+| [Rockwell Automation](https://internscout.org/internships/at/rockwell-automation/) | Robotics Research Co-op - Physical AI | Waterloo, ON, Canada |  | Dec 14 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110) |
 | [Terranova](https://internscout.org/internships/at/terranova/) | Controls/Robotics Intern – Summer 2027 | Berkeley, CA +1 | Paid | Dec 12 | [Apply](https://jobs.ashbyhq.com/Terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application) |
 | [Terranova](https://internscout.org/internships/at/terranova/) | Embedded Systems Intern – Summer 2027 | Berkeley, CA +1 | \$25-35/hr | Dec 12 | [Apply](https://jobs.ashbyhq.com/Terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application) |
+| Passive Logic | Embedded System Engineer Intern, Wireless Product | Holladay, UT |  | Dec 12 | [Apply](https://go.vansh.nyc/1Zs) |
 | [Terranova](https://internscout.org/internships/at/terranova/) | Controls/Robotics Intern | Berkeley, CA |  | Dec 12 | [Apply](https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true) |
 | [Terranova](https://internscout.org/internships/at/terranova/) | Embedded Systems Engineer Intern - Summer 2027 | Berkeley, CA |  | Dec 12 | [Apply](https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true) |
 | Space Kinetic | Software Engineer Intern, Firmware | El Segundo, CA |  | Dec 11 | [Apply](https://go.vansh.nyc/1Yz) |
 | Space Kinetic | Software Engineer Intern - Firmware - Engineering Development Program | El Segundo, CA |  | Dec 11 | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008) |
-| Dana | Electrical Design and Embedded Software Engineer Intern | Boucherville, Canada |  | Dec 11 | [Apply](https://go.vansh.nyc/1Y2) |
 | Komatsu | Robotics Intern | Warrendale, PA |  | Dec 11 | [Apply](https://go.vansh.nyc/1Y4) |
 | Passive Logic | Embedded Systems Engineer Intern, Wireless Product | Holladay, UT |  | Dec 11 | [Apply](https://go.vansh.nyc/1Yc) |
 | [Skydio](https://internscout.org/internships/at/skydio/) | Wireless Hardware Engineer Intern - Summer 2027 | San Mateo, California, United States +3 | \$47/hr | Dec 11 | [Apply](https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea/application) |
@@ -31,7 +37,6 @@
 | [Nokia](https://internscout.org/internships/at/nokia/) | Bell Labs Platform & ASIC Research Intern | United States +1 |  | Dec 7 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Digital Firmware Engineer Intern | Minneapolis, MN |  | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) |
 | [Marvell](https://internscout.org/internships/at/marvell/) | Hardware & Design Verification Intern | Santa Clara, CA |  | Dec 3 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865) |
-| Moog | Electrical Engineer Intern - FPGA Design | East Aurora, NY |  | Dec 3 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering---FPGA-Design_R-26-21620) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | 2027 June Co-op - Electrical Engineering, Hardware Test - 6382 | Seattle, WA, US +2 |  | Dec 2 | [Apply](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application) |
 | Sygaldry Technologies | Quantum Hardware Summer 2027 Internship Program | Ann Arbor +2 | Paid | Dec 2 | [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application) |
 | Rivet Industries | Intern, Hardware Engineering (Summer 2027) | San Jose, CA +2 |  | Dec 2 | [Apply](https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application) |
@@ -67,14 +72,14 @@
 | [Rockwell Automation](https://internscout.org/internships/at/rockwell-automation/) | Firmware Engineering Intern | Milwaukee, WI |  | Nov 20 | [Apply](https://go.vansh.nyc/1Ey) |
 | Cadence | Software Engineering Intern, Circuit Simulation Infrastructure | San Jose, CA |  | Nov 20 | [Apply](https://go.vansh.nyc/1EP) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Semiconductor Engineer Intern | United States |  | Nov 20 | [Apply](https://go.vansh.nyc/1E3) |
-| [Microchip Technology](https://internscout.org/internships/at/microchip-technology/) | ASIC Verification Engineer Intern | San Jose, CA |  | Nov 20 | [Apply](https://go.vansh.nyc/1F9) |
+| Microchip Technology | ASIC Verification Engineer Intern | San Jose, CA |  | Nov 20 | [Apply](https://go.vansh.nyc/1F9) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Embedded Software Intern | Newark, CA |  | Nov 19 | [Apply](https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007) |
 | Lutron | Embedded Software Engineering Intern | Cincinnati, OH |  | Nov 19 | [Apply](https://go.vansh.nyc/1De) |
 | Georgian Partners Growth | Physical AI & Robotics Intern (2027) | Toronto, Ontario +2 | Paid | Nov 19 | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228/application) |
 | [Toyota Research Institute](https://internscout.org/internships/at/toyota-research-institute/) | Robotics Intern, Generalist Robot Learning (GRL) | Los Altos, CA |  | Nov 18 | [Apply](https://jobs.lever.co/tri/4cac9569-cc90-4dcd-96b8-d9777c35c943/apply) |
 | [Samsung Semiconductor](https://internscout.org/internships/at/samsung-semiconductor/) | SSD Firmware Engineer Intern | San Jose, CA |  | Nov 18 | [Apply](https://go.vansh.nyc/1Cu) |
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Photonics Circuit Simulation Intern | Mountain View, CA |  | Nov 18 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479849008) |
-| [Viavi Solutions](https://internscout.org/internships/at/viavi-solutions/) | Robotics Intern | Bothell, WA |  | Nov 18 | [Apply](https://go.vansh.nyc/1Ci) |
+| Viavi Solutions | Robotics Intern | Bothell, WA |  | Nov 18 | [Apply](https://go.vansh.nyc/1Ci) |
 | [Microsoft](https://internscout.org/internships/at/microsoft/) | Research Intern, Firmware Security | Redmond, WA |  | Nov 17 | [Apply](https://go.vansh.nyc/1BR) |
 | Warp Sciences | Member of Technical Staff Intern, Robotics Learning | South San Francisco, CA |  | Nov 17 | [Apply](https://go.vansh.nyc/1Br) |
 | [Toyota Research Institute](https://internscout.org/internships/at/toyota-research-institute/) | Robotics Intern, Agentic Robotics | Cambridge, MA |  | Nov 17 | [Apply](https://go.vansh.nyc/1Bk) |
@@ -94,7 +99,7 @@
 | [Zoox](https://internscout.org/internships/at/zoox/) | Firmware Engineer Intern, FW Core System Services | Foster City, CA +2 |  | Nov 11 | [Apply](https://go.vansh.nyc/1QB) |
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Analog Engineering Intern - Summer 2027 | Mountain View, CA |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473774008) |
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Analog Engineering Intern | Mountain View, CA |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473749008) |
-| [Roche](https://internscout.org/internships/at/roche/) | Systems & Hardware Development Intern | Tucson, AZ |  | Nov 11 | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2) |
+| Roche | Systems & Hardware Development Intern | Tucson, AZ |  | Nov 11 | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2) |
 | [Astranis](https://internscout.org/internships/at/astranis/) | Embedded Software Developer, Network/Payload Intern (Summer 2027) | San Francisco +2 | \$29.00 per hour | Nov 10 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704569006) |
 | Ixana | Embedded Hardware Engineer Intern, FPGA Design | West Lafayette, IN |  | Nov 10 | [Apply](https://go.vansh.nyc/1qS) |
 | Ixana | Embedded Software Engineer Intern, Wearables and IoT | West Lafayette, IN |  | Nov 10 | [Apply](https://go.vansh.nyc/1qR) |
@@ -103,14 +108,13 @@
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Firmware Engineering Intern | Toronto, ON, Canada +1 |  | Nov 9 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722038614) |
 | [Keysight Technologies](https://internscout.org/internships/at/keysight-technologies/) | Embedded Software Engineer Intern | Cambridge, MA |  | Nov 9 | [Apply](https://go.vansh.nyc/1pK) |
 | Altera | FPGA Design Verification Intern | Toronto, Canada |  | Nov 9 | [Apply](https://go.vansh.nyc/1p3) |
-| [Viavi Solutions](https://internscout.org/internships/at/viavi-solutions/) | Digital Hardware Engineering Intern | Lenexa, KS |  | Nov 9 | [Apply](https://go.vansh.nyc/1oU) |
+| Viavi Solutions | Digital Hardware Engineering Intern | Lenexa, KS |  | Nov 9 | [Apply](https://go.vansh.nyc/1oU) |
 | [Toyota Research Institute](https://internscout.org/internships/at/toyota-research-institute/) | Robotics Intern, Teleoperation and Spatial Computing | Cambridge, MA |  | Nov 9 | [Apply](https://go.vansh.nyc/1oI) |
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Embedded Software Engineer Intern | Melbourne, FL |  | Nov 9 | [Apply](https://go.vansh.nyc/1ov) |
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Electrical Engineering Intern, FPGA | Melbourne, FL |  | Nov 9 | [Apply](https://go.vansh.nyc/1ow) |
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Summer 2027 - Embedded Software Engineering Internship | Melbourne, FL |  | Nov 9 | [Apply](https://jobs.lever.co/CesiumAstro/e3abc815-107d-4206-8a83-dd02932e2361/apply) |
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Summer 2027 - Electrical Engineering Internship, FPGA | Melbourne, FL |  | Nov 9 | [Apply](https://jobs.lever.co/CesiumAstro/fc86b32c-9320-4da0-80ae-18f02bc37316/apply) |
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Summer 2027 - Electrical Engineering Internship, Hardware | Melbourne, FL |  | Nov 9 | [Apply](https://jobs.lever.co/CesiumAstro/8f54cb68-5803-4fbe-93a9-da5873a67435/apply) |
-| [Persona AI](https://internscout.org/internships/at/persona-ai/) | Humanoid Robotics Software Intern | Houston, TX +1 |  | Nov 9 | [Apply](https://jobs.ashbyhq.com/persona.ai/8a866ae6-613e-4d46-af2d-7dc13eb926bb/application?embed=true) |
 | Enovation Controls | Embedded Machine Learning Engineer Intern | Tulsa, OK |  | Nov 6 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4646257) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | 2027 Summer Intern - Hardware Test, Software Engineering #6342 | Seattle, WA, US +2 |  | Nov 6 | [Apply](https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application) |
 | Shield | Perception Software Engineering Intern, Hardware Test | Seattle, WA |  | Nov 6 | [Apply](https://go.vansh.nyc/1Ou) |
@@ -121,7 +125,6 @@
 | [Legrand](https://internscout.org/internships/at/legrand/) | Firmware Engineering Intern | Reno, NV |  | Nov 5 | [Apply](https://go.vansh.nyc/1iV) |
 | Badger Meter | Firmware Test Engineer Intern | Milwaukee, WI |  | Nov 5 | [Apply](https://go.vansh.nyc/1hi) |
 | Q-Block Computing | Embedded Systems Developer Intern | Ottawa, Canada |  | Nov 4 | [Apply](https://go.vansh.nyc/1Bd) |
-| [NVIDIA](https://internscout.org/internships/at/nvidia/) | VLSI Timing Methodology Intern | Canada +2 |  | Nov 4 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-Timing-Methodology-Intern---Summer-2027_JR2026798) |
 | [Skyworks](https://internscout.org/internships/at/skyworks/) | Timing Analog Mixed Signal Design Intern | United States |  | Nov 3 | [Apply](https://careers.skyworksinc.com/job/Nashua-Timing-Analog-Mixed-Signal-Design-Summer-2027-Intern-NH-03062/1447410000/?ats=successfactors) |
 | [Hewlett Packard Enterprise](https://internscout.org/internships/at/hewlett-packard-enterprise/) | Hardware Engineering Intern | Westford, MA |  | Nov 3 | [Apply](https://go.vansh.nyc/1ed) |
 | EquipmentShare | Engineering Intern, Embedded | Columbia, MO |  | Nov 3 | [Apply](https://go.vansh.nyc/1q3) |
@@ -174,8 +177,8 @@
 | [Inversion Space](https://internscout.org/internships/at/inversion-space/) | Avionics Embedded Software Engineer Intern | Playa Vista, LA +1 |  | Oct 16 | [Apply](https://job-boards.greenhouse.io/inversionspace/jobs/4744391005) |
 | SiTime | ASIC Digital Verification Engineer Intern | Ottawa, Canada |  | Oct 16 | [Apply](https://go.vansh.nyc/1nc) |
 | [Figure](https://internscout.org/internships/at/figure/) | Embedded Software Engineer Intern, Platform | San Jose, CA |  | Oct 14 | [Apply](https://go.vansh.nyc/Cq) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Hardware Systems Integration Intern | Somerville, MA |  | Oct 14 | [Apply](https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683) |
 | Indie | Design Verification Engineer Intern | Aliso Viejo, CA |  | Oct 14 | [Apply](https://go.vansh.nyc/1td) |
-| [Formlabs](https://internscout.org/internships/at/formlabs/) | Hardware Systems Integration Intern (Summer 2027) | Somerville, MA |  | Oct 14 | [Apply](https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683) |
 | [Amazon](https://internscout.org/internships/at/amazon/) | Hardware Development Engineer Intern | North Reading, MA +2 |  | Oct 14 | [Apply](https://amazon.jobs/en/jobs/10578090/hardware-development-engineer-intern-summer-2027) |
 | [Nissan Global](https://internscout.org/internships/at/nissan-global/) | AI Robotics Research Intern | Santa Clara, CA |  | Oct 14 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/AI-Robotics-Research-Intern---Summer-2027---Santa-Clara--CA_R00214267) |
 | [Rockwell Automation](https://internscout.org/internships/at/rockwell-automation/) | Hardware Development Engineer Co-op | Mayfield Heights, OH |  | Oct 14 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Co-op--Hardware-Development-Engineer--Jan---July-2027-_R26-6638-1) |
@@ -201,9 +204,6 @@
 | Alliance Laundry Systems | Embedded Firmware Co-op | Ripon, WI |  | Oct 6 | [Apply](https://uscareeropenings-alliancelaundry.icims.com/jobs/13348/job?mobile=true&needsRedirect=false) |
 | [Tenstorrent](https://internscout.org/internships/at/tenstorrent/) | Hardware Intern, AI HW & System on a Chip | Toronto, Canada +1 |  | Oct 6 | [Apply](https://go.vansh.nyc/Fx) |
 | Qube Research and Technologies | FPGA Engineering Intern | New York, NY |  | Oct 6 | [Apply](https://go.vansh.nyc/1Q2) |
-| [Astera Labs](https://internscout.org/internships/at/astera-labs/) | Firmware Engineer Intern, Optical | San Jose, CA |  | Oct 6 | [Apply](https://go.vansh.nyc/Fn) |
-| [Astera Labs](https://internscout.org/internships/at/astera-labs/) | Applied AI Engineer Intern, Silicon Engineering | San Jose, CA |  | Oct 6 | [Apply](https://go.vansh.nyc/Fd) |
-| [Astera Labs](https://internscout.org/internships/at/astera-labs/) | Applied AI Intern, Non-Silicon | San Jose, CA |  | Oct 6 | [Apply](https://go.vansh.nyc/Fc) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

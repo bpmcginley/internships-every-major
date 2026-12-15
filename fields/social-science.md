@@ -1,6 +1,6 @@
 # Social Science: Summer 2027 Internships
 
-5 open Summer 2027 social science roles, newest first (all 5). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 9 social science internships on InternScout](https://internscout.org/internships/social-science/)
+5 open Summer 2027 social science roles, newest first (all 5). **Updated December 15, 2026.** [Back to every major](../README.md) · [See all 9 social science internships on InternScout](https://internscout.org/internships/social-science/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

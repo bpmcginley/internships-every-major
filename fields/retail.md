@@ -1,9 +1,11 @@
 # Retail: Summer 2027 Internships
 
-92 open Summer 2027 retail roles, newest first (all 92). **Updated December 13, 2026.** [Back to every major](../README.md) · [See all 149 retail internships on InternScout](https://internscout.org/internships/retail/)
+90 open Summer 2027 retail roles, newest first (all 90). **Updated December 15, 2026.** [Back to every major](../README.md) · [See all 153 retail internships on InternScout](https://internscout.org/internships/retail/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Foot Locker](https://internscout.org/internships/at/foot-locker/) | Technology, Merchandising - Intern | New York, New York +2 | \$25 to \$28 per hour | Dec 14 | [Apply](https://careers.footlocker.com/jobs/75800) |
+| [Tiffany & Co.](https://internscout.org/internships/at/tiffany-co/) | Internship - Global Retail Client Experience | New York, NY +1 | \$25 per hour | Dec 14 | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | FSQ Intern - Summer 2027 | Wakefield, Nebraska |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39536) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | FSQ Intern - Summer 2027 | Norwalk, Iowa |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39535) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | FSQ Intern - Summer 2027 | Chaska, Minnesota |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39541) |
@@ -14,7 +16,7 @@
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Merchandising | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Merchandising-MD-21230/1434378900/) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Design (Apparel and Footwear) | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Design-%28Apparel-and-Footwear%29-MD-21230/1434389000/) |
 | [CVS Health](https://internscout.org/internships/at/cvs-health/) | Store Brands Corporate Internship | Woonsocket, RI |  | Nov 18 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Store-Brands-Corporate-Internship---Summer-2027_R1106847) |
-| Costco | Software Engineer Intern, IT Retail Media | Issaquah, WA |  | Nov 2 | [Apply](https://go.vansh.nyc/1bB) |
+| [Costco](https://internscout.org/internships/at/costco/) | Software Engineer Intern, IT Retail Media | Issaquah, WA |  | Nov 2 | [Apply](https://go.vansh.nyc/1bB) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern, Global E-Commerce Search | Seattle, WA |  | Nov 1 | [Apply](https://go.vansh.nyc/18r) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern, Recommendation Global E-Commerce | Seattle, WA |  | Nov 1 | [Apply](https://go.vansh.nyc/18l) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce Recommendation/Search Alliance | Seattle, WA |  | Oct 14 | [Apply](https://lifeattiktok.com/search/7694360101507762485) |
@@ -92,10 +94,6 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Backend Software Engineer Intern - Global E-Commerce | San Jose, CA +1 |  | Aug 4 | [Apply](https://lifeattiktok.com/search/7668834837268138293) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Data Architecture - E-commerce | Seattle, WA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7668582146236631349) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Research Scientist Intern-E-commerce Recommendation - LLM Applications | Seattle, WA |  | Jun 15 | [Apply](https://lifeattiktok.com/search/7629188397976586501) |
-| [L.L.Bean](https://internscout.org/internships/at/l-l-bean/) | Fulfillment Intern (Summer 2027) | Freeport, ME |  | Dec 12 | [Apply](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Fulfillment-Intern--Summer-2027-_JR11276) |
-| [L.L.Bean](https://internscout.org/internships/at/l-l-bean/) | Wholesale Intern (Summer 2027) | Freeport, ME |  | Dec 12 | [Apply](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Wholesale-Intern--Summer-2027-_JR11261) |
-| [L.L.Bean](https://internscout.org/internships/at/l-l-bean/) | Merchandising Graphic Design Intern (Summer 2027) | Freeport, ME |  | Dec 12 | [Apply](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Merchandising-Graphic-Design-Intern--Summer-2027-_JR11269) |
-| [L.L.Bean](https://internscout.org/internships/at/l-l-bean/) | Merchandising Intern (Summer 2027) | Freeport, ME |  | Dec 12 | [Apply](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Merchandising-Intern--Summer-2027-_JR11265) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 
