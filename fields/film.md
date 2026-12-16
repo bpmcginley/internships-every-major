@@ -1,10 +1,11 @@
 # Film: Summer 2027 Internships
 
-5 open Summer 2027 film roles, newest first (all 5). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 19 film internships on InternScout](https://internscout.org/internships/film/)
+6 open Summer 2027 film roles, newest first (all 6). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 21 film internships on InternScout](https://internscout.org/internships/film/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | From Pixels to Populations: Using Computer Vision and Camera Traps to Track Mammal Reproduction Internship | Wake County, NC | Paid | Dec 11 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Historical-Resources-Internship_JR-129736) |
+| Winklevoss Capital | Content Production Intern | New York City +2 | Paid | Dec 16 | [Apply](https://jobs.ashbyhq.com/winklevosscapital/fc79339f-9acb-4412-9cd2-b835da0260da/application) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | From Pixels to Populations: Using Computer Vision and Camera Traps to Track Mammal Reproduction Internship | Wake County, NC | Paid | Dec 10 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Historical-Resources-Internship_JR-129736) |
 | JPL | Event & Production Intern (Summer 2027) | Harrisburg, PA |  | Dec 2 | [Apply](https://jpl.applytojob.com/apply/DOJtAS383K/Event-Production-Intern-Summer-2027) |
 | [Blizzard Entertainment](https://internscout.org/internships/at/blizzard-entertainment/) | Animation & Cinematic Tools Engineering Intern | Irvine, CA |  | Nov 13 | [Apply](https://go.vansh.nyc/1zQ) |
 | [Blizzard Entertainment](https://internscout.org/internships/at/blizzard-entertainment/) | Animation & Cinematic Tools Engineering Intern - Animation & Cinematic Tools Engineering | Irvine, CA |  | Nov 13 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Animation---Cinematic-Tools-Engineering_R028350) |

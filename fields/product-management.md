@@ -1,6 +1,6 @@
 # Product Management: Summer 2027 Internships
 
-181 open Summer 2027 product management roles, newest first (all 181). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 281 product management internships on InternScout](https://internscout.org/internships/product-management/)
+180 open Summer 2027 product management roles, newest first (all 180). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 279 product management internships on InternScout](https://internscout.org/internships/product-management/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -14,7 +14,6 @@
 | [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Summer Internship Program 2027 - Product Management Intern | Atlanta, Georgia +1 |  | Dec 14 | [Apply](https://ice.jibeapply.com/jobs/14065) |
 | [Pinterest](https://internscout.org/internships/at/pinterest/) | Product Manager Intern | SF |  | Dec 12 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) |
 | [DocuSign](https://internscout.org/internships/at/docusign/) | Product Manager Intern, Abuse Protection | San Francisco, CA |  | Dec 12 | [Apply](https://go.vansh.nyc/1YX) |
-| [DocuSign](https://internscout.org/internships/at/docusign/) | Product Manager Intern, Innovation | San Francisco, CA |  | Dec 12 | [Apply](https://go.vansh.nyc/1YY) |
 | [Tiffany & Co.](https://internscout.org/internships/at/tiffany-co/) | Digital Product Analytics Intern | New York, NY |  | Dec 12 | [Apply](https://go.vansh.nyc/1YM) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | AI Product Manager Intern | San Jose, CA |  | Dec 11 | [Apply](https://lifeattiktok.com/search/7717548092419442949) |
 | Vontier | Product Owner Intern | Raleigh, NC |  | Dec 11 | [Apply](https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987) |
@@ -123,7 +122,6 @@
 | [Bound](https://internscout.org/internships/at/bound/) | Product Management Intern (Summer 2027) | Ames, IA |  | Sep 21 | [Apply](https://ats.rippling.com/bound/jobs/40a62113-cdcc-4fad-a3e6-008597702316) |
 | [General Motors](https://internscout.org/internships/at/general-motors/) | Software Engineer Intern - Digital Product: Software Engineering | Austin, TX +3 |  | Sep 21 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Software-Engineering_JR-202620546) |
 | [General Motors](https://internscout.org/internships/at/general-motors/) | Software Engineer Intern, Digital Product | Austin, TX +3 |  | Sep 21 | [Apply](https://go.vansh.nyc/IT) |
-| [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Product Management Internship - Summer 2027 | San Diego, CA |  | Sep 18 | [Apply](https://qualcomm.eightfold.ai/careers/job/446720741706) |
 | [General Motors](https://internscout.org/internships/at/general-motors/) | Product Management Intern - Digital Product | Austin, TX +1 |  | Sep 18 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Product-Management--MBA-_JR-202620538) |
 | Watts Water | Product Specialist Intern | Fort Worth, TX |  | Sep 17 | [Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/Product-Specialist-Intern-2027_10017586) |
 | Zurn Elkay Water Solutions | Product Management Intern | Paso Robles, CA |  | Sep 17 | [Apply](https://elkay.wd1.myworkdayjobs.com/Elkay_External/job/Paso-Robles-CA/Product-Management-Intern--Summer-2027-_REQ-020109) |
@@ -142,7 +140,6 @@
 | Dick's Sporting Goods | Product Management Intern - Corporate Internship | Pittsburgh, PA |  | Sep 8 | [Apply](https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/DSG/job/Customer-Support-Center/Product-Management---Summer-2027-Corporate-Internship_202608791-1) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Product Manager Intern - Tax - Other Tax | NYC |  | Sep 4 | [Apply](https://eyglobal.yello.co/jobs/ScWvvhAQZFvHMXityc1Mgw?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | AI Governance Strategy Product Manager Intern - Platform Trust and Ecosystem | San Jose, CA |  | Sep 3 | [Apply](https://lifeattiktok.com/search/7677493272788683013) |
-| Allied Solutions | Product Management Intern - Risk Management | St Paul, MN |  | Sep 2 | [Apply](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/St-Paul-MN/Product-Management-Intern---Risk-Management_R-011083) |
 | Trane Technologies | AI Intern - AI Product Management - AI Controls Integration | Montreal, QC, Canada |  | Sep 1 | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-7608) |
 | [American Express](https://internscout.org/internships/at/american-express/) | Product Development Intern - 2027 Product Development - US Consumer Services | NYC |  | Sep 1 | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011605) |
 | [Blackhawk Network Holdings](https://internscout.org/internships/at/blackhawk-network-holdings/) | Product Management Intern | Pleasanton, CA |  | Aug 31 | [Apply](https://careers-blackhawknetwork.icims.com/jobs/26869/job?mobile=true&needsRedirect=false) |
@@ -183,8 +180,10 @@
 | [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Program Management) | St Petersburg, FL |  | Dec 16, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37930/2027-summer-intern-%28program-management%29/job) |
 | [Shure](https://internscout.org/internships/at/shure/) | Global Product Management Intern (Conferencing) | Niles, IL | \$23-\$43 per hour | Dec 16, 2024 | [Apply](https://careersus-shure.icims.com/jobs/4990/global-product-management-intern-%28conferencing%29/job) |
 | [Shure](https://internscout.org/internships/at/shure/) | Global Product Management Data Intern | Niles, IL | \$23-\$43 per hour | Dec 16, 2024 | [Apply](https://careersus-shure.icims.com/jobs/5024/global-product-management-data-intern/job) |
+| [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Data Analytics & Digital Products | New York, New York | \$18.07 to \$30.31 | Dec 16 | [Apply](https://jobs.jobvite.com/panynj/job/ok3dBfwV/apply) |
 | [Zebra Technologies](https://internscout.org/internships/at/zebra-technologies/) | 2027 Summer Internship (US) - Program Management | Holtsville, New York |  | Dec 16 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Program-Management_JR103641) |
 | [Tyler Technologies](https://internscout.org/internships/at/tyler-technologies/) | Product Analyst Intern, Summer 2027 | Plano, Texas |  | Sep 21 | [Apply](https://jobs.jobvite.com/tylertech/job/oSAPAfwB/apply) |
+| Allied Solutions | Product Management Intern - Risk Management | St. Paul, MN +1 | \$16 to \$22 | Sep 18 | [Apply](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/St-Paul-MN/Product-Management-Intern---Risk-Management_R-011083) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

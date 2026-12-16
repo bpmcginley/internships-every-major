@@ -1,12 +1,12 @@
 # Hospitality: Summer 2027 Internships
 
-62 open Summer 2027 hospitality roles, newest first (all 62). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 85 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
+62 open Summer 2027 hospitality roles, newest first (all 62). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 84 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, Food & Beverage Product Development | Seattle, WA | \$25 to \$30 | Dec 15 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14323) |
-| Mary Free Bed Rehabilitation Hospital | Foundation Events Intern - Summer 2027 Semester | Grand Rapids, MI | \$18/hour | Dec 15 | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Grand-Rapids-MI/Foundation-Events-Intern---Summer-2027-Semester_JB103637) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Public Science Events Intern | Wake County, NC | Paid | Dec 10 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Public-Science-Events-Intern_JR-129666) |
+| Mary Free Bed Rehabilitation Hospital | Foundation Events Intern - Summer 2027 Semester | Grand Rapids, MI | \$18/hour | Dec 14 | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Grand-Rapids-MI/Foundation-Events-Intern---Summer-2027-Semester_JB103637) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Public Science Events Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Public-Science-Events-Intern_JR-129666) |
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Marketing Events Intern | San Francisco, CA - US +3 | \$30/hr | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/356ee00e-82a8-4b54-9a13-12f5adf25aca/application) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Biomechanics | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Biomechanics-MD-21230/1434382000/) |
 | Royal Caribbean Group | Intern, Deployment Strategy (Summer 2027) | Miami, FL |  | Nov 25 | [Apply](https://jobs.royalcaribbeangroup.com/job/Miami-Intern%2C-Deployment-Strategy-%28Summer-2027%29-FL-33132/1453773400/) |

@@ -11,7 +11,6 @@
 | [WTW](https://internscout.org/internships/at/wtw/) | Early Careers: Intern, Actuarial Consulting, Retirement (Summer or Fall 2027) – Montreal | Montreal, QC, Canada |  | Dec 10 | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607828) |
 | Chubb | Insurance Specialist - Internship (Summer 2027) | Johnston, IA |  | Dec 2 | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/37382) |
 | [Conning](https://internscout.org/internships/at/conning/) | Insurance Research Intern (Summer 2027) | Hartford, CT |  | Nov 24 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Research-Intern--Summer-2027-_JR1141) |
-| [Zurich Insurance](https://internscout.org/internships/at/zurich-insurance/) | Underwriting Internship - Los Angeles - Summer 2027 | Irvine, CA | Paid | Nov 23 | [Apply](https://www.careers.zurich.com/job/Irvine-Underwriting-Internship-Los-Angeles-Summer-2027-CA-92602/1378264657/) |
 | [Conning](https://internscout.org/internships/at/conning/) | Insurance Solutions Intern (Summer 2027) | Hartford, CT | \$25 per hour | Nov 20 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Solutions-Intern--Summer-2027-_JR1139) |
 | State Farm | Summer 2027 Intern-Property and Casualty Underwriting-Learning Analyst | Bloomington, Illinois +1 | \$24/hour | Nov 12 | [Apply](https://jobs.statefarm.com/jobs/46444) |
 | Revantage Corporate Services | Insurance Technology & AI Analytics Intern | Dallas, TX +1 |  | Oct 28 | [Apply](https://revantage.wd1.myworkdayjobs.com/Revantage/job/Chicago-IL/Insurance-Technology---AI-Analytics-Intern--Summer-2027_JR104539) |
@@ -19,6 +18,7 @@
 | AXA | Summer 2027 - Claims Intern, Canada Casualty | TORONTO, Canada | Paid | Oct 19 | [Apply](https://careers.axa.com/jobs/25496) |
 | AXA | Summer 2027 - Underwriting Intern | NEW YORK +4 | \$25.00/hr | Sep 29 | [Apply](https://careers.axa.com/jobs/25551) |
 | [SCOR](https://internscout.org/internships/at/scor/) | Actuarial Intern | Charlotte, North Carolina |  | Sep 25 | [Apply](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5435) |
+| [Liberty Mutual](https://internscout.org/internships/at/liberty-mutual/) | Underwriting Internship Program - Commercial Lines - Summer 2027 | Boston, MA +4 |  | Dec 16, 2024 | [Apply](https://campus-libertymutual.icims.com/jobs/247669/underwriting-internship-program---commercial-lines---summer-2027/job) |
 | [Liberty Mutual](https://internscout.org/internships/at/liberty-mutual/) | Surety Underwriting Internship - Summer 2027 | Denver, CO +4 |  | Dec 16, 2024 | [Apply](https://campus-libertymutual.icims.com/jobs/247778/surety-underwriting-internship---summer-2027/job) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

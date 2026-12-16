@@ -1,14 +1,14 @@
 # Business: Summer 2027 Internships
 
-27 open Summer 2027 business roles, newest first (all 27). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 52 business internships on InternScout](https://internscout.org/internships/business/)
+25 open Summer 2027 business roles, newest first (all 25). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 50 business internships on InternScout](https://internscout.org/internships/business/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Commercial Transactions Intern (Baltimore, MD) | Baltimore, Maryland |  | Dec 11 | [Apply](https://jobs.constellationenergy.com/jobs/139497) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 Summer College Intern - Business | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-BUSINESS-Miss/1430057000/) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Arts and Business Management Intern | Wake County, NC | Paid | Dec 10 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Arts-and-Business-Management-Intern_JR-129725) |
 | [Commonwealth Fusion Systems](https://internscout.org/internships/at/commonwealth-fusion-systems/) | Intern - Business Strategy - Summer 2027 | Devens, MA | Paid | Dec 9 | [Apply](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c/apply) |
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Business Solutions Intern | NYC |  | Dec 9 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Arts and Business Management Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Arts-and-Business-Management-Intern_JR-129725) |
 | [Kentucky Farm Bureau](https://internscout.org/internships/at/kentucky-farm-bureau/) | Business Research Assistant Intern | Louisville, KY | \$15.00 per hour | Dec 8 | [Apply](https://careers-kyfb.icims.com/jobs/2485/business-research-assistant-intern/job) |
 | [Illinois Housing Development Authority](https://internscout.org/internships/at/illinois-housing-development-authority/) | Business System Analyst Intern | Chicago, IL | \$18.00–\$20.00 per hour | Dec 4 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&ccId=19000101_000001&jobId=526647&lang=en_US) |
 | [JPMorgan Chase](https://internscout.org/internships/at/jpmorgan-chase/) | 2027 Business Transformation Internship - Emerging Talent Summer Experience Program | Columbus, OH |  | Dec 3 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812061) |
@@ -22,13 +22,11 @@
 | Securities and Exchange Commission | Summer 2027 SEC Scholars Business Program- RO (Volunteer) | Los Angeles, California +9 |  | Nov 9 | [Apply](https://www.usajobs.gov:443/job/891900000) |
 | Securities and Exchange Commission | Summer 2027 SEC Scholars Business Program- HQ (Volunteer) | Washington, District of Columbia |  | Nov 9 | [Apply](https://www.usajobs.gov:443/job/891901100) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | 2027 Summer Intern - Business Partner Optimization | Detroit, MI |  | Oct 8 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14782) |
-| Franklin Electric | Global Business Strategy Development Intern | Fort Wayne, IN |  | Sep 23 | [Apply](https://franklin-electric.pinpointhq.com/en/postings/a8e0afdd-63ce-4817-aaca-056018010f06?ats=pinpointhq) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Commercial Business Solutions Intern (Baltimore, MD) | Baltimore, Maryland |  | Sep 9 | [Apply](https://jobs.constellationenergy.com/jobs/138773) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Business Management – Summer 2027 Intern | United States |  | Aug 27 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155593) |
 | Weatherford | USA - Weatherford Summer Business Internship | Houston, TX |  | Aug 12 | [Apply](https://fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/107149) |
 | BerryDunn | Summer 2027 Business Valuation Internship | Portland, ME | \$30 per hour | Dec 16, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4018/summer-2027-business-valuation-internship/job) |
 | targetjobs UK | Business Support Internship - Starting Summer 2027 | Didsbury, AB |  | Dec 15 | [Apply](https://bebee.com/ca/jobs/business-support-internship-starting-summer-2027-targetjobs-uk-didsbury--techmap_ca_fe52eaa1c666?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, EWR Properties & Commercial Development | Newark, New Jersey | \$18.07 to \$30.31 | Dec 10 | [Apply](https://jobs.jobvite.com/panynj/job/oxbcBfwf/apply) |
 | McKenney's Inc. | Summer 2027 Business Analysis Co-op | Atlanta, GA |  | Nov 17 | [Apply](https://mckenneys.applytojob.com/apply/hn8EBxQ2Er/Summer-2027-Business-Analysis-Coop) |
 | [AAR](https://internscout.org/internships/at/aar/) | Product Line Intern - Business & General Aviation | Chicago, Illinois | \$22/hr | Nov 16 | [Apply](https://aarcorp.taleo.net/careersection/aar_mobile/jobdetail.ftl?job=18992) |
 

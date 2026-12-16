@@ -1,9 +1,10 @@
 # Health: Summer 2027 Internships
 
-33 open Summer 2027 health roles, newest first (all 33). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 157 health internships on InternScout](https://internscout.org/internships/health/)
+34 open Summer 2027 health roles, newest first (all 34). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 168 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| CareSource | AI Healthcare Operations Intern | Remote |  | Dec 16 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
 | AbbVie | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL |  | Dec 15 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017463056) |
 | Dartmouth Health | Dartmouth Hitchcock Undergraduate Summer Internship Programs | Lebanon, NH |  | Dec 15 | [Apply](https://careers-dartmouth-hitchcock.icims.com/jobs/49237/dartmouth-hitchcock-undergraduate-summer-internship-programs/job) |
 | BJC HealthCare | Intern- Perioperative | Saint Louis, Missouri | Paid | Dec 14 | [Apply](https://jobs.bjc.org/jobs/122521) |
@@ -32,7 +33,7 @@
 | Takeda Pharmaceuticals | 2027 Summer Internship Program: Clinical Study Site Payments Intern 29483 | Summerville, SC |  | Dec 16 | [Apply](https://www.jobilize.com/job/us-sc-summerville-2027-summer-internship-program-clinical-study-site?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Mayo Clinic](https://internscout.org/internships/at/mayo-clinic/) | Summer Nursing Internship Program - Student Nurse Intern | Le Center, MN | \$23.30 per hour | Dec 16 | [Apply](https://jobs.fox8.com/jobs/summer-nursing-internship-program-student-nurse-intern-le-center-minnesota/3108307077-2/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Patient and Site Engagement | Boston, MA |  | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Patient-and-Site-Engagement_REQ-31415) |
-| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Monitoring | Boston, MA | \$23.00 – 27.00 | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Monitoring_REQ-31414) |
+| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Monitoring | Boston, MA |  | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Monitoring_REQ-31414) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Epidemiology (Remote) | Boston, MA |  | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Epidemiology--Remote-_REQ-31418-2) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Pharmacology/Pharmacometrics | Boston, MA |  | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Pharmacology-Pharmacometrics_REQ-31404) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Biometrics & Real World Evidence | Boston, MA |  | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Biometrics---Real-World-Evidence_REQ-31412-2) |

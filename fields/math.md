@@ -1,9 +1,10 @@
 # Math: Summer 2027 Internships
 
-9 open Summer 2027 math roles, newest first (all 9). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 18 math internships on InternScout](https://internscout.org/internships/math/)
+10 open Summer 2027 math roles, newest first (all 10). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 19 math internships on InternScout](https://internscout.org/internships/math/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Corcept Therapeutics | Biostatistics Intern | Redwood City, CA |  | Dec 15 | [Apply](https://go.vansh.nyc/22v) |
 | [The State Bar of California](https://internscout.org/internships/at/the-state-bar-of-california/) | Summer Internship in the Office of Research & Statistics | San Francisco, CA +1 |  | Dec 14 | [Apply](https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21159) |
 | [WTW](https://internscout.org/internships/at/wtw/) | Early Careers: Intern, Actuarial Consulting, Retirement (Summer or Fall 2027) – Montreal | Montreal, QC, Canada |  | Dec 10 | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607828) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Statistical Programming Intern - Statistical Programming | Boston, MA |  | Dec 7 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1) |

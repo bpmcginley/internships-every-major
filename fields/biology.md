@@ -1,6 +1,6 @@
 # Biology: Summer 2027 Internships
 
-21 open Summer 2027 biology roles, newest first (all 21). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 56 biology internships on InternScout](https://internscout.org/internships/biology/)
+20 open Summer 2027 biology roles, newest first (all 20). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 55 biology internships on InternScout](https://internscout.org/internships/biology/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -10,12 +10,11 @@
 | [Genentech](https://internscout.org/internships/at/genentech/) | Agentic AI Intern - AI for Drug Discovery | NYC |  | Dec 10 | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324) |
 | [Pacific Northwest National Laboratory](https://internscout.org/internships/at/pacific-northwest-national-laboratory/) | NSIP Masters Intern - Nuclear, Chemical, & Biological Technology | Richland, Washington +1 | \$20.87/Hr | Dec 10 | [Apply](https://careers.pnnl.gov/jobs/15497) |
 | [Pacific Northwest National Laboratory](https://internscout.org/internships/at/pacific-northwest-national-laboratory/) | NSIP PhD Intern - Nuclear, Chemical, & Biological Technology | Richland, Washington +1 | \$24.04/Hr | Dec 10 | [Apply](https://careers.pnnl.gov/jobs/15629) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Mountain Area Field Biologist Intern | Buncombe County, NC | Paid | Dec 10 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Buncombe-County-NC/Mountain-Area-Field-Biologist-Intern_JR-129961) |
 | AstraZeneca | Research Assistant Intern - AI Drug Discovery in Preclinical Hematology | Cambridge, MA |  | Dec 9 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Mountain Area Field Biologist Intern | Buncombe County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Buncombe-County-NC/Mountain-Area-Field-Biologist-Intern_JR-129961) |
 | [Bristol Myers Squibb](https://internscout.org/internships/at/bristol-myers-squibb/) | Deep Learning & Foundation Models for Drug Discovery Intern | Cambridge, MA |  | Dec 7 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297) |
 | [Bristol Myers Squibb](https://internscout.org/internships/at/bristol-myers-squibb/) | Data Science Intern - Data Science - Pharmacometric Programming | Cambridge, MA +1 |  | Dec 7 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303) |
 | AbbVie | Biologics Analytical R&D Intern - Multiple Teams | North Chicago, IL |  | Dec 2 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017189496) |
-| [Genentech](https://internscout.org/internships/at/genentech/) | Summer Intern - AI for Drug Discovery | NYC |  | Dec 2 | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Technical Marketing Engineering Intern, Digital Biology and Scientific Computing | Santa Clara, CA |  | Nov 21 | [Apply](https://go.vansh.nyc/1Gd) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Summer 2027 Pharmacy Intern – Emerging Therapies and Health Outcomes | Detroit, MI |  | Nov 17 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14836) |
 | [Vizient](https://internscout.org/internships/at/vizient/) | Pharmacy Aggregation Intern | Washington, DC +7 |  | Nov 4 | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Pharmacy-Aggregation_35995R-1) |
@@ -24,7 +23,7 @@
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Pharmacology/Pharmacometrics | Boston, MA |  | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Pharmacology-Pharmacometrics_REQ-31404) |
 | [Genentech](https://internscout.org/internships/at/genentech/) | Summer Biotech Lab Internship for Community College Students | South San Francisco, CA | Paid | Dec 15 | [Apply](https://www.jobleads.com/us/job/summer-biotech-lab-internship-for-community-college-students--south-san-francisco--e2be687c4714ad989eefbbd7ecc74e6ab?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Genomics Core | San Rafael, California | \$24/hr | Dec 12 | [Apply](https://jobs.jobvite.com/biomarin/job/ovXdBfw0/apply) |
-| [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Genomics | San Rafael, California | \$24/hr | Dec 11 | [Apply](https://jobs.jobvite.com/biomarin/job/oa3dBfwL/apply) |
+| [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Genomics | San Rafael, California | \$24/hr | Dec 11 | [Apply](https://jobs.jobvite.com/biomarin/job/oCTcBfw2/apply) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

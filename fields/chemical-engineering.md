@@ -1,6 +1,6 @@
 # Chemical Engineering: Summer 2027 Internships
 
-24 open Summer 2027 chemical engineering roles, newest first (all 24). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 53 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
+23 open Summer 2027 chemical engineering roles, newest first (all 23). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 54 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -17,7 +17,6 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Metallurgy & Process Engineering Intern - Energy & Resources (Summer 2027) | Reno, NV |  | Oct 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008551) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Process Engineering Intern – Energy & Resources (Summer 2027) | Bakersfield, CA |  | Oct 20 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008254) |
 | [Skydio](https://internscout.org/internships/at/skydio/) | Process Engineering Intern - Summer 2027 | Hayward, California, United States +2 | \$47/hr | Oct 14 | [Apply](https://jobs.ashbyhq.com/skydio/6e76d5fa-981e-4986-955b-602aa6ddcb1b/application) |
-| [The Marzetti Company](https://internscout.org/internships/at/the-marzetti-company/) | Process Engineering Intern - Summer 2027 | Columbus, Ohio | \$22.00/hour | Oct 6 | [Apply](https://careers.marzetticompany.com/jobs/8120) |
 | [The Marzetti Company](https://internscout.org/internships/at/the-marzetti-company/) | Process Engineering Manufacturing Intern - Summer 2027 | Horse Cave, Kentucky | \$22.00/hour | Oct 6 | [Apply](https://careers.marzetticompany.com/jobs/8156) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Process/Chemical Engineering Intern - Water (Summer 2027) | Nashville, TN |  | Oct 1 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008118) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Process/Chemical Engineering Intern - Water (Summer 2027) | Charlotte, NC |  | Oct 1 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008119) |
