@@ -1,11 +1,10 @@
 # Publishing: Summer 2027 Internships
 
-7 open Summer 2027 publishing roles, newest first (all 7). **Updated December 15, 2026.** [Back to every major](../README.md) · [See all 12 publishing internships on InternScout](https://internscout.org/internships/publishing/)
+6 open Summer 2027 publishing roles, newest first (all 6). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 10 publishing internships on InternScout](https://internscout.org/internships/publishing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Philanthropy: Bookstore & Book Access | Palo Alto, CA +1 | Paid | Dec 2 | [Apply](https://jobs.lever.co/emersoncollective/1159c957-99bb-4c63-8c29-2d8e9f3c8725/apply) |
-| [Sony Music](https://internscout.org/internships/at/sony-music/) | Summer 2027 Essential Worship/Music Publishing (Creative or Publishing Admin) Internship, Nashville, TN - Onsite | United States, Tennessee, Nashville | Paid | Dec 1 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966008002) |
 | [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \|Editor - Magazine & Devotionals | Remote | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27227/summer-internship-%7ceditor---magazine-%26-devotionals/job) |
 | [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \| Books Product Marketing | Remote | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27230/summer-internship-%7c-books-product-marketing/job) |
 | [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \| Graphic Designer - Books Marketing | Remote | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27224/summer-internship-%7c-graphic-designer---books-marketing/job) |
