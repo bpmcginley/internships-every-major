@@ -1,6 +1,6 @@
 # Data Science and Analytics: Summer 2027 Internships
 
-663 open Summer 2027 data science and analytics roles, newest first (the 200 newest of 663). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 1,035 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
+662 open Summer 2027 data science and analytics roles, newest first (the 200 newest of 662). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 1,034 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -22,14 +22,13 @@
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Data Analyst Intern | Toronto, ON, Canada |  | Dec 16 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027--PH-N--Summer-Data-Analyst--8-months-_R-0000195115) |
 | The Church of Jesus Christ of Latter-day Saints | Data Scientist Intern | Salt Lake City, UT |  | Dec 16 | [Apply](https://go.vansh.nyc/22N) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Summer Markets Data Analyst Intern | Toronto, ON, Canada |  | Dec 16 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326) |
-| [Marmon Holdings](https://internscout.org/internships/at/marmon-holdings/) | ERP Data Reporting Intern | Chicago, IL | Paid | Dec 16 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Data Analytics Internship (Remote) – Summer 2027 (Undergraduate) | United States |  | Dec 16 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040160) |
 | [Metropolitan Transportation Authority](https://internscout.org/internships/at/metropolitan-transportation-authority/) | Open Data Engineer Intern | NYC |  | Dec 15 | [Apply](https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false) |
+| [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Data Science & Engineering Intern - Market Planning & Operations | Redwood City, CA |  | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) |
 | ATSG | Enterprise Data Analytics Intern, ATG | Wilmington, OH |  | Dec 15 | [Apply](https://go.vansh.nyc/21s) |
 | Lands' End | Master's Level Intern - Data Science & AI | Dodgeville, WI |  | Dec 15 | [Apply](https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e) |
 | [Lockheed Martin](https://internscout.org/internships/at/lockheed-martin/) | Data Engineer Intern | Colorado Springs, CO +2 |  | Dec 15 | [Apply](https://go.vansh.nyc/22C) |
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Oncology Data Strategy, Digital & Infrastructure Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004) |
-| [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Data Science & Engineering Intern (Market Planning & Operations) | Redwood City, California, United States +1 | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) |
 | Catholic Charities Of The Archdiocese | Development Analytics Intern, Fund Development | Houston, TX |  | Dec 15 | [Apply](https://go.vansh.nyc/22k) |
 | Red Bull | Data Science Intern | Morristown, NJ |  | Dec 15 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167090889) |
 | [Celestica](https://internscout.org/internships/at/celestica/) | Engineering Data Analytics Intern | Toronto, ON, Canada +1 |  | Dec 15 | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors) |
@@ -116,10 +115,9 @@
 | ATSG | Data Intern | United States |  | Dec 8 | [Apply](https://go.vansh.nyc/1Yg) |
 | Virginia Green | Applications & Analytics Intern | Corporate- Richmond, VA +1 |  | Dec 8 | [Apply](https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd/apply) |
 | National Life | Data Science Intern - Summer 2027 | Montpelier, VT +1 |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009) |
-| [Marmon Holdings](https://internscout.org/internships/at/marmon-holdings/) | AI Development Intern, Data Services Intern | Chicago, IL |  | Dec 8 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460) |
+| [Marmon Holdings](https://internscout.org/internships/at/marmon-holdings/) | ERP Data Reporting Intern | Chicago, IL |  | Dec 8 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462) |
+| [Marmon Holdings](https://internscout.org/internships/at/marmon-holdings/) | AI Development Intern - Data Services | Chicago, IL |  | Dec 8 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460) |
 | [The Aerospace Corporation](https://internscout.org/internships/at/the-aerospace-corporation/) | Data Engineer Intern | Chantilly, VA |  | Dec 8 | [Apply](https://go.vansh.nyc/1Vz) |
-| [Baxter International](https://internscout.org/internships/at/baxter-international/) | Data Science Intern | Round Lake, IL |  | Dec 8 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1) |
-| [Marmon Holdings](https://internscout.org/internships/at/marmon-holdings/) | AI Development Intern, Data Services | Chicago, IL |  | Dec 8 | [Apply](https://go.vansh.nyc/1V0) |
 | Lanteris Space | Quality Engineering Intern, AI Integration & Data Analytics | San Jose, CA +1 |  | Dec 7 | [Apply](https://go.vansh.nyc/1Um) |
 | [RAVE Aerospace](https://internscout.org/internships/at/rave-aerospace/) | Engineering Analytics Intern | Brea, CA |  | Dec 7 | [Apply](https://go.vansh.nyc/20e) |
 | Takeda | R&D Quality Data Science Intern | Lexington, MA |  | Dec 7 | [Apply](https://go.vansh.nyc/1V2) |
@@ -204,6 +202,8 @@
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Data Scientist Intern Co-op | Toronto, ON, Canada |  | Nov 30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Data Analyst Co-op Intern | Toronto, ON, Canada |  | Nov 30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Data Analyst Intern Co-op | Toronto, ON, Canada |  | Nov 30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930) |
+| [KLA](https://internscout.org/internships/at/kla/) | Engineering AI Analytics for Robotics Intern | Milpitas, CA |  | Nov 30 | [Apply](https://go.vansh.nyc/1N3) |
+| [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Data Science Analyst Co-op Intern - Audit AI & Analytics | Toronto, ON, Canada +1 |  | Nov 30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

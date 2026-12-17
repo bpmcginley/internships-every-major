@@ -9,7 +9,7 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Metallurgy & Process Engineering Intern - Energy & Resources (Summer 2027) | Reno, NV |  | Oct 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008551) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Interns - Materials Engineer - Whitehall, MI (Summer 2027) | Whitehall, MI |  | Sep 29 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119675) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | PhD Intern - Materials Science (Summer 2027) | Somerville, MA |  | Sep 17 | [Apply](https://careers.formlabs.com/job/8212694/apply/?gh_jid=8212694) |
-| [Freeform](https://internscout.org/internships/at/freeform/) | Materials Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) +1 |  | Aug 19 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7907965003) |
+| [Honeywell](https://internscout.org/internships/at/honeywell/) | Materials Engineering/Materials Science - Summer 2027 Intern | United States |  | Aug 25 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155541) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

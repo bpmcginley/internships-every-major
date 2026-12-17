@@ -4,7 +4,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Echodyne](https://internscout.org/internships/at/echodyne/) | Summer Intern – Radar Verification & Flight Test | Kirkland, WA | \$38.00 per hour | Dec 7 | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) |
+| [Echodyne](https://internscout.org/internships/at/echodyne/) | Radar Verification & Flight Test Intern | Kirkland, WA |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | 2027 Summer Intern - X-BAT Engineering Avionics - 5923 | Dallas, TX, US +1 |  | Nov 25 | [Apply](https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application) |
 | Astrion | Aerospace Engineering Internship 2027 | Columbia, Maryland | \$30.00 | Nov 18 | [Apply](https://careers.astrion.us/jobs/25746) |
 | [Koch Industries](https://internscout.org/internships/at/koch-industries/) | Product Management Intern - Aerospace & Defense Solutions | Georgetown, TX |  | Nov 13 | [Apply](https://koch.avature.net/en_US/careers/JobDetail/197821) |

@@ -1,11 +1,10 @@
 # Sustainability: Summer 2027 Internships
 
-70 open Summer 2027 sustainability roles, newest first (all 70). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 110 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
+69 open Summer 2027 sustainability roles, newest first (all 69). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 109 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Entergy](https://internscout.org/internships/at/entergy/) | Student, Intern, Capital Projects, Summer 2027 | Rayville, Louisiana |  | Dec 17 | [Apply](https://jobs.entergy.com/job/Rayville-Student%2C-Intern%2C-Capital-Projects%2C-Summer-2027-Loui/1441853600/) |
-| [Aramco Americas](https://internscout.org/internships/at/aramco-americas/) | Technical Services - 2027 Summer Student Program | Houston, TX |  | Dec 15 | [Apply](https://aramcoservices.applytojob.com/apply/KVQYkcqzGr/Technical-Services-2027-Summer-Student-Program) |
 | [Entergy](https://internscout.org/internships/at/entergy/) | Student Intern, Project Delivery, Summer 2027 | New Orleans, Louisiana |  | Dec 14 | [Apply](https://jobs.entergy.com/job/New-Orleans-Student-Intern%2C-Project-Delivery%2C-Summer-2027-Loui/1458527700/) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Stagiaire, Électricité du bâtiment, Été 2027 | Montreal, QC, Canada +1 |  | Dec 14 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009330) |
 | [Tiffany & Co.](https://internscout.org/internships/at/tiffany-co/) | Internship - Sustainability | New York, NY | \$25 per hour | Dec 14 | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64144) |

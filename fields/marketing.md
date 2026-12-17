@@ -1,6 +1,6 @@
 # Marketing: Summer 2027 Internships
 
-119 open Summer 2027 marketing roles, newest first (all 119). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 328 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+118 open Summer 2027 marketing roles, newest first (all 118). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 328 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -24,6 +24,7 @@
 | [Lunar Outpost](https://internscout.org/internships/at/lunar-outpost/) | Marketing Intern - Summer 2027 | Golden, Colorado |  | Dec 10 | [Apply](https://lunaroutpost.bamboohr.com/careers/421) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Applied Restoration Ecologist – Program Development and Communications Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Applied-Restoration-Ecologist---Program-Development-and-Communications-Intern_JR-129916) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Environmental Education and Communications Intern | Raleigh Wake, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Environmental-Education-and-Communications-Intern_JR-129913) |
+| [Paccar](https://internscout.org/internships/at/paccar/) | Product & Market Intelligence Intern | Renton, WA |  | Dec 8 | [Apply](https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors) |
 | [Investment Company Institute](https://internscout.org/internships/at/investment-company-institute/) | Strategic Communications Intern Summer 2027 | Washington, DC |  | Dec 8 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&ccId=19000101_000001&jobId=560677&lang=en_US) |
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Marketing Events Intern | San Francisco, CA - US +3 | \$30/hr | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/356ee00e-82a8-4b54-9a13-12f5adf25aca/application) |
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Content and Social Media Marketing Intern | San Francisco, CA - US +1 | \$30/hour | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/c73e5d49-fcc0-4a27-97aa-020183b9002c/application) |
@@ -35,9 +36,9 @@
 | Revelyst | Marketing Analyst Intern | Irvine, CA |  | Dec 2 | [Apply](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1) |
 | [Philips](https://internscout.org/internships/at/philips/) | MBA Marketing Intern | San Diego, CA |  | Dec 2 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---MBA-Marketing---San-Diego--CA---Summer-2027_593270) |
 | [Staples](https://internscout.org/internships/at/staples/) | Print & Marketing Services Merchandising Intern - June 2027 | Framingham, MA |  | Dec 2 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) |
-| [Ralliant](https://internscout.org/internships/at/ralliant/) | Marketing Analyst Intern | Beaverton, OR |  | Dec 1 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Brand Creative Studio: Production & Operations | Los Angeles, CA | Paid | Dec 1 | [Apply](https://jobs.lever.co/emersoncollective/ce4fe650-722f-4b66-8c09-dbef5f7c7247/apply) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Brand Creative Studio: Creative & Brand Insights | Los Angeles, CA | Paid | Dec 1 | [Apply](https://jobs.lever.co/emersoncollective/89650721-83c9-45a6-8f39-92fd082d1fa6/apply) |
+| [Ralliant](https://internscout.org/internships/at/ralliant/) | Marketing Analyst Intern (Summer 2027) | Beaverton, OR |  | Dec 1 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306) |
 | [International](https://internscout.org/internships/at/international/) | Communications Intern | Lisle, Illinois | \$27–\$32 per hour | Dec 1 | [Apply](https://careers.international.com/jobs/62111) |
 | [Philips](https://internscout.org/internships/at/philips/) | Upstream Marketing MBA Intern | San Diego, CA |  | Nov 30 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Upstream-Marketing-MBA-Intern---San-Diego--CA---Summer-2027_592933) |
 | [VITAL LYFE](https://internscout.org/internships/at/vital-lyfe/) | Marketing Intern - Summer 2027 | Los Angeles, California |  | Nov 26 | [Apply](https://jobs.ashbyhq.com/vital-lyfe/a3cb1fe6-d67b-4742-a7c1-a416eb021003/application) |
@@ -86,9 +87,6 @@
 | [Diversified Energy](https://internscout.org/internships/at/diversified-energy/) | 2027 Summer Intern- Marketing/ Trading | Lexington, Kentucky |  | Oct 2 | [Apply](https://careers.div.energy/jobs/2735) |
 | [Worthington Enterprises](https://internscout.org/internships/at/worthington-enterprises/) | Corporate Communications Intern | Columbus, OH |  | Oct 2 | [Apply](https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43366) |
 | Rubrik | Product Growth Intern - MBA | Palo Alto, CA |  | Oct 1 | [Apply](https://www.rubrik.com/company/careers/departments/job.8224424?gh_jid=8224424) |
-| [CarGurus](https://internscout.org/internships/at/cargurus/) | Internal Communication & Employer Brand Intern | Boston, Massachusetts, United States | Paid | Sep 30 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230726) |
-| [CarGurus](https://internscout.org/internships/at/cargurus/) | Dealer Marketing Intern | Boston, Massachusetts, United States | Paid | Sep 30 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230676) |
-| [CarGurus](https://internscout.org/internships/at/cargurus/) | Consumer Marketing Intern | Boston, Massachusetts, United States | Paid | Sep 30 | [Apply](https://job-boards.greenhouse.io/ecjobb/jobs/8230675) |
 | [Peraton](https://internscout.org/internships/at/peraton/) | Summer 2027 Social Media & Marketing Analyst Intern | San Diego, California | \$22–25/hr | Sep 30 | [Apply](https://peraton.jibeapply.com/jobs/171546) |
 | [UL Solutions](https://internscout.org/internships/at/ul-solutions/) | 2027 Summer Intern: Marketing Intern | Northbrook, IL | \$25.00 | Sep 28 | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10799) |
 | [The Marzetti Company](https://internscout.org/internships/at/the-marzetti-company/) | MBA - Brand Management Internship - Summer 2027 | Columbus, Ohio |  | Sep 24 | [Apply](https://careers.marzetticompany.com/jobs/8070) |
@@ -102,6 +100,7 @@
 | Watts Water | Strategic Marketing Intern - Analytics & Segmentation | North Andover, MA |  | Sep 11 | [Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/North-Andover-MA/Strategic-Marketing-Intern---Analytics---Segmentation--Summer-2027_10017533) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Marketing Intern - Summer 2027 | United States |  | Aug 28 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119812) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Marketing Intern - Summer 2027 (U.S. Person Required) | United States |  | Aug 28 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119738) |
+| [Honeywell](https://internscout.org/internships/at/honeywell/) | Marketing - Summer 2027 Intern | United States |  | Aug 25 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155591) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Product Marketing Intern | Delaware, OH |  | Aug 21 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279046) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Product Manager Intern - Scaled Growth | San Jose, CA |  | Aug 14 | [Apply](https://lifeattiktok.com/search/7673559305519794437) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Data Science Intern - Advertisement Team | San Jose, CA |  | Aug 13 | [Apply](https://lifeattiktok.com/search/7673226686054107445) |

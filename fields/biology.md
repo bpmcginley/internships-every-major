@@ -22,7 +22,7 @@
 | [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Biologics | San Rafael, California | \$24/hr | Dec 16 | [Apply](https://jobs.jobvite.com/biomarin/job/oA1dBfw9/apply) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Pharmacology/Pharmacometrics | Boston, MA |  | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Pharmacology-Pharmacometrics_REQ-31404) |
 | [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Genomics Core | San Rafael, California | \$24/hr | Dec 12 | [Apply](https://jobs.jobvite.com/biomarin/job/ovXdBfw0/apply) |
-| [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Genomics | San Rafael, California | \$24/hr | Dec 11 | [Apply](https://jobs.jobvite.com/biomarin/job/oa3dBfwL/apply) |
+| [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Genomics | San Rafael, California | \$24/hr | Dec 11 | [Apply](https://jobs.jobvite.com/biomarin/job/oCTcBfw2/apply) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

@@ -1,6 +1,6 @@
 # Accounting: Summer 2027 Internships
 
-67 open Summer 2027 accounting roles, newest first (all 67). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 158 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+66 open Summer 2027 accounting roles, newest first (all 66). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 155 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -9,7 +9,7 @@
 | Panasonic North America | Data Analytics Internal Audit Intern | Newark, NJ |  | Dec 14 | [Apply](https://go.vansh.nyc/20D) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | Accounting Intern | Saint Louis, Missouri | Paid | Dec 10 | [Apply](https://jobs.postholdings.com/jobs/38874) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | GTA Office – Opportunities in Trade & Customs (Indirect Tax) – Summer Intern 2027 | Vaughan, Ontario, Canada | \$41,000 to \$65,000 | Dec 9 | [Apply](https://careers.kpmg.ca/jobs/41745) |
-| [DV Group](https://internscout.org/internships/at/dv-group/) | Accounting Intern - Summer 2027 | Chicago | \$30.00-\$35.00/hr | Dec 8 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4761840005) |
+| DV Group | Accounting Intern - Summer 2027 | Chicago | \$30.00-\$35.00/hr | Dec 8 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4761840005) |
 | [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Accounts Payable/Receivable Internship | Niles, Illinois | Paid | Dec 8 | [Apply](https://jobportal.reyescocacola.com/jobs/42965) |
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Accounts Payable/Receivable Internship | Niles, Illinois | Paid | Dec 8 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/42965) |
 | [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | New York - Tax JD - Intern - Summer 2027 | NY-New York |  | Dec 7 | [Apply](https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/NY-New-York/New-York---Tax-JD---Intern---Summer-2027_6122612EIB-1) |
@@ -56,7 +56,6 @@
 | [Kinder Morgan](https://internscout.org/internships/at/kinder-morgan/) | 2027-BOLT Intern-Accounting (Corporate Controller Group) | HOUSTON, Texas |  | Sep 2 | [Apply](https://careers.kindermorgan.com/jobs/6134) |
 | [Andersen](https://internscout.org/internships/at/andersen/) | Intern – Tax Services – Summer 2027 – (Hybrid) | Los Angeles, California | \$36.00 to \$45.00 per hour | Aug 24 | [Apply](https://careers.andersen.com/jobs/7255) |
 | [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Accounting) | St Petersburg, FL |  | Dec 17, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37666/2027-summer-intern-%28accounting%29/job) |
-| Hilcorp | I-26136 - Tax Intern - Summer 2027 | Houston, TX |  | Dec 16 | [Apply](https://hec.wd5.myworkdayjobs.com/hilcorp_energy_company/job/Houston-TX/I-26136---Tax-Intern---Summer-2027_R006520-1) |
 | Welch LLP | 2027 Accounting Co-Op Student | Ottawa, ON | \$52,000 – \$54,000 | Dec 16 | [Apply](https://ca.indeed.com/viewjob?jk=f62f5b486e08f62c&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Tax Department | Boston, MA | \$23.00 – 27.00 | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Tax-Department_REQ-31400) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Accounts Payable | Jersey City, New Jersey | \$18.07 to \$30.31 | Dec 7 | [Apply](https://jobs.jobvite.com/panynj/job/oo4bBfwY/apply) |
