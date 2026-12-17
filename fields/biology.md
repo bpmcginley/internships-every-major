@@ -1,12 +1,11 @@
 # Biology: Summer 2027 Internships
 
-20 open Summer 2027 biology roles, newest first (all 20). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 55 biology internships on InternScout](https://internscout.org/internships/biology/)
+19 open Summer 2027 biology roles, newest first (all 19). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 56 biology internships on InternScout](https://internscout.org/internships/biology/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Genentech](https://internscout.org/internships/at/genentech/) | 2027 Summer Intern - Agentic AI for Drug Discovery | SF |  | Dec 14 | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832) |
 | Basecamp Research | AI for Biology Fellowship Program | Boston +1 | \$4500 - \$10000 | Dec 10 | [Apply](https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f/application) |
-| [Genentech](https://internscout.org/internships/at/genentech/) | AI for Drug Discovery Intern | NYC |  | Dec 10 | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery_202612-131160) |
 | [Genentech](https://internscout.org/internships/at/genentech/) | Agentic AI Intern - AI for Drug Discovery | NYC |  | Dec 10 | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324) |
 | [Pacific Northwest National Laboratory](https://internscout.org/internships/at/pacific-northwest-national-laboratory/) | NSIP Masters Intern - Nuclear, Chemical, & Biological Technology | Richland, Washington +1 | \$20.87/Hr | Dec 10 | [Apply](https://careers.pnnl.gov/jobs/15497) |
 | [Pacific Northwest National Laboratory](https://internscout.org/internships/at/pacific-northwest-national-laboratory/) | NSIP PhD Intern - Nuclear, Chemical, & Biological Technology | Richland, Washington +1 | \$24.04/Hr | Dec 10 | [Apply](https://careers.pnnl.gov/jobs/15629) |

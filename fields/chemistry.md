@@ -1,6 +1,6 @@
 # Chemistry: Summer 2027 Internships
 
-20 open Summer 2027 chemistry roles, newest first (all 20). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 25 chemistry internships on InternScout](https://internscout.org/internships/chemistry/)
+20 open Summer 2027 chemistry roles, newest first (all 20). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 26 chemistry internships on InternScout](https://internscout.org/internships/chemistry/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -11,7 +11,7 @@
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Receiving Chemist Intern - Summer 2027 | Phoenix, AZ | Paid | Nov 30 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166663) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Receiving Chemist Intern - Summer 2027 | La Porte, TX | Paid | Nov 24 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166507) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Receiving Chemist Intern - Summer 2027 | Cranston, RI | Paid | Nov 24 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166597) |
-| [PhysicsX](https://internscout.org/internships/at/physicsx/) | Simulation Engineer Intern - Materials & Surface Chemistry - Summer 2027 | New York, United States |  | Nov 23 | [Apply](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5045096101) |
+| [PhysicsX](https://internscout.org/internships/at/physicsx/) | Simulation Engineer Intern - Materials & Surface Chemistry - Summer 2027 | New York, United States | Paid | Nov 23 | [Apply](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5045096101) |
 | [CAS](https://internscout.org/internships/at/cas/) | Chemist Intern - Content Operations | Columbus, OH |  | Nov 20 | [Apply](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=edd053a0-276c-4c40-895a-a28c09759e93) |
 | Genesis Molecular AI | Computational Chemistry Intern - 2027 | NYC +3 |  | Nov 10 | [Apply](https://jobs.ashbyhq.com/genesis-molecular-ai/3de36849-b8da-4da9-bd22-d706343db9e1/application) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | On-Site Environmental Chemist Intern - Summer 2027 | Fort Mcmurray, AB, Canada | \$20/ hr | Nov 6 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/168577) |

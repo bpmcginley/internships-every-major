@@ -1,6 +1,6 @@
 # Civil Engineering: Summer 2027 Internships
 
-200 open Summer 2027 civil engineering roles, newest first (all 200). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 435 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
+204 open Summer 2027 civil engineering roles, newest first (the 200 newest of 204). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 466 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -42,10 +42,10 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Community Development (Summer 2027) | Honolulu, HI |  | Dec 2 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009068) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | Franklin, Tennessee |  | Dec 2 | [Apply](https://careers.kimley-horn.com/jobs/24932) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | Memphis, Tennessee |  | Dec 2 | [Apply](https://careers.kimley-horn.com/jobs/24915) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Structural Engineering Intern \| Naperville, IL/Chicago, IL | Naperville, IL +1 | \$22.50–\$24.50 per hour | Dec 2 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Naperville-IL/Structural-Engineering-Intern---Naperville--IL_R-16480) |
-| City of Charlotte | Construction Inspection Internship | Charlotte-Mecklenburg Government Center, NC | \$21.50 - \$23.10 | Dec 1 | [Apply](https://charlottenc.wd12.myworkdayjobs.com/citgov/job/Charlotte-Mecklenburg-Government-Center/Construction-Inspection-Internship_JR104982) |
-| [Verdantas](https://internscout.org/internships/at/verdantas/) | Civil Engineer Intern | Wilmington DE | \$20.00 - \$22.00 | Dec 1 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Civil-Engineer-Intern_R-101317-1) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Civil Engineering Intern | Savannah, Georgia |  | Dec 1 | [Apply](https://careers.kimley-horn.com/jobs/24806) |
+| [IMEG](https://internscout.org/internships/at/imeg/) | Structural Engineering Intern \| Naperville, IL/Chicago, IL | Naperville, IL +1 | \$22.50–\$24.50 per hour | Dec 1 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Naperville-IL/Structural-Engineering-Intern---Naperville--IL_R-16480) |
+| City of Charlotte | Construction Inspection Internship | Charlotte-Mecklenburg Government Center, NC | \$21.50 - \$23.10 | Nov 30 | [Apply](https://charlottenc.wd12.myworkdayjobs.com/citgov/job/Charlotte-Mecklenburg-Government-Center/Construction-Inspection-Internship_JR104982) |
+| [Verdantas](https://internscout.org/internships/at/verdantas/) | Civil Engineer Intern | Wilmington DE | \$20.00 - \$22.00 | Nov 30 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Civil-Engineer-Intern_R-101317-1) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Site/Civil Engineering Intern | Daphne, AL |  | Nov 30 | [Apply](https://careers-dewberry.icims.com/jobs/17890/site-civil-engineering-intern/job) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Civil Engineering Intern - Summer 2027 | Irvine, CA |  | Nov 30 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96186) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Water (Summer 2027) | Phoenix, AZ |  | Nov 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008990) |
@@ -60,6 +60,7 @@
 | [WSP](https://internscout.org/internships/at/wsp/) | Civil Engineering Intern- Summer 2027 | Onalaska, WI |  | Nov 19 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99676) |
 | [Clyde Companies](https://internscout.org/internships/at/clyde-companies/) | Heavy Civil Construction Intern - Summer 2027 | Englewood, Colorado | \$25 HR | Nov 16 | [Apply](https://careers.clydeinc.com/jobs/41391) |
 | [Clyde Companies](https://internscout.org/internships/at/clyde-companies/) | Heavy Civil Construction Intern - Summer 2027 | Apache Junction, Arizona | \$25 HR | Nov 13 | [Apply](https://careers.clydeinc.com/jobs/41094) |
+| [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Construction Intern-Afton, Texas | Afton, Texas |  | Nov 12 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6256113004) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Construction Intern, Summer 2027 | Harrisburg, PA |  | Nov 11 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310191) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Civil Engineering Intern, Rotational Program - Summer 2027 | Harrisburg, PA |  | Nov 10 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310189) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Geomatics Co-op Student - Summer 2027 | Ottawa, ON, Canada +2 |  | Nov 9 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008786) |
@@ -160,7 +161,10 @@
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Bachelors/Masters - Structural Engineering Intern (Summer 2027!) | Pittsburgh, Pennsylvania | \$42.02 | Sep 4 | [Apply](https://careers.cdmsmith.com/jobs/4383) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Survey Intern | Charlotte, NC |  | Sep 3 | [Apply](https://careers-dewberry.icims.com/jobs/16321/survey-intern/job) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Transportation Engineering Intern | Charlotte, NC |  | Sep 3 | [Apply](https://careers-dewberry.icims.com/jobs/16318/transportation-engineering-intern/job) |
+| [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Civil Engineering | Los Angeles, CA |  | Sep 2 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5377122008) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Construction Intern | Jacksonville, Florida |  | Sep 2 | [Apply](https://haskell.jibeapply.com/jobs/7053) |
+| Perry Homes | 2027 Summer Construction Management Internship - Jacksonville, Florida | Jacksonville, Florida |  | Sep 1 | [Apply](https://apply.workable.com/j/FDAB63789A/apply) |
+| Perry Homes | 2027 Summer Construction Management Internship - Tampa, Florida | Tampa, Florida |  | Sep 1 | [Apply](https://apply.workable.com/j/4C141F13EA/apply) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Civil Intern, Bridge & Highway/Roadway | Indianapolis, IN |  | Aug 31 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309785) |
 | Ruekert & Mielke | Civil Engineering Student Intern (Summer 2027) | Green Bay, Wisconsin +2 |  | Aug 28 | [Apply](https://ruekertmielke.bamboohr.com/careers/299) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Roadway Design Intern - Infrastructure (Summer 2027) | Raleigh, NC |  | Aug 28 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007361) |
@@ -200,10 +204,6 @@
 | [IMEG](https://internscout.org/internships/at/imeg/) | Structural Engineering Intern \| Fort Worth, TX | Fort Worth, TX | Paid | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Fort-Worth-TX/Structural-Engineering-Intern---Fort-Worth--TX_R-16423) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Structural Engineering Intern \| San Francisco, CA | San Francisco, CA | \$22.50 - \$24.50 per hour | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/San-Francisco-CA/Structural-Engineering-Intern---San-Francisco--CA_R-16875) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Sioux Falls, SD | Sioux Falls, SD | Paid | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Sioux-Falls-SD/Civil-Engineering-Intern---Sioux-Falls--SD_R-16357) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Civil Survey Intern \| Rock Island, IL | Rock Island, IL +1 | \$18.00–\$20.00 per hour | Sep 19 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Rock-Island-IL/Civil-Survey-Intern---Rock-Island--IL_R-16704) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Transportation Engineering Intern \| Austin, TX | Austin | Paid | Sep 18 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Austin--Spicewood-Springs/Transportation-Engineering-Intern---Austin--TX_R-16504) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Structural Engineering Intern \| Houston, TX | Houston, TX | Paid | Sep 18 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Houston-TX/Structural-Engineering-Intern---Houston--TX_R-15014) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern | Rock Island, IL +1 | \$22.00–\$24.00 per hour | Sep 18 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Rock-Island-IL/Civil-Engineering-Intern_R-16700) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

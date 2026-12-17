@@ -1,6 +1,6 @@
 # Health: Summer 2027 Internships
 
-38 open Summer 2027 health roles, newest first (all 38). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 173 health internships on InternScout](https://internscout.org/internships/health/)
+39 open Summer 2027 health roles, newest first (all 39). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 177 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -34,6 +34,7 @@
 | [Medpace](https://internscout.org/internships/at/medpace/) | Strategy and Insights Intern - Summer 2027 | Cincinnati, Ohio |  | Oct 26 | [Apply](https://careers.medpace.com/jobs/13091) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Epidemiology / Biostatistics Intern | Detroit, MI |  | Oct 6 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14949) |
 | [Medpace](https://internscout.org/internships/at/medpace/) | Account Management Internship - Summer 2027 | Cincinnati, Ohio |  | Aug 20 | [Apply](https://careers.medpace.com/jobs/12957) |
+| [State of Nebraska](https://internscout.org/internships/at/state-of-nebraska/) | Public Health Internship (Summer 2027) | Lincoln, NE | \$15.000 | Dec 17 | [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Public-Health-Internship--Summer-2027-_JR2026-00029911) |
 | Takeda Pharmaceuticals | 2027 Summer Internship Program: Clinical Study Site Payments Intern 29483 | Summerville, SC |  | Dec 16 | [Apply](https://www.jobilize.com/job/us-sc-summerville-2027-summer-internship-program-clinical-study-site?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Mayo Clinic](https://internscout.org/internships/at/mayo-clinic/) | Summer Nursing Internship Program - Student Nurse Intern | Le Center, MN | \$23.30 per hour | Dec 16 | [Apply](https://jobs.fox8.com/jobs/summer-nursing-internship-program-student-nurse-intern-le-center-minnesota/3108307077-2/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Patient and Site Engagement | Boston, MA |  | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Patient-and-Site-Engagement_REQ-31415) |

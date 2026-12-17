@@ -1,6 +1,6 @@
 # Accounting: Summer 2027 Internships
 
-63 open Summer 2027 accounting roles, newest first (all 63). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 153 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+67 open Summer 2027 accounting roles, newest first (all 67). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 158 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -9,7 +9,7 @@
 | Panasonic North America | Data Analytics Internal Audit Intern | Newark, NJ |  | Dec 14 | [Apply](https://go.vansh.nyc/20D) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | Accounting Intern | Saint Louis, Missouri | Paid | Dec 10 | [Apply](https://jobs.postholdings.com/jobs/38874) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | GTA Office – Opportunities in Trade & Customs (Indirect Tax) – Summer Intern 2027 | Vaughan, Ontario, Canada | \$41,000 to \$65,000 | Dec 9 | [Apply](https://careers.kpmg.ca/jobs/41745) |
-| [DV Group](https://internscout.org/internships/at/dv-group/) | Accounting Intern - Summer 2027 | Chicago |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4761840005) |
+| [DV Group](https://internscout.org/internships/at/dv-group/) | Accounting Intern - Summer 2027 | Chicago | \$30.00-\$35.00/hr | Dec 8 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4761840005) |
 | [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Accounts Payable/Receivable Internship | Niles, Illinois | Paid | Dec 8 | [Apply](https://jobportal.reyescocacola.com/jobs/42965) |
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Accounts Payable/Receivable Internship | Niles, Illinois | Paid | Dec 8 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/42965) |
 | [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | New York - Tax JD - Intern - Summer 2027 | NY-New York |  | Dec 7 | [Apply](https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/NY-New-York/New-York---Tax-JD---Intern---Summer-2027_6122612EIB-1) |
@@ -27,8 +27,10 @@
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Accounting AI Solution Engineer Intern | Canada +2 |  | Nov 25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Finance and Accounting | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Finance-and-Accounting-MD-21230/1434330100/) |
 | PPL | Rhode Island Energy - Summer 2027 Accounting or Finance Intern | Johnston, Rhode Island |  | Nov 24 | [Apply](https://careers.pplweb.com/jobs/16234) |
+| [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Intern - Accounting & Finance Automation Intern | Los Angeles, CA, United States | Paid | Nov 20 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4515586009) |
 | [Burns Engineering](https://internscout.org/internships/at/burns-engineering/) | Accounting & Finance Intern - Summer 2027 | Philadelphia, PA |  | Nov 17 | [Apply](https://www.burns-group.com/careers/current-openings/?gh_jid=4510491009) |
 | [Integration Innovation (i3)](https://internscout.org/internships/at/integration-innovation-i3/) | Accounting Summer Internship | Huntsville, Alabama |  | Nov 16 | [Apply](https://i3-corps.jibeapply.com/jobs/5590) |
+| [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Accounting & Controllership Intern | New York, NY, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507797009) |
 | Grant Thornton | Audit IT Assurance Intern - Summer 2027 | Tulsa, OK |  | Nov 2 | [Apply](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116239) |
 | [Trilogy Health Services](https://internscout.org/internships/at/trilogy-health-services/) | Accounting Intern | Louisville, Kentucky | Paid | Oct 30 | [Apply](https://jobs.trilogyhs.com/jobs/213299) |
 | [Trilogy Health Services](https://internscout.org/internships/at/trilogy-health-services/) | Internal Audit - Intern | Louisville, Kentucky |  | Oct 30 | [Apply](https://jobs.trilogyhs.com/jobs/213295) |
@@ -39,10 +41,12 @@
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Tax Intern - Other Tax - Americas Tax Technology Group | Nashville, TN +3 |  | Oct 5 | [Apply](https://eyglobal.yello.co/jobs/yUI0hOKgEZ86mkIsV-EUdw?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
 | [The Aerospace Corporation](https://internscout.org/internships/at/the-aerospace-corporation/) | Software Engineering Intern - Software Tools and Assurance | El Segundo, CA |  | Sep 28 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Engineering-Grad-Intern_R016753) |
 | [Kinder Morgan](https://internscout.org/internships/at/kinder-morgan/) | 2027 BOLT Intern- Human Resources (Payroll/Benefits) | HOUSTON, Texas |  | Sep 24 | [Apply](https://careers.kindermorgan.com/jobs/6310) |
+| [Coinbase](https://internscout.org/internships/at/coinbase/) | Tax Information Reporting Intern | Hybrid - New York, NY | Paid | Sep 21 | [Apply](https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241) |
 | [Waters Corporation](https://internscout.org/internships/at/waters-corporation/) | Accounting Intern | Milford, MA +1 | \$22-25 per hour | Sep 21 | [Apply](https://uscareers-waters.icims.com/jobs/27743/2026-27743/job) |
 | [UL Solutions](https://internscout.org/internships/at/ul-solutions/) | 2027 Summer Intern: Finance/Accounting/Tax Intern | Northbrook, IL +1 | \$25.00 | Sep 18 | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10627) |
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Finance & Accounting Internship - Summer 2027 | San Diego, CA |  | Sep 18 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721159170) |
 | [Microsoft](https://internscout.org/internships/at/microsoft/) | Security Assurance Intern | Redmond, WA |  | Sep 11 | [Apply](https://go.vansh.nyc/15H) |
+| [Coinbase](https://internscout.org/internships/at/coinbase/) | Tax Operations Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8175453?gh_jid=8175453) |
 | [Coinbase](https://internscout.org/internships/at/coinbase/) | Internal Audit Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432) |
 | [Coinbase](https://internscout.org/internships/at/coinbase/) | Accounting Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Data and Intelligence Delivery Intern - Assurance | Salt Lake City, UT +11 |  | Sep 7 | [Apply](https://eyglobal.yello.co/jobs/Ps6DR65DB3hhb_XrmIxQjA?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
