@@ -1,9 +1,13 @@
 # Marketing: Summer 2027 Internships
 
-103 open Summer 2027 marketing roles, newest first (all 103). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 309 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+108 open Summer 2027 marketing roles, newest first (all 108). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 311 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [FM Global](https://internscout.org/internships/at/fm-global/) | Marketing and Social Media Internship | Johnston, Rhode Island |  | Dec 17 | [Apply](https://careers.fm.com/jobs/7527) |
+| Red Bull | Data Analytics & CRM Intern | Harrison, NJ |  | Dec 16 | [Apply](https://go.vansh.nyc/230) |
+| Red Bull | Data Analytics & CRM Intern - Data Analytics & CRM | Harrison, NJ |  | Dec 16 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167524309) |
+| CrowdStrike | Marketing and Analytics Launch Intern | Redmond, WA +1 |  | Dec 16 | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600) |
 | [Celestica](https://internscout.org/internships/at/celestica/) | AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence | Ontario, Canada |  | Dec 15 | [Apply](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Student Intern - Product Delivery and Growth - Commercial Banking | Toronto, ON, Canada |  | Dec 14 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028-1) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | Velocity - Tangerine Marketing Internship/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 14 | [Apply](https://jobs.scotiabank.com/Tangerine/job/Toronto-Velocity-Tangerine-Marketing-InternshipCo-op-Summer-2027-ON/608970917/) |
@@ -21,7 +25,6 @@
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Content and Social Media Marketing Intern | San Francisco, CA - US +1 | \$30/hour | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/c73e5d49-fcc0-4a27-97aa-020183b9002c/application) |
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Communications Intern | San Francisco, CA - US +3 | \$30/hr | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d/application) |
 | Iridium Communications | Product Management (Sales & Marketing) Intern | McLean, VA |  | Dec 7 | [Apply](https://go.vansh.nyc/1Uh) |
-| [Corning](https://internscout.org/internships/at/corning/) | R&D Intern, Optical Communications Development - Summer 2027 | Corning, NY | \$1,635.00 - \$3,185.00 | Dec 5 | [Apply](https://corningjobs.corning.com/job/Corning-R&D-Intern%2C-Optical-Communications-Development-Summer-2027-NY-14831/1448753800/) |
 | Xometry | Marketing Analytics Intern | Lexington, KY +1 |  | Dec 4 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
 | Neighbor | Local Growth Intern – Marketing Operations (Part-Time, Full-Time in Summer) | Lehi, UT | Paid | Dec 3 | [Apply](https://jobs.lever.co/neighbor/9921fdd1-c773-430f-a8fc-4b2b1b409032/apply) |
 | JPL | Digital Marketing Intern (Summer 2027) | Harrisburg, PA |  | Dec 2 | [Apply](https://jpl.applytojob.com/apply/xrJ6FyLEGV/Digital-Marketing-Intern-Summer-2027) |
@@ -97,7 +100,9 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - Brand Ads | San Jose, CA |  | Aug 4 | [Apply](https://lifeattiktok.com/search/7668654528822954245) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Backend Software Engineer Intern - Innovative Growth | San Jose, CA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7667934860750063925) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Creative Intelligence and Brand Innovation | San Jose, CA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7668642761473902901) |
-| [Shure](https://internscout.org/internships/at/shure/) | Global Marketing Intern – ShureCloud & Customer Value Streams | Niles, IL | \$23-\$43 per hour | Dec 16, 2024 | [Apply](https://careersus-shure.icims.com/jobs/4988/global-marketing-intern-%e2%80%93-shurecloud-%26-customer-value-streams/job) |
+| [Shure](https://internscout.org/internships/at/shure/) | Global Marketing Intern – ShureCloud & Customer Value Streams | Niles, IL | \$23-\$43 per hour | Dec 17, 2024 | [Apply](https://careersus-shure.icims.com/jobs/4988/global-marketing-intern-%e2%80%93-shurecloud-%26-customer-value-streams/job) |
+| [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Corporate Marketing Intern | Campbell, California | \$25.00 - \$36.00 per hour | Dec 17 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/oW27Afwp/apply) |
+| [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Partner Marketing Intern | Chelmsford, Massachusetts | \$24 - \$33 per hour | Dec 17 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/oH27Afwa/apply) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Digital Marketing Design Intern - Summer 2027 | Lewisville, TX |  | Dec 16 | [Apply](https://jobs.paccar.com/job/Lewisville-Digital-Marketing-Design-Intern-Summer-2027-TX-75067/1466995333/) |
 | [Zekelman Industries](https://internscout.org/internships/at/zekelman-industries/) | Intern, Social Media | Chandler, AZ | Paid | Dec 5 | [Apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Chandler-AZ/Intern--Social-Media_JR002818) |
 | Dee Zee | Marketing Intern | Des Moines, IA |  | Dec 5 | [Apply](https://deezee.wd108.myworkdayjobs.com/DeeZee_Careers/job/Des-Moines/Marketing-Intern_REQ00383) |
@@ -106,7 +111,7 @@
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Marketing Intern | Mount Laurel, NJ |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16287/marketing-intern/job) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Marketing Internship Program | Boston, Massachusetts | \$23.00 - \$27.50 per hour | Nov 18 | [Apply](https://se.jibeapply.com/jobs/140487) |
 | [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Phoenix, AZ - Marketing | Phoenix, AZ | Paid | Oct 8 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---Marketing_R13975) |
-| Clorox | Brand Management Intern (MBA - Summer 2027) | Oakland, CA - USA | \$64.50 hour | Sep 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/clorox/Clorox/job/Oakland-CA---USA/Brand-Management-Intern--MBA---Summer-2027-_JR23316) |
+| [Clorox](https://internscout.org/internships/at/clorox/) | Brand Management Intern (MBA - Summer 2027) | Oakland, CA - USA | \$64.50 hour | Sep 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/clorox/Clorox/job/Oakland-CA---USA/Brand-Management-Intern--MBA---Summer-2027-_JR23316) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

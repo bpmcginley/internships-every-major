@@ -1,6 +1,6 @@
 # Business: Summer 2027 Internships
 
-25 open Summer 2027 business roles, newest first (all 25). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 50 business internships on InternScout](https://internscout.org/internships/business/)
+24 open Summer 2027 business roles, newest first (all 24). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 50 business internships on InternScout](https://internscout.org/internships/business/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -25,8 +25,7 @@
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Commercial Business Solutions Intern (Baltimore, MD) | Baltimore, Maryland |  | Sep 9 | [Apply](https://jobs.constellationenergy.com/jobs/138773) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Business Management – Summer 2027 Intern | United States |  | Aug 27 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155593) |
 | Weatherford | USA - Weatherford Summer Business Internship | Houston, TX |  | Aug 12 | [Apply](https://fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/107149) |
-| BerryDunn | Summer 2027 Business Valuation Internship | Portland, ME | \$30 per hour | Dec 16, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4018/summer-2027-business-valuation-internship/job) |
-| targetjobs UK | Business Support Internship - Starting Summer 2027 | Didsbury, AB |  | Dec 15 | [Apply](https://bebee.com/ca/jobs/business-support-internship-starting-summer-2027-targetjobs-uk-didsbury--techmap_ca_fe52eaa1c666?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| BerryDunn | Summer 2027 Business Valuation Internship | Portland, ME | \$30 per hour | Dec 17, 2024 | [Apply](https://careers-berrydunn.icims.com/jobs/4018/summer-2027-business-valuation-internship/job) |
 | McKenney's Inc. | Summer 2027 Business Analysis Co-op | Atlanta, GA |  | Nov 17 | [Apply](https://mckenneys.applytojob.com/apply/hn8EBxQ2Er/Summer-2027-Business-Analysis-Coop) |
 | [AAR](https://internscout.org/internships/at/aar/) | Product Line Intern - Business & General Aviation | Chicago, Illinois | \$22/hr | Nov 16 | [Apply](https://aarcorp.taleo.net/careersection/aar_mobile/jobdetail.ftl?job=18992) |
 

@@ -1,14 +1,15 @@
 # Accounting: Summer 2027 Internships
 
-64 open Summer 2027 accounting roles, newest first (all 64). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 157 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+63 open Summer 2027 accounting roles, newest first (all 63). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 153 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [KPMG](https://internscout.org/internships/at/kpmg/) | Sault Ste Marie Office - Opportunities in Audit - Intern - Summer 2027 | Sault Ste. Marie, Ontario, Canada | \$41,000 to \$65,000 | Dec 16 | [Apply](https://careers.kpmg.ca/jobs/44584) |
 | [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | Tax Technology Enabled Delivery Co-op - Non-Cpa | Toronto, ON, Canada |  | Dec 15 | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) |
 | Panasonic North America | Data Analytics Internal Audit Intern | Newark, NJ |  | Dec 14 | [Apply](https://go.vansh.nyc/20D) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | Accounting Intern | Saint Louis, Missouri | Paid | Dec 10 | [Apply](https://jobs.postholdings.com/jobs/38874) |
-| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Design Assurance (Summer 2027) | Raleigh, NC |  | Dec 9 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Raleigh-NC/Intern---Design-Assurance--Summer-2027-_R044366) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | GTA Office – Opportunities in Trade & Customs (Indirect Tax) – Summer Intern 2027 | Vaughan, Ontario, Canada | \$41,000 to \$65,000 | Dec 9 | [Apply](https://careers.kpmg.ca/jobs/41745) |
+| [DV Group](https://internscout.org/internships/at/dv-group/) | Accounting Intern - Summer 2027 | Chicago |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4761840005) |
 | [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Accounts Payable/Receivable Internship | Niles, Illinois | Paid | Dec 8 | [Apply](https://jobportal.reyescocacola.com/jobs/42965) |
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Accounts Payable/Receivable Internship | Niles, Illinois | Paid | Dec 8 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/42965) |
 | [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | New York - Tax JD - Intern - Summer 2027 | NY-New York |  | Dec 7 | [Apply](https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/NY-New-York/New-York---Tax-JD---Intern---Summer-2027_6122612EIB-1) |
@@ -38,13 +39,11 @@
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Tax Intern - Other Tax - Americas Tax Technology Group | Nashville, TN +3 |  | Oct 5 | [Apply](https://eyglobal.yello.co/jobs/yUI0hOKgEZ86mkIsV-EUdw?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
 | [The Aerospace Corporation](https://internscout.org/internships/at/the-aerospace-corporation/) | Software Engineering Intern - Software Tools and Assurance | El Segundo, CA |  | Sep 28 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Engineering-Grad-Intern_R016753) |
 | [Kinder Morgan](https://internscout.org/internships/at/kinder-morgan/) | 2027 BOLT Intern- Human Resources (Payroll/Benefits) | HOUSTON, Texas |  | Sep 24 | [Apply](https://careers.kindermorgan.com/jobs/6310) |
-| [Coinbase](https://internscout.org/internships/at/coinbase/) | Internal Audit Analytics Intern | Hybrid - New York, NY | Paid | Sep 21 | [Apply](https://www.coinbase.com/careers/positions/8221238?gh_jid=8221238) |
-| [Waters Corporation](https://internscout.org/internships/at/waters-corporation/) | Accounting Intern | Milford, MA +1 | \$22-25 per hour | Sep 21 | [Apply](https://uscareers-waters.icims.com/jobs/27743/accounting-intern/job) |
+| [Waters Corporation](https://internscout.org/internships/at/waters-corporation/) | Accounting Intern | Milford, MA +1 | \$22-25 per hour | Sep 21 | [Apply](https://uscareers-waters.icims.com/jobs/27743/2026-27743/job) |
 | [UL Solutions](https://internscout.org/internships/at/ul-solutions/) | 2027 Summer Intern: Finance/Accounting/Tax Intern | Northbrook, IL +1 | \$25.00 | Sep 18 | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10627) |
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Finance & Accounting Internship - Summer 2027 | San Diego, CA |  | Sep 18 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721159170) |
 | [Microsoft](https://internscout.org/internships/at/microsoft/) | Security Assurance Intern | Redmond, WA |  | Sep 11 | [Apply](https://go.vansh.nyc/15H) |
 | [Coinbase](https://internscout.org/internships/at/coinbase/) | Internal Audit Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432) |
-| [Coinbase](https://internscout.org/internships/at/coinbase/) | Business Controller Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8175366?gh_jid=8175366) |
 | [Coinbase](https://internscout.org/internships/at/coinbase/) | Accounting Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Data and Intelligence Delivery Intern - Assurance | Salt Lake City, UT +11 |  | Sep 7 | [Apply](https://eyglobal.yello.co/jobs/Ps6DR65DB3hhb_XrmIxQjA?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Artificial Intelligence Intern - Tax - Tax Technology and Transformation | Dallas, TX +1 |  | Sep 4 | [Apply](https://eyglobal.yello.co/jobs/LGUG7W08QqkVXWnuqFB0TA?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
@@ -52,7 +51,7 @@
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Product Manager Intern - Tax - Other Tax | NYC |  | Sep 4 | [Apply](https://eyglobal.yello.co/jobs/ScWvvhAQZFvHMXityc1Mgw?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
 | [Kinder Morgan](https://internscout.org/internships/at/kinder-morgan/) | 2027-BOLT Intern-Accounting (Corporate Controller Group) | HOUSTON, Texas |  | Sep 2 | [Apply](https://careers.kindermorgan.com/jobs/6134) |
 | [Andersen](https://internscout.org/internships/at/andersen/) | Intern – Tax Services – Summer 2027 – (Hybrid) | Los Angeles, California | \$36.00 to \$45.00 per hour | Aug 24 | [Apply](https://careers.andersen.com/jobs/7255) |
-| [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Accounting) | St Petersburg, FL |  | Dec 16, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37666/2027-summer-intern-%28accounting%29/job) |
+| [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Accounting) | St Petersburg, FL |  | Dec 17, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37666/2027-summer-intern-%28accounting%29/job) |
 | Hilcorp | I-26136 - Tax Intern - Summer 2027 | Houston, TX |  | Dec 16 | [Apply](https://hec.wd5.myworkdayjobs.com/hilcorp_energy_company/job/Houston-TX/I-26136---Tax-Intern---Summer-2027_R006520-1) |
 | Welch LLP | 2027 Accounting Co-Op Student | Ottawa, ON | \$52,000 – \$54,000 | Dec 16 | [Apply](https://ca.indeed.com/viewjob?jk=f62f5b486e08f62c&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Tax Department | Boston, MA | \$23.00 – 27.00 | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Tax-Department_REQ-31400) |

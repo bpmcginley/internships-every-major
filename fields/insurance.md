@@ -1,6 +1,6 @@
 # Insurance: Summer 2027 Internships
 
-16 open Summer 2027 insurance roles, newest first (all 16). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 25 insurance internships on InternScout](https://internscout.org/internships/insurance/)
+16 open Summer 2027 insurance roles, newest first (all 16). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 26 insurance internships on InternScout](https://internscout.org/internships/insurance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -18,8 +18,8 @@
 | AXA | Summer 2027 - Claims Intern, Canada Casualty | TORONTO, Canada | Paid | Oct 19 | [Apply](https://careers.axa.com/jobs/25496) |
 | AXA | Summer 2027 - Underwriting Intern | NEW YORK +4 | \$25.00/hr | Sep 29 | [Apply](https://careers.axa.com/jobs/25551) |
 | [SCOR](https://internscout.org/internships/at/scor/) | Actuarial Intern | Charlotte, North Carolina |  | Sep 25 | [Apply](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5435) |
-| [Liberty Mutual](https://internscout.org/internships/at/liberty-mutual/) | Underwriting Internship Program - Commercial Lines - Summer 2027 | Boston, MA +4 |  | Dec 16, 2024 | [Apply](https://campus-libertymutual.icims.com/jobs/247669/underwriting-internship-program---commercial-lines---summer-2027/job) |
-| [Liberty Mutual](https://internscout.org/internships/at/liberty-mutual/) | Surety Underwriting Internship - Summer 2027 | Denver, CO +4 |  | Dec 16, 2024 | [Apply](https://campus-libertymutual.icims.com/jobs/247778/surety-underwriting-internship---summer-2027/job) |
+| [Liberty Mutual](https://internscout.org/internships/at/liberty-mutual/) | Underwriting Internship Program - Commercial Lines - Summer 2027 | Boston, MA +4 |  | Dec 17, 2024 | [Apply](https://campus-libertymutual.icims.com/jobs/247669/underwriting-internship-program---commercial-lines---summer-2027/job) |
+| [Liberty Mutual](https://internscout.org/internships/at/liberty-mutual/) | Surety Underwriting Internship - Summer 2027 | Denver, CO +4 |  | Dec 17, 2024 | [Apply](https://campus-libertymutual.icims.com/jobs/247778/surety-underwriting-internship---summer-2027/job) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

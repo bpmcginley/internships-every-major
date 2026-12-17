@@ -1,15 +1,15 @@
 # Media: Summer 2027 Internships
 
-29 open Summer 2027 media roles, newest first (all 29). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 97 media internships on InternScout](https://internscout.org/internships/media/)
+30 open Summer 2027 media roles, newest first (all 30). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 99 media internships on InternScout](https://internscout.org/internships/media/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern, Video-on-Demand Algorithm | San Jose, CA |  | Dec 16 | [Apply](https://go.vansh.nyc/22F) |
+| [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Video-on-Demand Algorithm | San Jose, CA |  | Dec 16 | [Apply](https://lifeattiktok.com/search/7670281449669790005) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada +2 |  | Dec 8 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) |
+| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Health Network (Creative Roles), Summer 2027 | New York - Midtown +1 | \$18 – \$22 | Dec 4 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Midtown/Summer-Internship-Program--Health-Network--Creative-Roles---Summer-2027_JR0102200) |
+| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (General Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 4 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--General-Roles---Summer-2027_JR0102202) |
+| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (Creative Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 4 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--Creative-Roles---Summer-2027_JR0102201-1) |
 | United Launch Alliance | Video Editing Internship Summer 2027 | Centennial, CO | \$23.10 - \$37.95 | Dec 4 | [Apply](https://jobs.ulalaunch.com/job/Centennial-Video-Editing-Internship-Summer-2027-CO-80112/1427399000/) |
-| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Health Network (Creative Roles), Summer 2027 | New York - Midtown +1 | \$18 – \$22 | Dec 3 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Midtown/Summer-Internship-Program--Health-Network--Creative-Roles---Summer-2027_JR0102200) |
-| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (General Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 3 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--General-Roles---Summer-2027_JR0102202) |
-| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (Creative Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 3 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--Creative-Roles---Summer-2027_JR0102201-1) |
 | [IPConfigure](https://internscout.org/internships/at/ipconfigure/) | Quality Assurance Intern, Browser-based Video Surveillance System | Norfolk, VA |  | Dec 2 | [Apply](https://go.vansh.nyc/1OT) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Brand Creative Studio: Production & Operations | Los Angeles, CA | Paid | Dec 1 | [Apply](https://jobs.lever.co/emersoncollective/ce4fe650-722f-4b66-8c09-dbef5f7c7247/apply) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Brand Creative Studio: Creative & Brand Insights | Los Angeles, CA | Paid | Dec 1 | [Apply](https://jobs.lever.co/emersoncollective/89650721-83c9-45a6-8f39-92fd082d1fa6/apply) |
@@ -20,7 +20,7 @@
 | [Publicis Groupe](https://internscout.org/internships/at/publicis-groupe/) | Publicis Media Summer 2027 Internship - Philadelphia | Philadelphia, Pennsylvania | \$17.00 | Nov 16 | [Apply](https://careers.publicisgroupe.com/jobs/182283) |
 | [IPConfigure](https://internscout.org/internships/at/ipconfigure/) | Software Development Intern, Video Surveillance Software | Norfolk, VA |  | Nov 13 | [Apply](https://go.vansh.nyc/1yE) |
 | [Bask Health](https://internscout.org/internships/at/bask-health/) | Creative Engineering Intern | Remote +1 |  | Nov 12 | [Apply](https://go.vansh.nyc/1w8) |
-| Deeplocal | Creative Technology Intern | Pittsburgh, PA |  | Nov 6 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8360330) |
+| Deeplocal | Creative Technology Intern- Summer 2027 | Pittsburgh +1 | Paid | Nov 6 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8360330) |
 | [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | Generative AI based Imaging and Video R&D Intern | Plano, TX |  | Nov 3 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927216002) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Research Scientist Intern - Video and Edge - Multimedia Lab | San Jose, CA |  | Oct 30 | [Apply](https://jobs.bytedance.com/en/position/7702155940239264005/detail) |
 | Sony | Research Engineer Intern, Ethical Creative and Protective AI Lab | Remote |  | Oct 20 | [Apply](https://go.vansh.nyc/cP) |
@@ -33,6 +33,7 @@
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | ASIC Design Engineer Intern - Video Silicon IP | San Jose, CA |  | Aug 6 | [Apply](https://jobs.bytedance.com/en/position/7670332179383699717/detail) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Video/Image AI/ML Software Engineer Intern - Multimedia | San Diego, CA |  | Aug 6 | [Apply](https://jobs.bytedance.com/en/position/7670354329765464373/detail) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Creative Intelligence and Brand Innovation | San Jose, CA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7668642761473902901) |
+| [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Creative Intern | Campbell, California | \$25.00 - \$36.00 per hour | Dec 17 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ovh7Afwd/apply) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

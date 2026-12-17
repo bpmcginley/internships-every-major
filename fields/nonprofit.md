@@ -1,6 +1,6 @@
 # Nonprofit: Summer 2027 Internships
 
-12 open Summer 2027 nonprofit roles, newest first (all 12). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 45 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
+13 open Summer 2027 nonprofit roles, newest first (all 13). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 47 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -16,6 +16,7 @@
 | Auburn University | Advancement Internship - Fundraising | Auburn, AL | \$14.00/hour | Oct 2 | [Apply](https://jobs.auburn.edu/jobs/10540) |
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Undergraduate Intern, National Security Project | New York, NY | \$20/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8842752002) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Philanthropy Intern (Multiple Locations) | Baltimore, Maryland |  | Sep 14 | [Apply](https://jobs.constellationenergy.com/jobs/138724) |
+| North Carolina Network of Grantmakers | Nonprofit Internship Program Summer 2027 | North Carolina | \$5,760 | Dec 17 | [Apply](https://north-carolina-network-of-grantmakers.hiringthing.com/job/1081697/nonprofit-internship-program-summer-2027?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

@@ -1,6 +1,6 @@
 # Chemistry: Summer 2027 Internships
 
-20 open Summer 2027 chemistry roles, newest first (all 20). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 25 chemistry internships on InternScout](https://internscout.org/internships/chemistry/)
+20 open Summer 2027 chemistry roles, newest first (all 20). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 25 chemistry internships on InternScout](https://internscout.org/internships/chemistry/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 # Retail: Summer 2027 Internships
 
-92 open Summer 2027 retail roles, newest first (all 92). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 152 retail internships on InternScout](https://internscout.org/internships/retail/)
+94 open Summer 2027 retail roles, newest first (all 94). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 154 retail internships on InternScout](https://internscout.org/internships/retail/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -15,10 +15,12 @@
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | FSQ Intern - Summer 2027 | Norwalk, Iowa |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39535) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | FSQ Intern - Summer 2027 | Chaska, Minnesota |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39541) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | CI Intern - Summer 2027 | Norwalk, Iowa |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39534) |
+| [Lowes Foods Grocery Stores](https://internscout.org/internships/at/lowes-foods-grocery-stores/) | Data Analytics Intern, Merchandising, Trend Development | Winston-Salem, NC |  | Dec 9 | [Apply](https://go.vansh.nyc/23b) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | SAP Programming/ABAP Intern - Summer 2027 | Hopkins, Minnesota +1 |  | Dec 9 | [Apply](https://jobs.postholdings.com/jobs/39071) |
 | [Staples](https://internscout.org/internships/at/staples/) | Print & Marketing Services Merchandising Intern - June 2027 | Framingham, MA |  | Dec 2 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Retail Technologies Intern | Atlanta, GA |  | Dec 1 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046) |
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, eCommerce Product Intern | Fort Lauderdale, FL | Paid | Nov 30 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) |
+| [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Merchandising | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Merchandising-MD-21230/1434378900/) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Design (Apparel and Footwear) | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Design-%28Apparel-and-Footwear%29-MD-21230/1434389000/) |
 | [Costco](https://internscout.org/internships/at/costco/) | Software Engineer Intern, IT Retail Media | Issaquah, WA |  | Nov 2 | [Apply](https://go.vansh.nyc/1bB) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern, Global E-Commerce Search | Seattle, WA |  | Nov 1 | [Apply](https://go.vansh.nyc/18r) |

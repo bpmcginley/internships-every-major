@@ -1,6 +1,6 @@
 # Education: Summer 2027 Internships
 
-32 open Summer 2027 education roles, newest first (all 32). **Updated December 16, 2026.** [Back to every major](../README.md) · [See all 194 education internships on InternScout](https://internscout.org/internships/education/)
+32 open Summer 2027 education roles, newest first (all 32). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 192 education internships on InternScout](https://internscout.org/internships/education/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
