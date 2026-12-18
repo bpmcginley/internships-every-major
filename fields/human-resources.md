@@ -1,6 +1,6 @@
 # Human Resources: Summer 2027 Internships
 
-41 open Summer 2027 human resources roles, newest first (all 41). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 126 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
+42 open Summer 2027 human resources roles, newest first (all 42). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 127 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -27,13 +27,14 @@
 | [Tradeweb](https://internscout.org/internships/at/tradeweb/) | Summer 2027 Human Resources Internship | New York, NY |  | Oct 26 | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301986) |
 | [Tradeweb](https://internscout.org/internships/at/tradeweb/) | Summer 2027 Human Resources Data & Analytics Internship | New York, NY +1 |  | Oct 26 | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301987) |
 | [Ursa Major](https://internscout.org/internships/at/ursa-major/) | 2027 Summer People Operations Intern | Berthoud, Colorado | \$30.00/hour | Oct 19 | [Apply](https://ursamajor.com/careers/?gh_jid=4745117005) |
-| [Coinbase](https://internscout.org/internships/at/coinbase/) | Forward Deployed Engineer Intern - HR Technology | NYC +1 |  | Oct 9 | [Apply](https://boards.greenhouse.io/embed/job_app?token=8175510) |
+| [Coinbase](https://internscout.org/internships/at/coinbase/) | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY +2 | Paid | Oct 9 | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Human Resources Intern \| Summer 2027 | Norwell, MA | \$20/hour | Oct 5 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166904) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Human Resources Intern IS \| Summer 2027 | Deer Park, TX |  | Oct 5 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166743) |
 | [Kinder Morgan](https://internscout.org/internships/at/kinder-morgan/) | 2027 BOLT Intern- Human Resources (Payroll/Benefits) | HOUSTON, Texas |  | Sep 24 | [Apply](https://careers.kindermorgan.com/jobs/6310) |
 | Domino Data Lab | Software Engineer Intern, Campus Recruiting | New York, NY |  | Sep 23 | [Apply](https://go.vansh.nyc/1q4) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Nuclear Human Resources Operations Intern (Lusby, MD) | Lusby, Maryland |  | Sep 14 | [Apply](https://jobs.constellationenergy.com/jobs/138707) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Nuclear Human Resources Operations Intern (Oswego, NY) | Oswego, New York |  | Sep 14 | [Apply](https://jobs.constellationenergy.com/jobs/138706) |
+| Domino Data Lab | Software Engineer, Intern - Campus Recruiting 2027 | New York City, New York +1 |  | Sep 9 | [Apply](https://job-boards.greenhouse.io/dominodatalab/jobs/7992560) |
 | [Hormel Foods](https://internscout.org/internships/at/hormel-foods/) | Ecommerce Intern - Summer 2027 - Campus Recruiting | Austin, MN | \$24.50 | Sep 9 | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35361) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Future HR Leaders - Summer 2027 Internship (US Person Required) | United States |  | Sep 8 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120544) |
 | [Hormel Foods](https://internscout.org/internships/at/hormel-foods/) | Maintenance Engineering Intern - Summer 2027 - Campus Recruiting (Multiple Locations) | Austin, MN +9 |  | Sep 4 | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35729) |

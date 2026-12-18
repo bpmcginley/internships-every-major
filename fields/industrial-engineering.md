@@ -1,6 +1,6 @@
 # Industrial Engineering: Summer 2027 Internships
 
-134 open Summer 2027 industrial engineering roles, newest first (all 134). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 308 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
+134 open Summer 2027 industrial engineering roles, newest first (all 134). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 311 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -65,9 +65,9 @@
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | Summer 2027 - Advanced Manufacturing Engineering Intern | Dallas, TX, US +3 |  | Oct 27 | [Apply](https://jobs.ashbyhq.com/shield/043c739e-ff80-4faa-b2be-5d1e96768dfa/application) |
 | [Highmark Health](https://internscout.org/internships/at/highmark-health/) | Enterprise Data Warehouse Systems Engineering Intern | Pittsburgh, PA |  | Oct 26 | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Warehouse-Systems-enGen-Undergraduate-Intern_J289826) |
 | [Stratolaunch](https://internscout.org/internships/at/stratolaunch/) | Supply Chain Intern- Summer 2027 | Mojave, California, United States | \$20.00 Hour | Oct 23 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5462923008) |
-| [DoorDash](https://internscout.org/internships/at/doordash/) | Operations Research Intern | Sunnyvale, CA |  | Oct 23 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8273965) |
 | Astronics | Supply Chain Internship - Summer 2027 | Redmond, Washington, United States | \$30 per hour | Oct 19 | [Apply](https://job-boards.greenhouse.io/astronicscorporation/jobs/4458283009) |
 | Generac | Micro-Grid Systems Engineering Intern | Fort Collins, CO |  | Oct 19 | [Apply](https://go.vansh.nyc/bj) |
+| [DoorDash](https://internscout.org/internships/at/doordash/) | Operations Research Intern (PhD), Summer 2027 | Sunnyvale, CA |  | Oct 19 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8273965) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM / Agent | Seattle, WA |  | Oct 14 | [Apply](https://lifeattiktok.com/search/7694365861943953717) |
 | [Rivian](https://internscout.org/internships/at/rivian/) | Supply Chain, Purchasing, Procurement and Logistics - Summer 2027 Internships | Normal, Illinois | \$24-\$51.00 per hour | Oct 9 | [Apply](https://careers.rivian.com/jobs/34297) |
 | [Peraton](https://internscout.org/internships/at/peraton/) | Summer 2027 Industrial Engineer Intern- Topeka, KS | Topeka, Kansas | \$24.50/hour | Oct 8 | [Apply](https://peraton.jibeapply.com/jobs/172058) |
@@ -98,7 +98,7 @@
 | Teledyne | Systems Engineering Intern - Summer 2027 | Huntsville, AL |  | Sep 16 | [Apply](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/EADSIM-MBSE-Intern--Summer-2027-_REQ36670-1) |
 | [General Dynamics Mission Systems](https://internscout.org/internships/at/general-dynamics-mission-systems/) | Payload Control System Software/Systems Engineering Intern - Summer 2027 | Middletown, RI +1 |  | Sep 9 | [Apply](https://careers-gdms.icims.com/jobs/74848/job?mobile=true&needsRedirect=false) |
 | [Saronic](https://internscout.org/internships/at/saronic/) | Manufacturing Engineer Intern (Summer 2027) | Franklin, LA +3 |  | Sep 9 | [Apply](https://jobs.ashbyhq.com/saronic/2b037fca-754c-4077-b224-eb35cf2b2b97/application) |
-| [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Supply Chain Intern | Torrance, California, United States | Paid | Sep 8 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393546008) |
+| [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Supply Chain Intern | Torrance, California, United States |  | Sep 8 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393546008) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Manufacturing Engineering Intern (Summer 2027) | Somerville, MA |  | Sep 8 | [Apply](https://careers.formlabs.com/job/8186604/apply/?gh_jid=8186604) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Logistics Intern (Summer 2027) | Westerville, OH |  | Sep 8 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20280079) |
 | [V2X](https://internscout.org/internships/at/v2x/) | Systems Engineering Intern, Summer 2027 | Indianapolis, Indiana | Paid | Sep 3 | [Apply](https://careers.gov2x.com/jobs/62780) |

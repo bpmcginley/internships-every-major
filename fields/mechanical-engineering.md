@@ -1,6 +1,6 @@
 # Mechanical Engineering: Summer 2027 Internships
 
-153 open Summer 2027 mechanical engineering roles, newest first (all 153). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 364 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
+155 open Summer 2027 mechanical engineering roles, newest first (all 155). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 367 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -82,6 +82,7 @@
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | Summer 2027 - Advanced Manufacturing Engineering Intern | Dallas, TX, US +3 |  | Oct 27 | [Apply](https://jobs.ashbyhq.com/shield/043c739e-ff80-4faa-b2be-5d1e96768dfa/application) |
 | [Nissan Global](https://internscout.org/internships/at/nissan-global/) | Physical AI Manufacturing Intern | Smyrna, TN |  | Oct 27 | [Apply](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Smyrna-Tennessee---United-States-of-America/Physical-AI-Manufacturing-Intern---Summer-2027---Smyrna--TN_R00214526) |
 | [Skydio](https://internscout.org/internships/at/skydio/) | Manufacturing Intern - Summer 2027 | Hayward, California, United States +1 | \$47/hr | Oct 26 | [Apply](https://jobs.ashbyhq.com/skydio/8f4f62b0-a2ea-498d-b78f-6f661b724a3c/application) |
+| [DoorDash](https://internscout.org/internships/at/doordash/) | Mechanical Engineering, Intern - Labs (Summer 2027) | Oakland, CA |  | Oct 22 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8313401) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Process Mechanical Engineering Intern - Water (Summer 2027) | Phoenix, AZ |  | Oct 21 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008324) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mechanical Engineering Intern - Buildings (Summer 2027) | Dallas, TX |  | Oct 20 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008413) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mechanical Engineering Intern - Buildings (Summer 2027) | Austin, TX |  | Oct 20 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008370) |
@@ -141,13 +142,14 @@
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Manufacturing Engineer Intern | Atlanta, Georgia, United States +7 | Paid | Jun 11 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Mechanical Engineer Intern | Atlanta, Georgia, United States +8 | Paid | Jun 11 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5153187007?gh_jid=5153187007) |
 | [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | Intern, Technical Support (Mechanical Engineering) | Colchester, VT | \$20.50 - \$24.50 | Dec 17, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37391/intern%2c-technical-support-%28mechanical-engineering%29/job) |
+| [McKinstry](https://internscout.org/internships/at/mckinstry/) | Mechanical Engineering Intern | Seattle, Washington | \$26/hr | Dec 18 | [Apply](https://jobs.jobvite.com/mckinstry/job/oTt5AfwL/apply) |
 | Gresham Smith | Building Engineering Student Intern - Mechanical (Summer 2027) | Orlando, FL |  | Dec 18 | [Apply](https://www.tealhq.com/job/building-engineering-student-intern-mechanical_7ea1a1240511a535082482f9aa0b07f65220d?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | Clarios | Manufacturing Engineering Intern | Tampa, FL | Paid | Dec 17 | [Apply](https://interninsider.me/internships/clarios/manufacturing-engineering-intern-29f0d32d-fead-41fb-b99e-bfb96ba4c018?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | TLC Engineering Solutions | Mechanical Intern | Tampa, FL |  | Dec 17 | [Apply](https://interninsider.me/internships/tlc-engineering-solutions/mechanical-intern-fedf7e6a-bbc6-42fb-ad80-112a5fa21abf?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Advanced Manufacturing Engineer Intern | Kirkland, WA |  | Dec 14 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Advanced-Manufacturing-Engineer-Intern-WA-98033/1449527033/) |
 | [nLIGHT](https://internscout.org/internships/at/nlight/) | Manufacturing Intern | Camas, Washington | \$26 - 28/hr | Dec 10 | [Apply](https://jobs.jobvite.com/nlight/job/oiOaBfwB/apply) |
 | [nLIGHT](https://internscout.org/internships/at/nlight/) | Mechanical Engineer Intern | Camas, Washington | \$26 - 28/hr | Dec 10 | [Apply](https://jobs.jobvite.com/nlight/job/oHNaBfwZ/apply) |
-| [McKinstry](https://internscout.org/internships/at/mckinstry/) | Mechanical Engineering Intern | Spokane, Washington +1 | \$26/hr | Dec 5 | [Apply](https://jobs.jobvite.com/mckinstry/job/oPt5AfwH/apply) |
+| [McKinstry](https://internscout.org/internships/at/mckinstry/) | Mechanical Engineering Intern | Spokane, Washington | \$26/hr | Dec 5 | [Apply](https://jobs.jobvite.com/mckinstry/job/oPt5AfwH/apply) |
 | [SRC, Inc](https://internscout.org/internships/at/src-inc/) | Manufacturing Engineering (Intern - Summer 2027) | Syracuse, New York | \$22.00 to \$26.00/hour | Nov 10 | [Apply](https://jobs.jobvite.com/src-inc/job/oYs3AfwN/apply) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Summer 2027 Manufacturing Process Intern | Fairfield, Ohio | \$23.00-\$35.50 per hour | Nov 3 | [Apply](https://se.jibeapply.com/jobs/140955) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Mechanical Design Engineer Intern | Kirkland, WA |  | Oct 26 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Mechanical-Design-Engineer-Intern-WA-98033/1451437133/) |

@@ -1,6 +1,6 @@
 # Government and Public Policy: Summer 2027 Internships
 
-44 open Summer 2027 government and public policy roles, newest first (all 44). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 187 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+43 open Summer 2027 government and public policy roles, newest first (all 43). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 187 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -44,7 +44,6 @@
 | [Hearst](https://internscout.org/internships/at/hearst/) | Local Government - Politics Intern - Summer 2027 | Dallas, TX |  | Sep 26 | [Apply](https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2027547) |
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Government Technologies Engineering Intern - Qgov | Boulder, CO +1 |  | Sep 18 | [Apply](https://qualcomm.eightfold.ai/careers/job/446720740540) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Public Policy Intern (Kennett Square, PA) | Kennett Square, Pennsylvania |  | Sep 14 | [Apply](https://jobs.constellationenergy.com/jobs/138711) |
-| [Coinbase](https://internscout.org/internships/at/coinbase/) | Policy Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556) |
 | [Air Force Civilian Career Training](https://internscout.org/internships/at/air-force-civilian-career-training/) | Student Trainee | Clear AFB, Alaska +83 | \$36409 - \$52957 Per Year | Sep 1 | [Apply](https://www.usajobs.gov:443/job/882786200) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Airport Parking | New York, New York | \$18.07 to \$30.31 | Dec 16 | [Apply](https://jobs.jobvite.com/panynj/job/opjdBfwg/apply) |
 | [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Software Engineer (Security/Government) | California - San Francisco +4 | \$43 - \$52 per hour | Oct 25 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911) |

@@ -1,6 +1,6 @@
 # Marketing: Summer 2027 Internships
 
-128 open Summer 2027 marketing roles, newest first (all 128). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 338 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+127 open Summer 2027 marketing roles, newest first (all 127). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 341 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -8,7 +8,7 @@
 | Prophet | Software Engineer Intern, AI Foundry & Digital Growth | New York, NY |  | Dec 17 | [Apply](https://go.vansh.nyc/244) |
 | [Arcesium](https://internscout.org/internships/at/arcesium/) | Corporate Marketing Intern | New York | \$5,500 | Dec 17 | [Apply](https://job-boards.greenhouse.io/arcesiumllc/jobs/5326014007) |
 | Rocket Companies | Marketing Application Developer Intern | Detroit, MI |  | Dec 17 | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398) |
-| [Forterra](https://internscout.org/internships/at/forterra/) | 2027 Intern - Growth | Arlington, VA | \$8,000/month | Dec 17 | [Apply](https://ats.rippling.com/forterra/jobs/890061e7-3f20-4b67-9a7c-a795ca1bf3f4) |
+| Forterra | 2027 Intern - Growth | Arlington, VA | \$8,000/month | Dec 17 | [Apply](https://ats.rippling.com/forterra/jobs/890061e7-3f20-4b67-9a7c-a795ca1bf3f4) |
 | CSAA Insurance Group | Marketing & Customer Experience Intern | Illinois - Home Teleworkers | \$29.00 | Dec 17 | [Apply](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Illinois---Home-Teleworkers/Marketing---Customer-Experience-Intern_R7990) |
 | [FM Global](https://internscout.org/internships/at/fm-global/) | Marketing and Social Media Internship | Johnston, Rhode Island |  | Dec 17 | [Apply](https://careers.fm.com/jobs/7527) |
 | [L3Harris Technologies](https://internscout.org/internships/at/l3harris-technologies/) | Intern, Communications | Huntsville, AL |  | Dec 17 | [Apply](https://jobs.l3harris.com/job/Huntsville-Intern%2C-Communications-AL-35806/1451657100/) |
@@ -115,8 +115,7 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - Brand Ads | San Jose, CA |  | Aug 4 | [Apply](https://lifeattiktok.com/search/7668654528822954245) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Backend Software Engineer Intern - Innovative Growth | San Jose, CA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7667934860750063925) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Creative Intelligence and Brand Innovation | San Jose, CA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7668642761473902901) |
-| McKesson | Digital Marketing Intern - Summer 2027 | USA, TX |  | Dec 18 | [Apply](https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-TX-The-Woodlands/Digital-Marketing-Intern---Summer-2027_JR0153094-1) |
-| [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Growth Marketing Intern | Chelmsford, Massachusetts | \$24.00 - \$33.00 per hour | Dec 18 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/oAuaBfwz/apply) |
+| [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Growth Marketing Intern | Chelmsford, Massachusetts | \$24.00 - \$33.00 per hour | Dec 18 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/o7uaBfw6/apply) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Marketing Data Intern | Campbell, California | Paid | Dec 18 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW/apply) |
 | Siemens | Strategic Student Program: Content Marketing Intern (Summer 2027, EDA) | Melbourne, FL | \$18 - \$50 per hour | Dec 18 | [Apply](https://www.snagajob.com/jobs/1324504858?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [State of Nebraska](https://internscout.org/internships/at/state-of-nebraska/) | Marketing Internship (Summer 2027) | Lincoln, NE | \$15.000 | Dec 17 | [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Marketing-Internship--Summer-2027-_JR2026-00030323) |

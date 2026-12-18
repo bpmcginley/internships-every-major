@@ -1,6 +1,6 @@
 # Cybersecurity: Summer 2027 Internships
 
-229 open Summer 2027 cybersecurity roles, newest first (the 200 newest of 229). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 311 cybersecurity internships on InternScout](https://internscout.org/internships/cybersecurity/)
+229 open Summer 2027 cybersecurity roles, newest first (the 200 newest of 229). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 313 cybersecurity internships on InternScout](https://internscout.org/internships/cybersecurity/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -56,7 +56,7 @@
 | [General Dynamics Information Technology](https://internscout.org/internships/at/general-dynamics-information-technology/) | Security Technical Intern | Windsor Mill, MD |  | Dec 5 | [Apply](https://go.vansh.nyc/1Ta) |
 | ATSG | Cybersecurity Intern, ATG | Wilmington, OH |  | Dec 4 | [Apply](https://go.vansh.nyc/1Sw) |
 | Intact Insurance Specialty Solutions | Cybersecurity Intern | Raleigh, NC |  | Dec 4 | [Apply](https://go.vansh.nyc/1Tu) |
-| [Visa](https://internscout.org/internships/at/visa/) | Associate Cybersecurity Engineer Intern | Ashburn, VA |  | Dec 4 | [Apply](https://go.vansh.nyc/1Sj) |
+| Visa | Associate Cybersecurity Engineer Intern | Ashburn, VA |  | Dec 4 | [Apply](https://go.vansh.nyc/1Sj) |
 | W J Deutsch & Sons | Cybersecurity Intern | Stamford, CT |  | Dec 3 | [Apply](https://go.vansh.nyc/1SV) |
 | [Ericsson](https://internscout.org/internships/at/ericsson/) | Cybersecurity Intern | Plano, TX +1 |  | Dec 2 | [Apply](https://go.vansh.nyc/1Pp) |
 | [General Dynamics Mission Systems, Inc.](https://internscout.org/internships/at/general-dynamics-mission-systems/) | Cybersecurity Defense and Resilience Intern | Scottsdale, AZ |  | Dec 2 | [Apply](https://go.vansh.nyc/1Pl) |
@@ -134,13 +134,13 @@
 | Envista Forensics | Digital Forensics Intern | Morrisville, NC |  | Nov 6 | [Apply](https://go.vansh.nyc/1kg) |
 | [Intercontinental Exchange, Inc.](https://internscout.org/internships/at/intercontinental-exchange/) | Application Security Intern | Jacksonville, FL |  | Nov 6 | [Apply](https://go.vansh.nyc/1k7) |
 | [DwyerOmega](https://internscout.org/internships/at/dwyeromega/) | Cyber Resilience & Product Security Intern | Michigan City, IN |  | Nov 5 | [Apply](https://go.vansh.nyc/1kY) |
-| PayPal | Cybersecurity Intern | San Jose, CA +3 |  | Nov 5 | [Apply](https://go.vansh.nyc/1iu) |
+| [PayPal](https://internscout.org/internships/at/paypal/) | Cybersecurity Intern | San Jose, CA +3 |  | Nov 5 | [Apply](https://go.vansh.nyc/1iu) |
 | [Peraton](https://internscout.org/internships/at/peraton/) | Cyber Research Intern | West Lafayette, IN +4 |  | Nov 5 | [Apply](https://careers-peraton.icims.com/jobs/170120/job?mobile=true&needsRedirect=false) |
 | United Parcel Service (UPS) | Information Security Intern | United States |  | Nov 4 | [Apply](https://go.vansh.nyc/1g5) |
 | [LLNL](https://internscout.org/internships/at/llnl/) | Cybersecurity Undergraduate Intern, Cyber and Critical Infrastructure | Livermore, CA |  | Nov 4 | [Apply](https://go.vansh.nyc/1fR) |
 | [EMC Insurance](https://internscout.org/internships/at/emc-insurance/) | Cybersecurity Intern | United States |  | Nov 3 | [Apply](https://go.vansh.nyc/1ei) |
 | [Two Six Technologies](https://internscout.org/internships/at/two-six-technologies/) | Security Operations Intern | Arlington, VA |  | Nov 3 | [Apply](https://go.vansh.nyc/1dI) |
-| [FHLBank Chicago](https://internscout.org/internships/at/fhlbank-chicago/) | Cybersecurity Intern | Chicago, IL |  | Nov 3 | [Apply](https://go.vansh.nyc/1cN) |
+| FHLBank Chicago | Cybersecurity Intern | Chicago, IL |  | Nov 3 | [Apply](https://go.vansh.nyc/1cN) |
 | [RTX](https://internscout.org/internships/at/rtx/) | Cyber Research Intern | Cedar Rapids, IA |  | Nov 3 | [Apply](https://go.vansh.nyc/1cR) |
 | [Auto-Owners Insurance](https://internscout.org/internships/at/auto-owners-insurance/) | IT Security Engineer Intern | Lansing, MI |  | Nov 3 | [Apply](https://go.vansh.nyc/1c6) |
 | [Marvell](https://internscout.org/internships/at/marvell/) | Security Verification/Validation Engineer Intern | Chandler, AZ |  | Nov 3 | [Apply](https://go.vansh.nyc/1dy) |
