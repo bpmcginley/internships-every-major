@@ -1,6 +1,6 @@
 # Hardware Engineering: Summer 2027 Internships
 
-305 open Summer 2027 hardware engineering roles, newest first (the 200 newest of 305). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 655 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
+305 open Summer 2027 hardware engineering roles, newest first (the 200 newest of 305). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 651 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -32,9 +32,9 @@
 | Passive Logic | Embedded System Engineer Intern, Wireless Product | Holladay, UT |  | Dec 12 | [Apply](https://go.vansh.nyc/1Zs) |
 | [Terranova](https://internscout.org/internships/at/terranova/) | Controls/Robotics Intern | Berkeley, CA |  | Dec 12 | [Apply](https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true) |
 | [Terranova](https://internscout.org/internships/at/terranova/) | Embedded Systems Engineer Intern - Summer 2027 | Berkeley, CA |  | Dec 12 | [Apply](https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true) |
-| [Space Kinetic](https://internscout.org/internships/at/space-kinetic/) | Software Engineer Intern, Firmware | El Segundo, CA |  | Dec 11 | [Apply](https://go.vansh.nyc/1Yz) |
+| Space Kinetic | Software Engineer Intern, Firmware | El Segundo, CA |  | Dec 11 | [Apply](https://go.vansh.nyc/1Yz) |
+| Space Kinetic | Software Engineer Intern - Firmware - Engineering Development Program | El Segundo, CA |  | Dec 11 | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008) |
 | Komatsu | Robotics Intern | Warrendale, PA |  | Dec 11 | [Apply](https://go.vansh.nyc/1Y4) |
-| [Space Kinetic](https://internscout.org/internships/at/space-kinetic/) | Summer 2027 Software (Firmware) Engineering Development Program (3 Months - Path to Hire) | El Segundo, California +1 | \$30 per hour | Dec 11 | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008) |
 | Passive Logic | Embedded Systems Engineer Intern, Wireless Product | Holladay, UT |  | Dec 11 | [Apply](https://go.vansh.nyc/1Yc) |
 | [Skydio](https://internscout.org/internships/at/skydio/) | Wireless Hardware Engineer Intern - Summer 2027 | San Mateo, California, United States +3 | \$47/hr | Dec 11 | [Apply](https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea/application) |
 | [Nokia](https://internscout.org/internships/at/nokia/) | Optical Sensing Hardware Dev Co-Op | United States +1 |  | Dec 11 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217) |
@@ -53,7 +53,7 @@
 | [Robert Bosch Venture Capital](https://internscout.org/internships/at/robert-bosch-venture-capital/) | AI for Embedded System Intern | Pittsburgh, PA |  | Dec 7 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165828909) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Hardware Engineering Intern (Summer 2027) | Beaverton, OR |  | Dec 7 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11206) |
 | [Nokia](https://internscout.org/internships/at/nokia/) | Bell Labs Platform & ASIC Research Intern | United States +1 |  | Dec 7 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797) |
-| [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Digital Firmware Engineer Intern | Minneapolis, Minnesota +1 | \$24/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) |
+| [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Digital Firmware Engineer Intern | Minneapolis, MN |  | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) |
 | [Marvell](https://internscout.org/internships/at/marvell/) | Hardware & Design Verification Intern | Santa Clara, CA |  | Dec 3 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | 2027 June Co-op - Electrical Engineering, Hardware Test - 6382 | Seattle, WA, US +2 |  | Dec 2 | [Apply](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application) |
 | Sygaldry Technologies | Quantum Hardware Summer 2027 Internship Program | Ann Arbor +2 | Paid | Dec 2 | [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application) |
@@ -179,9 +179,9 @@
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Edge AI and Display Hardware Architecture Intern | Markham, ON, Canada |  | Oct 21 | [Apply](https://go.vansh.nyc/dY) |
 | [Rockwell Automation](https://internscout.org/internships/at/rockwell-automation/) | Hardware Development Engineer Intern | Mayfield Heights, OH |  | Oct 20 | [Apply](https://go.vansh.nyc/d1) |
 | [Hewlett Packard Enterprise](https://internscout.org/internships/at/hewlett-packard-enterprise/) | Embedded Software Engineer Intern | Roseville, CA |  | Oct 20 | [Apply](https://go.vansh.nyc/dn) |
+| The Allen Institute for AI | Research Intern - Robotics | Seattle, WA |  | Oct 19 | [Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641) |
 | [Keysight Technologies](https://internscout.org/internships/at/keysight-technologies/) | R&D Hardware Engineer Intern | Santa Clara, CA |  | Oct 19 | [Apply](https://go.vansh.nyc/ce) |
 | [Heron Power](https://internscout.org/internships/at/heron-power/) | Firmware Engineering Intern | Scotts Valley, CA |  | Oct 19 | [Apply](https://go.vansh.nyc/by) |
-| The Allen Institute for AI | Research Internship, Robotics | Seattle, WA | \$94,320 | Oct 19 | [Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641) |
 | [Hewlett Packard Enterprise](https://internscout.org/internships/at/hewlett-packard-enterprise/) | Hardware Engineering Design Intern | Roseville, CA |  | Oct 19 | [Apply](https://go.vansh.nyc/c3) |
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Hardware Engineering Intern, CPU, GPU, SoC, Digital Design, DV | San Diego, CA +4 |  | Oct 18 | [Apply](https://go.vansh.nyc/Ru) |
 | [ADT](https://internscout.org/internships/at/adt/) | Hardware Engineering & Connected Devices Intern | Boca Raton, FL |  | Oct 16 | [Apply](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022475) |

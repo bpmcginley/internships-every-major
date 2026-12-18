@@ -1,6 +1,6 @@
 # Supply Chain: Summer 2027 Internships
 
-75 open Summer 2027 supply chain roles, newest first (all 75). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 180 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
+75 open Summer 2027 supply chain roles, newest first (all 75). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 183 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

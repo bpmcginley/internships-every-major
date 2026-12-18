@@ -1,9 +1,10 @@
 # Civil Engineering: Summer 2027 Internships
 
-206 open Summer 2027 civil engineering roles, newest first (the 200 newest of 206). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 468 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
+207 open Summer 2027 civil engineering roles, newest first (the 200 newest of 207). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 469 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Perry Homes | 2027 Summer Construction Management Internship - Jacksonville, Florida | Jacksonville, Florida |  | Dec 17 | [Apply](https://apply.workable.com/j/FDAB63789A/apply) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Intern, Geotechnical Engineering - Summer 2027 - 4 Months | Ottawa, ON, Canada |  | Dec 17 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100587) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Co-op Student, Structural Engineering - Summer 2027 - 4 Months | Ottawa, ON, Canada |  | Dec 17 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100679) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern (Summer 2027) | Sturgeon Bay, WI |  | Dec 17 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009316) |
@@ -203,7 +204,6 @@
 | [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Billings, MT | Billings, MT | Paid | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Billings-MT/Civil-Engineering-Intern---Billings--MT_R-16546) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Macomb, IL | Macomb, IL | \$22.00–\$24.00 per hour | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Macomb-IL/Intern---Civil-Engineering_R-16399) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Structural Engineering Intern \| Ontario, CA | Ontario, California | \$22.00–\$24.00 per hour | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Ontario-California/Structural-Engineering-Intern---Ontario--CA_R-16906) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Structural Engineering Intern \| Fort Worth, TX | Fort Worth, TX | Paid | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Fort-Worth-TX/Structural-Engineering-Intern---Fort-Worth--TX_R-16423) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

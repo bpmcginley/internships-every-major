@@ -1,6 +1,6 @@
 # Government and Public Policy: Summer 2027 Internships
 
-45 open Summer 2027 government and public policy roles, newest first (all 45). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 189 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+44 open Summer 2027 government and public policy roles, newest first (all 44). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 187 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -11,8 +11,7 @@
 | Federal Energy Regulatory Commission | Student Trainee (Legal) | Washington, District of Columbia | \$70623 - \$91815 Per Year | Dec 16 | [Apply](https://www.usajobs.gov:443/job/896723900) |
 | Offices, Boards and Divisions | Law Student Volunteer | San Francisco, California +3 |  | Dec 15 | [Apply](https://www.usajobs.gov:443/job/896316800) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Legislative 2027 Summer Intern | Wake County, NC | Paid | Dec 15 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Legislative-2027-Summer-Intern_JR-129799) |
-| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - DevOps Engineer - Security & Government | California - San Francisco +1 | \$43 - \$52 per hour | Dec 11 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
-| [Salesforce](https://internscout.org/internships/at/salesforce/) | DevOps Engineer Intern, Security & Government | San Francisco, CA +1 |  | Dec 10 | [Apply](https://go.vansh.nyc/1X0) |
+| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - DevOps Engineer - Security & Government | California - San Francisco +3 | \$43 - \$52 per hour | Dec 11 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-1) |
 | Dept Of Citywide Admin Svcs | Citywide Recruitment College Aide | New York, NY | \$17.5 - \$18 Hour | Dec 10 | [Apply](https://cityjobs.nyc.gov/job/814209) |
 | Department of Housing and Urban Development Headquarters | Student Volunteer (Intern) | Anchorage, Alaska +63 |  | Dec 8 | [Apply](https://www.usajobs.gov:443/job/895539200) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Physical Science) | Cedar Rapids, Iowa +5 | \$36464 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895497600) |

@@ -1,6 +1,6 @@
 # Electrical Engineering: Summer 2027 Internships
 
-164 open Summer 2027 electrical engineering roles, newest first (all 164). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 361 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
+164 open Summer 2027 electrical engineering roles, newest first (all 164). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 360 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

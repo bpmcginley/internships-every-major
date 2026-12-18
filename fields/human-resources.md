@@ -1,6 +1,6 @@
 # Human Resources: Summer 2027 Internships
 
-41 open Summer 2027 human resources roles, newest first (all 41). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 125 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
+41 open Summer 2027 human resources roles, newest first (all 41). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 126 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

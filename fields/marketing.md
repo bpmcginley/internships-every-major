@@ -1,6 +1,6 @@
 # Marketing: Summer 2027 Internships
 
-127 open Summer 2027 marketing roles, newest first (all 127). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 336 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+127 open Summer 2027 marketing roles, newest first (all 127). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 338 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -32,7 +32,7 @@
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Product Marketing Intern | Minneapolis, Minnesota | \$24/hr | Dec 8 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4539604009) |
 | [Investment Company Institute](https://internscout.org/internships/at/investment-company-institute/) | Strategic Communications Intern Summer 2027 | Washington, DC |  | Dec 8 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&ccId=19000101_000001&jobId=560677&lang=en_US) |
 | Iridium Communications | Product Management (Sales & Marketing) Intern | McLean, VA |  | Dec 7 | [Apply](https://go.vansh.nyc/1Uh) |
-| [Xometry](https://internscout.org/internships/at/xometry/) | Marketing Analytics Intern | North Bethesda, MD +1 | \$22.00 per hour | Dec 4 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
+| [Xometry](https://internscout.org/internships/at/xometry/) | Marketing Analytics Intern | Lexington, KY +1 |  | Dec 4 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
 | Neighbor | Local Growth Intern – Marketing Operations (Part-Time, Full-Time in Summer) | Lehi, UT | Paid | Dec 3 | [Apply](https://jobs.lever.co/neighbor/9921fdd1-c773-430f-a8fc-4b2b1b409032/apply) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Product & Marketing Intern | Boston, MA +1 |  | Dec 3 | [Apply](https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us) |
 | JPL | Digital Marketing Intern (Summer 2027) | Harrisburg, PA |  | Dec 2 | [Apply](https://jpl.applytojob.com/apply/xrJ6FyLEGV/Digital-Marketing-Intern-Summer-2027) |
@@ -77,7 +77,7 @@
 | [Peraton](https://internscout.org/internships/at/peraton/) | Social Media & Marketing Analyst Intern | San Diego, CA |  | Nov 5 | [Apply](https://careers-peraton.icims.com/jobs/171546/job?mobile=true&needsRedirect=false) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Nebraska Health Plan) – Summer 2027 (Undergraduate) | NE |  | Nov 4 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040148) |
 | Prologis | IT Customer Experience Technologies Intern | Denver, CO |  | Nov 4 | [Apply](https://go.vansh.nyc/1gs) |
-| Tria Federal | Summer Internship Program - Growth Operations | Arlington, VA +1 |  | Nov 2 | [Apply](https://triafed.com/jobs/?gh_jid=5470246008) |
+| Tria Federal | Growth Operations Intern | Arlington County, Arlington, VA |  | Nov 2 | [Apply](https://triafed.com/jobs/?gh_jid=5470246008) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Enterprise Platform Technical Marketing Engineer Intern | Santa Clara, CA |  | Oct 31 | [Apply](https://go.vansh.nyc/12a) |
 | Tria Federal | Summer Internship Program - Marketing | Arlington, VA |  | Oct 30 | [Apply](https://triafed.com/jobs/?gh_jid=5468400008) |
 | [Trilogy Health Services](https://internscout.org/internships/at/trilogy-health-services/) | Growth Strategy Intern | Louisville, Kentucky | Paid | Oct 30 | [Apply](https://jobs.trilogyhs.com/jobs/213298) |

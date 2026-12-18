@@ -1,6 +1,6 @@
 # Software Engineering: Summer 2027 Internships
 
-1,617 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,617). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 2,683 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
+1,616 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,616). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 2,666 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -32,12 +32,12 @@
 | Figure AI | Developer Productivity Intern | San Jose, CA |  | Dec 16 | [Apply](https://go.vansh.nyc/235) |
 | Taleo Social Sourcing | Software Development Intern | Omaha, NE |  | Dec 16 | [Apply](https://go.vansh.nyc/23L) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Software Engineer Intern | Irvine, CA |  | Dec 16 | [Apply](https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us) |
+| [TerraPower](https://internscout.org/internships/at/terrapower/) | AI Developer Intern | Bellevue, WA |  | Dec 16 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Video-on-Demand Algorithm | San Jose, CA |  | Dec 16 | [Apply](https://lifeattiktok.com/search/7670281449669790005) |
 | [Figure](https://internscout.org/internships/at/figure/) | Developer Productivity Intern \[Summer 2027\] | San Jose, CA | \$40.00 to \$45.00 per hour | Dec 16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736955006) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Software Engineer Intern - Connected Warfare | Washington, District of Columbia, United States +1 |  | Dec 16 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) |
 | Arthrex | 3D Application Developer Intern | Naples, FL |  | Dec 16 | [Apply](https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors) |
 | Cencora | IT Software Development Intern | Conshohocken, PA |  | Dec 16 | [Apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039) |
-| [TerraPower](https://internscout.org/internships/at/terrapower/) | AI Developer Intern | Bellevue, WA | \$23.15-\$29.18 | Dec 16 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) |
 | B. Braun Group | Software Engineering Intern, Active Devices Pump | Allentown, PA |  | Dec 16 | [Apply](https://go.vansh.nyc/22E) |
 | Intuitive | Manufacturing Software Engineering Intern | Sunnyvale, CA |  | Dec 16 | [Apply](https://go.vansh.nyc/22h) |
 | [Intuitive Surgical](https://internscout.org/internships/at/intuitive-surgical/) | Manufacturing Software Engineer Intern | Sunnyvale, CA |  | Dec 16 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167342199) |
@@ -80,7 +80,7 @@
 | [University of Arkansas](https://internscout.org/internships/at/university-of-arkansas/) | Cloud Data Integration and Infrastructure Analytics Intern | Fayetteville, AR |  | Dec 15 | [Apply](https://go.vansh.nyc/21X) |
 | [RAVE Aerospace](https://internscout.org/internships/at/rave-aerospace/) | Manufacturing Software Engineering Intern | Brea, CA |  | Dec 15 | [Apply](https://go.vansh.nyc/21v) |
 | [CACI](https://internscout.org/internships/at/caci/) | Application Developer Intern | King George, VA |  | Dec 15 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149) |
-| PricewaterhouseCoopers (PwC) | Tax Technology Enabled Delivery Co-op - Non-Cpa | Toronto, ON, Canada |  | Dec 15 | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) |
+| [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | Tax Technology Enabled Delivery Co-op - Non-Cpa | Toronto, ON, Canada |  | Dec 15 | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) |
 | [CACI](https://internscout.org/internships/at/caci/) | Software Development/Engineer Intern | Remote |  | Dec 15 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752) |
 | [Motorola Solutions](https://internscout.org/internships/at/motorola-solutions/) | Software Developer Intern | Utah +1 |  | Dec 15 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446) |
 | Savannah River National Laboratory | Undergraduate Software Developer Intern, ASPIRE | Aiken, SC |  | Dec 15 | [Apply](https://go.vansh.nyc/21q) |
@@ -158,11 +158,11 @@
 | [Smartsheet](https://internscout.org/internships/at/smartsheet/) | Software Engineer Intern - AI Experience Team | Bellevue, WA |  | Dec 11 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) |
 | [Smartsheet](https://internscout.org/internships/at/smartsheet/) | Software Engineering Intern, AI Experience Team | Bellevue, WA |  | Dec 11 | [Apply](https://go.vansh.nyc/1Ym) |
 | Rocket Lab | Flight Software Intern | Long Beach, CA |  | Dec 11 | [Apply](https://go.vansh.nyc/1Yi) |
-| [Space Kinetic](https://internscout.org/internships/at/space-kinetic/) | Software Engineer Intern, Firmware | El Segundo, CA |  | Dec 11 | [Apply](https://go.vansh.nyc/1Yz) |
-| [Space Kinetic](https://internscout.org/internships/at/space-kinetic/) | Software Engineering Development Program Intern, Path to Hire | El Segundo, CA |  | Dec 11 | [Apply](https://go.vansh.nyc/1Yx) |
+| Space Kinetic | Software Engineer Intern, Firmware | El Segundo, CA |  | Dec 11 | [Apply](https://go.vansh.nyc/1Yz) |
+| Space Kinetic | Software Engineer Intern - Firmware - Engineering Development Program | El Segundo, CA |  | Dec 11 | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008) |
+| Space Kinetic | Software Engineering Development Program Intern, Path to Hire | El Segundo, CA |  | Dec 11 | [Apply](https://go.vansh.nyc/1Yx) |
+| Space Kinetic | Software Engineering Development Program Intern - 3 Months - Path to Hire | El Segundo, CA |  | Dec 11 | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008) |
 | [Port Authority NY NJ](https://internscout.org/internships/at/port-authority-ny-nj/) | Engineering Technology Solutions Intern | Jersey City, NJ |  | Dec 11 | [Apply](https://go.vansh.nyc/1YZ) |
-| [Space Kinetic](https://internscout.org/internships/at/space-kinetic/) | Summer 2027 Software (Firmware) Engineering Development Program (3 Months - Path to Hire) | El Segundo, California +1 | \$30 per hour | Dec 11 | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008) |
-| [Space Kinetic](https://internscout.org/internships/at/space-kinetic/) | Summer 2027 Software Engineering Development Program (3 Months - Path to Hire) | El Segundo, California +1 | \$30 per hour | Dec 11 | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008) |
 | Allianz | AIM Investment Systems Analyst Intern | Minneapolis, MN |  | Dec 11 | [Apply](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors) |
 | Allianz | Digital Platforms Intern | Richmond, VA |  | Dec 11 | [Apply](https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors) |
 | Alayacare | Intern - Fullstack Developer (Python - Summer 2027) | Montréal, Quebec, Canada +2 |  | Dec 11 | [Apply](https://alayacare.com/open-positions?gh_jid=8982651002) |
@@ -174,7 +174,6 @@
 | Deloitte | Analyst Intern, Software Engineering, Innovation CoE | Toronto, Canada |  | Dec 11 | [Apply](https://go.vansh.nyc/1XX) |
 | Seagate Technology | Software Engineering Intern, Edge Engineering Client Software | Fremont, CA |  | Dec 11 | [Apply](https://go.vansh.nyc/1Xy) |
 | [Lockheed Martin](https://internscout.org/internships/at/lockheed-martin/) | Software Engineer Intern, Simulation | Orlando, FL |  | Dec 11 | [Apply](https://go.vansh.nyc/1XB) |
-| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - DevOps Engineer - Security & Government | California - San Francisco +1 | \$43 - \$52 per hour | Dec 11 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
 | WGU | Software Product Intern | Salt Lake City, UT |  | Dec 11 | [Apply](https://go.vansh.nyc/1YP) |
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Software Engineer Intern | Atlanta, GA |  | Dec 11 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383437) |
 | [Rescale](https://internscout.org/internships/at/rescale/) | Software Engineer Intern, Agent Platform | Remote +1 |  | Dec 11 | [Apply](https://go.vansh.nyc/1Yq) |
@@ -182,6 +181,7 @@
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Fintech Platforms Software Engineer Intern | Frisco, TX |  | Dec 11 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594) |
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Software Engineer Intern | Overland Park, KS |  | Dec 11 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171) |
 | American Family Insurance Group | Application Billing Center Developer Intern | Madison, WI |  | Dec 11 | [Apply](https://go.vansh.nyc/1Y9) |
+| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - DevOps Engineer - Security & Government | California - San Francisco +3 | \$43 - \$52 per hour | Dec 11 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-1) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern - Infrastructure & Sustainability | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-INFRASTRUCTURE-&-SUSTAINABILITY-Miss/1430056400/) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern- Information Technology | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-INFORMATION-TECHNOLOGY-Miss/1430171400/) |
 | [IDEMIA](https://internscout.org/internships/at/idemia/) | Full Stack Software Engineer Intern | Eden Prairie, MN |  | Dec 10 | [Apply](https://uscareers-idemia.icims.com/jobs/8707/job?mobile=true&needsRedirect=false) |
@@ -192,18 +192,18 @@
 | [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | Software Engineer Intern - Knox Security | Mountain View, CA |  | Dec 10 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002) |
 | B. Braun Group | Software Engineering Intern | Allentown, PA |  | Dec 10 | [Apply](https://go.vansh.nyc/1Z5) |
 | [Smartsheet](https://internscout.org/internships/at/smartsheet/) | Software Engineer Intern - Resource Management Team | Bellevue, WA |  | Dec 10 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930) |
-| [Salesforce](https://internscout.org/internships/at/salesforce/) | DevOps Engineer Intern, Security & Government | San Francisco, CA +1 |  | Dec 10 | [Apply](https://go.vansh.nyc/1X0) |
 | City of New York | Business Analyst Intern, QA College Aide | New York, NY |  | Dec 10 | [Apply](https://go.vansh.nyc/1YJ) |
 | Winklevoss Capital | Software Engineering Intern | New York City +4 | Paid | Dec 10 | [Apply](https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28/application) |
 | Asana | Software Engineer Intern | Vancouver, BC +2 | \$53.00 per hour | Dec 10 | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
+| [Sphere Entertainment Co.](https://internscout.org/internships/at/sphere-entertainment-co/) | Technology Operations Graduate Student Associate Intern | Burbank, CA |  | Dec 10 | [Apply](https://www.sphereentertainmentco.com/job/5321548007?gh_jid=5321548007) |
 | [Universal Health Services](https://internscout.org/internships/at/universal-health-services/) | Software Engineer Intern | King of Prussia, PA |  | Dec 10 | [Apply](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us) |
-| [Sphere Entertainment Co.](https://internscout.org/internships/at/sphere-entertainment-co/) | Technology Operations - Summer 2027 Graduate Student Associate | Burbank, CA | \$28.50 | Dec 10 | [Apply](https://www.sphereentertainmentco.com/job/5321548007?gh_jid=5321548007) |
 | [Lockheed Martin](https://internscout.org/internships/at/lockheed-martin/) | AI Intern, IT Health Digital Solutions | Fort Worth, TX +5 |  | Dec 10 | [Apply](https://go.vansh.nyc/1WM) |
 | DFX5 | AWS Developer Intern | Toronto, Canada |  | Dec 10 | [Apply](https://go.vansh.nyc/1Wu) |
 | Richmond National | IT Intern (Summer 2027) | Glen Allen, VA | \$18 hour | Dec 10 | [Apply](https://richmondnationalservices.applytojob.com/apply/J4Hlwr0SLW/IT-Intern-Summer-2027) |
 | [Smartsheet](https://internscout.org/internships/at/smartsheet/) | Software Engineering Intern, Resource Management Team | Bellevue, WA |  | Dec 10 | [Apply](https://go.vansh.nyc/1X9) |
 | [Mackenzie Investments](https://internscout.org/internships/at/mackenzie-investments/) | Quantitative Developer Intern - Investment Management - Fixed Income Platform Engineering | Ontario, Canada +1 |  | Dec 10 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6754/job?mobile=true&needsRedirect=false) |
 | CrowdStrike | IT Launch Intern | Austin, TX +2 |  | Dec 10 | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046) |
+| [AeroVironment](https://internscout.org/internships/at/aerovironment/) | Software Quality Assurance Engineering Intern | Melbourne, FL |  | Dec 10 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

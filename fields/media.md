@@ -1,6 +1,6 @@
 # Media: Summer 2027 Internships
 
-38 open Summer 2027 media roles, newest first (all 38). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 108 media internships on InternScout](https://internscout.org/internships/media/)
+37 open Summer 2027 media roles, newest first (all 37). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 111 media internships on InternScout](https://internscout.org/internships/media/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -40,7 +40,6 @@
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | ASIC Design Engineer Intern - Video Silicon IP | San Jose, CA |  | Aug 6 | [Apply](https://jobs.bytedance.com/en/position/7670332179383699717/detail) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Video/Image AI/ML Software Engineer Intern - Multimedia | San Diego, CA |  | Aug 6 | [Apply](https://jobs.bytedance.com/en/position/7670354329765464373/detail) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Creative Intelligence and Brand Innovation | San Jose, CA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7668642761473902901) |
-| The New York Times | Local Investigations Fellowship Expression of Interest | Remote |  | Jan 1 | [Apply](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4637331005) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Creative Marketing Intern | Campbell, California | \$25.00 - \$36.00 per hour | Dec 17 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ovh7Afwd/apply) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

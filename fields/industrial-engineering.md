@@ -1,6 +1,6 @@
 # Industrial Engineering: Summer 2027 Internships
 
-134 open Summer 2027 industrial engineering roles, newest first (all 134). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 307 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
+134 open Summer 2027 industrial engineering roles, newest first (all 134). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 308 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 # Mechanical Engineering: Summer 2027 Internships
 
-152 open Summer 2027 mechanical engineering roles, newest first (all 152). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 365 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
+153 open Summer 2027 mechanical engineering roles, newest first (all 153). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 364 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -69,9 +69,9 @@
 | Allegion | Digital Manufacturing Intern | Colorado Springs, CO |  | Nov 3 | [Apply](https://go.vansh.nyc/1c2) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | Structures / Mechanical Test Co-op - January 2027 Co-op | Dallas, TX, US +1 |  | Nov 2 | [Apply](https://jobs.ashbyhq.com/shield/ebdcc6cf-04da-47a7-971d-17e43f64c37c/application) |
 | [Zoox](https://internscout.org/internships/at/zoox/) | Hardware Engineer Intern, Manufacturing Operations \[Summer 2027\] | Foster City, CA |  | Nov 2 | [Apply](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded/apply) |
+| [Stratolaunch](https://internscout.org/internships/at/stratolaunch/) | Manufacturing Systems & Data Intern - Systems | Mojave, CA |  | Oct 30 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5467824008) |
 | [Stratolaunch](https://internscout.org/internships/at/stratolaunch/) | Manufacturing (Electrical) Engineering Intern Summer 2027 | Mojave, California, United States | \$33.00/hr | Oct 30 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5467832008) |
 | [Stratolaunch](https://internscout.org/internships/at/stratolaunch/) | Manufacturing Engineering Intern Summer 2027 | Mojave, California, United States | \$33.00/hr | Oct 30 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5467828008) |
-| [Stratolaunch](https://internscout.org/internships/at/stratolaunch/) | Manufacturing (Systems) Engineering Intern Summer 2027 | Mojave, California, United States +1 | \$33.00/hr | Oct 30 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5467824008) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mechanical Engineering Intern - Buildings (Summer 2027) | San Diego, CA |  | Oct 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008571) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mechanical Engineering Intern - Buildings (Summer 2027) | San Francisco, CA |  | Oct 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008569) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mechanical Engineering Intern - Buildings (Summer 2027) | Los Angeles, CA |  | Oct 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008570) |
@@ -131,6 +131,7 @@
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Mechanical Engineering Intern - Summer 2027 (U.S. Person Required) | United States |  | Aug 28 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119695) |
 | [Hoffman Construction](https://internscout.org/internships/at/hoffman-construction/) | CAD/Modeling Technician Intern Summer 2027 | Childress, TX |  | Aug 26 | [Apply](https://efsp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1474) |
 | [Hoffman Construction](https://internscout.org/internships/at/hoffman-construction/) | CAD/Modeling Technician Intern Summer 2027 | Boise, ID |  | Aug 26 | [Apply](https://efsp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1473) |
+| [Honeywell](https://internscout.org/internships/at/honeywell/) | Mechanical Engineering - Summer 2027 Intern (US Person Required) | United States |  | Aug 25 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155574) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Manufacturing & Industrial Engineering - Summer 2027 Intern | United States |  | Aug 25 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155584) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Mechanical Engineering - Summer 2027 Intern | United States |  | Aug 25 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155576) |
 | [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Manufacturing Engineering | Los Angeles, CA |  | Aug 20 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376060008) |

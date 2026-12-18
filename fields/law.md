@@ -1,6 +1,6 @@
 # Law and Legal: Summer 2027 Internships
 
-82 open Summer 2027 law and legal roles, newest first (all 82). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 147 law and legal internships on InternScout](https://internscout.org/internships/law/)
+80 open Summer 2027 law and legal roles, newest first (all 80). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 145 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -12,7 +12,6 @@
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | GBM - Regulatory Business Initiatives Internship/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 14 | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Regulatory-Business-Initiatives-InternshipCo-op-Summer-2027-ON/608938417/) |
 | [The State Bar of California](https://internscout.org/internships/at/the-state-bar-of-california/) | Summer Internship with License, Regulation & Compliance | San Francisco, CA +1 |  | Dec 14 | [Apply](https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21154) |
 | [Investment Company Institute](https://internscout.org/internships/at/investment-company-institute/) | Independent Directors Council (“IDC”) Legal Intern Summer 2027 | Washington, DC |  | Dec 12 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&ccId=19000101_000001&jobId=560808&lang=en_US) |
-| Louisiana Blue | CW Legal Intern - Summer 2027 | Corporate - Baton Rouge, LA |  | Dec 10 | [Apply](https://bcbsla.wd1.myworkdayjobs.com/Generation_Blue/job/Corporate---Baton-Rouge-LA/CW-Legal-Intern---Summer-2027_R12391) |
 | Richmond National | Legal Intern (Summer 2027) | Glen Allen, VA | \$20-25 hour | Dec 10 | [Apply](https://richmondnationalservices.applytojob.com/apply/1J2FvdThxU/Legal-Intern-Summer-2027) |
 | [Marvell](https://internscout.org/internships/at/marvell/) | Legal AI Enablement Intern | Santa Clara, CA |  | Dec 9 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | General Counsel 2027 Summer Intern | Wake County, NC |  | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/General-Counsel-2027-Summer-Intern_JR-129795) |
@@ -27,7 +26,6 @@
 | [The Clearing House](https://internscout.org/internships/at/the-clearing-house/) | Legal Intern | North Carolina - Winston-Salem Office | Paid | Dec 5 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Legal-Intern_JR100243) |
 | DEKA Research & Development | IP Law Internship- Summer 2027 | Manchester, NH |  | Dec 3 | [Apply](https://deka.applytojob.com/apply/7VSLIof3Fq/IP-Law-Internship-Summer-2027) |
 | Brennan Center for Justice | Summer 2027 Office of the General Counsel Legal Internship | Washington D.C. +1 | \$8,360 | Dec 3 | [Apply](https://brennancenter.applytojob.com/apply/i55jwcNz72/Summer-2027-Office-Of-The-General-Counsel-Legal-Internship) |
-| Wikimedia Foundation | Legal Fellow (Summer 2027) | Remote | \$36.29 | Dec 2 | [Apply](https://job-boards.greenhouse.io/wikimedia/jobs/8430554) |
 | Airbnb | Legal Intern, Privacy | United States | Paid | Dec 1 | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
 | Airbnb | Legal Intern, General Counsel | United States | Paid | Dec 1 | [Apply](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
 | [Sony Music](https://internscout.org/internships/at/sony-music/) | Summer 2027 Business & Legal Affairs Internship, New York City - Onsite | United States, New York, New York | Paid | Dec 1 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966372002) |
