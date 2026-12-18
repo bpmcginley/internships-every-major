@@ -1,11 +1,12 @@
 # Consulting: Summer 2027 Internships
 
-76 open Summer 2027 consulting roles, newest first (all 76). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 128 consulting internships on InternScout](https://internscout.org/internships/consulting/)
+77 open Summer 2027 consulting roles, newest first (all 77). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 130 consulting internships on InternScout](https://internscout.org/internships/consulting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | Continental Properties | Data Governance Intern | Menomonee Falls, WI |  | Dec 18 | [Apply](https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699) |
 | Arup | Geospatial Digital Consulting Intern | NYC +1 |  | Dec 18 | [Apply](https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2) |
+| Kontoor Brands | Data & Analytics Intern - Analytics & Data Governance | Greensboro, NC |  | Dec 18 | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006) |
 | WPS Health Solutions | Data & AI Governance Analyst Intern | Madison, WI |  | Dec 17 | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, IT Strategy Analyst, Summer 2027 | Newark, CA |  | Dec 16 | [Apply](https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern | Toronto, ON, Canada |  | Dec 15 | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/?ats=successfactors) |

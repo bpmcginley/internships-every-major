@@ -1,6 +1,6 @@
 # Design: Summer 2027 Internships
 
-48 open Summer 2027 design roles, newest first (all 48). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 110 design internships on InternScout](https://internscout.org/internships/design/)
+48 open Summer 2027 design roles, newest first (all 48). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 109 design internships on InternScout](https://internscout.org/internships/design/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -44,7 +44,7 @@
 | HP IQ | Product Design Engineering Intern | SF |  | Oct 27 | [Apply](https://job-boards.greenhouse.io/hpiq/jobs/6141235004) |
 | [Skydio](https://internscout.org/internships/at/skydio/) | Product Design Engineer Intern | San Mateo, CA |  | Oct 25 | [Apply](https://go.vansh.nyc/BB) |
 | [Texas Instruments](https://internscout.org/internships/at/texas-instruments/) | Graphic Design Intern - Summer 2027 | Urbandale, IA | \$23.00 per hour | Oct 22 | [Apply](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253721) |
-| Patreon | Product Design Intern - Summer 2027 | New York +4 | Paid | Oct 20 | [Apply](https://jobs.ashbyhq.com/patreon/b492a008-4218-4ec8-91dc-0fb512027849/application) |
+| [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Product Designer Intern | Costa Mesa, California, United States | Paid | Oct 13 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5265097007?gh_jid=5265097007) |
 | [Lyft](https://internscout.org/internships/at/lyft/) | Content Design Intern (Summer 2027) | Toronto, Canada |  | Sep 24 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002) |
 | Udig | Design Intern | Nashville, TN +1 | Paid | Sep 22 | [Apply](https://udig.com/careers/job-listing/?gh_jid=7999446003) |
 | [Google](https://internscout.org/internships/at/google/) | User Experience Engineer Intern - PhD - Summer 2027 | Palo Alto, CA +24 |  | Sep 14 | [Apply](https://www.google.com/about/careers/applications/jobs/results/117572151191446214) |

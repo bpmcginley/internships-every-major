@@ -1,9 +1,10 @@
 # Accounting: Summer 2027 Internships
 
-65 open Summer 2027 accounting roles, newest first (all 65). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 163 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+66 open Summer 2027 accounting roles, newest first (all 66). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 165 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Tax | Los Angeles CA +1 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/8fb679ab-ff07-4260-828f-8ffdcdbfb39f/application) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | Sault Ste Marie Office - Opportunities in Audit - Intern - Summer 2027 | Sault Ste. Marie, Ontario, Canada | \$41,000 to \$65,000 | Dec 16 | [Apply](https://careers.kpmg.ca/jobs/44584) |
 | [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | Tax Technology Enabled Delivery Co-op - Non-Cpa | Toronto, ON, Canada |  | Dec 15 | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) |
 | Panasonic North America | Data Analytics Internal Audit Intern | Newark, NJ |  | Dec 14 | [Apply](https://go.vansh.nyc/20D) |
@@ -57,7 +58,7 @@
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Accounting Intern | Campbell, California | Paid | Dec 18 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/oa27AfwD/apply) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Tax Intern | Campbell, California | Paid | Dec 18 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/orh7Afw9/apply) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Revenue Accounting | Boston, MA |  | Dec 17 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Revenue-Accounting_REQ-31401) |
-| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Tax Department | Boston, MA | \$23.00 – 27.00 | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Tax-Department_REQ-31400) |
+| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Tax Department | Boston, MA |  | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Tax-Department_REQ-31400) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Accounts Payable | Jersey City, New Jersey | \$18.07 to \$30.31 | Dec 7 | [Apply](https://jobs.jobvite.com/panynj/job/oo4bBfwY/apply) |
 | [Withum](https://internscout.org/internships/at/withum/) | Audit Summer Internship 2027 | Irvine, CA +16 | \$25-38 per hour | Dec 5 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Princeton/Audit-Summer-Internship-2027_JR-100355) |
 | [Cerity Partners](https://internscout.org/internships/at/cerity-partners/) | Summer 2027 Tax Intern | Cincinnati, OH | Paid | Dec 5 | [Apply](https://ceritypartners.wd12.myworkdayjobs.com/ceritypartnerscareers/job/Cincinnati-OH/Summer-2027-Tax-Intern_R835-1) |

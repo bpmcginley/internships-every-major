@@ -1,6 +1,6 @@
 # Lab Research: Summer 2027 Internships
 
-23 open Summer 2027 lab research roles, newest first (all 23). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 95 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
+23 open Summer 2027 lab research roles, newest first (all 23). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 93 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -8,7 +8,7 @@
 | Resources for the Future | Summer Research Intern - Building a Climate-Related Financial Risk Dashboard | Washington, DC |  | Dec 17 | [Apply](https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US) |
 | [Pennsylvania State University](https://internscout.org/internships/at/pennsylvania-state-university/) | Undergraduate Research Assistant Intern | State College, PA |  | Dec 15 | [Apply](https://go.vansh.nyc/220) |
 | Renesas Electronics | Reliability Stress Lab Engineering Intern | Palm Bay, FL |  | Dec 9 | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190) |
-| [Rivian and Volkswagen Group Technologies](https://internscout.org/internships/at/rivian-and-volkswagen-group-technologies/) | Mechanical Lab Engineering Intern (May/June - December 2027) | Palo Alto, California +2 |  | Dec 4 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61/application) |
+| [Rivian and Volkswagen Group Technologies](https://internscout.org/internships/at/rivian-and-volkswagen-group-technologies/) | Mechanical Lab Engineering Intern | Palo Alto, CA |  | Dec 4 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61/application?embed=true) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Lab Chemist Intern - Summer 2027 | Ryley, AB, Canada | Paid | Nov 30 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/169194) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Product Innovation (Material Development and Material Lab) | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Product-Innovation-%28Material-Development-and-Material-Lab%29-MD-21230/1434382800/) |
 | [Genentech](https://internscout.org/internships/at/genentech/) | Software Engineer Intern, Robotics Lab Automation | South San Francisco, CA |  | Nov 24 | [Apply](https://go.vansh.nyc/1KV) |

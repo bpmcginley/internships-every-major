@@ -1,9 +1,11 @@
 # Environmental Science and Engineering: Summer 2027 Internships
 
-154 open Summer 2027 environmental science and engineering roles, newest first (all 154). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 324 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+155 open Summer 2027 environmental science and engineering roles, newest first (all 155). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 324 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Innovation, Sustainability, and Social Impact | Los Angeles CA +2 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5/application) |
+| Tepa Companies | Environmental Data Analyst Intern | Denver, CO |  | Dec 18 | [Apply](https://go.vansh.nyc/255) |
 | Arup | Geospatial Digital Consulting Intern | NYC +1 |  | Dec 18 | [Apply](https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2) |
 | [Hershey](https://internscout.org/internships/at/hershey/) | Future Opportunity Intern Environmental Health & Safety - Reese Plant (Summer 2027) | Hershey, PA |  | Dec 18 | [Apply](https://careers.thehersheycompany.com/job/Hershey-Future-Opportunity-Intern-Environmental-Health-&-Safety-Reese-Plant-%28Summer-2027%29-PA-17033/1442458800/) |
 | Resources for the Future | Summer Research Intern - Building a Climate-Related Financial Risk Dashboard | Washington, DC |  | Dec 17 | [Apply](https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US) |
@@ -156,7 +158,6 @@
 | [Verdantas](https://internscout.org/internships/at/verdantas/) | Summer 2027 Environmental Intern | Wilmington DE | \$21.00 - \$22.00 | Dec 4 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Summer-2027-Environmental-Intern_R-101162) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Water Resources Engineering Intern | Owings Mills, MD |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16285/water-resources-engineering-intern/job) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Environmental Scientist Intern | Richmond, VA |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16286/environmental-scientist-intern/job) |
-| [OATEY](https://internscout.org/internships/at/oatey/) | Occupational Safety Intern - Cleveland Manufacturing | Cleveland, OH (Manufacturing) | \$20.00 | Oct 23 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Cleveland-OH-Manufacturing/Occupational-Safety-Intern---Cleveland-Manufacturing_R7198) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Sustainability & Energy Engineering Intern | St. Louis, MO +3 | \$22.00–\$24.00 per hour | Sep 18 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/St-Louis-MO/Sustainability---Energy-Engineering-Intern_R-16761) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

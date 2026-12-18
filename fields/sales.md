@@ -1,9 +1,10 @@
 # Sales: Summer 2027 Internships
 
-116 open Summer 2027 sales roles, newest first (all 116). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 218 sales internships on InternScout](https://internscout.org/internships/sales/)
+116 open Summer 2027 sales roles, newest first (all 116). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 219 sales internships on InternScout](https://internscout.org/internships/sales/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Galderma | Sales Capabilities Data Analyst Intern | Boston, MA |  | Dec 18 | [Apply](https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Sales Application Intern | Kirkland, WA | Paid | Dec 18 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Sales-Application-Intern-WA-98033/1450066333/) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Sales- Summer 2027 Intern | United States |  | Dec 16 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/164238) |
 | [Celestica](https://internscout.org/internships/at/celestica/) | AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence | Ontario, Canada |  | Dec 15 | [Apply](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors) |
@@ -18,7 +19,7 @@
 | [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Business Analytics Intern - Commercial Sales | Phoenix, AZ |  | Dec 8 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=0b98575b-143b-4a47-b337-ee3c7a330e07) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 Management and Sales Intern - Indianapolis | Indianapolis, IN +5 |  | Dec 8 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2619769) |
 | [Arthur J. Gallagher & Co.](https://internscout.org/internships/at/arthur-j-gallagher-co/) | U.S. Internship - Sales - ALL LOCATIONS | Rolling Meadows, Illinois +7 |  | Dec 8 | [Apply](https://jobs.ajg.com/jobs/57704) |
-| [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, Sales Strategy | Seattle, WA | \$25 to \$30 | Dec 7 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14510) |
+| [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, Sales Strategy | Seattle, WA | Paid | Dec 7 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14510) |
 | Iridium Communications | Product Management (Sales & Marketing) Intern | McLean, VA |  | Dec 7 | [Apply](https://go.vansh.nyc/1Uh) |
 | Kawartha Dairy | Sales Analytics Student Intern - Sales Strategy & Business Analytics | Kawartha Lakes, ON, Canada |  | Dec 4 | [Apply](https://kawartha.bamboohr.com/careers/694/) |
 | [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Sales Analytics Intern | Phoenix, AZ |  | Dec 1 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=e5a6d7aa-444c-42e3-bfa9-402bbce503bf) |
@@ -119,7 +120,6 @@
 | TP-ICAP | Liquidnet Equities Sales & Trading Summer Internship | New York | \$34.00 / hour | Dec 15 | [Apply](https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/New-York/Liquidnet-Equities-Sales---Trading-Summer-Internship_R6052) |
 | FedEx Freight | Sales Internship: Summer 2027 | FCC-US/USA/44286-9077/FCC Highlander Pkwy |  | Dec 5 | [Apply](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FCC-USUSA44286-9077FCC-Highlander-Pkwy/Sales-Internship--Summer-2027_RC6199) |
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Sales Excellence Intern | Seattle, Washington | \$26/hr | Dec 5 | [Apply](https://jobs.jobvite.com/mckinstry/job/orn3Afwb/apply) |
-| [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Sales Planning & Operations Intern | Kirkland, WA |  | Oct 20 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Sales-Planning-&-Operations-Intern-WA-98033/1449176633/) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

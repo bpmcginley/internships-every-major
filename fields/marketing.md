@@ -1,13 +1,16 @@
 # Marketing: Summer 2027 Internships
 
-130 open Summer 2027 marketing roles, newest first (all 130). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 355 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+133 open Summer 2027 marketing roles, newest first (all 133). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 365 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Antares Nuclear | Communications Intern - Summer 2027 | DC |  | Dec 18 | [Apply](https://jobs.ashbyhq.com/Antares/7f0f42b2-22f7-40aa-83ed-98a3a50216da/application) |
+| [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Marketing and Communications | Los Angeles CA +1 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/57190e57-9c97-42bc-8787-08e872fb95dd/application) |
+| PODS | Marketing Analytics/Business Intelligence Intern | Clearwater, FL |  | Dec 18 | [Apply](https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=47170823-3853-4c9d-85f1-cd0ec2ff5f5a) |
+| Learfield Amplify | Marketing Data & Analyst Intern | Irvine, CA |  | Dec 18 | [Apply](https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1) |
 | Whisker | Consumer Insights Intern | Auburn Hills, MI |  | Dec 17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) |
 | Prophet | Software Engineer Intern, AI Foundry & Digital Growth | New York, NY |  | Dec 17 | [Apply](https://go.vansh.nyc/244) |
 | [Arcesium](https://internscout.org/internships/at/arcesium/) | Corporate Marketing Intern | New York | \$5,500 | Dec 17 | [Apply](https://job-boards.greenhouse.io/arcesiumllc/jobs/5326014007) |
-| Rocket Companies | Marketing Application Developer Intern | Detroit, MI |  | Dec 17 | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398) |
 | Forterra | 2027 Intern - Growth | Arlington, VA | \$8,000/month | Dec 17 | [Apply](https://ats.rippling.com/forterra/jobs/890061e7-3f20-4b67-9a7c-a795ca1bf3f4) |
 | CSAA Insurance Group | Marketing & Customer Experience Intern | Illinois - Home Teleworkers | \$29.00 | Dec 17 | [Apply](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Illinois---Home-Teleworkers/Marketing---Customer-Experience-Intern_R7990) |
 | [FM Global](https://internscout.org/internships/at/fm-global/) | Marketing and Social Media Internship | Johnston, Rhode Island |  | Dec 17 | [Apply](https://careers.fm.com/jobs/7527) |
@@ -78,7 +81,7 @@
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Marketing Strategy MBA Intern (Summer 2027) | Somerville, MA | \$2,750 | Nov 5 | [Apply](https://careers.formlabs.com/job/8319365/apply/?gh_jid=8319365) |
 | [Peraton](https://internscout.org/internships/at/peraton/) | Social Media & Marketing Analyst Intern | San Diego, CA |  | Nov 5 | [Apply](https://careers-peraton.icims.com/jobs/171546/job?mobile=true&needsRedirect=false) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Nebraska Health Plan) – Summer 2027 (Undergraduate) | NE |  | Nov 4 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040148) |
-| Prologis | IT Customer Experience Technologies Intern | Denver, CO |  | Nov 4 | [Apply](https://go.vansh.nyc/1gs) |
+| [Prologis](https://internscout.org/internships/at/prologis/) | IT Customer Experience Technologies Intern | Denver, CO |  | Nov 4 | [Apply](https://go.vansh.nyc/1gs) |
 | Tria Federal | Growth Operations Intern | Arlington County, Arlington, VA |  | Nov 2 | [Apply](https://triafed.com/jobs/?gh_jid=5470246008) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Enterprise Platform Technical Marketing Engineer Intern | Santa Clara, CA |  | Oct 31 | [Apply](https://go.vansh.nyc/12a) |
 | Tria Federal | Summer Internship Program - Marketing | Arlington, VA |  | Oct 30 | [Apply](https://triafed.com/jobs/?gh_jid=5468400008) |

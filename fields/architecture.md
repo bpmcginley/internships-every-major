@@ -1,6 +1,6 @@
 # Architecture: Summer 2027 Internships
 
-73 open Summer 2027 architecture roles, newest first (all 73). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 145 architecture internships on InternScout](https://internscout.org/internships/architecture/)
+72 open Summer 2027 architecture roles, newest first (all 72). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 143 architecture internships on InternScout](https://internscout.org/internships/architecture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -74,7 +74,6 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Data Architecture - E-commerce | Seattle, WA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7668582146236631349) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Architecture | New York, New York | \$18.07 to \$30.31 | Dec 18 | [Apply](https://jobs.jobvite.com/panynj/job/o9FcBfwl/apply) |
 | [Thornton Tomasetti](https://internscout.org/internships/at/thornton-tomasetti/) | Architectural Intern | New York, NY, USA | \$30 - \$35 hour | Dec 17 | [Apply](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/Architectural-Intern_R7273) |
-| [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Electrical Design Engineer Intern Electrical Architecture | Kirkland, WA |  | Dec 16 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Electrical-Design-Engineer-Intern-Electrical-Architecture-WA-98033/1466532833/) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Landscape Architect Design Intern | Charlotte, NC |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16316/landscape-architect-design-intern/job) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Landscape Architect Intern | Lanham, MD |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16253/landscape-architect-intern/job) |
 

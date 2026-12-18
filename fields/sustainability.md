@@ -1,9 +1,10 @@
 # Sustainability: Summer 2027 Internships
 
-71 open Summer 2027 sustainability roles, newest first (all 71). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 123 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
+72 open Summer 2027 sustainability roles, newest first (all 72). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 125 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Innovation, Sustainability, and Social Impact | Los Angeles CA +2 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5/application) |
 | Resources for the Future | Summer Research Intern - Building a Climate-Related Financial Risk Dashboard | Washington, DC |  | Dec 17 | [Apply](https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US) |
 | [Entergy](https://internscout.org/internships/at/entergy/) | Student, Intern, Capital Projects, Summer 2027 | Rayville, Louisiana |  | Dec 17 | [Apply](https://jobs.entergy.com/job/Rayville-Student%2C-Intern%2C-Capital-Projects%2C-Summer-2027-Loui/1441853600/) |
 | [Entergy](https://internscout.org/internships/at/entergy/) | Student Intern, Project Delivery, Summer 2027 | New Orleans, Louisiana |  | Dec 14 | [Apply](https://jobs.entergy.com/job/New-Orleans-Student-Intern%2C-Project-Delivery%2C-Summer-2027-Loui/1458527700/) |

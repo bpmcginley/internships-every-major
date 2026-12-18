@@ -1,6 +1,6 @@
 # Insurance: Summer 2027 Internships
 
-19 open Summer 2027 insurance roles, newest first (all 19). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 30 insurance internships on InternScout](https://internscout.org/internships/insurance/)
+19 open Summer 2027 insurance roles, newest first (all 19). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 32 insurance internships on InternScout](https://internscout.org/internships/insurance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -13,8 +13,8 @@
 | Jencap | 2027 Summer Insurance Internship - Worcester, MA | Worcester, MA |  | Dec 4 | [Apply](https://job-boards.greenhouse.io/jencapinc/jobs/5317349007) |
 | Jencap | 2027 Summer Insurance Internship - Houston, TX | Houston, TX |  | Dec 4 | [Apply](https://job-boards.greenhouse.io/jencapinc/jobs/5317348007) |
 | Chubb | Insurance Specialist - Internship (Summer 2027) | Johnston, IA |  | Dec 2 | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/37382) |
-| [Conning](https://internscout.org/internships/at/conning/) | Insurance Research Intern (Summer 2027) | Hartford, CT | \$25 per hour | Nov 23 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Research-Intern--Summer-2027-_JR1141) |
-| [Conning](https://internscout.org/internships/at/conning/) | Insurance Solutions Intern (Summer 2027) | Hartford, CT | \$25 per hour | Nov 19 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Solutions-Intern--Summer-2027-_JR1139) |
+| [Conning](https://internscout.org/internships/at/conning/) | Insurance Research Intern (Summer 2027) | Hartford, CT |  | Nov 23 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Research-Intern--Summer-2027-_JR1141) |
+| [Conning](https://internscout.org/internships/at/conning/) | Insurance Solutions Intern (Summer 2027) | Hartford, CT |  | Nov 19 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Solutions-Intern--Summer-2027-_JR1139) |
 | State Farm | Summer 2027 Intern-Property and Casualty Underwriting-Learning Analyst | Bloomington, Illinois +1 | \$24/hour | Nov 12 | [Apply](https://jobs.statefarm.com/jobs/46444) |
 | Revantage Corporate Services | Insurance Technology & AI Analytics Intern | Dallas, TX +1 |  | Oct 28 | [Apply](https://revantage.wd1.myworkdayjobs.com/Revantage/job/Chicago-IL/Insurance-Technology---AI-Analytics-Intern--Summer-2027_JR104539) |
 | [Arthur J. Gallagher & Co.](https://internscout.org/internships/at/arthur-j-gallagher-co/) | U.S. Internship - Actuary - ALL LOCATIONS | Rolling Meadows, Illinois |  | Oct 20 | [Apply](https://jobs.ajg.com/jobs/57700) |

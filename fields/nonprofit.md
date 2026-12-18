@@ -1,9 +1,10 @@
 # Nonprofit: Summer 2027 Internships
 
-17 open Summer 2027 nonprofit roles, newest first (all 17). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 52 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
+19 open Summer 2027 nonprofit roles, newest first (all 19). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 54 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Innovation, Sustainability, and Social Impact | Los Angeles CA +2 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5/application) |
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, Justice, Equity, Diversity & Inclusion - JEDI (Summer 2027) | Atlanta, GA +5 | \$18.40 per hour | Dec 14 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8985982002) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | NC Guardian ad Litem Volunteer Engagement Intern | Wake County Wake, NC +3 | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/NC-Guardian-ad-Litem-Volunteer-Engagement-Intern_JR-129895) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Philanthropy: Bookstore & Book Access | Palo Alto, CA +1 | Paid | Dec 2 | [Apply](https://jobs.lever.co/emersoncollective/1159c957-99bb-4c63-8c29-2d8e9f3c8725/apply) |
@@ -20,6 +21,7 @@
 | Auburn University | Advancement Internship - Fundraising | Auburn, AL | \$14.00/hour | Oct 2 | [Apply](https://jobs.auburn.edu/jobs/10540) |
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Undergraduate Intern, National Security Project | New York, NY | \$20/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8842752002) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Philanthropy Intern (Multiple Locations) | Baltimore, Maryland |  | Sep 14 | [Apply](https://jobs.constellationenergy.com/jobs/138724) |
+| Equitable Holdings | 2027 Summer Intern - Equitable Foundation, Social Impact Team | Charlotte, NC | \$23/hour | Dec 18 | [Apply](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000FD) |
 | North Carolina Network of Grantmakers | Nonprofit Internship Program Summer 2027 | North Carolina | \$5,760 | Dec 17 | [Apply](https://north-carolina-network-of-grantmakers.hiringthing.com/job/1081697/nonprofit-internship-program-summer-2027?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

@@ -1,9 +1,11 @@
 # Communications: Summer 2027 Internships
 
-22 open Summer 2027 communications roles, newest first (all 22). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 77 communications internships on InternScout](https://internscout.org/internships/communications/)
+24 open Summer 2027 communications roles, newest first (all 24). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 82 communications internships on InternScout](https://internscout.org/internships/communications/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Antares Nuclear | Communications Intern - Summer 2027 | DC |  | Dec 18 | [Apply](https://jobs.ashbyhq.com/Antares/7f0f42b2-22f7-40aa-83ed-98a3a50216da/application) |
+| [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Marketing and Communications | Los Angeles CA +1 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/57190e57-9c97-42bc-8787-08e872fb95dd/application) |
 | [L3Harris Technologies](https://internscout.org/internships/at/l3harris-technologies/) | Intern, Communications | Huntsville, AL |  | Dec 17 | [Apply](https://jobs.l3harris.com/job/Huntsville-Intern%2C-Communications-AL-35806/1451657100/) |
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Corporate Communications Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290192004) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | Canadian Banking - Marketing & Communications Internship/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 14 | [Apply](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Marketing-&-Communications-InternshipCo-op-Summer-2027-ON/608956217/) |

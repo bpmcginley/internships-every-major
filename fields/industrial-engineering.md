@@ -1,9 +1,10 @@
 # Industrial Engineering: Summer 2027 Internships
 
-140 open Summer 2027 industrial engineering roles, newest first (all 140). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 325 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
+141 open Summer 2027 industrial engineering roles, newest first (all 141). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 327 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [TJX](https://internscout.org/internships/at/tjx/) | Supply Chain Loss Prevention Internship (Summer 2027) - Worcester, MA | Worcester, MA 01603 | \$24.00 to \$26.00 per hour | Dec 18 | [Apply](https://wd1.myworkdaysite.com/recruiting/tjx/TJX_EXTERNAL/job/Worcester-MA-01603/Supply-Chain-Loss-Prevention-Internship--Summer-2027----Worcester--MA_REQ183140) |
 | [Synopsys](https://internscout.org/internships/at/synopsys/) | Simulation and Analysis Design Intern | Canonsburg, PA |  | Dec 17 | [Apply](https://synopsys.avature.net/careers/JobDetail/20126) |
 | Antares Nuclear | Systems Engineering Intern - Summer 2027 | Los Angeles +1 |  | Dec 17 | [Apply](https://jobs.ashbyhq.com/Antares/08f923d7-9989-4e4e-8e45-81dbfb95e483/application) |
 | Humana | Supply Chain & Business Intelligence Intern | Ohio +1 |  | Dec 17 | [Apply](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906) |
@@ -119,7 +120,6 @@
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Supply Chain Internship - Summer 2027 | United States |  | Aug 28 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119833) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | ISC University Relations Development Program (URDP) - ISC (Supply Chain) - Summer 2027 Intern Phoenix AZ (U.S. Person R… | Phoenix, AZ |  | Aug 27 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119972) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Building Automation Supply Chain Development Program (URDP) - Summer 2027 Intern (US Person Required) | United States |  | Aug 26 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155506) |
-| [Honeywell](https://internscout.org/internships/at/honeywell/) | Manufacturing & Industrial Engineering - Summer 2027 Intern | United States |  | Aug 25 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155584) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Supply Chain – Summer 2027 Intern | United States |  | Aug 25 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155585) |
 | [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Manufacturing Engineering | Los Angeles, CA | \$30–\$40 per hour | Aug 20 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376060008) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - PhD | Seattle, WA |  | Aug 20 | [Apply](https://lifeattiktok.com/search/7675845333947812149) |
@@ -127,6 +127,7 @@
 | [Kairos Power](https://internscout.org/internships/at/kairos-power/) | Mechanical and Manufacturing Engineering Internship - Summer 2027 | Alameda, CA +2 | Paid | Jul 23 | [Apply](https://job-boards.greenhouse.io/kairospower/jobs/6123676004) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Manufacturing Engineer Intern | Atlanta, Georgia, United States +7 | Paid | Jun 11 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007) |
 | [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Supply Chain) | St Petersburg, FL |  | Dec 17, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37507/2027-summer-intern-%28supply-chain%29/job) |
+| [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Advanced Manufacturing Engineer Intern 2 | Kirkland, WA |  | Dec 18 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Advanced-Manufacturing-Engineer-Intern-2-WA-98033/1467979933/) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Logistics Engineering Intern - Summer 2027 | Mechanicsburg, Pennsylvania | \$23 to \$27.50 per hour | Dec 17 | [Apply](https://se.jibeapply.com/jobs/137741) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Logistics Engineering Intern - Summer 2027 | Middletown, Pennsylvania | \$23 to \$27.50 per hour | Dec 17 | [Apply](https://se.jibeapply.com/jobs/137750) |
 | Xcimer | Summer 2027 Internship - Systems Engineering | Quinte West, ON | \$25/hr | Dec 17 | [Apply](https://www.jobleads.com/ca/job/summer-2027-internship-systems-engineering--quinte-west--efdee6e1175f0675e3d60fc274aa08754?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |

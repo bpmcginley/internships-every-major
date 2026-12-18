@@ -1,9 +1,10 @@
 # Aerospace Engineering: Summer 2027 Internships
 
-26 open Summer 2027 aerospace engineering roles, newest first (all 26). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 36 aerospace engineering internships on InternScout](https://internscout.org/internships/aerospace-engineering/)
+27 open Summer 2027 aerospace engineering roles, newest first (all 27). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 37 aerospace engineering internships on InternScout](https://internscout.org/internships/aerospace-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Shield AI](https://internscout.org/internships/at/shield-ai/) | Summer 2027 - Flight Test Engineering Intern - 001 | Dallas, TX, US +1 |  | Dec 18 | [Apply](https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f/application) |
 | [Echodyne](https://internscout.org/internships/at/echodyne/) | Radar Verification & Flight Test Intern | Kirkland, WA |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | 2027 Summer Intern - X-BAT Engineering Avionics - 5923 | Dallas, TX, US +1 |  | Nov 25 | [Apply](https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application) |
 | Astrion | Aerospace Engineering Internship 2027 | Columbia, Maryland | \$30.00 | Nov 18 | [Apply](https://careers.astrion.us/jobs/25746) |

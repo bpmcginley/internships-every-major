@@ -9,8 +9,8 @@
 | [Centric Brands](https://internscout.org/internships/at/centric-brands/) | Design Intern (Kids Apparel) - Summer 2027 Internship Program | New York, NY | \$22/hour | Dec 15 | [Apply](https://careers-centricbrands.icims.com/jobs/24837/design-intern-%28kids-apparel%29---summer-2027-internship-program/job) |
 | Avis Budget Group | Ecommerce Intern | Parsippany-Troy Hills, NJ |  | Dec 15 | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) |
 | [Foot Locker](https://internscout.org/internships/at/foot-locker/) | Technology Intern - Merchandising | NYC +1 |  | Dec 14 | [Apply](https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us) |
-| Sephora | AI Analyst Intern, Merchandising | San Francisco, CA |  | Dec 14 | [Apply](https://go.vansh.nyc/22u) |
-| Sephora | eCommerce Engineering Intern | San Francisco, CA |  | Dec 14 | [Apply](https://go.vansh.nyc/21k) |
+| [Sephora](https://internscout.org/internships/at/sephora/) | AI Analyst Intern, Merchandising | San Francisco, CA |  | Dec 14 | [Apply](https://go.vansh.nyc/22u) |
+| [Sephora](https://internscout.org/internships/at/sephora/) | eCommerce Engineering Intern | San Francisco, CA |  | Dec 14 | [Apply](https://go.vansh.nyc/21k) |
 | [Tiffany & Co.](https://internscout.org/internships/at/tiffany-co/) | Global Retail Client Experience Intern | NYC |  | Dec 14 | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174) |
 | Global Partners | IT Retail Level 2 Support Intern | Newton, MA |  | Dec 14 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | FSQ Intern - Summer 2027 | Wakefield, Nebraska |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39536) |
