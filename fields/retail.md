@@ -1,22 +1,21 @@
 # Retail: Summer 2027 Internships
 
-94 open Summer 2027 retail roles, newest first (all 94). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 154 retail internships on InternScout](https://internscout.org/internships/retail/)
+93 open Summer 2027 retail roles, newest first (all 93). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 154 retail internships on InternScout](https://internscout.org/internships/retail/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Centric Brands](https://internscout.org/internships/at/centric-brands/) | Design Intern (Kids Apparel) - Summer 2027 Internship Program | New York, NY | \$22/hour | Dec 15 | [Apply](https://careers-centricbrands.icims.com/jobs/24837/design-intern-%28kids-apparel%29---summer-2027-internship-program/job) |
 | Avis Budget Group | Ecommerce Intern | Parsippany-Troy Hills, NJ |  | Dec 15 | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) |
+| [Foot Locker](https://internscout.org/internships/at/foot-locker/) | Technology Intern - Merchandising | NYC +1 |  | Dec 14 | [Apply](https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us) |
 | Sephora | AI Analyst Intern, Merchandising | San Francisco, CA |  | Dec 14 | [Apply](https://go.vansh.nyc/22u) |
 | Sephora | eCommerce Engineering Intern | San Francisco, CA |  | Dec 14 | [Apply](https://go.vansh.nyc/21k) |
+| [Tiffany & Co.](https://internscout.org/internships/at/tiffany-co/) | Global Retail Client Experience Intern | NYC |  | Dec 14 | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174) |
 | Global Partners | IT Retail Level 2 Support Intern | Newton, MA |  | Dec 14 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1) |
-| [Foot Locker](https://internscout.org/internships/at/foot-locker/) | Technology, Merchandising - Intern | New York, New York +2 | \$25 to \$28 per hour | Dec 14 | [Apply](https://careers.footlocker.com/jobs/75800) |
-| [Tiffany & Co.](https://internscout.org/internships/at/tiffany-co/) | Internship - Global Retail Client Experience | New York, NY +1 | \$25 per hour | Dec 14 | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | FSQ Intern - Summer 2027 | Wakefield, Nebraska |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39536) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | FSQ Intern - Summer 2027 | Norwalk, Iowa |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39535) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | FSQ Intern - Summer 2027 | Chaska, Minnesota |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39541) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | CI Intern - Summer 2027 | Norwalk, Iowa |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39534) |
 | [Lowes Foods Grocery Stores](https://internscout.org/internships/at/lowes-foods-grocery-stores/) | Data Analytics Intern, Merchandising, Trend Development | Winston-Salem, NC |  | Dec 9 | [Apply](https://go.vansh.nyc/23b) |
-| [Post Holdings](https://internscout.org/internships/at/post-holdings/) | SAP Programming/ABAP Intern - Summer 2027 | Hopkins, Minnesota +1 |  | Dec 9 | [Apply](https://jobs.postholdings.com/jobs/39071) |
 | [Staples](https://internscout.org/internships/at/staples/) | Print & Marketing Services Merchandising Intern - June 2027 | Framingham, MA |  | Dec 2 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Retail Technologies Intern | Atlanta, GA |  | Dec 1 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046) |
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, eCommerce Product Intern | Fort Lauderdale, FL | Paid | Nov 30 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) |

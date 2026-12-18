@@ -1,10 +1,15 @@
 # Engineering: Summer 2027 Internships
 
-366 open Summer 2027 engineering roles, newest first (the 200 newest of 366). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 870 engineering internships on InternScout](https://internscout.org/internships/engineering/)
+365 open Summer 2027 engineering roles, newest first (the 200 newest of 365). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 889 engineering internships on InternScout](https://internscout.org/internships/engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Toshiba America Electronic Components | Servo Engineer Intern | San Jose, CA |  | Dec 17 | [Apply](https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern) |
+| [Extant Aerospace](https://internscout.org/internships/at/extant-aerospace/) | Test Engineer Intern | Melbourne, FL |  | Dec 17 | [Apply](https://extantaero.bamboohr.com/careers/206/) |
+| [Vertiv](https://internscout.org/internships/at/vertiv/) | Test Engineering Intern (Summer 2027) | Huntsville, AL |  | Dec 17 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284957) |
+| Epiroc | Intern - Design Engineer (Summer 2027) | Delhi, IA |  | Dec 17 | [Apply](https://www.careerprofile.epiroc.com/job/Delhi-Intern-Design-Engineer-%28Summer-2027%29-IA-52223/1467469933/) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 Summer Engineering Co-Op - Morrow, GA | Morrow, GA |  | Dec 17 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625171) |
+| [Marmon Holdings](https://internscout.org/internships/at/marmon-holdings/) | Fleet Engineering Intern | Chicago, IL | Paid | Dec 17 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/Fleet-Engineering-Intern_JR0000047571) |
 | Figure AI | Test Automation Intern | San Jose, CA |  | Dec 16 | [Apply](https://go.vansh.nyc/23f) |
 | [Synopsys](https://internscout.org/internships/at/synopsys/) | R&D Engineering Intern | Sunnyvale, CA |  | Dec 16 | [Apply](https://synopsys.avature.net/careers/JobDetail/20028) |
 | Amtrak | System Engineer Intern | Wilmington, DE |  | Dec 16 | [Apply](https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors) |
@@ -13,7 +18,6 @@
 | HUD | GTM Engineer Intern (Summer 2027) | San Francisco +2 | Paid | Dec 16 | [Apply](https://jobs.ashbyhq.com/hud/85307abc-060e-4dd1-9b49-d5e018da2b70/application) |
 | [CoBot](https://internscout.org/internships/at/cobot/) | Test Engineering Intern | Santa Clara +1 | \$20-\$25/hr | Dec 16 | [Apply](https://jobs.ashbyhq.com/cobot/588be72a-87f1-4c61-80df-19d8656113f7/application) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 Summer Engineering Co-Op - Portland, OR | Portland, OR |  | Dec 16 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625175) |
-| [Marmon Holdings](https://internscout.org/internships/at/marmon-holdings/) | Fleet Engineering Intern | Chicago, IL | Paid | Dec 16 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/Fleet-Engineering-Intern_JR0000047571) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 Summer Engineering Co-Op - Richmond, KY | Richmond, KY |  | Dec 16 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625178) |
 | Western Magnetics | Engineering Intern - Summer 2027 | South San Francisco, California |  | Dec 15 | [Apply](https://jobs.ashbyhq.com/westmag/1c62e2e5-5943-49c2-8bf1-031c71d73a54/application) |
 | [Infleqtion](https://internscout.org/internships/at/infleqtion/) | Test Automation Engineer Intern | Louisville, CO |  | Dec 15 | [Apply](https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply) |
@@ -28,7 +32,7 @@
 | Genius Sports | Engineering Intern | NYC |  | Dec 11 | [Apply](https://boards.greenhouse.io/geniussports/jobs/7988854003) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | Maintenance Intern - Summer 2027 | Lenox, Iowa |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39539) |
 | [Post Holdings](https://internscout.org/internships/at/post-holdings/) | Maintenance Intern - Summer 2027 | Chaska, Minnesota |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39540) |
-| Tactile Medical | Integration Engineer Intern | Minneapolis, MN |  | Dec 10 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009) |
+| [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Integration Engineer Intern | Minneapolis, Minnesota +1 | \$24/hr | Dec 10 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009) |
 | [Adobe](https://internscout.org/internships/at/adobe/) | Design Engineer Intern | SF +2 |  | Dec 10 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616) |
 | [RTX](https://internscout.org/internships/at/rtx/) | Networking Research Engineer Intern | Cambridge, MA |  | Dec 10 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Engineer---Summer-2027-Intern_01892546) |
 | [ABB](https://internscout.org/internships/at/abb/) | Computer Engineering Intern | Greenville, SC |  | Dec 10 | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883) |
@@ -40,9 +44,9 @@
 | Forward Networks | Productivity Engineering Intern | Santa Clara, CA |  | Dec 9 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) |
 | Acquired Data Solutions | Test Integration Engineer Intern | Rockville, MD |  | Dec 9 | [Apply](https://acquiredata.bamboohr.com/careers/26/) |
 | Crane Co. | Test Engineer Intern | Lynnwood, WA |  | Dec 9 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024) |
-| [Vertiv](https://internscout.org/internships/at/vertiv/) | Test Engineering Intern (Summer 2027) | Huntsville, AL |  | Dec 9 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20283408) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Audio Electronic Design Engineer Intern | Palo Alto, CA +1 |  | Dec 8 | [Apply](https://www.tesla.com/careers/search/job/291563) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Product Support Engineer Intern - Service Engineering | Palo Alto, CA |  | Dec 8 | [Apply](https://www.tesla.com/careers/search/job/292388) |
+| [OATEY](https://internscout.org/internships/at/oatey/) | Reliability Engineering Intern | Omaha, NE (Manufacturing) |  | Dec 8 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Reliability-Engineering-Intern_R7315) |
 | MerQube | Financial Engineering Intern | NYC +1 |  | Dec 7 | [Apply](https://job-boards.greenhouse.io/merqube/jobs/4734604006) |
 | [Parspec](https://internscout.org/internships/at/parspec/) | Application Engineer Intern | Hybrid - San Mateo, California +2 |  | Dec 7 | [Apply](https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application) |
 | [Ericsson](https://internscout.org/internships/at/ericsson/) | Integration Engineer Intern | Plano, TX |  | Dec 7 | [Apply](https://go.vansh.nyc/1VK) |
@@ -50,12 +54,11 @@
 | Firefly Aerospace | Guidance, Navigation, & Controls (GNC) Intern | Cedar Park, TX |  | Dec 7 | [Apply](https://go.vansh.nyc/1Vp) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer Internship 2027 - Vehicle Validation Engineer | Mount Vernon, WA | \$25.00/hour | Dec 7 | [Apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Vehicle-Validation-Engineer-WA-98273-9671/1464001533/) |
 | [CDM Smith](https://internscout.org/internships/at/cdm-smith/) | Automation Engineering Intern (Summer 2027!) | Atlanta, Georgia | \$42.21 | Dec 7 | [Apply](https://careers.cdmsmith.com/jobs/7905) |
-| [OATEY](https://internscout.org/internships/at/oatey/) | Reliability Engineering Intern | Omaha, NE (Manufacturing) |  | Dec 7 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Reliability-Engineering-Intern_R7315) |
+| [OATEY](https://internscout.org/internships/at/oatey/) | Design Engineering Intern | Shakopee, MN (Manufacturing) | \$20.00 | Dec 5 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Shakopee-MN-Manufacturing/Design-Engineering-Intern_R7272) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA |  | Dec 4 | [Apply](https://www.tesla.com/careers/search/job/292179) |
 | Antares Nuclear | Nuclear Engineering Intern (MS/PhD) - Summer 2027 | Los Angeles +1 |  | Dec 4 | [Apply](https://jobs.ashbyhq.com/Antares/749bf6f3-b376-4a5c-84d6-949691d194f8/application) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Bridge Engineering Intern, Summer 2027 | Louisville, KY |  | Dec 4 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310260) |
 | United Launch Alliance | Weld Engineering Internship - Summer 2027 | Decatur, AL |  | Dec 4 | [Apply](https://jobs.ulalaunch.com/job/Decatur-Weld-Engineering-Internship-Summer-2027-AL-35601/1427397200/) |
-| [OATEY](https://internscout.org/internships/at/oatey/) | Design Engineering Intern | Shakopee, MN (Manufacturing) | \$20.00 | Dec 4 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Shakopee-MN-Manufacturing/Design-Engineering-Intern_R7272) |
 | [Starfish Space](https://internscout.org/internships/at/starfish-space/) | Guidance, Navigation and Control (GNC) Engineering Intern | Tukwila, Washington +1 | \$1,200/week | Dec 3 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/0ec96f1b-710f-4109-b08a-028defb755fe/application) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Launch Engineering Intern | Del Rio, TX |  | Dec 3 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120894) |
 | [Analog Devices](https://internscout.org/internships/at/analog-devices/) | Design Evaluation Engineer Intern - Summer 2027 | Wilmington, MA |  | Dec 3 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern---Summer-2027_R268555) |
@@ -71,7 +74,6 @@
 | [Charter Manufacturing](https://internscout.org/internships/at/charter-manufacturing/) | Controls Engineer Intern (Summer 2027) | Charter Aarrowcast - Shawano, WI |  | Dec 2 | [Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Aarrowcast---Shawano-WI/Controls-Engineer-Intern--Summer-2027-_R08167) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | NSMEM Level 2 Automation & Controls Engineering Intern- Summer 2027 | Memphis, TN |  | Dec 2 | [Apply](https://jobs.nucor.com/job/Memphis-NSMEM-Level-2-Automation-&-Controls-Engineering-Intern-Summer-2027-TN-38109/1455294400/) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Bridge Engineering Intern, Summer 2027 | Baltimore, MD |  | Dec 2 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310254) |
-| [Esri](https://internscout.org/internships/at/esri/) | ArcGIS Product Engineering Intern | Redlands, CA |  | Dec 2 | [Apply](https://go.vansh.nyc/1OV) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Delivery Stream Engineering | Cranberry Township, PA | \$25.40 to \$29.00 per hour | Dec 2 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Delivery-Stream-Engineering-PA-16066/1436990700/) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Engineering Intern Summer 2027 - HSC | Hampton, VA |  | Dec 2 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120814) |
 | [Skyworks](https://internscout.org/internships/at/skyworks/) | Component Engineering Co-op | Irvine, CA |  | Dec 1 | [Apply](https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1454901000/?ats=successfactors) |
@@ -86,16 +88,16 @@
 | [University Corporation for Atmospheric Research](https://internscout.org/internships/at/university-corporation-for-atmospheric-research/) | EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams | Boulder, CO |  | Nov 30 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2) |
 | Diamond Foundry | Engineering Intern | Bay Area, California +2 | Paid | Nov 25 | [Apply](https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a/apply) |
 | [SambaNova](https://internscout.org/internships/at/sambanova/) | DFT Engineer Intern | Austin, TX +1 |  | Nov 25 | [Apply](https://go.vansh.nyc/1JL) |
+| [Verdantas](https://internscout.org/internships/at/verdantas/) | 2027 Engineering Intern | Wilmington DE +1 | Paid | Nov 25 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Summer-2027-Engineering-Intern_R-101159) |
 | [SambaNova](https://internscout.org/internships/at/sambanova/) | Runtime Engineer Intern | Austin, TX |  | Nov 24 | [Apply](https://go.vansh.nyc/1IR) |
 | SambaNova Systems | Runtime Engineer Intern | Austin, TX +1 |  | Nov 24 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270727004) |
 | [Draper](https://internscout.org/internships/at/draper/) | Simulation Engineering Intern | Cambridge, MA |  | Nov 24 | [Apply](https://go.vansh.nyc/1J9) |
-| [Verdantas](https://internscout.org/internships/at/verdantas/) | 2027 Engineering Intern | Wilmington DE +1 | Paid | Nov 24 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Summer-2027-Engineering-Intern_R-101159) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Nuclear Core Design Engineering | Cranberry Township, PA | \$25.40 to \$29.00 per hour | Nov 24 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Nuclear-Core-Design-Engineering-PA-16066/1453379800/) |
 | [Draper](https://internscout.org/internships/at/draper/) | Simulation Engineer Intern | Cambridge, MA |  | Nov 24 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Substation Engineering Intern | Durango, Colorado | \$20.00 | Nov 24 | [Apply](https://careers.trccompanies.com/jobs/30447) |
 | [Legrand](https://internscout.org/internships/at/legrand/) | Certification Engineering Intern | Canonsburg, PA |  | Nov 24 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1978) |
 | Blueprint AI (Mental Health) | Product Engineering Intern | Remote +1 |  | Nov 23 | [Apply](https://go.vansh.nyc/20y) |
-| [Zebra Technologies](https://internscout.org/internships/at/zebra-technologies/) | WWAN Cellular Engineer Intern | Holtsville, NY |  | Nov 23 | [Apply](https://go.vansh.nyc/1GV) |
+| Zebra Technologies | WWAN Cellular Engineer Intern | Holtsville, NY |  | Nov 23 | [Apply](https://go.vansh.nyc/1GV) |
 | [PhysicsX](https://internscout.org/internships/at/physicsx/) | Simulation Engineer Intern – Explicit FEA - Summer 2027 | New York, United States | Paid | Nov 23 | [Apply](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5044995101) |
 | ASRC Federal | Super Intelligence Engineering Intern | Aberdeen Proving Ground, MD |  | Nov 23 | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31988) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | Summer 2027 Site Engineering Intern - Dresden | Morris, Illinois | Paid | Nov 23 | [Apply](https://jobs.constellationenergy.com/jobs/139588) |
@@ -144,7 +146,7 @@
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | June 2027 Co-Op - Component Engineer - 5955 | Seattle, WA, US +2 |  | Nov 11 | [Apply](https://jobs.ashbyhq.com/shield/0591cbb2-aa91-4421-8746-6074b0c7e5e7/application) |
 | [Bask Health](https://internscout.org/internships/at/bask-health/) | Product Engineering Intern | Remote +1 |  | Nov 11 | [Apply](https://go.vansh.nyc/1vy) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | Summer 2027 Fuels Engineering Internship - Warrenville, IL | Warrenville, Illinois | Paid | Nov 11 | [Apply](https://jobs.constellationenergy.com/jobs/138697) |
-| Hitachi | Component Engineering Intern | Pittsburgh, PA |  | Nov 11 | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pittsburgh-Pennsylvania-United-States/Intern---Component-Engineering_R0149585) |
+| [Hitachi](https://internscout.org/internships/at/hitachi/) | Component Engineering Intern | Pittsburgh, PA |  | Nov 11 | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pittsburgh-Pennsylvania-United-States/Intern---Component-Engineering_R0149585) |
 | National Information Solutions Cooperative | Test Automation Intern | Lake Saint Louis, MO |  | Nov 10 | [Apply](https://go.vansh.nyc/1sM) |
 | [Skyworks](https://internscout.org/internships/at/skyworks/) | Product Test Engineer Intern | United States |  | Nov 10 | [Apply](https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1449344500/?ats=successfactors) |
 | [General Dynamics Mission Systems](https://internscout.org/internships/at/general-dynamics-mission-systems/) | Linux Automation Intern, Linux Integration and Test Engineer | San Antonio, TX |  | Nov 10 | [Apply](https://go.vansh.nyc/1qr) |
@@ -178,13 +180,12 @@
 | [Pennsylvania State University](https://internscout.org/internships/at/pennsylvania-state-university/) | Research and Development Engineer Intern | State College, PA |  | Oct 28 | [Apply](https://go.vansh.nyc/Yd) |
 | [Mercor](https://internscout.org/internships/at/mercor/) | Research Engineer Intern, Benchmarking | San Francisco, CA |  | Oct 27 | [Apply](https://go.vansh.nyc/WT) |
 | Cboe Global Markets | Linux Engineer Intern | Chicago, IL +2 |  | Oct 27 | [Apply](https://go.vansh.nyc/W4) |
-| [Waymo](https://internscout.org/internships/at/waymo/) | Sensor Performance Engineer Intern | Mountain View, CA |  | Oct 27 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8319171) |
+| [Waymo](https://internscout.org/internships/at/waymo/) | 2027 Summer Intern, MS/PhD, Sensor Performance Engineer | Mountain View, CA, USA +1 |  | Oct 27 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8319171) |
 | [Mayo Clinic](https://internscout.org/internships/at/mayo-clinic/) | Graduate Engineering Intern - Electronics | Rochester, MN |  | Oct 27 | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/394029) |
 | [Copart](https://internscout.org/internships/at/copart/) | Vulnerability Management Engineering Intern | Dallas, TX |  | Oct 26 | [Apply](https://go.vansh.nyc/SC) |
 | HCSC | Product Engineer Intern | Chicago, IL +1 |  | Oct 26 | [Apply](https://go.vansh.nyc/T7) |
 | [Skydio](https://internscout.org/internships/at/skydio/) | Autonomy Engineer Intern | San Mateo, CA |  | Oct 25 | [Apply](https://go.vansh.nyc/BH) |
-| [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Financial Engineering Intern | Atlanta, GA |  | Oct 23 | [Apply](https://careers-ice.icims.com/jobs/14059/job?mobile=true&needsRedirect=false) |
-| [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Summer Internship Program 2027 - Financial Engineering Intern | Atlanta, Georgia +1 |  | Oct 23 | [Apply](https://ice.jibeapply.com/jobs/14059) |
+| [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Financial Engineering Intern | Atlanta, GA |  | Oct 23 | [Apply](https://ice.jibeapply.com/jobs/14059?icims=1) |
 | [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Summer Internship Program 2027 - Release Engineering Intern | Jacksonville, Florida |  | Oct 23 | [Apply](https://ice.jibeapply.com/jobs/14087) |
 | [Aptiv](https://internscout.org/internships/at/aptiv/) | Engineering Intern | Kanata, Canada +1 |  | Oct 23 | [Apply](https://go.vansh.nyc/i0) |
 | Peak Energy | Systems Integration and Test Engineer Intern | Burlingame, CA |  | Oct 22 | [Apply](https://peakenergy.com/get-in-touch/careers/jobs?job_id=5272567007&gh_jid=5272567007) |
@@ -203,7 +204,6 @@
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Field Test Engineer Intern | Costa Mesa, California, United States +1 | Paid | Oct 19 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5268689007?gh_jid=5268689007) |
 | [Micron Technology](https://internscout.org/internships/at/micron-technology/) | HBM Design Engineer Intern - HBM | Richardson, TX |  | Oct 19 | [Apply](https://go.vansh.nyc/bW) |
 | [TRC Companies](https://internscout.org/internships/at/trc-companies/) | Substation Engineering Intern | Liverpool, New York | \$20.00 | Oct 19 | [Apply](https://careers.trccompanies.com/jobs/27127) |
-| Badger Meter | Systems Integration Engineer Intern | Milwaukee, WI |  | Oct 19 | [Apply](https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Systems-Integration---Engineering-Intern_4641) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

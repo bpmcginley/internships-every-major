@@ -1,6 +1,6 @@
 # Chemistry: Summer 2027 Internships
 
-20 open Summer 2027 chemistry roles, newest first (all 20). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 26 chemistry internships on InternScout](https://internscout.org/internships/chemistry/)
+21 open Summer 2027 chemistry roles, newest first (all 21). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 27 chemistry internships on InternScout](https://internscout.org/internships/chemistry/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -20,7 +20,8 @@
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Lab Chemist Intern - Summer 2027 | Clive, UT |  | Oct 1 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166596) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Chemist Intern IS \| Summer 2027 | Sumter, SC |  | Sep 21 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/165145) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Quantum and Chemistry Research Intern - Quantum and AI for Chemistry | Toronto, ON, Canada |  | Sep 16 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997) |
-| [Hormel Foods](https://internscout.org/internships/at/hormel-foods/) | R&D Chemistry Laboratory Intern (Austin MN) - Summer 2027 - Campus Recruiting | Austin, MN |  | Sep 8 | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35724) |
+| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Chemistry/Chemical Biology | San Diego, CA |  | Dec 17 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/San-Diego-CA/Summer-Intern-2027--Chemistry-Chemical-Biology_REQ-32001) |
+| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Medicinal Chemistry | San Diego, CA |  | Dec 17 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/San-Diego-CA/Summer-Intern-2027--Medicinal-Chemistry_REQ-32000) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Process Chemistry, MSAT - PhD | Boston, MA |  | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-Intern-2027--Process-Chemistry--MSAT---PhD_REQ-31313) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Process Chemistry - San Diego | San Diego, CA |  | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/San-Diego-CA/Summer-Intern-2027--Process-Chemistry---San-Diego_REQ-31307) |
 | [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Bioanalytical Sciences | San Rafael, California | \$24/hr | Dec 11 | [Apply](https://jobs.jobvite.com/biomarin/job/o8g8AfwQ/apply) |

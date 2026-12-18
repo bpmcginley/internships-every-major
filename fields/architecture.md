@@ -1,15 +1,16 @@
 # Architecture: Summer 2027 Internships
 
-61 open Summer 2027 architecture roles, newest first (all 61). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 133 architecture internships on InternScout](https://internscout.org/internships/architecture/)
+61 open Summer 2027 architecture roles, newest first (all 61). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 135 architecture internships on InternScout](https://internscout.org/internships/architecture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Engineering and Architecture) | Cedar Rapids, Iowa +5 | \$36464 - \$73333 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897153900) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Architecture Student - Summer 2027 | Regina, SK, Canada +1 |  | Dec 16 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009384) |
 | [Marvell](https://internscout.org/internships/at/marvell/) | Switch Architecture Intern | Santa Clara, CA |  | Dec 15 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422) |
+| [Woolpert](https://internscout.org/internships/at/woolpert/) | Urban Planning & Design Intern (Summer 2027) | Cincinnati, OH |  | Dec 11 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4507306009) |
 | [Etched](https://internscout.org/internships/at/etched/) | Datapath Architecture Intern | San Jose, CA |  | Dec 10 | [Apply](https://jobs.ashbyhq.com/etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187/application?embed=true) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Systems Architecture Engineer Intern - LV Architecture | Palo Alto, CA |  | Dec 8 | [Apply](https://www.tesla.com/careers/search/job/291573) |
 | [Kimley-Horn](https://internscout.org/internships/at/kimley-horn/) | Landscape Architecture Intern | San Jose, California | \$31.00/hr | Dec 8 | [Apply](https://careers.kimley-horn.com/jobs/32045) |
-| [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Engineering and Architecture) | Cedar Rapids, Iowa +5 | \$35749 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895494100) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architecture Intern | Salt Lake City, Utah |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/8218) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architecture Intern | Jacksonville, Florida |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/8171) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Architecture Intern | Charlotte, North Carolina |  | Dec 7 | [Apply](https://careers.haskell.com/jobs/8172) |
@@ -60,9 +61,8 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture | Seattle, WA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7667934792727906565) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Data Architecture - E-commerce | Seattle, WA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7668582146236631349) |
 | [Thornton Tomasetti](https://internscout.org/internships/at/thornton-tomasetti/) | Architectural Intern | New York, NY, USA | \$30 - \$35 hour | Dec 17 | [Apply](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/Architectural-Intern_R7273) |
-| Toltz, King, Duvall, Anderson, and Associates Inc | 2027 Summer Intern - Architecture | Bloomington, MN | Paid | Dec 16 | [Apply](https://www.monster.com/job-openings/2027-summer-intern-architecture-bloomington-mn--95b0020d-2b55-4d8c-a41b-320671f52cab?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Electrical Design Engineer Intern Electrical Architecture | Kirkland, WA |  | Dec 16 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Electrical-Design-Engineer-Intern-Electrical-Architecture-WA-98033/1466532833/) |
-| [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Architecture | New York, New York | \$18.07 to \$30.31 | Dec 11 | [Apply](https://jobs.jobvite.com/panynj/job/o9FcBfwl/apply) |
+| [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Architecture | New York, New York | \$18.07 to \$30.31 | Dec 11 | [Apply](https://jobs.jobvite.com/panynj/job/oeacBfwV/apply) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Landscape Architect Design Intern | Charlotte, NC |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16316/landscape-architect-design-intern/job) |
 | [Dewberry](https://internscout.org/internships/at/dewberry/) | Landscape Architect Intern | Lanham, MD |  | Dec 3 | [Apply](https://careers-dewberry.icims.com/jobs/16253/landscape-architect-intern/job) |
 

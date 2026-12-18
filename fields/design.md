@@ -1,6 +1,6 @@
 # Design: Summer 2027 Internships
 
-42 open Summer 2027 design roles, newest first (all 42). **Updated December 17, 2026.** [Back to every major](../README.md) · [See all 103 design internships on InternScout](https://internscout.org/internships/design/)
+46 open Summer 2027 design roles, newest first (all 46). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 106 design internships on InternScout](https://internscout.org/internships/design/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -17,8 +17,8 @@
 | [Kentucky Farm Bureau](https://internscout.org/internships/at/kentucky-farm-bureau/) | Graphic Design Intern | Louisville, KY | \$15.00 per hour | Dec 8 | [Apply](https://careers-kyfb.icims.com/jobs/2478/graphic-design-intern/job) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Interior Design Intern | Oklahoma City, Oklahoma |  | Dec 7 | [Apply](https://careers.haskell.com/jobs/8209) |
 | [Haskell](https://internscout.org/internships/at/haskell/) | Summer 2027 Interior Design Intern | Jacksonville, Florida |  | Dec 7 | [Apply](https://haskell.jibeapply.com/jobs/8207) |
-| [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, Interior Design (HAL) | Seattle, WA | \$25 to \$30 | Dec 3 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14462) |
 | [Hyundai Motor Company](https://internscout.org/internships/at/hyundai-motor-company/) | UX Prototype Intern | Irvine, CA |  | Dec 2 | [Apply](https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-%28Internship-Summer-2027%29-CA-92618/1455403700/?ats=successfactors) |
+| [Esri](https://internscout.org/internships/at/esri/) | Product Design Internship | Redlands, CA | Paid | Dec 2 | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5313525007) |
 | [Microsoft](https://internscout.org/internships/at/microsoft/) | UX Engineer Intern | Redmond, WA |  | Dec 1 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557078228) |
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, UX Design | Fort Lauderdale, FL | Paid | Nov 30 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14447) |
 | [Blizzard Entertainment](https://internscout.org/internships/at/blizzard-entertainment/) | Tech Art Intern | Irvine, CA |  | Nov 24 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Tech-Art_R028383) |
@@ -33,16 +33,20 @@
 | [Zoox](https://internscout.org/internships/at/zoox/) | Service Designer Intern \[Summer 2027\] | Foster City, CA |  | Nov 12 | [Apply](https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a/apply) |
 | Systems Planning and Analysis | UI/UX Software Intern | Alexandria, VA +1 |  | Nov 11 | [Apply](https://go.vansh.nyc/1xp) |
 | [Riot Games](https://internscout.org/internships/at/riot-games/) | Technical Game Design Intern - League of Legends and Teamfight Tactics | LA |  | Nov 11 | [Apply](https://www.riotgames.com/en/work-with-us/job/8356525?gh_jid=8356525) |
-| Notion | Product Design Intern (Summer 2027) | New York, New York +1 | \$57/hr | Nov 10 | [Apply](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9/application) |
+| [Notion](https://internscout.org/internships/at/notion/) | Product Design Intern (Summer 2027) | New York, New York +1 | \$57/hr | Nov 10 | [Apply](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9/application) |
 | [Addepar](https://internscout.org/internships/at/addepar/) | Product Design Intern - Summer 2027 | New York, NY | \$39 per hour | Nov 10 | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8927595002) |
 | [Tinder](https://internscout.org/internships/at/tinder/) | User Experience Research Intern | Los Angeles, California |  | Nov 6 | [Apply](https://jobs.lever.co/matchgroup/e2747122-5e35-4230-9d54-8d274dd0a713/apply) |
+| [Esri](https://internscout.org/internships/at/esri/) | UX Design Internship | Redlands, CA | Paid | Nov 5 | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5286385007) |
+| [Esri](https://internscout.org/internships/at/esri/) | UX Researcher Internship | Redlands, CA | Paid | Nov 5 | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5286365007) |
 | Figma | PhD Intern - Software Engineer - Interaction Design | SF +1 |  | Nov 4 | [Apply](https://boards.greenhouse.io/figma/jobs/6241542004) |
-| [Systems Planning and Analysis (SPA)](https://internscout.org/internships/at/systems-planning-and-analysis-spa/) | UI/UX Software Intern - Summer 2027 | Perry, Utah |  | Oct 28 | [Apply](https://spa.jibeapply.com/jobs/23699) |
+| Systems Planning and Analysis (SPA) | UI/UX Software Intern - Summer 2027 | Perry, Utah |  | Oct 28 | [Apply](https://spa.jibeapply.com/jobs/23699) |
 | HP IQ | Product Design Engineering Intern | SF |  | Oct 27 | [Apply](https://job-boards.greenhouse.io/hpiq/jobs/6141235004) |
 | [Skydio](https://internscout.org/internships/at/skydio/) | Product Design Engineer Intern | San Mateo, CA |  | Oct 25 | [Apply](https://go.vansh.nyc/BB) |
 | [Texas Instruments](https://internscout.org/internships/at/texas-instruments/) | Graphic Design Intern - Summer 2027 | Urbandale, IA | \$23.00 per hour | Oct 22 | [Apply](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253721) |
 | Patreon | Product Design Intern - Summer 2027 | New York +4 | Paid | Oct 20 | [Apply](https://jobs.ashbyhq.com/patreon/b492a008-4218-4ec8-91dc-0fb512027849/application) |
+| Udig | Design Intern | Nashville, TN +1 | Paid | Sep 22 | [Apply](https://udig.com/careers/job-listing/?gh_jid=7999446003) |
 | [Google](https://internscout.org/internships/at/google/) | User Experience Engineer Intern - PhD - Summer 2027 | Palo Alto, CA +24 |  | Sep 14 | [Apply](https://www.google.com/about/careers/applications/jobs/results/117572151191446214) |
+| Workshop | Product Design Intern (Summer 2027) | Omaha, Nebraska, United States |  | Sep 14 | [Apply](https://job-boards.greenhouse.io/workshop/jobs/5237950007) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Graphic Design & Creative Media Intern (Baltimore, MD) | Baltimore, Maryland |  | Sep 12 | [Apply](https://jobs.constellationenergy.com/jobs/138723) |
 | [Cvent](https://internscout.org/internships/at/cvent/) | Product Design Intern (Summer 2027) | Tysons Corner, Virginia | \$36.00 per hour | Aug 31 | [Apply](https://careers.cvent.com/jobs/10764) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | 2027 Summer Internship: Industrial Designer | Denton, TX |  | Nov 4 | [Apply](https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Industrial-Designer-TX-76205-7864/1454438233/) |
