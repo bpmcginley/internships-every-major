@@ -1,9 +1,12 @@
 # Civil Engineering: Summer 2027 Internships
 
-276 open Summer 2027 civil engineering roles, newest first (the 200 newest of 276). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 555 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
+279 open Summer 2027 civil engineering roles, newest first (the 200 newest of 279). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 557 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Stantec](https://internscout.org/internships/at/stantec/) | Structural Engineering Student - Summer 2027 | Fredericton, NB, Canada +2 |  | Dec 18 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009230) |
+| [WSP](https://internscout.org/internships/at/wsp/) | Co-op Student, Structural Engineering (Mining) - Summer 2027 - 4 to 8 Months | Thunder Bay, ON, Canada |  | Dec 18 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100900) |
+| [WSP](https://internscout.org/internships/at/wsp/) | Civil Engineering Student - Summer 2027 | Winnipeg, MB, Canada |  | Dec 18 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100535) |
 | Perry Homes | 2027 Summer Construction Management Internship - Jacksonville, Florida | Jacksonville, Florida |  | Dec 17 | [Apply](https://apply.workable.com/j/FDAB63789A/apply) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Intern, Geotechnical Engineering - Summer 2027 - 4 Months | Ottawa, ON, Canada |  | Dec 17 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100587) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Co-op Student, Structural Engineering - Summer 2027 - 4 Months | Ottawa, ON, Canada |  | Dec 17 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100679) |
@@ -201,9 +204,6 @@
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Geotechnical Engineering (Summer 2027) | Irvine, California, United States |  | Sep 9 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4382663009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Bellevue, WA |  | Sep 9 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4382581009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - Geotechnical Engineering (Summer 2027) | Jacksonville, Florida, United States |  | Sep 9 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4375393009) |
-| [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Charlotte, NC |  | Sep 9 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4332727009) |
-| Ruekert & Mielke | Civil Engineering Student Intern (Summer 2027) | Madison, Wisconsin |  | Sep 9 | [Apply](https://ruekertmielke.bamboohr.com/careers/314) |
-| [Dewberry](https://internscout.org/internships/at/dewberry/) | Transportation Engineering Intern | Rancho Cordova, CA | \$18.75/hour | Sep 9 | [Apply](https://careers-dewberry.icims.com/jobs/16345/transportation-engineering-intern/job) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

@@ -1,6 +1,6 @@
 # Marketing: Summer 2027 Internships
 
-130 open Summer 2027 marketing roles, newest first (all 130). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 356 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+130 open Summer 2027 marketing roles, newest first (all 130). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 355 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

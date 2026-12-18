@@ -1,6 +1,6 @@
 # Physics: Summer 2027 Internships
 
-31 open Summer 2027 physics roles, newest first (all 31). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 81 physics internships on InternScout](https://internscout.org/internships/physics/)
+28 open Summer 2027 physics roles, newest first (all 28). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 79 physics internships on InternScout](https://internscout.org/internships/physics/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -14,15 +14,12 @@
 | [ASML](https://internscout.org/internships/at/asml/) | Optical Sensor Researcher Intern | Wilton, CT |  | Dec 9 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Sensor-Researcher_J-00358394) |
 | [Booz Allen](https://internscout.org/internships/at/booz-allen/) | Quantum Computing Research Intern - University | Washington, DC |  | Dec 7 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0254832) |
 | [Applied Materials](https://internscout.org/internships/at/applied-materials/) | Systems Engineering Intern - Optics | Santa Clara, CA |  | Dec 4 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526) |
-| [Corning](https://internscout.org/internships/at/corning/) | Optical Design Intern - Summer 2027 | Fairport, NY | \$1,635.00 - \$3,185.00 | Dec 3 | [Apply](https://corningjobs.corning.com/job/Fairport-Optical-Design-Intern-Summer-2027-NY-14450/1437588500/) |
-| [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Optical Engineer Intern | Boulder, Colorado, United States +3 | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) |
+| [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Optical Engineer Intern | Boulder, Colorado, United States +3 |  | Dec 1 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) |
 | [Corning](https://internscout.org/internships/at/corning/) | R&D Intern, Glass Development & Optical Fiber Technologies - Summer 2027 | Corning, NY | \$1,635.00 - \$3,185.00 | Nov 26 | [Apply](https://corningjobs.corning.com/job/Corning-R&D-Intern%2C-Glass-Development-&-Optical-Fiber-Technologies-Summer-2027-NY-14831/1453977400/) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Photonics Circuit Simulation Intern – Summer 2027 | Mountain View, CA |  | Nov 18 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479849008?gh_jid=5479849008) |
+| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Photonics Circuit Simulation Intern | Mountain View, CA |  | Nov 18 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479849008) |
 | [ASML](https://internscout.org/internships/at/asml/) | Optical Engineering Intern - Non Product Metrology | San Diego, CA |  | Nov 17 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Optical-Engineering--Non-Product-Metrology_J-00355369) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Optical Packaging Integration Internship – Summer 2027 | Mountain View, CA |  | Nov 16 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5478834008?gh_jid=5478834008) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Photonics Layout Intern - Summer 2027 | Boston, MA |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479611008?gh_jid=5479611008) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Photonics Engineer Intern - Summer 2027 | Boston, MA |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479605008?gh_jid=5479605008) |
-| [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Optical Payload Engineer Intern | Costa Mesa, California, United States | Paid | Nov 10 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5291546007?gh_jid=5291546007) |
+| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Optical Packaging Integration Intern | Mountain View, CA |  | Nov 16 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5478834008) |
+| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Photonics Layout Intern | Boston, MA |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479611008) |
 | [Booz Allen Hamilton](https://internscout.org/internships/at/booz-allen/) | Quantum Computing Research Intern | Washington, DC |  | Nov 10 | [Apply](https://go.vansh.nyc/1qt) |
 | [Keysight Technologies](https://internscout.org/internships/at/keysight-technologies/) | Intern - Optics Customer Success | Sacramento, California +3 | \$37.10 | Nov 10 | [Apply](https://jobs.keysight.com/jobs/55188) |
 | Metalenz | Optical Metrology Intern Summer 2027 | Boston, MA +1 | \$5,500 - \$8,500 per month | Nov 5 | [Apply](https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4/application) |

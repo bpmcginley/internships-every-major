@@ -1,6 +1,6 @@
 # Industrial Engineering: Summer 2027 Internships
 
-144 open Summer 2027 industrial engineering roles, newest first (all 144). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 326 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
+140 open Summer 2027 industrial engineering roles, newest first (all 140). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 325 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -14,11 +14,9 @@
 | Epiroc | Intern - Manufacturing Engineer (Summer 2027) | Dexter, MI | \$20.00 | Dec 15 | [Apply](https://www.careerprofile.epiroc.com/job/Dexter-Intern-Manufacturing-Engineer-%28Summer-2027%29-MI-48103/1466532233/) |
 | [Xcimer Energy](https://internscout.org/internships/at/xcimer-energy/) | Summer 2027 Internship - Systems Engineering | Denver, CO |  | Dec 14 | [Apply](https://jobs.lever.co/xcimer/90cbe0ea-243b-452a-b132-5806fdcf0e84/apply) |
 | [MSA Safety](https://internscout.org/internships/at/msa-safety/) | Industrial Engineering Co-Op Summer 2027 | Cranberry Township, Pennsylvania |  | Dec 14 | [Apply](https://careers.msasafety.com/jobs/11509) |
-| [Paccar](https://internscout.org/internships/at/paccar/) | Manufacturing Engineering Data Analytics Intern Summer 2027 | Columbus, MS |  | Dec 12 | [Apply](https://jobs.paccar.com/job/Columbus-Manufacturing-Engineering-Data-Analytics-Intern-Summer-2027-MS-39701/1457286233/) |
 | [Reyes Beverage Group](https://internscout.org/internships/at/reyes-beverage-group/) | Continuous Improvement Manufacturing Internship | DOWNEY, California | Paid | Dec 11 | [Apply](https://jobportal.reyesbeveragegroup.com/jobs/44688) |
 | [Reyes Coca-Cola](https://internscout.org/internships/at/reyes-coca-cola/) | Continuous Improvement Manufacturing Internship | DOWNEY, California | Paid | Dec 11 | [Apply](https://jobportal.reyescocacola.com/jobs/44688) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 Summer College Intern - Supply Chain Management | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-SUPPLY-CHAIN-MANAGEMENT-Miss/1430057300/) |
-| Lexington Medical | Manufacturing Engineering Intern | Bedford, MA | Paid | Dec 10 | [Apply](https://job-boards.greenhouse.io/lexingtonmedical/jobs/5507864008) |
 | [Menasha Corporation](https://internscout.org/internships/at/menasha-corporation/) | Continuous Improvement Intern | Lakeville, Minnesota |  | Dec 10 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Lakeville-Minnesota/Continuous-Improvement-Intern_R16576) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Supply Chain - Summer 2027 | Phoenix, AZ |  | Dec 9 | [Apply](https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Supply Chain - Summer 2027 | Newark, CA |  | Dec 9 | [Apply](https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007) |
@@ -59,12 +57,9 @@
 | [Reliable Robotics](https://internscout.org/internships/at/reliable-robotics/) | Manufacturing Engineering Intern (Summer 2027) | Mountain View, CA +1 |  | Nov 13 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/1085bdf8-f023-4cf6-90ed-93a2f4f6ded8/application) |
 | GE Aerospace | Digital Systems Engineering Intern | Bohemia, NY |  | Nov 13 | [Apply](https://go.vansh.nyc/1RK) |
 | [General Dynamics Mission Systems, Inc.](https://internscout.org/internships/at/general-dynamics-mission-systems/) | Software/Systems Engineering Intern | Middletown, RI |  | Nov 12 | [Apply](https://go.vansh.nyc/1xR) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Supply Chain Internship - Summer 2027 | Mountain View, CA |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5475089008?gh_jid=5475089008) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Systems Engineering, Intern Summer 2027 | Mountain View, CA |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473822008?gh_jid=5473822008) |
 | [GlobalFoundries](https://internscout.org/internships/at/globalfoundries/) | Systems Engineering Intern | Richardson, TX |  | Nov 10 | [Apply](https://go.vansh.nyc/1RB) |
 | [MSA Safety](https://internscout.org/internships/at/msa-safety/) | Industrial Engineering Co-Op/Intern Summer 2027 - Murrysville | Murrysville, Pennsylvania |  | Nov 9 | [Apply](https://careers.msasafety.com/jobs/10391) |
 | Enovation Controls | Manufacturing Engineering Test Intern | Tulsa, OK |  | Nov 6 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648371) |
-| Lumbermen's | Industrial Engineer Internship | Byron Center, MI | Paid | Nov 5 | [Apply](https://job-boards.greenhouse.io/lumbermens/jobs/5474347008) |
 | Ingredion | Global Supply Chain Data Science Intern | Westchester, IL |  | Nov 3 | [Apply](https://go.vansh.nyc/1do) |
 | [Stratolaunch](https://internscout.org/internships/at/stratolaunch/) | Manufacturing Engineering Intern Summer 2027 | Mojave, California, United States | \$33.00/hr | Oct 30 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5467828008) |
 | [Hunt Oil Company](https://internscout.org/internships/at/hunt-oil-company/) | Supply Chain Intern - Summer 2027 | Dallas, TX |  | Oct 30 | [Apply](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1102) |
@@ -144,6 +139,7 @@
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Summer 2027 Supply Chain Planning Co-Op | Red Oak, Texas | \$23.00-\$29.50 per hour | Dec 4 | [Apply](https://se.jibeapply.com/jobs/140828) |
 | Capital Power | Supply Chain Summer Student | Edmonton, AB | \$36.18 | Nov 21 | [Apply](https://capitalpower.wd10.myworkdayjobs.com/External/job/Edmonton-AB/Supply-Chain-Summer-Student_JR807179) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Summer 2027 Industrial Engineering Co-Op | Red Oak, Texas | \$23.00-\$29.50 per hour | Nov 13 | [Apply](https://se.jibeapply.com/jobs/140830) |
+| [Paccar](https://internscout.org/internships/at/paccar/) | Manufacturing Engineering Data Analytics Intern Summer 2027 | Columbus, MS |  | Nov 13 | [Apply](https://jobs.paccar.com/job/Columbus-Manufacturing-Engineering-Data-Analytics-Intern-Summer-2027-MS-39701/1457286233/) |
 | [SRC, Inc](https://internscout.org/internships/at/src-inc/) | Manufacturing Engineering (Intern - Summer 2027) | Syracuse, New York | \$22.00 to \$26.00/hour | Nov 10 | [Apply](https://jobs.jobvite.com/src-inc/job/oYs3AfwN/apply) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Summer 2027 Continuous Improvement Intern | Fairfield, Ohio | \$23.00-\$35.50 per hour | Nov 3 | [Apply](https://se.jibeapply.com/jobs/140468) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Logistics Quality Engineering Intern - Summer 2027 | Mechanicsburg, Pennsylvania | \$23 to \$27.50 per hour | Oct 31 | [Apply](https://se.jibeapply.com/jobs/138177) |

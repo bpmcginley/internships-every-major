@@ -1,9 +1,10 @@
 # Law and Legal: Summer 2027 Internships
 
-82 open Summer 2027 law and legal roles, newest first (all 82). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 149 law and legal internships on InternScout](https://internscout.org/internships/law/)
+83 open Summer 2027 law and legal roles, newest first (all 83). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 150 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys | Summer Law Interns (Student Volunteer) | Dallas, Texas +2 |  | Dec 18 | [Apply](https://www.usajobs.gov:443/job/897258000) |
 | [The State Bar of California](https://internscout.org/internships/at/the-state-bar-of-california/) | Tech Internship in the Office of Chief Trial Counsel | Los Angeles, CA +1 |  | Dec 18 | [Apply](https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21155) |
 | Department of Energy Headquarters | Law Clerk | Washington, District of Columbia | \$85447 - \$111087 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897161800) |
 | Federal Energy Regulatory Commission | Student Trainee (Legal) | Washington, District of Columbia | \$70623 - \$91815 Per Year | Dec 16 | [Apply](https://www.usajobs.gov:443/job/896723900) |

@@ -1,9 +1,10 @@
 # Environmental Science and Engineering: Summer 2027 Internships
 
-153 open Summer 2027 environmental science and engineering roles, newest first (all 153). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 323 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+154 open Summer 2027 environmental science and engineering roles, newest first (all 154). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 324 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Arup | Geospatial Digital Consulting Intern | NYC +1 |  | Dec 18 | [Apply](https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2) |
 | [Hershey](https://internscout.org/internships/at/hershey/) | Future Opportunity Intern Environmental Health & Safety - Reese Plant (Summer 2027) | Hershey, PA |  | Dec 18 | [Apply](https://careers.thehersheycompany.com/job/Hershey-Future-Opportunity-Intern-Environmental-Health-&-Safety-Reese-Plant-%28Summer-2027%29-PA-17033/1442458800/) |
 | Resources for the Future | Summer Research Intern - Building a Climate-Related Financial Risk Dashboard | Washington, DC |  | Dec 17 | [Apply](https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US) |
 | Allegiant Air | Intern, Safety and Security - Summer 2027 | Las Vegas, NV |  | Dec 16 | [Apply](https://jobs.lever.co/allegiantair/e3de3667-7288-46b2-b004-f4777f75f6de/apply) |

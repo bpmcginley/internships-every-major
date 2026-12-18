@@ -1,6 +1,6 @@
 # Hospitality: Summer 2027 Internships
 
-65 open Summer 2027 hospitality roles, newest first (all 65). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 89 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
+64 open Summer 2027 hospitality roles, newest first (all 64). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 89 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -8,7 +8,6 @@
 | Mary Free Bed Rehabilitation Hospital | Foundation Events Intern - Summer 2027 Semester | Grand Rapids, MI | \$18/hour | Dec 14 | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Grand-Rapids-MI/Foundation-Events-Intern---Summer-2027-Semester_JB103637) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Public Science Events Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Public-Science-Events-Intern_JR-129666) |
 | [Sphere Entertainment Co.](https://internscout.org/internships/at/sphere-entertainment-co/) | Guest Services - Summer 2027 Student Associate | Las Vegas, NV | \$22.50 | Dec 1 | [Apply](https://www.sphereentertainmentco.com/job/5312270007?gh_jid=5312270007) |
-| [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Biomechanics | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Biomechanics-MD-21230/1434382000/) |
 | Royal Caribbean Group | Intern, Deployment Strategy (Summer 2027) | Miami, FL |  | Nov 25 | [Apply](https://jobs.royalcaribbeangroup.com/job/Miami-Intern%2C-Deployment-Strategy-%28Summer-2027%29-FL-33132/1453773400/) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Product Line Management | Baltimore, MD | \$23 per hour | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Product-Line-Management-MD-21230/1434387800/) |
 | [Windstar Cruises](https://internscout.org/internships/at/windstar-cruises/) | Summer 2027 Culinary Internships - Grand Canyon South Rim | GRAND CANYON, Arizona | \$16.05 per hour | Nov 6 | [Apply](https://www.xanterrajobs.com/jobs/40113) |
