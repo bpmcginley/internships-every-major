@@ -1,6 +1,6 @@
 # Physics: Summer 2027 Internships
 
-30 open Summer 2027 physics roles, newest first (all 30). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 80 physics internships on InternScout](https://internscout.org/internships/physics/)
+29 open Summer 2027 physics roles, newest first (all 29). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 80 physics internships on InternScout](https://internscout.org/internships/physics/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -21,7 +21,6 @@
 | [ASML](https://internscout.org/internships/at/asml/) | Optical Engineering Intern - Non Product Metrology | San Diego, CA |  | Nov 17 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Optical-Engineering--Non-Product-Metrology_J-00355369) |
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Optical Packaging Integration Intern | Mountain View, CA |  | Nov 16 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5478834008) |
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Photonics Layout Intern | Boston, MA |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479611008) |
-| [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Optical Payload Engineer Intern | Costa Mesa, California, United States | Paid | Nov 10 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5291546007?gh_jid=5291546007) |
 | [Booz Allen Hamilton](https://internscout.org/internships/at/booz-allen/) | Quantum Computing Research Intern | Washington, DC |  | Nov 10 | [Apply](https://go.vansh.nyc/1qt) |
 | [Keysight Technologies](https://internscout.org/internships/at/keysight-technologies/) | Intern - Optics Customer Success | Sacramento, California +3 | \$37.10 | Nov 10 | [Apply](https://jobs.keysight.com/jobs/55188) |
 | Metalenz | Optical Metrology Intern Summer 2027 | Boston, MA +1 | \$5,500 - \$8,500 per month | Nov 5 | [Apply](https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4/application) |

@@ -1,11 +1,12 @@
 # Data Science and Analytics: Summer 2027 Internships
 
-671 open Summer 2027 data science and analytics roles, newest first (the 200 newest of 671). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 1,051 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
+670 open Summer 2027 data science and analytics roles, newest first (the 200 newest of 670). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 1,051 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | Roblox | Analytics Data Product Intern | San Mateo, CA |  | Dec 18 | [Apply](https://go.vansh.nyc/247) |
 | Dominion Energy | Data Platform Engineer Intern | Richmond, VA |  | Dec 17 | [Apply](https://go.vansh.nyc/245) |
+| [Paccar](https://internscout.org/internships/at/paccar/) | Data Analyst Intern | McKinney, TX +1 |  | Dec 17 | [Apply](https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors) |
 | NinjaHoldings | Data Science Intern | Chicago, IL |  | Dec 17 | [Apply](https://ninjaholdings.breezy.hr/p/85be8c78a2ba/apply) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Cybersecurity Data Engineering & AI/Analytics Intern | Charlotte, NC |  | Dec 17 | [Apply](https://go.vansh.nyc/23Z) |
 | University of Phoenix | Data Engineer Intern | Remote +1 |  | Dec 17 | [Apply](https://uop.avature.net/careers/JobDetail/26122) |
@@ -13,7 +14,6 @@
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | AI & Data Scientist Intern | Toronto, ON, Canada |  | Dec 17 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) |
 | Lozier | Enterprise Analytics Intern | Omaha, NE |  | Dec 17 | [Apply](https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420) |
 | Humana | Supply Chain & Business Intelligence Intern | Ohio |  | Dec 17 | [Apply](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906) |
-| [Centene](https://internscout.org/internships/at/centene-corporation/) | Data Analytics Intern - Specialty Pharmacy, Undergraduate | Missouri |  | Dec 17 | [Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Data-Analytics-Intern--Specialty-Pharmacy--Undergraduate-_1667852) |
 | [Centene](https://internscout.org/internships/at/centene-corporation/) | Health Equity Data Analyst Intern - Undergraduate | Missouri |  | Dec 17 | [Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Health-Equity-Data-Analyst-Intern--Undergraduate-_1672592) |
 | [State Street](https://internscout.org/internships/at/state-street/) | Product Intern - Data Intelligence | Boston, MA |  | Dec 17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) |
 | Kontoor Brands | Data Science Intern - Demand Planning | Greensboro, NC |  | Dec 17 | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011) |

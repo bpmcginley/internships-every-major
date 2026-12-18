@@ -1,6 +1,6 @@
 # Finance: Summer 2027 Internships
 
-197 open Summer 2027 finance roles, newest first (all 197). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 325 finance internships on InternScout](https://internscout.org/internships/finance/)
+197 open Summer 2027 finance roles, newest first (all 197). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 326 finance internships on InternScout](https://internscout.org/internships/finance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -69,9 +69,9 @@
 | [The Hartford](https://internscout.org/internships/at/the-hartford/) | Model & AI Risk Management Intern | Hartford, CT |  | Dec 1 | [Apply](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969) |
 | [State Street](https://internscout.org/internships/at/state-street/) | Enterprise Risk Management Intern - Centralized Modeling, Analytics and Operations | Boston, MA |  | Dec 1 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735) |
 | [State Street](https://internscout.org/internships/at/state-street/) | Enterprise Risk Management – Interest Rate Risk Intern | Boston, MA |  | Dec 1 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Interest-Rate-Risk-Internship---Summer-2027_R-801738) |
+| [Conning](https://internscout.org/internships/at/conning/) | Investment Data Analyst Intern (Summer 2027) | Hartford, CT |  | Dec 1 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Finance Intern | Minneapolis, Minnesota | \$24/hr | Nov 30 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4526676009) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Global Markets Technical Analyst Intern | New York, NY |  | Nov 30 | [Apply](https://go.vansh.nyc/1N1) |
-| [Conning](https://internscout.org/internships/at/conning/) | Investment Data Analyst Intern | Hartford, CT |  | Nov 30 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136) |
 | S&T Bank | Analytics Intern - Commercial Banking | United States |  | Nov 30 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801) |
 | S&T Bank | Analytics Intern - Consumer Banking | United States |  | Nov 30 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802) |
 | [Panasonic Holdings](https://internscout.org/internships/at/panasonic-holdings/) | Security & Risk Intern | De Soto, Kansas |  | Nov 30 | [Apply](https://careers.na.panasonic.com/jobs/51294) |
@@ -81,8 +81,8 @@
 | PPL | Rhode Island Energy - Summer 2027 Accounting or Finance Intern | Johnston, Rhode Island |  | Nov 24 | [Apply](https://careers.pplweb.com/jobs/16234) |
 | [The Brattle Group](https://internscout.org/internships/at/the-brattle-group/) | Research Analyst Intern (Economics & Finance) - Summer 2027 | Chicago, Illinois, United States | \$1,850.00 per week | Nov 20 | [Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4757511005) |
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Intern - Accounting & Finance Automation Intern | Los Angeles, CA, United States | Paid | Nov 20 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4515586009) |
+| [Conning](https://internscout.org/internships/at/conning/) | Credit Research Intern (Summer 2027) | Hartford, CT |  | Nov 20 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Credit-Research-Intern--Summer-2027-_JR1133) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Finance AI Engineering Intern | Santa Clara, CA |  | Nov 19 | [Apply](https://go.vansh.nyc/1Eh) |
-| [Conning](https://internscout.org/internships/at/conning/) | Credit Research Intern (Summer 2027) | Hartford, CT |  | Nov 19 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Credit-Research-Intern--Summer-2027-_JR1133) |
 | [Goldman Sachs](https://internscout.org/internships/at/goldman-sachs/) | Summer Analyst Intern - Multiple Teams | Albany, NY |  | Nov 18 | [Apply](https://higher.gs.com/roles/189373?type=students) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | Global Analytic Financial Engineering (GAFE) Co-op, Global Banking and Markets | Toronto, Canada |  | Nov 18 | [Apply](https://go.vansh.nyc/1Ch) |
 | Burns Engineering | Accounting & Finance Intern - Summer 2027 | Philadelphia, PA |  | Nov 17 | [Apply](https://www.burns-group.com/careers/current-openings/?gh_jid=4510491009) |

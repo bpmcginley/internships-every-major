@@ -1,10 +1,9 @@
 # Biology: Summer 2027 Internships
 
-22 open Summer 2027 biology roles, newest first (all 22). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 62 biology internships on InternScout](https://internscout.org/internships/biology/)
+21 open Summer 2027 biology roles, newest first (all 21). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 61 biology internships on InternScout](https://internscout.org/internships/biology/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Centene](https://internscout.org/internships/at/centene-corporation/) | Data Analytics Intern - Specialty Pharmacy, Undergraduate | Missouri |  | Dec 17 | [Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Data-Analytics-Intern--Specialty-Pharmacy--Undergraduate-_1667852) |
 | [Genentech](https://internscout.org/internships/at/genentech/) | 2027 Summer Intern - Agentic AI for Drug Discovery | SF |  | Dec 14 | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832) |
 | Basecamp Research | AI for Biology Fellowship Program | Boston +1 | \$4500 - \$10000 | Dec 10 | [Apply](https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f/application) |
 | [Genentech](https://internscout.org/internships/at/genentech/) | Agentic AI Intern - AI for Drug Discovery | NYC |  | Dec 10 | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324) |

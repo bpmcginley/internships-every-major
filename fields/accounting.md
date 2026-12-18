@@ -1,6 +1,6 @@
 # Accounting: Summer 2027 Internships
 
-65 open Summer 2027 accounting roles, newest first (all 65). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 156 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+66 open Summer 2027 accounting roles, newest first (all 66). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 159 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -54,6 +54,7 @@
 | [Kinder Morgan](https://internscout.org/internships/at/kinder-morgan/) | 2027-BOLT Intern-Accounting (Corporate Controller Group) | HOUSTON, Texas |  | Sep 2 | [Apply](https://careers.kindermorgan.com/jobs/6134) |
 | [Andersen](https://internscout.org/internships/at/andersen/) | Intern – Tax Services – Summer 2027 – (Hybrid) | Los Angeles, California | \$36.00 to \$45.00 per hour | Aug 24 | [Apply](https://careers.andersen.com/jobs/7255) |
 | [General Dynamics](https://internscout.org/internships/at/general-dynamics/) | 2027 Summer Intern (Accounting) | St Petersburg, FL |  | Dec 17, 2024 | [Apply](https://careers-gd-ots.icims.com/jobs/37666/2027-summer-intern-%28accounting%29/job) |
+| Hilcorp | I-26136 - Tax Intern - Summer 2027 | Houston, TX |  | Dec 18 | [Apply](https://hec.wd5.myworkdayjobs.com/hilcorp_energy_company/job/Houston-TX/I-26136---Tax-Intern---Summer-2027_R006520-1) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Accounting Intern | Campbell, California | Paid | Dec 18 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/oa27AfwD/apply) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Tax Intern | Campbell, California | Paid | Dec 18 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/orh7Afw9/apply) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Revenue Accounting | Boston, MA |  | Dec 17 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Revenue-Accounting_REQ-31401) |

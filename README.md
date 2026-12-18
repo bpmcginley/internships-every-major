@@ -4,9 +4,9 @@
 
 **6,038 open Summer 2027 internships, co-ops and research roles.**
 
-Explore 53 fields at 1,435 employers in the US and Canada. Free to browse. Apply directly on employer sites.
+Explore 53 fields at 1,436 employers in the US and Canada. Free to browse. Apply directly on employer sites.
 
-**Updated December 18, 2026.** Other start terms, or roles near you? [Search all 12,452 open roles on InternScout](https://internscout.org), free, no account.
+**Updated December 18, 2026.** Other start terms, or roles near you? [Search all 12,463 open roles on InternScout](https://internscout.org), free, no account.
 
 Star this repository to follow updates.
 
@@ -14,17 +14,17 @@ Star this repository to follow updates.
 
 ## Contents
 
-- [New this week](#new-this-week) (701)
+- [New this week](#new-this-week) (702)
 - [About this list](#about-this-list)
 
 | Field | Summer 2027 roles | Full list |
 |---|---:|---|
-| [Accounting](#accounting) | 65 | [fields/accounting.md](fields/accounting.md) |
+| [Accounting](#accounting) | 66 | [fields/accounting.md](fields/accounting.md) |
 | [Aerospace Engineering](#aerospace-engineering) | 24 | [fields/aerospace-engineering.md](fields/aerospace-engineering.md) |
 | [Agriculture](#agriculture) | 6 | [fields/agriculture.md](fields/agriculture.md) |
 | [Architecture](#architecture) | 61 | [fields/architecture.md](fields/architecture.md) |
 | [Arts](#arts) | 9 | [fields/arts.md](fields/arts.md) |
-| [Biology](#biology) | 22 | [fields/biology.md](fields/biology.md) |
+| [Biology](#biology) | 21 | [fields/biology.md](fields/biology.md) |
 | [Business](#business) | 26 | [fields/business.md](fields/business.md) |
 | [Chemical Engineering](#chemical-engineering) | 24 | [fields/chemical-engineering.md](fields/chemical-engineering.md) |
 | [Chemistry](#chemistry) | 21 | [fields/chemistry.md](fields/chemistry.md) |
@@ -32,12 +32,12 @@ Star this repository to follow updates.
 | [Communications](#communications) | 21 | [fields/communications.md](fields/communications.md) |
 | [Consulting](#consulting) | 71 | [fields/consulting.md](fields/consulting.md) |
 | [Cybersecurity](#cybersecurity) | 229 | [fields/cybersecurity.md](fields/cybersecurity.md) |
-| [Data Science and Analytics](#data-science-and-analytics) | 671 | [fields/data-science.md](fields/data-science.md) |
+| [Data Science and Analytics](#data-science-and-analytics) | 670 | [fields/data-science.md](fields/data-science.md) |
 | [Design](#design) | 45 | [fields/design.md](fields/design.md) |
 | [Economics](#economics) | 14 | [fields/economics.md](fields/economics.md) |
 | [Education](#education) | 30 | [fields/education.md](fields/education.md) |
 | [Electrical Engineering](#electrical-engineering) | 164 | [fields/electrical-engineering.md](fields/electrical-engineering.md) |
-| [Engineering](#engineering) | 362 | [fields/engineering.md](fields/engineering.md) |
+| [Engineering](#engineering) | 363 | [fields/engineering.md](fields/engineering.md) |
 | [Environmental Science and Engineering](#environmental-science-and-engineering) | 136 | [fields/environmental.md](fields/environmental.md) |
 | [Film](#film) | 10 | [fields/film.md](fields/film.md) |
 | [Finance](#finance) | 197 | [fields/finance.md](fields/finance.md) |
@@ -51,16 +51,16 @@ Star this repository to follow updates.
 | [Lab Research](#lab-research) | 24 | [fields/lab-research.md](fields/lab-research.md) |
 | [Law and Legal](#law-and-legal) | 80 | [fields/law.md](fields/law.md) |
 | [Machine Learning and AI](#machine-learning-and-ai) | 676 | [fields/machine-learning-ai.md](fields/machine-learning-ai.md) |
-| [Marketing](#marketing) | 127 | [fields/marketing.md](fields/marketing.md) |
+| [Marketing](#marketing) | 128 | [fields/marketing.md](fields/marketing.md) |
 | [Materials Science](#materials-science) | 6 | [fields/materials-science.md](fields/materials-science.md) |
-| [Math](#math) | 13 | [fields/math.md](fields/math.md) |
+| [Math](#math) | 12 | [fields/math.md](fields/math.md) |
 | [Mechanical Engineering](#mechanical-engineering) | 153 | [fields/mechanical-engineering.md](fields/mechanical-engineering.md) |
 | [Media](#media) | 37 | [fields/media.md](fields/media.md) |
 | [Museums](#museums) | 5 | [fields/museums.md](fields/museums.md) |
 | [Nonprofit](#nonprofit) | 17 | [fields/nonprofit.md](fields/nonprofit.md) |
 | [Nursing](#nursing) | 6 | [fields/nursing.md](fields/nursing.md) |
 | [Operations](#operations) | 196 | [fields/operations.md](fields/operations.md) |
-| [Physics](#physics) | 30 | [fields/physics.md](fields/physics.md) |
+| [Physics](#physics) | 29 | [fields/physics.md](fields/physics.md) |
 | [Product Management](#product-management) | 184 | [fields/product-management.md](fields/product-management.md) |
 | [Public Health](#public-health) | 5 | [fields/public-health.md](fields/public-health.md) |
 | [Publishing](#publishing) | 7 | [fields/publishing.md](fields/publishing.md) |
@@ -75,7 +75,7 @@ Star this repository to follow updates.
 
 ## New this week
 
-701 Summer 2027 roles found in the last 7 days; the 50 newest are below. [Every role found this week, of any start term](https://internscout.org/internships/new/).
+702 Summer 2027 roles found in the last 7 days; the 50 newest are below. [Every role found this week, of any start term](https://internscout.org/internships/new/).
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -93,6 +93,7 @@ Star this repository to follow updates.
 | Schonfeld | Quantitative Research Intern | Greenwich, CT |  | Dec 17 | [Apply](https://go.vansh.nyc/23X) |
 | Schonfeld | Software Engineer Intern | Greenwich, CT |  | Dec 17 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) |
 | [Planet Labs](https://internscout.org/internships/at/planet-labs/) | Edge AI Intern | SF |  | Dec 17 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458821) |
+| [Paccar](https://internscout.org/internships/at/paccar/) | Software Development Intern | McKinney, TX |  | Dec 17 | [Apply](https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors) |
 | Resources for the Future | Summer Research Intern - Building a Climate-Related Financial Risk Dashboard | Washington, DC |  | Dec 17 | [Apply](https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US) |
 | [Skyworks](https://internscout.org/internships/at/skyworks/) | AI Engineering Co-op | United States |  | Dec 17 | [Apply](https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors) |
 | [Synopsys](https://internscout.org/internships/at/synopsys/) | Simulation and Analysis Design Intern | Canonsburg, PA |  | Dec 17 | [Apply](https://synopsys.avature.net/careers/JobDetail/20126) |
@@ -128,11 +129,10 @@ Star this repository to follow updates.
 | [RTX](https://internscout.org/internships/at/rtx/) | Networking and Machine Learning Research Intern | Cambridge, MA |  | Dec 17 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566) |
 | [Forterra](https://internscout.org/internships/at/forterra/) | 2027 Intern - Growth | Arlington, VA | \$8,000/month | Dec 17 | [Apply](https://ats.rippling.com/forterra/jobs/890061e7-3f20-4b67-9a7c-a795ca1bf3f4) |
 | [Intel](https://internscout.org/internships/at/intel/) | High Speed SerDes Logic Design Intern | Toronto, Canada |  | Dec 17 | [Apply](https://go.vansh.nyc/23S) |
-| [WSP](https://internscout.org/internships/at/wsp/) | Intern, Geotechnical Engineering - Summer 2027 - 4 Months | Ottawa, ON, Canada |  | Dec 17 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100587) |
 
 ## Accounting
 
-65 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/accounting.md) · [See all 156 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+66 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/accounting.md) · [See all 159 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -296,11 +296,10 @@ Star this repository to follow updates.
 
 ## Biology
 
-22 Summer 2027 roles, all of them below. [One page with all of them](fields/biology.md) · [See all 62 biology internships on InternScout](https://internscout.org/internships/biology/)
+21 Summer 2027 roles, all of them below. [One page with all of them](fields/biology.md) · [See all 61 biology internships on InternScout](https://internscout.org/internships/biology/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Centene](https://internscout.org/internships/at/centene-corporation/) | Data Analytics Intern - Specialty Pharmacy, Undergraduate | Missouri |  | Dec 17 | [Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Data-Analytics-Intern--Specialty-Pharmacy--Undergraduate-_1667852) |
 | [Genentech](https://internscout.org/internships/at/genentech/) | 2027 Summer Intern - Agentic AI for Drug Discovery | SF |  | Dec 14 | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832) |
 | Basecamp Research | AI for Biology Fellowship Program | Boston +1 | \$4500 - \$10000 | Dec 10 | [Apply](https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f/application) |
 | [Genentech](https://internscout.org/internships/at/genentech/) | Agentic AI Intern - AI for Drug Discovery | NYC |  | Dec 10 | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324) |
@@ -362,7 +361,7 @@ Star this repository to follow updates.
 
 ## Chemical Engineering
 
-24 Summer 2027 roles, all of them below. [One page with all of them](fields/chemical-engineering.md) · [See all 54 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
+24 Summer 2027 roles, all of them below. [One page with all of them](fields/chemical-engineering.md) · [See all 55 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -474,7 +473,7 @@ Star this repository to follow updates.
 
 ## Communications
 
-21 Summer 2027 roles, all of them below. [One page with all of them](fields/communications.md) · [See all 77 communications internships on InternScout](https://internscout.org/internships/communications/)
+21 Summer 2027 roles, all of them below. [One page with all of them](fields/communications.md) · [See all 76 communications internships on InternScout](https://internscout.org/internships/communications/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -602,12 +601,13 @@ Star this repository to follow updates.
 
 ## Data Science and Analytics
 
-671 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/data-science.md) · [See all 1,051 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
+670 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/data-science.md) · [See all 1,051 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | Roblox | Analytics Data Product Intern | San Mateo, CA |  | Dec 18 | [Apply](https://go.vansh.nyc/247) |
 | Dominion Energy | Data Platform Engineer Intern | Richmond, VA |  | Dec 17 | [Apply](https://go.vansh.nyc/245) |
+| [Paccar](https://internscout.org/internships/at/paccar/) | Data Analyst Intern | McKinney, TX +1 |  | Dec 17 | [Apply](https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors) |
 | NinjaHoldings | Data Science Intern | Chicago, IL |  | Dec 17 | [Apply](https://ninjaholdings.breezy.hr/p/85be8c78a2ba/apply) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Cybersecurity Data Engineering & AI/Analytics Intern | Charlotte, NC |  | Dec 17 | [Apply](https://go.vansh.nyc/23Z) |
 | University of Phoenix | Data Engineer Intern | Remote +1 |  | Dec 17 | [Apply](https://uop.avature.net/careers/JobDetail/26122) |
@@ -615,7 +615,6 @@ Star this repository to follow updates.
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | AI & Data Scientist Intern | Toronto, ON, Canada |  | Dec 17 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) |
 | Lozier | Enterprise Analytics Intern | Omaha, NE |  | Dec 17 | [Apply](https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420) |
 | Humana | Supply Chain & Business Intelligence Intern | Ohio |  | Dec 17 | [Apply](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906) |
-| [Centene](https://internscout.org/internships/at/centene-corporation/) | Data Analytics Intern - Specialty Pharmacy, Undergraduate | Missouri |  | Dec 17 | [Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Data-Analytics-Intern--Specialty-Pharmacy--Undergraduate-_1667852) |
 | [Centene](https://internscout.org/internships/at/centene-corporation/) | Health Equity Data Analyst Intern - Undergraduate | Missouri |  | Dec 17 | [Apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Health-Equity-Data-Analyst-Intern--Undergraduate-_1672592) |
 | [State Street](https://internscout.org/internships/at/state-street/) | Product Intern - Data Intelligence | Boston, MA |  | Dec 17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) |
 | Kontoor Brands | Data Science Intern - Demand Planning | Greensboro, NC |  | Dec 17 | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011) |
@@ -723,7 +722,7 @@ Star this repository to follow updates.
 
 ## Education
 
-30 Summer 2027 roles, all of them below. [One page with all of them](fields/education.md) · [See all 193 education internships on InternScout](https://internscout.org/internships/education/)
+30 Summer 2027 roles, all of them below. [One page with all of them](fields/education.md) · [See all 192 education internships on InternScout](https://internscout.org/internships/education/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -811,7 +810,7 @@ Star this repository to follow updates.
 
 ## Engineering
 
-362 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/engineering.md) · [See all 882 engineering internships on InternScout](https://internscout.org/internships/engineering/)
+363 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/engineering.md) · [See all 883 engineering internships on InternScout](https://internscout.org/internships/engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -860,7 +859,7 @@ Star this repository to follow updates.
 
 ## Environmental Science and Engineering
 
-136 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/environmental.md) · [See all 304 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+136 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/environmental.md) · [See all 305 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -928,7 +927,7 @@ Star this repository to follow updates.
 
 ## Finance
 
-197 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/finance.md) · [See all 325 finance internships on InternScout](https://internscout.org/internships/finance/)
+197 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/finance.md) · [See all 326 finance internships on InternScout](https://internscout.org/internships/finance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -1026,7 +1025,7 @@ Star this repository to follow updates.
 
 ## Hardware Engineering
 
-305 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/hardware-engineering.md) · [See all 651 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
+305 Summer 2027 roles, the 40 newest below. [One page with the newest 200](fields/hardware-engineering.md) · [See all 652 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -1281,8 +1280,8 @@ Star this repository to follow updates.
 | [Zurich Insurance](https://internscout.org/internships/at/zurich-insurance/) | Underwriting Internship - Summer 2027 - Maitland | Maitland, FL | \$21.00 - \$23.00 | Dec 11 | [Apply](https://www.careers.zurich.com/job/Maitland-Underwriting-Internship-Summer-2027-Maitland-FL-32751/1372140057/) |
 | [WTW](https://internscout.org/internships/at/wtw/) | Early Careers: Intern, Actuarial Consulting, Retirement (Summer or Fall 2027) – Montreal | Montreal, QC, Canada |  | Dec 10 | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607828) |
 | Chubb | Insurance Specialist - Internship (Summer 2027) | Johnston, IA |  | Dec 2 | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/37382) |
-| [Conning](https://internscout.org/internships/at/conning/) | Insurance Research Intern (Summer 2027) | Hartford, CT |  | Nov 23 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Research-Intern--Summer-2027-_JR1141) |
-| [Conning](https://internscout.org/internships/at/conning/) | Insurance Solutions Intern (Summer 2027) | Hartford, CT |  | Nov 19 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Solutions-Intern--Summer-2027-_JR1139) |
+| [Conning](https://internscout.org/internships/at/conning/) | Insurance Research Intern (Summer 2027) | Hartford, CT |  | Nov 24 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Research-Intern--Summer-2027-_JR1141) |
+| [Conning](https://internscout.org/internships/at/conning/) | Insurance Solutions Intern (Summer 2027) | Hartford, CT |  | Nov 20 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Solutions-Intern--Summer-2027-_JR1139) |
 | State Farm | Summer 2027 Intern-Property and Casualty Underwriting-Learning Analyst | Bloomington, Illinois +1 | \$24/hour | Nov 12 | [Apply](https://jobs.statefarm.com/jobs/46444) |
 | Revantage Corporate Services | Insurance Technology & AI Analytics Intern | Dallas, TX +1 |  | Oct 28 | [Apply](https://revantage.wd1.myworkdayjobs.com/Revantage/job/Chicago-IL/Insurance-Technology---AI-Analytics-Intern--Summer-2027_JR104539) |
 | [Arthur J. Gallagher & Co.](https://internscout.org/internships/at/arthur-j-gallagher-co/) | U.S. Internship - Actuary - ALL LOCATIONS | Rolling Meadows, Illinois |  | Oct 20 | [Apply](https://jobs.ajg.com/jobs/57700) |
@@ -1425,7 +1424,7 @@ Star this repository to follow updates.
 
 ## Marketing
 
-127 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/marketing.md) · [See all 338 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+128 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/marketing.md) · [See all 338 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -1489,7 +1488,7 @@ Star this repository to follow updates.
 
 ## Math
 
-13 Summer 2027 roles, all of them below. [One page with all of them](fields/math.md) · [See all 22 math internships on InternScout](https://internscout.org/internships/math/)
+12 Summer 2027 roles, all of them below. [One page with all of them](fields/math.md) · [See all 22 math internships on InternScout](https://internscout.org/internships/math/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -1505,7 +1504,6 @@ Star this repository to follow updates.
 | [SCOR](https://internscout.org/internships/at/scor/) | Actuarial Intern | Charlotte, North Carolina |  | Sep 25 | [Apply](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5435) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Statistical Programming (Remote) | Boston, MA |  | Dec 17 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Internship, Biostatistics | Boston, MA |  | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Internship--Biostatistics_REQ-30725) |
-| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Statistical Programming | Boston, MA |  | Dec 7 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411) |
 
 [Back to contents](#contents)
 
@@ -1661,7 +1659,7 @@ Star this repository to follow updates.
 
 ## Operations
 
-196 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/operations.md) · [See all 546 operations internships on InternScout](https://internscout.org/internships/operations/)
+196 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/operations.md) · [See all 547 operations internships on InternScout](https://internscout.org/internships/operations/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -1710,7 +1708,7 @@ Star this repository to follow updates.
 
 ## Physics
 
-30 Summer 2027 roles, all of them below. [One page with all of them](fields/physics.md) · [See all 80 physics internships on InternScout](https://internscout.org/internships/physics/)
+29 Summer 2027 roles, all of them below. [One page with all of them](fields/physics.md) · [See all 80 physics internships on InternScout](https://internscout.org/internships/physics/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -1731,7 +1729,6 @@ Star this repository to follow updates.
 | [ASML](https://internscout.org/internships/at/asml/) | Optical Engineering Intern - Non Product Metrology | San Diego, CA |  | Nov 17 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Optical-Engineering--Non-Product-Metrology_J-00355369) |
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Optical Packaging Integration Intern | Mountain View, CA |  | Nov 16 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5478834008) |
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Photonics Layout Intern | Boston, MA |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479611008) |
-| [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Optical Payload Engineer Intern | Costa Mesa, California, United States | Paid | Nov 10 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5291546007?gh_jid=5291546007) |
 | [Booz Allen Hamilton](https://internscout.org/internships/at/booz-allen/) | Quantum Computing Research Intern | Washington, DC |  | Nov 10 | [Apply](https://go.vansh.nyc/1qt) |
 | [Keysight Technologies](https://internscout.org/internships/at/keysight-technologies/) | Intern - Optics Customer Success | Sacramento, California +3 | \$37.10 | Nov 10 | [Apply](https://jobs.keysight.com/jobs/55188) |
 | Metalenz | Optical Metrology Intern Summer 2027 | Boston, MA +1 | \$5,500 - \$8,500 per month | Nov 5 | [Apply](https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4/application) |
@@ -1749,7 +1746,7 @@ Star this repository to follow updates.
 
 ## Product Management
 
-184 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/product-management.md) · [See all 287 product management internships on InternScout](https://internscout.org/internships/product-management/)
+184 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/product-management.md) · [See all 288 product management internships on InternScout](https://internscout.org/internships/product-management/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -1828,7 +1825,7 @@ Star this repository to follow updates.
 
 ## Quantitative Finance
 
-93 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/quantitative-finance.md) · [See all 128 quantitative finance internships on InternScout](https://internscout.org/internships/quantitative-finance/)
+93 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/quantitative-finance.md) · [See all 130 quantitative finance internships on InternScout](https://internscout.org/internships/quantitative-finance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -2000,6 +1997,7 @@ Star this repository to follow updates.
 | Dominion Energy | Data Platform Engineer Intern | Richmond, VA |  | Dec 17 | [Apply](https://go.vansh.nyc/245) |
 | Prophet | Software Engineer Intern, AI Foundry & Digital Growth | New York, NY |  | Dec 17 | [Apply](https://go.vansh.nyc/244) |
 | Schonfeld | Software Engineer Intern | Greenwich, CT |  | Dec 17 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) |
+| [Paccar](https://internscout.org/internships/at/paccar/) | Software Development Intern | McKinney, TX |  | Dec 17 | [Apply](https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors) |
 | [Intuitive Surgical](https://internscout.org/internships/at/intuitive-surgical/) | Software Engineer Intern | Sunnyvale, CA |  | Dec 17 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167742699) |
 | Planet | Geometric Software Engineer Intern | San Francisco, CA |  | Dec 17 | [Apply](https://go.vansh.nyc/23O) |
 | [Monolithic Power Systems, Inc.](https://internscout.org/internships/at/monolithic-power-systems-inc/) | iOS / iPadOS Engineering Intern | San Jose, CA |  | Dec 17 | [Apply](https://go.vansh.nyc/23N) |
@@ -2035,13 +2033,12 @@ Star this repository to follow updates.
 | [Intuitive Surgical](https://internscout.org/internships/at/intuitive-surgical/) | Manufacturing Software Engineer Intern | Sunnyvale, CA |  | Dec 16 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167342199) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | IT Applications Engineering Intern | Newark, CA |  | Dec 16 | [Apply](https://go.vansh.nyc/22a) |
 | [CoBot](https://internscout.org/internships/at/cobot/) | SWE Intern, Agentic Robotics - Rising Senior Undergraduate | Santa Clara, CA |  | Dec 16 | [Apply](https://go.vansh.nyc/226) |
-| [CoBot](https://internscout.org/internships/at/cobot/) | SWE Intern, Agentic Robotics - Rising Senior | Santa Clara +2 | \$35-40/hr | Dec 16 | [Apply](https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application) |
 
 [Back to contents](#contents)
 
 ## Supply Chain
 
-75 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/supply-chain.md) · [See all 183 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
+75 Summer 2027 roles, the 40 newest below. [One page with all of them](fields/supply-chain.md) · [See all 182 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

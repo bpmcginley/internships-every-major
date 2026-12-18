@@ -1,6 +1,6 @@
 # Product Management: Summer 2027 Internships
 
-184 open Summer 2027 product management roles, newest first (all 184). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 287 product management internships on InternScout](https://internscout.org/internships/product-management/)
+184 open Summer 2027 product management roles, newest first (all 184). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 288 product management internships on InternScout](https://internscout.org/internships/product-management/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 # Marketing: Summer 2027 Internships
 
-127 open Summer 2027 marketing roles, newest first (all 127). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 338 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+128 open Summer 2027 marketing roles, newest first (all 128). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 338 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -115,6 +115,7 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - Brand Ads | San Jose, CA |  | Aug 4 | [Apply](https://lifeattiktok.com/search/7668654528822954245) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Backend Software Engineer Intern - Innovative Growth | San Jose, CA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7667934860750063925) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Creative Intelligence and Brand Innovation | San Jose, CA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7668642761473902901) |
+| McKesson | Digital Marketing Intern - Summer 2027 | USA, TX |  | Dec 18 | [Apply](https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-TX-The-Woodlands/Digital-Marketing-Intern---Summer-2027_JR0153094-1) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Growth Marketing Intern | Chelmsford, Massachusetts | \$24.00 - \$33.00 per hour | Dec 18 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/oAuaBfwz/apply) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Marketing Data Intern | Campbell, California | Paid | Dec 18 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW/apply) |
 | Siemens | Strategic Student Program: Content Marketing Intern (Summer 2027, EDA) | Melbourne, FL | \$18 - \$50 per hour | Dec 18 | [Apply](https://www.snagajob.com/jobs/1324504858?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
