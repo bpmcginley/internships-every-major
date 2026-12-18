@@ -1,6 +1,6 @@
 # Retail: Summer 2027 Internships
 
-93 open Summer 2027 retail roles, newest first (all 93). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 154 retail internships on InternScout](https://internscout.org/internships/retail/)
+92 open Summer 2027 retail roles, newest first (all 92). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 158 retail internships on InternScout](https://internscout.org/internships/retail/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -19,7 +19,6 @@
 | [Staples](https://internscout.org/internships/at/staples/) | Print & Marketing Services Merchandising Intern - June 2027 | Framingham, MA |  | Dec 2 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Retail Technologies Intern | Atlanta, GA |  | Dec 1 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046) |
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, eCommerce Product Intern | Fort Lauderdale, FL | Paid | Nov 30 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) |
-| [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Merchandising | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Merchandising-MD-21230/1434378900/) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Design (Apparel and Footwear) | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Design-%28Apparel-and-Footwear%29-MD-21230/1434389000/) |
 | [Costco](https://internscout.org/internships/at/costco/) | Software Engineer Intern, IT Retail Media | Issaquah, WA |  | Nov 2 | [Apply](https://go.vansh.nyc/1bB) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern, Global E-Commerce Search | Seattle, WA |  | Nov 1 | [Apply](https://go.vansh.nyc/18r) |

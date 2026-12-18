@@ -1,17 +1,19 @@
 # Government and Public Policy: Summer 2027 Internships
 
-43 open Summer 2027 government and public policy roles, newest first (all 43). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 187 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+46 open Summer 2027 government and public policy roles, newest first (all 46). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 193 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | Department of Energy Headquarters | Law Clerk | Washington, District of Columbia | \$85447 - \$111087 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897161800) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Engineering and Architecture) | Cedar Rapids, Iowa +5 | \$36464 - \$73333 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897153900) |
+| InterSystems | Government Affairs Intern | Boston, MA |  | Dec 17 | [Apply](https://job-boards.greenhouse.io/intersystems/jobs/8237331003) |
 | Federal Energy Regulatory Commission | Student Trainee (Human Resources Administration) | District of Columbia, District of Columbia | \$46610 - \$60593 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897037700) |
 | [Port Authority NY NJ](https://internscout.org/internships/at/port-authority-ny-nj/) | Summer Intern - Strategic Analysis & Forecasting | NYC +1 |  | Dec 16 | [Apply](https://jobs.jobvite.com/panynj/job/o5gdBfwT?nl=1&nl=1&fr=false) |
 | Federal Energy Regulatory Commission | Student Trainee (Legal) | Washington, District of Columbia | \$70623 - \$91815 Per Year | Dec 16 | [Apply](https://www.usajobs.gov:443/job/896723900) |
 | Offices, Boards and Divisions | Law Student Volunteer | San Francisco, California +3 |  | Dec 15 | [Apply](https://www.usajobs.gov:443/job/896316800) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Legislative 2027 Summer Intern | Wake County, NC | Paid | Dec 15 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Legislative-2027-Summer-Intern_JR-129799) |
-| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - DevOps Engineer - Security & Government | California - San Francisco +3 | \$43 - \$52 per hour | Dec 11 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-1) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Legislative 2027 Summer Intern | Wake County, NC | Paid | Dec 14 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Legislative-2027-Summer-Intern_JR-129799) |
+| [Salesforce](https://internscout.org/internships/at/salesforce/) | DevOps Engineer Intern, Security & Government | San Francisco, CA +1 |  | Dec 10 | [Apply](https://go.vansh.nyc/1X0) |
+| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - DevOps Engineer - Security & Government | California - San Francisco +1 | \$43 - \$52 per hour | Dec 10 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
 | Dept Of Citywide Admin Svcs | Citywide Recruitment College Aide | New York, NY | \$17.5 - \$18 Hour | Dec 10 | [Apply](https://cityjobs.nyc.gov/job/814209) |
 | Department of Housing and Urban Development Headquarters | Student Volunteer (Intern) | Anchorage, Alaska +63 |  | Dec 8 | [Apply](https://www.usajobs.gov:443/job/895539200) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Physical Science) | Cedar Rapids, Iowa +5 | \$36464 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895497600) |
@@ -36,6 +38,7 @@
 | National Institute of Standards and Technology | Summer High-school Intern Program (SHIP) - Boulder, CO (Volunteer; STEM Fields) | Boulder, Colorado |  | Oct 31 | [Apply](https://www.usajobs.gov:443/job/891154800) |
 | [Tevora](https://internscout.org/internships/at/tevora/) | Cybersecurity Intern, Federal | Fairfax, VA +1 |  | Oct 31 | [Apply](https://go.vansh.nyc/12b) |
 | [Strada Education Foundation](https://internscout.org/internships/at/strada-education-foundation/) | Strada Education Foundation Internship: Policy Intern | Washington, DC | \$22.75/hour | Oct 28 | [Apply](https://jobs.lever.co/stradaeducation/a5d0b720-c67c-466d-829e-bd3cc72d1339/apply) |
+| [Hearst](https://internscout.org/internships/at/hearst/) | Local Government, Politics Intern - Summer 2027 | Dallas, TX, United States |  | Oct 26 | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4466421009) |
 | National Institute of Standards and Technology | Summer Undergraduate Research Fellowship (SURF) Program - Boulder, CO (STEM Fields) | Boulder, Colorado | \$6390 - \$7810 | Oct 16 | [Apply](https://www.usajobs.gov:443/job/889006800) |
 | National Institute of Standards and Technology | Summer Undergraduate Research Fellowship (SURF) Program - Gaithersburg, MD (STEM and Related Fields) | Gaithersburg, Maryland | \$6390 - \$7810 | Oct 16 | [Apply](https://www.usajobs.gov:443/job/889003500) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Civil Engineering Intern, Federal - Summer 2027 | Jacksonville, FL |  | Oct 13 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310064) |

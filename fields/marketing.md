@@ -1,6 +1,6 @@
 # Marketing: Summer 2027 Internships
 
-127 open Summer 2027 marketing roles, newest first (all 127). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 341 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+130 open Summer 2027 marketing roles, newest first (all 130). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 356 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -46,6 +46,7 @@
 | [Sphere Entertainment Co.](https://internscout.org/internships/at/sphere-entertainment-co/) | Strategy & Consumer Insights - Summer 2027 Graduate Student Associate | New York City, NY | \$28.50 | Dec 1 | [Apply](https://www.sphereentertainmentco.com/job/5312195007?gh_jid=5312195007) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Marketing Analyst Intern (Summer 2027) | Beaverton, OR |  | Dec 1 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306) |
 | [International](https://internscout.org/internships/at/international/) | Communications Intern | Lisle, Illinois | \$27–\$32 per hour | Dec 1 | [Apply](https://careers.international.com/jobs/62111) |
+| [ICONIQ Capital](https://internscout.org/internships/at/iconiq-capital/) | 2027 Marketing Intern | San Francisco, CA | \$45.00 per hour | Nov 30 | [Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8385842) |
 | Philips | Upstream Marketing MBA Intern | San Diego, CA |  | Nov 30 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Upstream-Marketing-MBA-Intern---San-Diego--CA---Summer-2027_592933) |
 | [VITAL LYFE](https://internscout.org/internships/at/vital-lyfe/) | Marketing Intern - Summer 2027 | Los Angeles, California |  | Nov 26 | [Apply](https://jobs.ashbyhq.com/vital-lyfe/a3cb1fe6-d67b-4742-a7c1-a416eb021003/application) |
 | [Duetti](https://internscout.org/internships/at/duetti/) | 2027 Summer Internship - Frontline Marketing | New York, NY |  | Nov 25 | [Apply](https://jobs.lever.co/duetti/aa8990f5-37e5-4ccf-bbfa-e18427c881b8/apply) |
@@ -59,11 +60,12 @@
 | [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \| Women's Marketing | Remote | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27221/summer-internship-%7c-women%27s-marketing/job) |
 | [Lifeway](https://internscout.org/internships/at/lifeway/) | Summer Internship \| Graphic Designer - Books Marketing | Remote | Paid | Nov 23 | [Apply](https://hq-lifeway.icims.com/jobs/27224/summer-internship-%7c-graphic-designer---books-marketing/job) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Technical Marketing Engineering Intern, Digital Biology and Scientific Computing | Santa Clara, CA |  | Nov 21 | [Apply](https://go.vansh.nyc/1Gd) |
-| [Formlabs](https://internscout.org/internships/at/formlabs/) | Marketing Events Logistics Intern (Summer 2027) | Somerville, MA |  | Nov 20 | [Apply](https://careers.formlabs.com/job/8400561/apply/?gh_jid=8400561) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Marketing Events Logistics Intern (Summer 2027) | Somerville, MA | \$1,050 | Nov 20 | [Apply](https://careers.formlabs.com/job/8400561/apply/?gh_jid=8400561) |
 | [DTCC](https://internscout.org/internships/at/dtcc/) | Marketing & Communications Intern \[2027 Internship Program\] | Jersey City, NJ |  | Nov 20 | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215290) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Communications: Social Media | Washington, D.C. | Paid | Nov 19 | [Apply](https://jobs.lever.co/emersoncollective/01a2f791-a203-4867-9ff0-cc5d34fd39aa/apply) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Communications: Communications | Washington, D.C. | Paid | Nov 19 | [Apply](https://jobs.lever.co/emersoncollective/3d079905-7259-47ec-956b-de07e5ae51bc/apply) |
-| [Formlabs](https://internscout.org/internships/at/formlabs/) | Social Media Intern (Summer 2027) | Somerville, MA |  | Nov 18 | [Apply](https://careers.formlabs.com/job/8400491/apply/?gh_jid=8400491) |
+| [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Brand and Communications - Summer 2027 Intern | New York, New York, United States | \$43.50 per hour | Nov 19 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8949799002) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Social Media Intern (Summer 2027) | Somerville, MA | \$1,050 | Nov 18 | [Apply](https://careers.formlabs.com/job/8400491/apply/?gh_jid=8400491) |
 | [Thorlabs](https://internscout.org/internships/at/thorlabs/) | Summer 2027 Technical Marketing Internship | Newton, New Jersey | \$20.00 - \$25.00 per hour | Nov 18 | [Apply](https://apply.workable.com/j/FD5D518250/apply) |
 | [Thorlabs](https://internscout.org/internships/at/thorlabs/) | Summer 2027 Marketing Internship | Newton, New Jersey | \$20.00 - \$25.00 per hour | Nov 17 | [Apply](https://apply.workable.com/j/5D42612F30/apply) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Wisconsin Health Plan) – Summer 2027 (Undergraduate) | WI |  | Nov 17 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040147) |
@@ -73,7 +75,7 @@
 | [M/I Homes](https://internscout.org/internships/at/m-i-homes/) | Marketing Intern - Summer 2027 | Naperville, Illinois | \$22.00 - \$26.00 per hour | Nov 11 | [Apply](https://apply.workable.com/j/A9DFFD2B2B/apply) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Intern to the Chief of Staff, External Affairs & Growth (Washington, DC) | Washington, Washington, DC |  | Nov 10 | [Apply](https://jobs.constellationenergy.com/jobs/142425) |
 | [Tinder](https://internscout.org/internships/at/tinder/) | Social Marketing Intern | Los Angeles, California |  | Nov 6 | [Apply](https://jobs.lever.co/matchgroup/d4f57475-3ea3-4560-924b-5a5507d4f002/apply) |
-| [Formlabs](https://internscout.org/internships/at/formlabs/) | Marketing Strategy MBA Intern (Summer 2027) | Somerville, MA |  | Nov 5 | [Apply](https://careers.formlabs.com/job/8319365/apply/?gh_jid=8319365) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Marketing Strategy MBA Intern (Summer 2027) | Somerville, MA | \$2,750 | Nov 5 | [Apply](https://careers.formlabs.com/job/8319365/apply/?gh_jid=8319365) |
 | [Peraton](https://internscout.org/internships/at/peraton/) | Social Media & Marketing Analyst Intern | San Diego, CA |  | Nov 5 | [Apply](https://careers-peraton.icims.com/jobs/171546/job?mobile=true&needsRedirect=false) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Nebraska Health Plan) – Summer 2027 (Undergraduate) | NE |  | Nov 4 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040148) |
 | Prologis | IT Customer Experience Technologies Intern | Denver, CO |  | Nov 4 | [Apply](https://go.vansh.nyc/1gs) |
@@ -95,6 +97,7 @@
 | [Worthington Enterprises](https://internscout.org/internships/at/worthington-enterprises/) | Corporate Communications Intern | Columbus, OH |  | Oct 2 | [Apply](https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43366) |
 | Rubrik | Product Growth Intern - MBA | Palo Alto, CA |  | Oct 1 | [Apply](https://www.rubrik.com/company/careers/departments/job.8224424?gh_jid=8224424) |
 | [Peraton](https://internscout.org/internships/at/peraton/) | Summer 2027 Social Media & Marketing Analyst Intern | San Diego, California | \$22–25/hr | Sep 30 | [Apply](https://peraton.jibeapply.com/jobs/171546) |
+| Hasbro | 2027 Summer Marketing Internships | Boston, Massachusetts, United States +1 | Paid | Sep 29 | [Apply](https://job-boards.greenhouse.io/hasbro/jobs/4424981009) |
 | [UL Solutions](https://internscout.org/internships/at/ul-solutions/) | 2027 Summer Intern: Marketing Intern | Northbrook, IL | \$25.00 | Sep 28 | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10799) |
 | [The Marzetti Company](https://internscout.org/internships/at/the-marzetti-company/) | MBA - Brand Management Internship - Summer 2027 | Columbus, Ohio |  | Sep 24 | [Apply](https://careers.marzetticompany.com/jobs/8070) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Digital Marketing Intern (Baltimore, MD) | Baltimore, Maryland |  | Sep 24 | [Apply](https://jobs.constellationenergy.com/jobs/139405) |
@@ -116,7 +119,7 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Backend Software Engineer Intern - Innovative Growth | San Jose, CA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7667934860750063925) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Creative Intelligence and Brand Innovation | San Jose, CA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7668642761473902901) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Growth Marketing Intern | Chelmsford, Massachusetts | \$24.00 - \$33.00 per hour | Dec 18 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/o7uaBfw6/apply) |
-| [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Marketing Data Intern | Campbell, California | Paid | Dec 18 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW/apply) |
+| [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Marketing Data Intern | Campbell, California +1 | Paid | Dec 18 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW/apply) |
 | Siemens | Strategic Student Program: Content Marketing Intern (Summer 2027, EDA) | Melbourne, FL | \$18 - \$50 per hour | Dec 18 | [Apply](https://www.snagajob.com/jobs/1324504858?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [State of Nebraska](https://internscout.org/internships/at/state-of-nebraska/) | Marketing Internship (Summer 2027) | Lincoln, NE | \$15.000 | Dec 17 | [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Marketing-Internship--Summer-2027-_JR2026-00030323) |
 | Equitable Holdings | 2027 Summer Intern - Marketing Insights & Analytics | New York, NY +1 | \$23/hour | Dec 17 | [Apply](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ) |

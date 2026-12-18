@@ -1,6 +1,6 @@
 # Sustainability: Summer 2027 Internships
 
-71 open Summer 2027 sustainability roles, newest first (all 71). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 120 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
+71 open Summer 2027 sustainability roles, newest first (all 71). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 122 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

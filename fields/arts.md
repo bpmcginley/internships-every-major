@@ -1,6 +1,6 @@
 # Arts: Summer 2027 Internships
 
-10 open Summer 2027 arts roles, newest first (all 10). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 23 arts internships on InternScout](https://internscout.org/internships/arts/)
+9 open Summer 2027 arts roles, newest first (all 9). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 22 arts internships on InternScout](https://internscout.org/internships/arts/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -12,7 +12,6 @@
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Creative & Illustration Intern | Seattle, WA, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507814009) |
 | [Blizzard Entertainment](https://internscout.org/internships/at/blizzard-entertainment/) | Animation & Cinematic Tools Engineering Intern | Irvine, CA |  | Nov 13 | [Apply](https://go.vansh.nyc/1zQ) |
 | [Blizzard Entertainment](https://internscout.org/internships/at/blizzard-entertainment/) | Animation & Cinematic Tools Engineering Intern - Animation & Cinematic Tools Engineering | Irvine, CA |  | Nov 13 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Animation---Cinematic-Tools-Engineering_R028350) |
-| Christie's | Christie's 2027 Summer Internship - New York City | New York |  | Dec 18 | [Apply](https://christies.wd3.myworkdayjobs.com/Christies_Careers/job/New-York/Christie-s-2027-Summer-Internship---New-York-City_JR00015197) |
 | [Obsidian Entertainment](https://internscout.org/internships/at/obsidian-entertainment/) | Character Animator - 2027 Summer Internship | Irvine, CA | \$22.00 - 30.00 per hour | Dec 8 | [Apply](https://obsidian.applytojob.com/apply/ORpi233XSd/Character-Animator-2027-Summer-Internship) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

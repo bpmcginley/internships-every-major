@@ -1,6 +1,6 @@
 # Biology: Summer 2027 Internships
 
-21 open Summer 2027 biology roles, newest first (all 21). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 63 biology internships on InternScout](https://internscout.org/internships/biology/)
+21 open Summer 2027 biology roles, newest first (all 21). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 62 biology internships on InternScout](https://internscout.org/internships/biology/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 # Accounting: Summer 2027 Internships
 
-64 open Summer 2027 accounting roles, newest first (all 64). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 157 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+67 open Summer 2027 accounting roles, newest first (all 67). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 162 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -28,8 +28,11 @@
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Finance and Accounting | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Finance-and-Accounting-MD-21230/1434330100/) |
 | PPL | Rhode Island Energy - Summer 2027 Accounting or Finance Intern | Johnston, Rhode Island |  | Nov 24 | [Apply](https://careers.pplweb.com/jobs/16234) |
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Intern - Accounting & Finance Automation Intern | Los Angeles, CA, United States | Paid | Nov 20 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4515586009) |
+| [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Finance (Internal Audit) Intern - NYC | New York | \$55/hr | Nov 19 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266826004) |
+| [Legend Biotech](https://internscout.org/internships/at/legend-biotech/) | Accounting Intern | Bridgewater, New Jersey, United States |  | Nov 18 | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4755557005) |
 | Burns Engineering | Accounting & Finance Intern - Summer 2027 | Philadelphia, PA |  | Nov 17 | [Apply](https://www.burns-group.com/careers/current-openings/?gh_jid=4510491009) |
 | [Integration Innovation (i3)](https://internscout.org/internships/at/integration-innovation-i3/) | Accounting Summer Internship | Huntsville, Alabama |  | Nov 16 | [Apply](https://i3-corps.jibeapply.com/jobs/5590) |
+| [ICONIQ Capital](https://internscout.org/internships/at/iconiq-capital/) | 2027 Tax Intern | New York, New York | \$45 per hour | Nov 15 | [Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391969) |
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Accounting & Controllership Intern | New York, NY, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507797009) |
 | [Trilogy Health Services](https://internscout.org/internships/at/trilogy-health-services/) | Accounting Intern | Louisville, Kentucky | Paid | Oct 30 | [Apply](https://jobs.trilogyhs.com/jobs/213299) |
 | [Trilogy Health Services](https://internscout.org/internships/at/trilogy-health-services/) | Internal Audit - Intern | Louisville, Kentucky |  | Oct 30 | [Apply](https://jobs.trilogyhs.com/jobs/213295) |

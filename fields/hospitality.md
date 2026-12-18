@@ -1,11 +1,11 @@
 # Hospitality: Summer 2027 Internships
 
-64 open Summer 2027 hospitality roles, newest first (all 64). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 86 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
+65 open Summer 2027 hospitality roles, newest first (all 65). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 89 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, Food & Beverage Product Development | Seattle, WA | \$25 to \$30 | Dec 15 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14323) |
-| Mary Free Bed Rehabilitation Hospital | Foundation Events Intern - Summer 2027 Semester | Grand Rapids, MI | \$18/hour | Dec 15 | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Grand-Rapids-MI/Foundation-Events-Intern---Summer-2027-Semester_JB103637) |
+| Mary Free Bed Rehabilitation Hospital | Foundation Events Intern - Summer 2027 Semester | Grand Rapids, MI | \$18/hour | Dec 14 | [Apply](https://maryfreebed.wd12.myworkdayjobs.com/mfb/job/Grand-Rapids-MI/Foundation-Events-Intern---Summer-2027-Semester_JB103637) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Public Science Events Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Public-Science-Events-Intern_JR-129666) |
 | [Sphere Entertainment Co.](https://internscout.org/internships/at/sphere-entertainment-co/) | Guest Services - Summer 2027 Student Associate | Las Vegas, NV | \$22.50 | Dec 1 | [Apply](https://www.sphereentertainmentco.com/job/5312270007?gh_jid=5312270007) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Biomechanics | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Biomechanics-MD-21230/1434382000/) |
@@ -14,6 +14,7 @@
 | [Windstar Cruises](https://internscout.org/internships/at/windstar-cruises/) | Summer 2027 Culinary Internships - Grand Canyon South Rim | GRAND CANYON, Arizona | \$16.05 per hour | Nov 6 | [Apply](https://www.xanterrajobs.com/jobs/40113) |
 | [Windstar Cruises](https://internscout.org/internships/at/windstar-cruises/) | Summer 2027 Hospitality Internships - Lodging - Grand Canyon South Rim | GRAND CANYON, Arizona | Paid | Nov 6 | [Apply](https://www.xanterrajobs.com/jobs/40112) |
 | [Windstar Cruises](https://internscout.org/internships/at/windstar-cruises/) | Summer 2027 Hospitality Internship - Oasis at Death Valley | Death Valley, California | \$16.65 per hour | Nov 6 | [Apply](https://www.xanterrajobs.com/jobs/40114) |
+| [Hearst](https://internscout.org/internships/at/hearst/) | Food & Events Intern - Summer 2027 | Dallas, TX, United States |  | Oct 26 | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4466385009) |
 | [Lettuce Entertain You](https://internscout.org/internships/at/lettuce-entertain-you/) | Dallas Restaurant Management Internship Level 1 | Chicago, IL | \$20.00 /Hr | Sep 25 | [Apply](https://careers-leye.icims.com/jobs/2138/dallas-restaurant-management-internship-level-1/job) |
 | [Lettuce Entertain You](https://internscout.org/internships/at/lettuce-entertain-you/) | Dallas Culinary BOH Internship Level 1 | Chicago, IL | \$20.00 /Hr | Sep 25 | [Apply](https://careers-leye.icims.com/jobs/2149/dallas-culinary-boh-internship-level-1/job) |
 | [Lettuce Entertain You](https://internscout.org/internships/at/lettuce-entertain-you/) | Dallas Culinary BOH Internship Level 1 | Chicago, Illinois | \$20.00 /Hr | Sep 25 | [Apply](https://leye.jibeapply.com/jobs/2149) |
