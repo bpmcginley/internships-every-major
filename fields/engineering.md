@@ -1,11 +1,13 @@
 # Engineering: Summer 2027 Internships
 
-282 open Summer 2027 engineering roles, newest first (the 200 newest of 282). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 708 engineering internships on InternScout](https://internscout.org/internships/engineering/)
+283 open Summer 2027 engineering roles, newest first (the 200 newest of 283). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 706 engineering internships on InternScout](https://internscout.org/internships/engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | Apex Clean Energy | Performance Engineering Summer Associate Intern | Charlottesville, VA |  | Dec 18 | [Apply](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167964129) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | 2027 Summer Intern - Supplier Development Engineer - 6463 | Dallas, TX, US +1 |  | Dec 18 | [Apply](https://jobs.ashbyhq.com/shield/463966b6-fd51-47ef-b9b1-cb53c47cc275/application) |
+| Invesco | Early Career Engineering Intern | Atlanta, GA |  | Dec 18 | [Apply](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1) |
+| Invesco | Early Career Intern - Engineering | Atlanta, GA |  | Dec 18 | [Apply](https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341) |
 | [Arcadis](https://internscout.org/internships/at/arcadis/) | Water Engineer Intern | Guaynabo, PR | \$19.97 - \$29.95 | Dec 18 | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46849) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer Internship 2027 - Customer Field Test Engineer 1 | Mount Vernon, WA | \$25.00/hour | Dec 18 | [Apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Customer-Field-Test-Engineer-1-WA-98273-9671/1467957333/) |
 | Mortenson | Safety Engineering Intern – Summer 2027 | United States | Paid | Dec 18 | [Apply](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23316) |
@@ -111,8 +113,8 @@
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Engineering Systems Intern | Costa Mesa, California, United States | Paid | Nov 19 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5302147007?gh_jid=5302147007) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | System Level Verification Engineer Intern (Summer 2027) | United States +1 |  | Nov 19 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11168) |
 | [UL Solutions](https://internscout.org/internships/at/ul-solutions/) | Summer 2027 Intern: R&D Engineering Intern | Northbrook, IL | \$27.50 | Nov 19 | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11503) |
+| Deeplocal | Engineering Intern | Pittsburgh, PA |  | Nov 17 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8395842) |
 | T.D. Williamson | Engineering Intern | Tulsa, OK |  | Nov 17 | [Apply](https://go.vansh.nyc/1Gy) |
-| Deeplocal | Engineering Intern - Summer 2027 | Pittsburgh +1 | Paid | Nov 17 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8395842) |
 | [GlobalFoundries](https://internscout.org/internships/at/globalfoundries/) | Tapeout Engineering Business Products & Engineering Intern | Austin, TX |  | Nov 17 | [Apply](https://go.vansh.nyc/1Bc) |
 | [Thorlabs](https://internscout.org/internships/at/thorlabs/) | Summer 2027 Engineering Internship | Newton, New Jersey +1 | \$20.00 - \$25.00 per hour | Nov 17 | [Apply](https://apply.workable.com/j/3E22166EFB/apply) |
 | [ICONIQ Capital](https://internscout.org/internships/at/iconiq-capital/) | Engineering Intern | SF +1 |  | Nov 16 | [Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8394060) |
@@ -202,8 +204,6 @@
 | Center for AI Safety (CAIS) | Research Engineer Intern | San Francisco, CA |  | Oct 5 | [Apply](https://go.vansh.nyc/1mP) |
 | [Micron Technology](https://internscout.org/internships/at/micron-technology/) | HBM Memory Design Engineer Intern | Richardson, TX |  | Oct 4 | [Apply](https://go.vansh.nyc/Ev) |
 | [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Aerodynamics & Analysis Engineering Internship - Summer 2027 | El Segundo, California, United States | \$33.00 | Oct 1 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010632003?gh_jid=8010632003) |
-| [Hermeus](https://internscout.org/internships/at/hermeus/) | Loads & Dynamics Engineering Intern - Summer 2027 | Los Angeles, CA |  | Sep 30 | [Apply](https://jobs.lever.co/hermeus/29c10a11-aa02-4d64-83d0-00001cbd3ac0/apply) |
-| [Astranis](https://internscout.org/internships/at/astranis/) | Automation & Controls Engineering Intern (Summer 2027) | San Francisco | \$29.00 per hour | Sep 30 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4718206006) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

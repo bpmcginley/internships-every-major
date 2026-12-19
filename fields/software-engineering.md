@@ -1,6 +1,6 @@
 # Software Engineering: Summer 2027 Internships
 
-1,617 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,617). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 2,605 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
+1,621 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,621). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 2,602 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -139,6 +139,7 @@
 | STARKEY DE MÉXICO S.A. DE C.V. | Software Engineer Intern | Eden Prairie, MN |  | Dec 14 | [Apply](https://go.vansh.nyc/20u) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Embedded Software Engineer Intern - High Voltage Systems | Palo Alto, CA |  | Dec 14 | [Apply](https://www.tesla.com/careers/search/job/283996) |
 | CoServ | Software Engineer Intern | Corinth, TX |  | Dec 14 | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b) |
+| [DMC Engineering](https://internscout.org/internships/at/dmc-engineering/) | Test Systems Engineer Intern | Seattle, WA |  | Dec 14 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008) |
 | Toll Brothers | Software Engineering Intern | Fort Washington, PA |  | Dec 14 | [Apply](https://go.vansh.nyc/20h) |
 | [Capital One](https://internscout.org/internships/at/capital-one/) | Full Stack Software Engineer Intern, Tachyon One | Toronto, Canada |  | Dec 14 | [Apply](https://go.vansh.nyc/205) |
 | [Capital One](https://internscout.org/internships/at/capital-one/) | Full Stack Software Engineer Intern, Integrated Storefront | Toronto, Canada |  | Dec 14 | [Apply](https://go.vansh.nyc/202) |
@@ -150,7 +151,6 @@
 | Ascend Learning | Software Engineer Intern | Leawood, KS |  | Dec 14 | [Apply](https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors) |
 | Warp Sciences | Member of Technical Staff Intern, Post-Training | South San Francisco, CA |  | Dec 14 | [Apply](https://go.vansh.nyc/1ZP) |
 | NetJets | Software Engineer Intern | Columbus, OH |  | Dec 14 | [Apply](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-%28NJUS%29-OH-43219/1426878200/?ats=successfactors) |
-| [DMC Engineering](https://internscout.org/internships/at/dmc-engineering/) | Test Systems Engineer Intern (UW Seattle Summer 2027) | Seattle +1 |  | Dec 14 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008) |
 | [Xcimer Energy](https://internscout.org/internships/at/xcimer-energy/) | Summer 2027 Internship - Systems Engineering | Denver, CO |  | Dec 14 | [Apply](https://jobs.lever.co/xcimer/90cbe0ea-243b-452a-b132-5806fdcf0e84/apply) |
 | Medical Associates | IT AI Development Intern | Dubuque, IA |  | Dec 14 | [Apply](https://go.vansh.nyc/1Zu) |
 | [KLA](https://internscout.org/internships/at/kla/) | Software Engineer Intern, Tooling Analytics & Automation | Ann Arbor, MI +1 |  | Dec 14 | [Apply](https://go.vansh.nyc/20Q) |

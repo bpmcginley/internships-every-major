@@ -1,6 +1,6 @@
 # Environmental Science and Engineering: Summer 2027 Internships
 
-85 open Summer 2027 environmental science and engineering roles, newest first (all 85). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 175 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+85 open Summer 2027 environmental science and engineering roles, newest first (all 85). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 174 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 # Hardware Engineering: Summer 2027 Internships
 
-300 open Summer 2027 hardware engineering roles, newest first (the 200 newest of 300). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 629 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
+300 open Summer 2027 hardware engineering roles, newest first (the 200 newest of 300). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 625 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

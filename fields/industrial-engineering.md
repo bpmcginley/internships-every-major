@@ -1,6 +1,6 @@
 # Industrial Engineering: Summer 2027 Internships
 
-111 open Summer 2027 industrial engineering roles, newest first (all 111). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 263 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
+110 open Summer 2027 industrial engineering roles, newest first (all 110). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 261 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -106,7 +106,6 @@
 | [Freeform](https://internscout.org/internships/at/freeform/) | Manufacturing Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) | \$30/hour | Aug 19 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895700003) |
 | [Kairos Power](https://internscout.org/internships/at/kairos-power/) | Mechanical and Manufacturing Engineering Internship - Summer 2027 | Alameda, CA +2 | Paid | Jul 23 | [Apply](https://job-boards.greenhouse.io/kairospower/jobs/6123676004) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Manufacturing Engineer Intern | Atlanta, Georgia, United States +7 | Paid | Jun 11 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007) |
-| L.L.Bean | Planning & Inventory Management Intern- Supply Chain (Summer 2027) | Freeport, ME |  | Dec 19 | [Apply](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Supply-Chain-Intern--Summer-2027-_JR11270) |
 | [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Supply Chain (Summer 2027) | Buffalo Grove, IL | \$22 - \$24/hr | Dec 19 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Buffalo-Grove-IL/Intern---Supply-Chain--Summer-2027-_R041055) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Advanced Manufacturing Engineer Intern | Kirkland, WA |  | Dec 14 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Advanced-Manufacturing-Engineer-Intern-WA-98033/1449527033/) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Continuous Improvement | New York, New York | \$18.07 to \$30.31 | Dec 10 | [Apply](https://jobs.jobvite.com/panynj/job/oz5cBfwb/apply) |

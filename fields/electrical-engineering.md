@@ -1,6 +1,6 @@
 # Electrical Engineering: Summer 2027 Internships
 
-139 open Summer 2027 electrical engineering roles, newest first (all 139). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 303 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
+139 open Summer 2027 electrical engineering roles, newest first (all 139). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 301 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -19,6 +19,7 @@
 | Twenty-Six Defense | Electrical Engineer Intern | Roanoke, VA |  | Dec 15 | [Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753) |
 | Vantage MedTech | Medical Device Electrical Engineer Intern (Summer 2027) - KS | Olathe, KS | \$25 per hour | Dec 15 | [Apply](https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS) |
 | Parsons | Electrical Engineering Intern | Huntsville, AL |  | Dec 14 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Electrical-Engineering-Intern---Summer-2027_R188919) |
+| [Atoms](https://internscout.org/internships/at/atoms/) | Electrical Engineer Intern | SF |  | Dec 11 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980583002) |
 | [Johns Hopkins Applied Physics Laboratory](https://internscout.org/internships/at/johns-hopkins-applied-physics-laboratory/) | Electrical & Computer Engineer Intern, Miniature Device Technologies | United States |  | Dec 11 | [Apply](https://go.vansh.nyc/1YK) |
 | [Hyundai Motor Company](https://internscout.org/internships/at/hyundai-motor-company/) | Network/Electrical Validation Engineer Intern | Superior Township, MI |  | Dec 10 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-NetworkElectrical-Validation-Engineering-Intern-%28Internship-Summer-2027%29-MI-48198/1457637500/?ats=successfactors) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Electrical Engineer Intern | Cedar Rapids, IA |  | Dec 9 | [Apply](https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us) |
@@ -113,7 +114,6 @@
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Summer 2027 - Electrical Engineering Internship, Hardware | Westminster, CO |  | Sep 15 | [Apply](https://jobs.lever.co/CesiumAstro/ccb0f99f-0cc7-4517-8d1c-faeca53b5e5c/apply) |
 | [Skyworks](https://internscout.org/internships/at/skyworks/) | RF Filter Design / BAW Development Co-op | Andover, MA |  | Sep 15 | [Apply](https://careers.skyworksinc.com/job/Andover-RF-Filter-Design-BAW-development-Co-Op-%28WinterSpring-2027%29-MA-01810/1430090300/?ats=successfactors) |
 | HiArc | Electrical Engineer Intern | Merrimack, NH |  | Sep 15 | [Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/KMCAREERSITE/jobs/8496) |
-| North Atlantic Industries | Electrical Engineer Power Intern | Bohemia, NY |  | Sep 14 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501161) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Electrical Engineer Intern | Somerville, MA |  | Sep 14 | [Apply](https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Electrical Engineering Intern, Summer 2027 | San Diego, CA |  | Sep 14 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309857) |
 | [Cirrus Logic](https://internscout.org/internships/at/cirrus-logic/) | 2027 Internship - Mixed Signal Products Applications Engineer | Austin, Texas +1 |  | Sep 11 | [Apply](https://jobs.eu.lever.co/cirrus/2ca7b254-5c91-4a4e-9ba8-d05c8604eca2/apply) |
