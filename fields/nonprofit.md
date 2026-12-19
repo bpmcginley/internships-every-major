@@ -1,12 +1,12 @@
 # Nonprofit: Summer 2027 Internships
 
-14 open Summer 2027 nonprofit roles, newest first (all 14). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 30 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
+14 open Summer 2027 nonprofit roles, newest first (all 14). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 32 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Innovation, Sustainability, and Social Impact | Los Angeles CA +2 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5/application) |
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, Justice, Equity, Diversity & Inclusion - JEDI (Summer 2027) | Atlanta, GA +5 | \$18.40 per hour | Dec 14 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8985982002) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | NC Guardian ad Litem Volunteer Engagement Intern | Wake County Wake, NC +3 | Paid | Dec 10 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/NC-Guardian-ad-Litem-Volunteer-Engagement-Intern_JR-129895) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | NC Guardian ad Litem Volunteer Engagement Intern | Wake County Wake, NC +3 | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/NC-Guardian-ad-Litem-Volunteer-Engagement-Intern_JR-129895) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Philanthropy: Bookstore & Book Access | Palo Alto, CA +1 | Paid | Dec 2 | [Apply](https://jobs.lever.co/emersoncollective/1159c957-99bb-4c63-8c29-2d8e9f3c8725/apply) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Community Impact | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Community-Impact-MD-21230/1434384000/) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Sycamore & Oak: Community Engagement | Washington, D.C. | Paid | Nov 24 | [Apply](https://jobs.lever.co/emersoncollective/73162d3f-5cfa-4b56-970f-13089f6ebad7/apply) |

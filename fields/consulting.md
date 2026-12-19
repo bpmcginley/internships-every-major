@@ -1,6 +1,6 @@
 # Consulting: Summer 2027 Internships
 
-64 open Summer 2027 consulting roles, newest first (all 64). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 108 consulting internships on InternScout](https://internscout.org/internships/consulting/)
+65 open Summer 2027 consulting roles, newest first (all 65). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 111 consulting internships on InternScout](https://internscout.org/internships/consulting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -18,9 +18,9 @@
 | [WTW](https://internscout.org/internships/at/wtw/) | Early Careers: Intern, Actuarial Consulting, Retirement (Summer or Fall 2027) – Montreal | Montreal, QC, Canada |  | Dec 10 | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607828) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, AI Strategy and Governance, Summer 2027 | Newark, CA |  | Dec 8 | [Apply](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) |
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Data Governance Intern - Engineering and Analytics | NYC +1 |  | Dec 7 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002) |
+| Lazard | Data Governance Intern | NYC +1 |  | Dec 4 | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 4 | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-ON/605897917/) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027 (12-16 Months) | Toronto, ON, Canada |  | Dec 4 | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/) |
-| Lazard | 2027 Data Governance Summer Internship | New York +2 |  | Dec 4 | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Data Governance Intern | Atlanta, GA |  | Dec 4 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042) |
 | Klick | Associate Data Solutions Consultant Intern | Toronto, ON, Canada +1 |  | Dec 2 | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164669430) |
 | PatientPoint | Data Governance Engineer Intern | Cincinnati, OH |  | Nov 30 | [Apply](https://go.vansh.nyc/1N5) |
@@ -32,6 +32,7 @@
 | The SilverLogic | AI Engineer/Consultant Intern | Boca Raton, FL |  | Nov 20 | [Apply](https://go.vansh.nyc/1EE) |
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Enterprise Initiatives and Governance - Summer 2027 Intern | New York, New York, United States | \$43.50 per hour | Nov 20 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8938000002) |
 | [CAS](https://internscout.org/internships/at/cas/) | Technology Intern, Business Data Governance | Columbus, OH |  | Nov 20 | [Apply](https://go.vansh.nyc/1E6) |
+| [Vertiv](https://internscout.org/internships/at/vertiv/) | Power Strategy Intern (MBA) (Summer 2027) | Delaware, OH |  | Nov 20 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285727) |
 | Sallie Mae | Data Lifecycle and Governance Intern | Newark, DE |  | Nov 18 | [Apply](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Data-Lifecycle-and-Governance-Intern_R26_000697) |
 | Attain Partners | Summer 2027 Consulting Intern | McLean, VA | Paid | Nov 17 | [Apply](https://job-boards.greenhouse.io/attainpartners/jobs/5485402008) |
 | [SAS](https://internscout.org/internships/at/sas/) | IoT Product Strategy Intern | Cary, NC |  | Nov 14 | [Apply](https://careers-sas.icims.com/jobs/43309/job?mobile=true&needsRedirect=false) |
@@ -54,7 +55,7 @@
 | Newmark Group | Newmark Management Consulting Intern | TX |  | Sep 18 | [Apply](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/249950) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Client Solutions Manager Intern - GBS-LATAM | Miami, FL |  | Sep 14 | [Apply](https://lifeattiktok.com/search/7684612598114240821) |
 | 3M | Business Analyst Intern - Consumer Business Group | Maplewood, MN |  | Sep 14 | [Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Business-Analytics-Intern---Consumer-Business-Group--CBG-_R01171049) |
-| [Navy Federal](https://internscout.org/internships/at/navy-federal/) | Summer Associate Internship - Fraud Data Governance | Vienna, VA |  | Sep 9 | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32310) |
+| [Navy Federal](https://internscout.org/internships/at/navy-federal/) | Summer Associate Internship (Fraud Data Governance) | Vienna, VA |  | Sep 9 | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32310) |
 | RF-SMART | Product Strategy Intern | Jacksonville, FL |  | Sep 8 | [Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5409030008) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | AI Governance Strategy Product Manager Intern - Platform Trust and Ecosystem | San Jose, CA |  | Sep 3 | [Apply](https://lifeattiktok.com/search/7677493272788683013) |
 | First National Bank | Enterprise Data Governance Intern - Data Quality and Governance | Pittsburgh, PA |  | Sep 2 | [Apply](https://fnbcorp.wd501.myworkdayjobs.com/FNBCORP/job/Pittsburgh-PA/Summer-2027-Enterprise-Data-Governance-Intern_2026-01835-1) |

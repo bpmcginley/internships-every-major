@@ -1,6 +1,6 @@
 # Sustainability: Summer 2027 Internships
 
-37 open Summer 2027 sustainability roles, newest first (all 37). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 74 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
+37 open Summer 2027 sustainability roles, newest first (all 37). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 75 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -12,8 +12,8 @@
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Fluid Systems | Cranberry Township, PA | \$25.40 to \$29.00 per hour | Dec 13 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Fluid-Systems-PA-16066/1440911600/) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern - Infrastructure & Sustainability | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-INFRASTRUCTURE-&-SUSTAINABILITY-Miss/1430056400/) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - I&C Field Services | New Stanton, PA | \$23.00 to \$26.30 per hour | Dec 10 | [Apply](https://careers.westinghousenuclear.com/job/New-Stanton-Summer-Intern-I&C-Field-Services-PA-15672/1457714900/) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Archaeological Conservation Intern | Pitt County, NC | Paid | Dec 10 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Pitt-County-NC/Archaeological-Conservation-Intern_JR-129873) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Environmental Education and Communications Intern | Raleigh Wake, NC | Paid | Dec 10 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Environmental-Education-and-Communications-Intern_JR-129913) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Archaeological Conservation Intern | Pitt County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Pitt-County-NC/Archaeological-Conservation-Intern_JR-129873) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Environmental Education and Communications Intern | Raleigh Wake, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Environmental-Education-and-Communications-Intern_JR-129913) |
 | Wabash Valley Power Alliance | Energy Efficiency & Demand Response Intern - Summer 2027 | Indianapolis, IN |  | Nov 25 | [Apply](https://jobs.smartrecruiters.com/WabashValleyPowerAlliance/744000163744159) |
 | [Cell Signaling Technology](https://internscout.org/internships/at/cell-signaling-technology/) | Environmental & Social Responsibility / Sustainability Internship | Danvers, MA |  | Nov 22 | [Apply](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731463006) |
 | [Entergy](https://internscout.org/internships/at/entergy/) | Student, Intern Enterprise Safety Summer 2027 | Jackson, Mississippi |  | Nov 21 | [Apply](https://jobs.entergy.com/job/Jackson-Student%2C-Intern-Enterprise-Safety-Summer-2027-Miss/1433660400/) |
@@ -37,9 +37,9 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Transportation Roadway Intern (Summer 2027) | Fargo, ND +1 |  | Sep 9 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007628) |
 | [Aramco Americas](https://internscout.org/internships/at/aramco-americas/) | Research and Development Intern - Boston Research Center - 2027 Summer Student Program | Cambridge, MA |  | Sep 8 | [Apply](https://aramcoservices.applytojob.com/apply/rnpFdnTdYb/Research-And-Development-Boston-Research-Center-2027-Summer-Student-Program) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Transportation Roadway Intern (Summer 2027) | Minneapolis, MN |  | Sep 8 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007528) |
-| Tarrant Regional Water District | Energy Intern | Fort Worth, TX |  | Sep 1 | [Apply](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Energy-Intern--T047-_JR100217) |
 | Mortenson | Sustainability Intern - MPI | Minnesota | Paid | Dec 18 | [Apply](https://www.jobleads.com/us/job/sustainability-intern-mpi--minnesota--e63d6b804ad88b349c2151bfad96b0249?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Climate Resilience & Sustainable Design | New York, New York | \$18.07 to \$30.31 | Dec 11 | [Apply](https://jobs.jobvite.com/panynj/job/oWUcBfwn/apply) |
+| Tarrant Regional Water District | Summer 2027 Energy Intern (T047) | Fort Worth, TX |  | Sep 18 | [Apply](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Energy-Intern--T047-_JR100217) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Sustainability & Energy Engineering Intern | St. Louis, MO +3 | \$22.00–\$24.00 per hour | Sep 18 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/St-Louis-MO/Sustainability---Energy-Engineering-Intern_R-16761) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

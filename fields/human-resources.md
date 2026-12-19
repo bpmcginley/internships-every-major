@@ -1,10 +1,10 @@
 # Human Resources: Summer 2027 Internships
 
-39 open Summer 2027 human resources roles, newest first (all 39). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 108 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
+39 open Summer 2027 human resources roles, newest first (all 39). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 109 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Menasha Corporation](https://internscout.org/internships/at/menasha-corporation/) | Talent Acquisition Intern | Neenah, Wisconsin |  | Dec 19 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Talent-Acquisition-Intern_R17314) |
+| [Menasha Corporation](https://internscout.org/internships/at/menasha-corporation/) | Talent Acquisition Intern | Neenah, Wisconsin |  | Dec 18 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Talent-Acquisition-Intern_R17314) |
 | [Corsair](https://internscout.org/internships/at/corsair/) | HR Analytics Intern | Milpitas, CA |  | Dec 18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) |
 | Federal Energy Regulatory Commission | Student Trainee (Human Resources Administration) | District of Columbia, District of Columbia | \$46610 - \$60593 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897037700) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Associate HR Systems Functional Analyst, Summer 2027 | Newark, CA |  | Dec 16 | [Apply](https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007) |
@@ -19,8 +19,8 @@
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Human Resources Business Partner Intern | Minneapolis, Minnesota | \$24/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4532981009) |
 | [Illinois Housing Development Authority](https://internscout.org/internships/at/illinois-housing-development-authority/) | Human Resources Intern | Chicago, IL | \$18.00–\$20.00 per hour | Dec 4 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&ccId=19000101_000001&jobId=526652&lang=en_US) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Talent Acquisition Intern | Minneapolis, Minnesota | \$24/hr | Nov 30 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4526128009) |
+| [JPMorgan Chase](https://internscout.org/internships/at/jpmorgan-chase/) | 2027 Applied AI - HR CDAO - Summer Associate | New York, NY +1 |  | Nov 27 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806549) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Human Resources | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Human-Resources-MD-21230/1434321700/) |
-| [JP Morgan Chase](https://internscout.org/internships/at/jp-morgan-chase/) | Applied AI Intern - HR CDAO | NYC |  | Nov 23 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806549) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | Talent & HR Intern | Rock Hill, SC |  | Nov 23 | [Apply](https://jobs.nucor.com/job/Rock-Hill-Talent-&-HR-Intern-SC-29730/1453146400/) |
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, Human Resources (Summer 2027) | Montgomery, Alabama +5 | \$18.40 per hour | Nov 19 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8955457002) |
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Summer Internship, Human Resources - Compensation | New York, NY |  | Nov 19 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/92295) |
@@ -29,7 +29,7 @@
 | [Tradeweb](https://internscout.org/internships/at/tradeweb/) | Summer 2027 Human Resources Internship | New York, NY |  | Oct 26 | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301986) |
 | [Tradeweb](https://internscout.org/internships/at/tradeweb/) | Summer 2027 Human Resources Data & Analytics Internship | New York, NY +1 |  | Oct 26 | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301987) |
 | [Ursa Major](https://internscout.org/internships/at/ursa-major/) | 2027 Summer People Operations Intern | Berthoud, Colorado | \$30.00/hour | Oct 19 | [Apply](https://ursamajor.com/careers/?gh_jid=4745117005) |
-| [Coinbase](https://internscout.org/internships/at/coinbase/) | Forward Deployed Engineer Intern - HR Technology | NYC +1 |  | Oct 9 | [Apply](https://boards.greenhouse.io/embed/job_app?token=8175510) |
+| [Coinbase](https://internscout.org/internships/at/coinbase/) | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY +2 | Paid | Oct 9 | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Human Resources Intern \| Summer 2027 | Norwell, MA | \$20/hour | Oct 5 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166904) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Human Resources Intern IS \| Summer 2027 | Deer Park, TX |  | Oct 5 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166743) |
 | Domino Data Lab | Software Engineer Intern, Campus Recruiting | New York, NY |  | Sep 23 | [Apply](https://go.vansh.nyc/1q4) |

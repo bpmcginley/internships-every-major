@@ -1,6 +1,6 @@
 # Civil Engineering: Summer 2027 Internships
 
-199 open Summer 2027 civil engineering roles, newest first (all 199). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 292 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
+200 open Summer 2027 civil engineering roles, newest first (all 200). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 293 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -8,6 +8,7 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Structural Engineering Student - Summer 2027 | Fredericton, NB, Canada +2 |  | Dec 18 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009230) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Co-op Student, Structural Engineering (Mining) - Summer 2027 - 4 to 8 Months | Thunder Bay, ON, Canada |  | Dec 18 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100900) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Civil Engineering Student - Summer 2027 | Winnipeg, MB, Canada |  | Dec 18 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100535) |
+| Perry Homes | 2027 Summer Construction Management Internship - Jacksonville, Florida | Jacksonville, Florida |  | Dec 17 | [Apply](https://apply.workable.com/j/FDAB63789A/apply) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Intern, Geotechnical Engineering - Summer 2027 - 4 Months | Ottawa, ON, Canada |  | Dec 17 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100587) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Co-op Student, Structural Engineering - Summer 2027 - 4 Months | Ottawa, ON, Canada |  | Dec 17 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100679) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern (Summer 2027) | Sturgeon Bay, WI |  | Dec 17 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009316) |
@@ -37,10 +38,10 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern/Co-op - Transportation (Summer 2027) | Mechanicsburg, PA |  | Dec 2 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009156) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Structural Engineering Intern - Summer 2027 | Arlington, VA |  | Dec 2 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99759) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Community Development (Summer 2027) | Honolulu, HI |  | Dec 2 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009068) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Structural Engineering Intern \| Naperville, IL/Chicago, IL | Naperville, IL +1 | \$22.50–\$24.50 per hour | Dec 2 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Naperville-IL/Structural-Engineering-Intern---Naperville--IL_R-16480) |
-| City of Charlotte | Construction Inspection Internship | Charlotte-Mecklenburg Government Center, NC | \$21.50 - \$23.10 | Dec 1 | [Apply](https://charlottenc.wd12.myworkdayjobs.com/citgov/job/Charlotte-Mecklenburg-Government-Center/Construction-Inspection-Internship_JR104982) |
-| [Verdantas](https://internscout.org/internships/at/verdantas/) | Civil Engineer Intern | Wilmington DE | \$20.00 - \$22.00 | Dec 1 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Civil-Engineer-Intern_R-101317-1) |
+| [IMEG](https://internscout.org/internships/at/imeg/) | Structural Engineering Intern \| Naperville, IL/Chicago, IL | Naperville, IL +1 | \$22.50–\$24.50 per hour | Dec 1 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Naperville-IL/Structural-Engineering-Intern---Naperville--IL_R-16480) |
 | [Woolpert](https://internscout.org/internships/at/woolpert/) | Survey Internship (Summer 2027) | Boston, MA |  | Nov 30 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4426161009) |
+| City of Charlotte | Construction Inspection Internship | Charlotte-Mecklenburg Government Center, NC | \$21.50 - \$23.10 | Nov 30 | [Apply](https://charlottenc.wd12.myworkdayjobs.com/citgov/job/Charlotte-Mecklenburg-Government-Center/Construction-Inspection-Internship_JR104982) |
+| [Verdantas](https://internscout.org/internships/at/verdantas/) | Civil Engineer Intern | Wilmington DE | \$20.00 - \$22.00 | Nov 30 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Civil-Engineer-Intern_R-101317-1) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Civil Engineering Intern - Summer 2027 | Irvine, CA |  | Nov 30 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96186) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Water (Summer 2027) | Phoenix, AZ |  | Nov 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008990) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Civil / Structural Engineering | Rock Hill, SC +1 | \$25.40 to \$29.00 per hour | Nov 26 | [Apply](https://careers.westinghousenuclear.com/job/Rock-Hill-Summer-Intern-Civil-Structural-Engineering-SC-29730/1425159200/) |
