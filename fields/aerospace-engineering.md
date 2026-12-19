@@ -1,13 +1,12 @@
 # Aerospace Engineering: Summer 2027 Internships
 
-27 open Summer 2027 aerospace engineering roles, newest first (all 27). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 37 aerospace engineering internships on InternScout](https://internscout.org/internships/aerospace-engineering/)
+26 open Summer 2027 aerospace engineering roles, newest first (all 26). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 37 aerospace engineering internships on InternScout](https://internscout.org/internships/aerospace-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | Summer 2027 - Flight Test Engineering Intern - 001 | Dallas, TX, US +1 |  | Dec 18 | [Apply](https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f/application) |
-| [Echodyne](https://internscout.org/internships/at/echodyne/) | Radar Verification & Flight Test Intern | Kirkland, WA |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) |
+| Echodyne | Radar Verification & Flight Test Intern | Kirkland, WA |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | 2027 Summer Intern - X-BAT Engineering Avionics - 5923 | Dallas, TX, US +1 |  | Nov 25 | [Apply](https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application) |
-| Astrion | Aerospace Engineering Internship 2027 | Columbia, Maryland | \$30.00 | Nov 18 | [Apply](https://careers.astrion.us/jobs/25746) |
 | [Koch Industries](https://internscout.org/internships/at/koch-industries/) | Product Management Intern - Aerospace & Defense Solutions | Georgetown, TX |  | Nov 13 | [Apply](https://koch.avature.net/en_US/careers/JobDetail/197821) |
 | [Reliable Robotics](https://internscout.org/internships/at/reliable-robotics/) | Flight Test Integration Engineer Intern (Summer 2027) | Mountain View, CA +1 |  | Nov 13 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/1d020651-71bb-4e47-baa6-2286dc780d96/application) |
 | [Castelion](https://internscout.org/internships/at/castelion/) | Propulsion Engineering Intern (Summer 2027) | Torrance, CA |  | Nov 11 | [Apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4503740009) |
@@ -23,7 +22,7 @@
 | [Mach Industries](https://internscout.org/internships/at/mach-industries/) | Summer 2027 Engineering Internship, Aerospace | Huntington Beach, California, United States +1 |  | Sep 25 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4420631009) |
 | [Hermeus](https://internscout.org/internships/at/hermeus/) | Propulsion Test Engineering Intern - Summer/Fall 2027 | Jacksonville, FL |  | Sep 23 | [Apply](https://jobs.lever.co/hermeus/d2651ecb-9aab-4d84-8e69-cbcf7cece28d/apply) |
 | [Astranis](https://internscout.org/internships/at/astranis/) | Propulsion Test Intern (Summer 2027) | San Francisco |  | Sep 22 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4705640006) |
-| [Astranis](https://internscout.org/internships/at/astranis/) | Propulsion Manufacturing Intern (Summer 2027) | San Francisco | \$29.00 per hour | Sep 18 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4705648006) |
+| [Astranis](https://internscout.org/internships/at/astranis/) | Propulsion Manufacturing Intern (Summer 2027) | San Francisco |  | Sep 18 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4705648006) |
 | [Apex Technology, Inc.](https://internscout.org/internships/at/apex-technology-inc/) | Avionics Test Engineering Internship (Summer 2027) | Los Angeles +1 | \$100k | Sep 9 | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/aea24b77-7673-4478-83af-4f16f5337673/application) |
 | [Hermeus](https://internscout.org/internships/at/hermeus/) | Avionics Electrical Engineering Intern - Summer 2027 | Atlanta, GA |  | Sep 9 | [Apply](https://jobs.lever.co/hermeus/b7babdb5-64ee-49ad-a193-918d6a31c462/apply) |
 | [Skydio](https://internscout.org/internships/at/skydio/) | Flight Test Intern - Summer 2027 | San Mateo, California, United States +2 | \$41/hr | Sep 4 | [Apply](https://jobs.ashbyhq.com/skydio/3eb06d6e-b6f0-4814-a80a-f1c43075873b/application) |

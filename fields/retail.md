@@ -1,26 +1,21 @@
 # Retail: Summer 2027 Internships
 
-95 open Summer 2027 retail roles, newest first (all 95). **Updated December 18, 2026.** [Back to every major](../README.md) · [See all 160 retail internships on InternScout](https://internscout.org/internships/retail/)
+86 open Summer 2027 retail roles, newest first (all 86). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 142 retail internships on InternScout](https://internscout.org/internships/retail/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Corsair](https://internscout.org/internships/at/corsair/) | Software Engineering: eCommerce Platform Intern | Milpitas, CA |  | Dec 18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065) |
 | [Corsair](https://internscout.org/internships/at/corsair/) | E-commerce Data Analytics Intern | Milpitas, CA |  | Dec 18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038) |
-| [Centric Brands](https://internscout.org/internships/at/centric-brands/) | Design Intern (Kids Apparel) - Summer 2027 Internship Program | New York, NY | \$22/hour | Dec 15 | [Apply](https://careers-centricbrands.icims.com/jobs/24837/design-intern-%28kids-apparel%29---summer-2027-internship-program/job) |
+| [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Ecommerce Product Intern | Fort Lauderdale, FL |  | Dec 15 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) |
 | Avis Budget Group | Ecommerce Intern | Parsippany-Troy Hills, NJ |  | Dec 15 | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) |
-| [Foot Locker](https://internscout.org/internships/at/foot-locker/) | Technology Intern - Merchandising | NYC +1 |  | Dec 14 | [Apply](https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us) |
+| Foot Locker | Technology Intern - Merchandising | NYC +1 |  | Dec 14 | [Apply](https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us) |
 | [Sephora](https://internscout.org/internships/at/sephora/) | AI Analyst Intern, Merchandising | San Francisco, CA |  | Dec 14 | [Apply](https://go.vansh.nyc/22u) |
 | [Sephora](https://internscout.org/internships/at/sephora/) | eCommerce Engineering Intern | San Francisco, CA |  | Dec 14 | [Apply](https://go.vansh.nyc/21k) |
 | [Tiffany & Co.](https://internscout.org/internships/at/tiffany-co/) | Global Retail Client Experience Intern | NYC |  | Dec 14 | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174) |
 | Global Partners | IT Retail Level 2 Support Intern | Newton, MA |  | Dec 14 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1) |
-| [Post Holdings](https://internscout.org/internships/at/post-holdings/) | FSQ Intern - Summer 2027 | Wakefield, Nebraska |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39536) |
-| [Post Holdings](https://internscout.org/internships/at/post-holdings/) | FSQ Intern - Summer 2027 | Norwalk, Iowa |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39535) |
-| [Post Holdings](https://internscout.org/internships/at/post-holdings/) | FSQ Intern - Summer 2027 | Chaska, Minnesota |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39541) |
-| [Post Holdings](https://internscout.org/internships/at/post-holdings/) | CI Intern - Summer 2027 | Norwalk, Iowa |  | Dec 11 | [Apply](https://jobs.postholdings.com/jobs/39534) |
-| [Lowes Foods Grocery Stores](https://internscout.org/internships/at/lowes-foods-grocery-stores/) | Data Analytics Intern, Merchandising, Trend Development | Winston-Salem, NC |  | Dec 9 | [Apply](https://go.vansh.nyc/23b) |
+| Lowes Foods Grocery Stores | Data Analytics Intern, Merchandising, Trend Development | Winston-Salem, NC |  | Dec 9 | [Apply](https://go.vansh.nyc/23b) |
 | [Staples](https://internscout.org/internships/at/staples/) | Print & Marketing Services Merchandising Intern - June 2027 | Framingham, MA |  | Dec 2 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Retail Technologies Intern | Atlanta, GA |  | Dec 1 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046) |
-| [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, eCommerce Product Intern | Fort Lauderdale, FL | Paid | Nov 30 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Merchandising | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Merchandising-MD-21230/1434378900/) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Design (Apparel and Footwear) | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Design-%28Apparel-and-Footwear%29-MD-21230/1434389000/) |
 | [Costco](https://internscout.org/internships/at/costco/) | Software Engineer Intern, IT Retail Media | Issaquah, WA |  | Nov 2 | [Apply](https://go.vansh.nyc/1bB) |
@@ -33,7 +28,6 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM / Agent | Seattle, WA |  | Oct 14 | [Apply](https://lifeattiktok.com/search/7694365861943953717) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce User Growth | Seattle, WA |  | Oct 14 | [Apply](https://lifeattiktok.com/search/7694357619162532149) |
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Summer Internship – Digital: Site Merchandising | New York, NY |  | Oct 13 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/92298) |
-| [The Marzetti Company](https://internscout.org/internships/at/the-marzetti-company/) | Retail Sales Strategy & Insights Intern - Summer 2027 | Columbus, Ohio |  | Oct 2 | [Apply](https://careers.marzetticompany.com/jobs/8124) |
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Summer Internship, Store Management - Santa Clara, CA | Santa Clara, CA | Paid | Oct 1 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/93226) |
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Summer Internship, Store Management -Santa Ana, CA | Santa Ana, CA | Paid | Oct 1 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/93225) |
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Summer Internship, Store Management - San Juan, PR | San Juan, PR | Paid | Sep 29 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/92024) |
@@ -79,9 +73,6 @@
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Summer Internship, Store Management - Houston Market | Houston, TX |  | Sep 16 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/91999) |
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Summer Internship, Store Management - Atlanta Market | Atlanta, GA |  | Sep 16 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/92010) |
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Summer Internship, Store Management - Phoenix Market | Phoenix, AZ |  | Sep 16 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/92013) |
-| URBN | Terrain Buying Intern - Delaware Valley University | Philadelphia, PA | Paid | Sep 14 | [Apply](https://homeoffice-na-urbn.icims.com/jobs/30729/terrain-buying-intern---delaware-valley-university/job) |
-| [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Retail Operations Intern (DePere, WI) | De Pere, Wisconsin |  | Sep 10 | [Apply](https://jobs.constellationenergy.com/jobs/138755) |
-| [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | 2027 Summer Retail Operations Intern (Houston, TX) | Houston, Texas |  | Sep 10 | [Apply](https://jobs.constellationenergy.com/jobs/138747) |
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Summer Internship, Store Management - Cincinnati, OH | Cincinnati, OH |  | Sep 9 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/91764) |
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Summer Internship, Store Management - Edison, NJ | Edison, NJ |  | Sep 9 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/91765) |
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Summer Internship - Merchandising - Product Development | New York, NY |  | Sep 9 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/91739) |
