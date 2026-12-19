@@ -1,9 +1,10 @@
 # Industrial Engineering: Summer 2027 Internships
 
-110 open Summer 2027 industrial engineering roles, newest first (all 110). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 261 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
+114 open Summer 2027 industrial engineering roles, newest first (all 114). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 266 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Applied Visions & Software Design Solutions | Embedded Systems Engineering Intern | Pittsburgh, PA |  | Dec 18 | [Apply](https://go.vansh.nyc/25U) |
 | [TJX](https://internscout.org/internships/at/tjx/) | Supply Chain Loss Prevention Internship (Summer 2027) - Worcester, MA | Worcester, MA 01603 | \$24.00 to \$26.00 per hour | Dec 18 | [Apply](https://wd1.myworkdaysite.com/recruiting/tjx/TJX_EXTERNAL/job/Worcester-MA-01603/Supply-Chain-Loss-Prevention-Internship--Summer-2027----Worcester--MA_REQ183140) |
 | [Synopsys](https://internscout.org/internships/at/synopsys/) | Simulation and Analysis Design Intern | Canonsburg, PA |  | Dec 17 | [Apply](https://synopsys.avature.net/careers/JobDetail/20126) |
 | Antares Nuclear | Systems Engineering Intern - Summer 2027 | Los Angeles +1 |  | Dec 17 | [Apply](https://jobs.ashbyhq.com/Antares/08f923d7-9989-4e4e-8e45-81dbfb95e483/application) |
@@ -14,6 +15,7 @@
 | Epiroc | Intern - Manufacturing Engineer (Summer 2027) | Dexter, MI | \$20.00 | Dec 15 | [Apply](https://www.careerprofile.epiroc.com/job/Dexter-Intern-Manufacturing-Engineer-%28Summer-2027%29-MI-48103/1466532233/) |
 | [Xcimer Energy](https://internscout.org/internships/at/xcimer-energy/) | Summer 2027 Internship - Systems Engineering | Denver, CO |  | Dec 14 | [Apply](https://jobs.lever.co/xcimer/90cbe0ea-243b-452a-b132-5806fdcf0e84/apply) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 Summer College Intern - Supply Chain Management | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-SUPPLY-CHAIN-MANAGEMENT-Miss/1430057300/) |
+| Lexington Medical | Manufacturing Engineering Intern | Bedford, MA | Paid | Dec 10 | [Apply](https://job-boards.greenhouse.io/lexingtonmedical/jobs/5507864008) |
 | [Menasha Corporation](https://internscout.org/internships/at/menasha-corporation/) | Continuous Improvement Intern | Lakeville, Minnesota |  | Dec 10 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Lakeville-Minnesota/Continuous-Improvement-Intern_R16576) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Supply Chain - Summer 2027 | Phoenix, AZ |  | Dec 9 | [Apply](https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Supply Chain - Summer 2027 | Newark, CA |  | Dec 9 | [Apply](https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007) |
@@ -22,7 +24,6 @@
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Continuous Improvement Intern Summer 2027 | Rochester, NY | Paid | Dec 9 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120853) |
 | Allegiant Air | Intern, Material Supply Chain Mgmt (Repairs) - Summer 2027 | Las Vegas, NV |  | Dec 8 | [Apply](https://jobs.lever.co/allegiantair/c53a133e-b93c-4b6b-aaa7-d6622b5c84cb/apply) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Supply Chain - Summer 2027 | Southfield, MI |  | Dec 8 | [Apply](https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007) |
-| [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Supply Chain Intern - Business Operations, Summer 2027 | Southfield, MI |  | Dec 8 | [Apply](https://lucidmotors.com/careers/search/5290872007?gh_jid=5290872007) |
 | [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Supply Chain Internship - Summer 2027 | El Segundo, California, United States |  | Dec 7 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8222826003?gh_jid=8222826003) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern- Industrial Engineering | Pascagoula, Mississippi |  | Dec 5 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-INDUSTRIAL-ENGINEERING-Miss/1437347600/) |
 | Saab | Systems Engineering Co-op | East Syracuse, NY |  | Dec 4 | [Apply](https://go.vansh.nyc/1TL) |
@@ -50,8 +51,11 @@
 | [Reliable Robotics](https://internscout.org/internships/at/reliable-robotics/) | Manufacturing Engineering Intern (Summer 2027) | Mountain View, CA +1 |  | Nov 13 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/1085bdf8-f023-4cf6-90ed-93a2f4f6ded8/application) |
 | GE Aerospace | Digital Systems Engineering Intern | Bohemia, NY |  | Nov 13 | [Apply](https://go.vansh.nyc/1RK) |
 | [General Dynamics Mission Systems, Inc.](https://internscout.org/internships/at/general-dynamics-mission-systems/) | Software/Systems Engineering Intern | Middletown, RI |  | Nov 12 | [Apply](https://go.vansh.nyc/1xR) |
+| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Supply Chain Internship - Summer 2027 | Mountain View, CA | Paid | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5475089008?gh_jid=5475089008) |
+| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Systems Engineering, Intern Summer 2027 | Mountain View, CA |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473822008?gh_jid=5473822008) |
 | [GlobalFoundries](https://internscout.org/internships/at/globalfoundries/) | Systems Engineering Intern | Richardson, TX |  | Nov 10 | [Apply](https://go.vansh.nyc/1RB) |
 | Enovation Controls | Manufacturing Engineering Test Intern | Tulsa, OK |  | Nov 6 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648371) |
+| Lumbermen's | Industrial Engineer Internship | Byron Center, MI | Paid | Nov 5 | [Apply](https://job-boards.greenhouse.io/lumbermens/jobs/5474347008) |
 | Ingredion | Global Supply Chain Data Science Intern | Westchester, IL |  | Nov 3 | [Apply](https://go.vansh.nyc/1do) |
 | [Stratolaunch](https://internscout.org/internships/at/stratolaunch/) | Manufacturing Engineering Intern Summer 2027 | Mojave, California, United States | \$33.00/hr | Oct 30 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5467828008) |
 | [Hunt Oil Company](https://internscout.org/internships/at/hunt-oil-company/) | Supply Chain Intern - Summer 2027 | Dallas, TX |  | Oct 30 | [Apply](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1102) |
@@ -66,6 +70,7 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM / Agent | Seattle, WA |  | Oct 14 | [Apply](https://lifeattiktok.com/search/7694365861943953717) |
 | [Inversion Space](https://internscout.org/internships/at/inversion-space/) | Manufacturing Engineer - Summer Internship 2027 | Playa Vista, California, United States | Paid | Oct 14 | [Apply](https://job-boards.greenhouse.io/inversionspace/jobs/4743748005) |
 | PDT Partners | Systems Engineering Intern | New York, NY |  | Oct 7 | [Apply](https://go.vansh.nyc/QK) |
+| [Muon Space](https://internscout.org/internships/at/muon-space/) | Industrial Engineering Intern (Summer 2027) | San Jose, CA | \$40/hour | Oct 2 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5256284007) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Industrial Engineer Intern | Ashville, Ohio, United States +1 | Paid | Oct 2 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5255593007?gh_jid=5255593007) |
 | [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Manufacturing Engineering Internship - Summer 2027 | El Segundo, California, United States | \$33.00 | Oct 1 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010166003?gh_jid=8010166003) |
 | [Beta Technologies](https://internscout.org/internships/at/beta-technologies/) | Operations & Supply Chain Internships - Summer 2027 | South Burlington, Vermont, United States | Paid | Sep 30 | [Apply](https://job-boards.greenhouse.io/summer2027/jobs/4399968009) |
@@ -78,7 +83,6 @@
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Supply Chain Internship, Transportation - New York NY | New York, NY |  | Sep 25 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/92405) |
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Supply Chain Internship, Strategy - New York NY | New York, NY |  | Sep 25 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/92404) |
 | [Xcimer Energy](https://internscout.org/internships/at/xcimer-energy/) | Summer 2027 Internship - Controls Systems Engineering | Denver, CO |  | Sep 22 | [Apply](https://jobs.lever.co/xcimer/4b031cd4-5f45-4d53-9332-dd23bc349480/apply) |
-| [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Wireless Systems Engineering Internship - Summer 2027 | San Diego, CA +3 |  | Sep 18 | [Apply](https://qualcomm.eightfold.ai/careers/job/446720740637) |
 | United Parcel Service | Industrial Engineering Intern - Americas Region | United States |  | Sep 18 | [Apply](https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/US---UPS-CORPORATE-OFFICES-GACOR/XMLNAME-2027-Americas-Region-Industrial-Engineering-Summer-Intern_R26032989) |
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Summer 2027 - Systems Engineering Internship | Westminster, CO |  | Sep 16 | [Apply](https://jobs.lever.co/CesiumAstro/a3b0f097-9d62-4a67-9800-de5dfe416da2/apply) |
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Summer 2027 - Supply Chain Internship | Westminster, CO |  | Sep 16 | [Apply](https://jobs.lever.co/CesiumAstro/6c354949-9e6b-4716-9381-f8aa071e3465/apply) |

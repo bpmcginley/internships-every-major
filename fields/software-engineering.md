@@ -1,6 +1,6 @@
 # Software Engineering: Summer 2027 Internships
 
-1,621 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,621). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 2,602 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
+1,623 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,623). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 2,616 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -25,10 +25,12 @@
 | Medical Associates Clinic & Health Plans | IT AI Development Intern | Dubuque, IA |  | Dec 18 | [Apply](https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false) |
 | [Ambiq](https://internscout.org/internships/at/ambiq/) | MCU Software Security Summer Intern | Austin, Texas, United States +1 |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) |
 | [GoFundMe](https://internscout.org/internships/at/gofundme/) | Infrastructure Security Intern | San Francisco, CA |  | Dec 18 | [Apply](https://go.vansh.nyc/24W) |
+| Teleflex | Software Engineering Intern | Morrisville, NC |  | Dec 18 | [Apply](https://go.vansh.nyc/25V) |
 | Lux Aeterna | Software Engineer Intern - Ground & Operations | Denver, CO |  | Dec 18 | [Apply](https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Mobile Applications Intern - Automated Diagnostics | Palo Alto, CA |  | Dec 18 | [Apply](https://www.tesla.com/careers/search/job/292512) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Software Engineer Intern - Cell Data Engineering | Palo Alto, CA |  | Dec 18 | [Apply](https://www.tesla.com/careers/search/job/293227) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Software Engineer Intern - Module Infrastructure, Terafab | Austin, TX |  | Dec 18 | [Apply](https://www.tesla.com/careers/search/job/293401) |
+| Applied Visions & Software Design Solutions | Embedded Systems Engineering Intern | Pittsburgh, PA |  | Dec 18 | [Apply](https://go.vansh.nyc/25U) |
 | Monarch Quantum | Technology Track - 2027 Monarch Quantum Summer Internship Program | Boston, Massachusetts | \$23 to \$45, | Dec 18 | [Apply](https://apply.workable.com/j/354B8E0ED9/apply) |
 | Virtu Financial | Site Reliability Engineer Intern | New York, NY |  | Dec 18 | [Apply](https://go.vansh.nyc/25r) |
 | Evolv Technologies | Front-End Software Engineering Intern | Waltham, MA |  | Dec 18 | [Apply](https://go.vansh.nyc/25n) |
@@ -93,7 +95,6 @@
 | B. Braun Group | Software Engineering Intern, Active Devices Pump | Allentown, PA |  | Dec 16 | [Apply](https://go.vansh.nyc/22E) |
 | Intuitive | Manufacturing Software Engineering Intern | Sunnyvale, CA |  | Dec 16 | [Apply](https://go.vansh.nyc/22h) |
 | [Intuitive Surgical](https://internscout.org/internships/at/intuitive-surgical/) | Manufacturing Software Engineer Intern | Sunnyvale, CA |  | Dec 16 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167342199) |
-| [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | IT Applications Engineering Intern | Newark, CA |  | Dec 16 | [Apply](https://go.vansh.nyc/22a) |
 | [CoBot](https://internscout.org/internships/at/cobot/) | SWE Intern, Agentic Robotics - Rising Senior Undergraduate | Santa Clara, CA |  | Dec 16 | [Apply](https://go.vansh.nyc/226) |
 | [CoBot](https://internscout.org/internships/at/cobot/) | SWE Intern, Agentic Robotics - Rising Senior | Santa Clara +2 | \$35-40/hr | Dec 16 | [Apply](https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application) |
 | [CoBot](https://internscout.org/internships/at/cobot/) | SWE Intern, Autonomy | Santa Clara, CA |  | Dec 16 | [Apply](https://go.vansh.nyc/228) |
@@ -108,6 +109,7 @@
 | [Nightwing](https://internscout.org/internships/at/nightwing/) | Software Developer Intern/Coop | AL600: 600 Boulevard South, Huntsville, AL +1 |  | Dec 16 | [Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348) |
 | [CoBot](https://internscout.org/internships/at/cobot/) | SWE Intern, Platform | Santa Clara +2 | \$20-\$25/hr | Dec 15 | [Apply](https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a/application) |
 | [Keysight Technologies](https://internscout.org/internships/at/keysight-technologies/) | Software Verification Engineering Intern | Santa Rosa, CA |  | Dec 15 | [Apply](https://go.vansh.nyc/21G) |
+| [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, IT Applications Engineering, Summer 2027 | Newark, CA |  | Dec 15 | [Apply](https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Software Engineer Intern - SI Infrastructure | Palo Alto, CA |  | Dec 15 | [Apply](https://www.tesla.com/careers/search/job/293013) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern | Toronto, ON, Canada |  | Dec 15 | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/?ats=successfactors) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | Full Stack Developer Co-op, GBM Trade Floor Technology Consultant | Toronto, Canada |  | Dec 15 | [Apply](https://go.vansh.nyc/21B) |
@@ -202,8 +204,6 @@
 | [Smartsheet](https://internscout.org/internships/at/smartsheet/) | Software Engineering Intern, AI Experience Team | Bellevue, WA |  | Dec 11 | [Apply](https://go.vansh.nyc/1Ym) |
 | Rocket Lab | Flight Software Intern | Long Beach, CA |  | Dec 11 | [Apply](https://go.vansh.nyc/1Yi) |
 | Space Kinetic | Software Engineer Intern, Firmware | El Segundo, CA |  | Dec 11 | [Apply](https://go.vansh.nyc/1Yz) |
-| Space Kinetic | Software Engineer Intern - Firmware - Engineering Development Program | El Segundo, CA |  | Dec 11 | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008) |
-| Space Kinetic | Software Engineering Development Program Intern, Path to Hire | El Segundo, CA |  | Dec 11 | [Apply](https://go.vansh.nyc/1Yx) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

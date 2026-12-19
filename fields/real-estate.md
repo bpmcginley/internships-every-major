@@ -1,6 +1,6 @@
 # Real Estate: Summer 2027 Internships
 
-11 open Summer 2027 real estate roles, newest first (all 11). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 20 real estate internships on InternScout](https://internscout.org/internships/real-estate/)
+10 open Summer 2027 real estate roles, newest first (all 10). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 19 real estate internships on InternScout](https://internscout.org/internships/real-estate/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -11,7 +11,6 @@
 | CoServ | GIS Real Estate Intern | Corinth, TX |  | Dec 16 | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd) |
 | [Scout Clean Energy](https://internscout.org/internships/at/scout-clean-energy/) | Real Estate Systems Intern - Summer 2027 | Boulder, Colorado | \$25-30/hour | Oct 12 | [Apply](https://apply.workable.com/j/EC27E34D20/apply) |
 | [StepStone Group](https://internscout.org/internships/at/stepstone-group/) | 2027 Real Estate Private Equity Advisory Summer Analyst | Cleveland, MD | \$65,000 annually | Aug 3 | [Apply](https://www.stepstonegroup.com/current-opportunities/?gh_jid=8097993) |
-| Blackstone | 2027 Summer Associate – Real Estate Portfolio Management (Insights & Reporting) | New York |  | Dec 19 | [Apply](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Summer-Associate---Real-Estate-Portfolio-Management--Insights---Reporting-_46577) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Commercial Leasing | New York, New York | \$18.07 to \$30.31 | Dec 17 | [Apply](https://jobs.jobvite.com/panynj/job/oigdBfw6/apply) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | ASPIRE Commercial Banking - Real Estate Banking - Summer 2027 Co-op / Internship (Burlington) | Burlington, ON, Canada |  | Dec 14 | [Apply](https://jobs.scotiabank.com/job/Burlington-ASPIRE-Commercial-Banking-Real-Estate-Banking-Summer-2027-Co-op-Internship-%28Burlington%29-ON/608928517/) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | ASPIRE Commercial Banking - Real Estate Banking - Summer 2027 Co-op / Internship (Montreal) | Montreal, QC, Canada |  | Dec 14 | [Apply](https://jobs.scotiabank.com/job/Montreal-ASPIRE-Commercial-Banking-Real-Estate-Banking-Summer-2027-Co-op-Internship-%28Montreal%29-QC/608953217/) |

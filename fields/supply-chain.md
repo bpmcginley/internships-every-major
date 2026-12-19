@@ -1,6 +1,6 @@
 # Supply Chain: Summer 2027 Internships
 
-65 open Summer 2027 supply chain roles, newest first (all 65). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 156 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
+65 open Summer 2027 supply chain roles, newest first (all 65). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 157 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -15,7 +15,6 @@
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Supply Chain - Summer 2027 | Newark, CA |  | Dec 9 | [Apply](https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007) |
 | Allegiant Air | Intern, Material Supply Chain Mgmt (Repairs) - Summer 2027 | Las Vegas, NV |  | Dec 8 | [Apply](https://jobs.lever.co/allegiantair/c53a133e-b93c-4b6b-aaa7-d6622b5c84cb/apply) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Supply Chain - Summer 2027 | Southfield, MI |  | Dec 8 | [Apply](https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007) |
-| [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Supply Chain Intern - Business Operations, Summer 2027 | Southfield, MI |  | Dec 8 | [Apply](https://lucidmotors.com/careers/search/5290872007?gh_jid=5290872007) |
 | [WTW](https://internscout.org/internships/at/wtw/) | Early Careers: Pension Outsourcing Internship-Summer -2027 | Denver, CO +2 |  | Dec 8 | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605636) |
 | [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Supply Chain Internship - Summer 2027 | El Segundo, California, United States |  | Dec 7 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8222826003?gh_jid=8222826003) |
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, Corporate IT Sourcing | Miami, FL | Paid | Dec 3 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14392) |
@@ -29,6 +28,7 @@
 | AtriCure, Inc. | Sourcing Project Engineer Co-op (Summer 2027) | Mason, OH |  | Nov 20 | [Apply](https://job-boards.greenhouse.io/atricure/jobs/4517172009) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Marketing Events Logistics Intern (Summer 2027) | Somerville, MA | \$1,050 | Nov 20 | [Apply](https://careers.formlabs.com/job/8400561/apply/?gh_jid=8400561) |
 | [The American Housing Corporation](https://internscout.org/internships/at/the-american-housing-corporation/) | Supply Chain Internship (Summer 2027) | Austin +1 |  | Nov 17 | [Apply](https://jobs.ashbyhq.com/american-housing/f621171f-158b-437e-afa8-2f9e61413bea/application) |
+| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Supply Chain Internship - Summer 2027 | Mountain View, CA | Paid | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5475089008?gh_jid=5475089008) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Global Sourcing Intern (Summer 2027) | Somerville, MA | \$1,575 | Nov 10 | [Apply](https://careers.formlabs.com/job/8161800/apply/?gh_jid=8161800) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Purchasing Intern (Summer 2027) | Anderson, SC |  | Nov 9 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279277) |
 | Ingredion | Global Supply Chain Data Science Intern | Westchester, IL |  | Nov 3 | [Apply](https://go.vansh.nyc/1do) |

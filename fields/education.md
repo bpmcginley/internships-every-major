@@ -1,6 +1,6 @@
 # Education: Summer 2027 Internships
 
-24 open Summer 2027 education roles, newest first (all 24). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 142 education internships on InternScout](https://internscout.org/internships/education/)
+23 open Summer 2027 education roles, newest first (all 23). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 143 education internships on InternScout](https://internscout.org/internships/education/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -25,9 +25,8 @@
 | [Strada Education Foundation](https://internscout.org/internships/at/strada-education-foundation/) | Strada Education Foundation Internship: Communication Intern | Indianapolis, Indiana +1 | \$22.75/hour | Oct 27 | [Apply](https://jobs.lever.co/stradaeducation/91b84789-7d6d-4009-a5a3-13bbf90dc7d4/apply) |
 | [Draper](https://internscout.org/internships/at/draper/) | Acoustic and Vibration Technologies Intern - Summer 2027 | Cambridge, MA |  | Oct 13 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1) |
 | [Johns Hopkins Applied Physics Laboratory](https://internscout.org/internships/at/johns-hopkins-applied-physics-laboratory/) | 2027 Internship - Weapon Control | Laurel, MD |  | Sep 1 | [Apply](https://careers.jhuapl.edu/jobs/59901?icims=1) |
-| [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | Enabling Edge Intelligence (E2I) Intern - Summer 2027 | Pittsburgh, PA |  | Dec 19 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Edge-Intelligence--E2I--Intern---Summer-2027_2025308-1) |
+| [Argonne National Laboratory](https://internscout.org/internships/at/argonne-national-laboratory/) | Undergraduate Seasonal Intern General Application - Summer 2027 | Lemont, IL USA |  | Dec 19 | [Apply](https://argonne.wd1.myworkdayjobs.com/EDU_PUB/job/Lemont-IL-USA/Undergraduate-Seasonal-Intern-General-Application---Summer-2027_423618) |
 | [University of Virginia](https://internscout.org/internships/at/university-of-virginia/) | Undergraduate Admission Intern/Tour Guide SUMMER 2027 (Student Wage) | Charlottesville, VA |  | Dec 18 | [Apply](https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Undergraduate-Admission-Intern-Tour-Guide-SUMMER-2027--Student-Wage-_R0089070) |
-| [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | Enabling Mission Capability at Scale Intern - Summer 2027 | Pittsburgh, PA |  | Oct 30 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300-1) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

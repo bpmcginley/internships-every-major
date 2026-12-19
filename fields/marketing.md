@@ -1,6 +1,6 @@
 # Marketing: Summer 2027 Internships
 
-112 open Summer 2027 marketing roles, newest first (all 112). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 312 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+116 open Summer 2027 marketing roles, newest first (all 116). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 325 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -11,6 +11,7 @@
 | Whisker | Consumer Insights Intern | Auburn Hills, MI |  | Dec 17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) |
 | Prophet | Software Engineer Intern, AI Foundry & Digital Growth | New York, NY |  | Dec 17 | [Apply](https://go.vansh.nyc/244) |
 | [Arcesium](https://internscout.org/internships/at/arcesium/) | Corporate Marketing Intern | New York | \$5,500 | Dec 17 | [Apply](https://job-boards.greenhouse.io/arcesiumllc/jobs/5326014007) |
+| CSAA Insurance Group | Marketing & Customer Experience Intern | Illinois - Home Teleworkers | \$29.00 | Dec 17 | [Apply](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Illinois---Home-Teleworkers/Marketing---Customer-Experience-Intern_R7990) |
 | Forterra | 2027 Intern - Growth | Arlington, VA | \$8,000/month | Dec 17 | [Apply](https://ats.rippling.com/forterra/jobs/890061e7-3f20-4b67-9a7c-a795ca1bf3f4) |
 | Red Bull | Data Analytics & CRM Intern | Harrison, NJ |  | Dec 16 | [Apply](https://go.vansh.nyc/230) |
 | Red Bull | Data Analytics & CRM Intern - Data Analytics & CRM | Harrison, NJ |  | Dec 16 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167524309) |
@@ -91,9 +92,12 @@
 | [Colgate-Palmolive](https://internscout.org/internships/at/colgate-palmolive/) | Customer Experience Service Center Analyst Intern | Overland Park, KS |  | Sep 23 | [Apply](https://jobs.colgate.com/job/Overland-Park-CXEC-Analyst-Intern-KS-66062/1433011900/?ats=successfactors) |
 | [Macy's](https://internscout.org/internships/at/macy-s/) | Macy's 2027 Summer Internship - Marketing MBA | New York, NY |  | Sep 21 | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/92294) |
 | Watts Water | Product Marketing Data Analyst Intern | North Andover, MA |  | Sep 17 | [Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/North-Andover-MA/Product-Data-Analyst--Marketing-Intern_10017538) |
-| National Life | Market Research Intern | Montpelier, VT +1 |  | Sep 14 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009) |
+| [National Life](https://internscout.org/internships/at/national-life/) | Digital Marketing Intern – Summer 2027 | Addison, TX +1 | Paid | Sep 14 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403684009) |
+| [National Life](https://internscout.org/internships/at/national-life/) | Customer Experience and Transformation Intern – Summer 2027 | Addison, TX +1 | Paid | Sep 14 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403604009) |
+| [National Life](https://internscout.org/internships/at/national-life/) | Market Research Intern – Summer 2027 | Addison, TX +1 |  | Sep 14 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009) |
 | [Veeam Software](https://internscout.org/internships/at/veeam-software/) | Launch Strategy Marketing Intern - Summer 2027 | Remote, Georgia, USA |  | Sep 11 | [Apply](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955350101) |
 | Watts Water | Strategic Marketing Intern - Analytics & Segmentation | North Andover, MA |  | Sep 11 | [Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/North-Andover-MA/Strategic-Marketing-Intern---Analytics---Segmentation--Summer-2027_10017533) |
+| [National Life](https://internscout.org/internships/at/national-life/) | Affiliated Distribution Strategy & Marketing Intern – Summer 2027 | Montpelier, VT | Paid | Sep 8 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4390937009) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Marketing Intern - Summer 2027 | United States |  | Aug 28 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119812) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Marketing Intern - Summer 2027 (U.S. Person Required) | United States |  | Aug 28 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119738) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Marketing - Summer 2027 Intern | United States |  | Aug 25 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155591) |

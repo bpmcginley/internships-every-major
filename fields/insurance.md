@@ -1,9 +1,10 @@
 # Insurance: Summer 2027 Internships
 
-14 open Summer 2027 insurance roles, newest first (all 14). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 28 insurance internships on InternScout](https://internscout.org/internships/insurance/)
+15 open Summer 2027 insurance roles, newest first (all 15). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 30 insurance internships on InternScout](https://internscout.org/internships/insurance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| CSAA Insurance Group | Insurance Product Analyst Intern | Arizona - Home Teleworkers | \$29.00 | Dec 17 | [Apply](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Arizona---Home-Teleworkers/Insurance-Product-Analyst-Intern_R7999) |
 | RLI | Underwriting Intern - Broadview Heights, OH (Summer 2027) | Broadview Heights, OH | \$20/hour | Dec 17 | [Apply](https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Broadview-Heights-OH/Underwriting-Intern---Broadview-Heights--OH--Summer-2027-_R1945) |
 | [Zurich Insurance](https://internscout.org/internships/at/zurich-insurance/) | Underwriting Internship - Summer 2027 - Denver | Denver, CO | \$21.00 - \$23.00 | Dec 11 | [Apply](https://www.careers.zurich.com/job/Denver-Underwriting-Internship-Summer-2027-Denver-CO-80002/1372139757/) |
 | [Zurich Insurance](https://internscout.org/internships/at/zurich-insurance/) | Underwriting Internship - Summer 2027 - Boston | Boston, MA | \$21.00 - \$23.00 | Dec 11 | [Apply](https://www.careers.zurich.com/job/Boston-Underwriting-Internship-Summer-2027-Boston-MA-02108/1372139457/) |

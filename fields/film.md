@@ -1,6 +1,6 @@
 # Film: Summer 2027 Internships
 
-10 open Summer 2027 film roles, newest first (all 10). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 25 film internships on InternScout](https://internscout.org/internships/film/)
+11 open Summer 2027 film roles, newest first (all 11). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 27 film internships on InternScout](https://internscout.org/internships/film/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -13,6 +13,7 @@
 | Blizzard Entertainment | Animation & Cinematic Tools Engineering Intern | Irvine, CA |  | Nov 13 | [Apply](https://go.vansh.nyc/1zQ) |
 | [Jomboy Media](https://internscout.org/internships/at/jomboy-media/) | Content Production Internship - Summer 2027 | New York, New York, United States |  | Nov 3 | [Apply](https://job-boards.greenhouse.io/jomboymedia/jobs/4478128009) |
 | [Beta Technologies](https://internscout.org/internships/at/beta-technologies/) | Manufacturing & Production Internships - Summer 2027 | South Burlington, Vermont, United States | Paid | Sep 30 | [Apply](https://job-boards.greenhouse.io/summer2027/jobs/4399956009) |
+| [National Life](https://internscout.org/internships/at/national-life/) | Web Production Intern – Summer 2027 | Addison, TX +1 |  | Sep 14 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403671009) |
 | [Obsidian Entertainment](https://internscout.org/internships/at/obsidian-entertainment/) | Character Animator - 2027 Summer Internship | Irvine, CA | \$22.00 - 30.00 per hour | Dec 8 | [Apply](https://obsidian.applytojob.com/apply/ORpi233XSd/Character-Animator-2027-Summer-Internship) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

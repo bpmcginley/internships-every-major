@@ -1,6 +1,6 @@
 # Law and Legal: Summer 2027 Internships
 
-79 open Summer 2027 law and legal roles, newest first (all 79). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 140 law and legal internships on InternScout](https://internscout.org/internships/law/)
+80 open Summer 2027 law and legal roles, newest first (all 80). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 142 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -55,6 +55,7 @@
 | Brennan Center for Justice | Summer 2027 Democracy Legal Internship - NYC and DC | New York, NY | \$8,360 | Oct 3 | [Apply](https://brennancenter.applytojob.com/apply/3h3CdiEdLS/Summer-2027-Democracy-Legal-Internship-NYC-And-DC) |
 | Brennan Center for Justice | Summer 2027 Justice Legal Internship | New York, NY | \$8,360 | Oct 3 | [Apply](https://brennancenter.applytojob.com/apply/6pmeKxkyUe/Summer-2027-Justice-Legal-Internship) |
 | Brennan Center for Justice | Summer 2027 Liberty and National Security Legal Internship - NYC and DC | New York, NY | \$8,360 | Oct 3 | [Apply](https://brennancenter.applytojob.com/apply/n9gOj5sxRx/Summer-2027-Liberty-And-National-Security-Legal-Internship-NYC-And-DC) |
+| [Muon Space](https://internscout.org/internships/at/muon-space/) | Legal Intern (Summer 2027) | Remote | \$50/hour | Sep 30 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5253395007) |
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Voting Rights Project | Hybrid-New York City +1 | \$24/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8853159002) |
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, LGBTQ & HIV Project | Remote/Hybrid- New York, NY | \$24/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8853077002) |
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Capital Punishment Project | Hybrid-Durham, North Carolina | \$24/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8843536002) |

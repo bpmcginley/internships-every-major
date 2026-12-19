@@ -1,6 +1,6 @@
 # Electrical Engineering: Summer 2027 Internships
 
-139 open Summer 2027 electrical engineering roles, newest first (all 139). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 301 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
+138 open Summer 2027 electrical engineering roles, newest first (all 138). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 309 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -64,11 +64,11 @@
 | [Southern States, LLC](https://internscout.org/internships/at/southern-states-llc/) | Summer 2027 Electrical Engineering Intern - SATD/2 | Hampton, GA |  | Nov 15 | [Apply](https://southernstatesllc.applytojob.com/apply/z1rnz6IAjB/Summer-2027-Electrical-Engineering-Intern-SATD2) |
 | [Southern States, LLC](https://internscout.org/internships/at/southern-states-llc/) | Summer and Fall 2027 Electrical/Mechanical Engineering Intern /Coop | Hampton, GA |  | Nov 15 | [Apply](https://southernstatesllc.applytojob.com/apply/LTp42nh0Xb/Summer-And-Fall-2027-ElectricalMechanical-Engineering-Intern-Coop) |
 | [Reliable Robotics](https://internscout.org/internships/at/reliable-robotics/) | Electrical Systems Integration Intern (Summer 2027) | Mountain View, CA +1 |  | Nov 13 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/b5068379-a36c-4b10-ab38-1c0282f24a69/application) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Physical Design Intern | Boston, MA |  | Nov 13 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5481668008) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Electrical Engineer Intern | Mountain View, CA |  | Nov 12 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479814008) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Electrical Engineer Intern | Boston, MA |  | Nov 12 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473816008) |
+| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Physical Design, Intern (Summer 2027) | Boston, MA | Paid | Nov 13 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5481668008?gh_jid=5481668008) |
 | [VITAL LYFE](https://internscout.org/internships/at/vital-lyfe/) | Electrical Engineering Internship - Summer 2027 | Los Angeles, California |  | Nov 12 | [Apply](https://jobs.ashbyhq.com/vital-lyfe/e18ed2cd-2172-4971-8de0-c52a875b9fd0/application) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | Summer 2027 - Electrical Engineering Intern | Dallas, TX, US +1 |  | Nov 12 | [Apply](https://jobs.ashbyhq.com/shield/c546e532-4378-41d3-8ef3-4861cc3427e6/application) |
+| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Electrical Engineering Intern – Summer 2027 | Mountain View, CA | Paid | Nov 12 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479814008?gh_jid=5479814008) |
+| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Electrical Engineering Intern - Summer 2027 | Boston, MA | Paid | Nov 12 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473816008?gh_jid=5473816008) |
 | MSA Safety | Electrical Engineering Technology Intern Co-op | Cranberry Township, PA |  | Nov 11 | [Apply](https://careers.msasafety.com/jobs/10392?icims=1&lang=en-us) |
 | [RTX](https://internscout.org/internships/at/rtx/) | Electrical Components Engineer Intern | Tucson, AZ |  | Nov 11 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-M10--3360-E-Hemisphere-Loop--BLDG-M10/Electrical-Components-Engineer-Intern--Summer-2027---Onsite-_01888885) |
 | [Pivotal Software](https://internscout.org/internships/at/pivotal-software/) | Internship, Electrical Engineering (Summer 2027) | Palo Alto, CA |  | Nov 9 | [Apply](https://jobs.lever.co/pivotal/442a0450-f911-4ac1-a112-03374217f7fb/apply) |
@@ -102,14 +102,13 @@
 | Skyband Systems | Summer 2027 Internship: Electrical Engineering | Kirkland, WA +1 | \$50.00/hour | Oct 7 | [Apply](https://jobs.ashbyhq.com/Skyband%20Systems/74d42f88-5265-4879-9c6d-61f532e89b20/application) |
 | [Astera Labs](https://internscout.org/internships/at/astera-labs/) | Physical Design Engineer Intern | San Jose, CA +1 |  | Oct 6 | [Apply](https://go.vansh.nyc/Fp) |
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Summer 2027 – Power Electronics Internship | El Segundo, CA |  | Oct 2 | [Apply](https://jobs.lever.co/CesiumAstro/9d308f2f-7a8a-4f04-b24e-bc6353875cfa/apply) |
-| Muon Space | Electrical Engineer Intern | San Jose, CA |  | Oct 2 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5255112007) |
+| [Muon Space](https://internscout.org/internships/at/muon-space/) | Electrical Engineering Intern (Summer 2027) | San Jose, CA | \$40/hour | Oct 1 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5255112007) |
 | [Xcimer Energy](https://internscout.org/internships/at/xcimer-energy/) | Summer 2027 Internship - Electrical Engineering | Denver, CO |  | Sep 30 | [Apply](https://jobs.lever.co/xcimer/87bceb04-faeb-4365-9fed-d8f5cd3fb8ac/apply) |
 | [Beta Technologies](https://internscout.org/internships/at/beta-technologies/) | Electrical, Battery & Propulsion Systems Internships - Summer 2027 | South Burlington, Vermont, United States | Paid | Sep 30 | [Apply](https://job-boards.greenhouse.io/summer2027/jobs/4399919009) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering (Substation) Intern - Summer 2027 | Meridian, ID +1 |  | Sep 30 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95808) |
-| [Mach Industries](https://internscout.org/internships/at/mach-industries/) | Summer 2027 Engineering Internship, Electrical | Huntington Beach, California, United States +1 |  | Sep 25 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4420623009) |
+| [Mach Industries](https://internscout.org/internships/at/mach-industries/) | Summer 2027 Engineering Internship, Electrical | Huntington Beach, California, United States +1 | Paid | Sep 25 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4420623009) |
 | [Astranis](https://internscout.org/internships/at/astranis/) | Electrical Integration Intern - RF (Summer 2027) | San Francisco | \$29.00 per hour | Sep 24 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4715788006) |
 | [Astranis](https://internscout.org/internships/at/astranis/) | Electrical Reliability Intern (Summer 2027) | San Francisco +1 | \$29.00 per hour | Sep 22 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704784006) |
-| [Qualcomm](https://internscout.org/internships/at/qualcomm/) | RF/Analog Design/Mixed-Signal Engineering Internship – Summer 2027 | San Diego, CA +3 |  | Sep 18 | [Apply](https://qualcomm.eightfold.ai/careers/job/446720740912) |
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Summer 2027 - Electrical Engineering Internship, RF | Westminster, CO |  | Sep 15 | [Apply](https://jobs.lever.co/CesiumAstro/8eb71502-4374-45aa-82fa-2b62a42cd8e9/apply) |
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Summer 2027 - Electrical Engineering Internship, Hardware | Westminster, CO |  | Sep 15 | [Apply](https://jobs.lever.co/CesiumAstro/ccb0f99f-0cc7-4517-8d1c-faeca53b5e5c/apply) |
 | [Skyworks](https://internscout.org/internships/at/skyworks/) | RF Filter Design / BAW Development Co-op | Andover, MA |  | Sep 15 | [Apply](https://careers.skyworksinc.com/job/Andover-RF-Filter-Design-BAW-development-Co-Op-%28WinterSpring-2027%29-MA-01810/1430090300/?ats=successfactors) |
