@@ -102,7 +102,7 @@
 | [SOTI](https://internscout.org/internships/at/soti/) | Associate Product Manager Intern | Mississauga, ON, Canada |  | Oct 23 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--SOTI-XSight---May-2027---12-Months-_R10614) |
 | OneEthos | Product Management Intern | Remote |  | Oct 21 | [Apply](https://job-boards.greenhouse.io/oneethos/jobs/4459298009) |
 | [Aptiv](https://internscout.org/internships/at/aptiv/) | AI Product Analyst Intern | San Diego, CA |  | Oct 21 | [Apply](https://go.vansh.nyc/dC) |
-| [GoFundMe](https://internscout.org/internships/at/gofundme/) | MBA Product Management Intern | SF |  | Oct 21 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8304644) |
+| [GoFundMe](https://internscout.org/internships/at/gofundme/) | MBA Product Management Internship, Summer 2027 | San Francisco, CA +1 |  | Oct 20 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8304644) |
 | Zurn Elkay Water Solutions | Product Management Intern | Downers Grove, IL |  | Oct 19 | [Apply](https://elkay.wd1.myworkdayjobs.com/Elkay_External/job/Downers-Grove-IL/Product-Management-Intern---Summer-2027_REQ-020065) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Product Manager MBA Intern - Enterprise AI | Santa Clara, CA |  | Oct 19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Manager-MBA-Intern--Enterprise-AI---Summer-2027_JR2026707) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Product Management MBA Intern | Santa Clara, CA |  | Oct 15 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Laptop---Summer-2027_JR2025905) |
@@ -139,13 +139,12 @@
 | Lowe's | Digital Product Management Intern | Charlotte, NC |  | Sep 14 | [Apply](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Digital-Product-Management---Undergrad-Internship---Summer-2027_JR-02645845) |
 | [Navy Federal](https://internscout.org/internships/at/navy-federal/) | Summer Associate Internship (Product Strategist - Student Loans) | Vienna, VA |  | Sep 9 | [Apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32361) |
 | RF-SMART | Product Strategy Intern | Jacksonville, FL |  | Sep 8 | [Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5409030008) |
-| [Coinbase](https://internscout.org/internships/at/coinbase/) | Associate Product Manager Intern | Hybrid - San Francisco, CA +1 | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322) |
+| [Coinbase](https://internscout.org/internships/at/coinbase/) | Associate Product Manager Intern | Hybrid - San Francisco, CA +1 |  | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322) |
 | ID.me | Product Intern | Mountain View, CA |  | Sep 8 | [Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Product Manager Intern - Tax - Other Tax | NYC |  | Sep 4 | [Apply](https://eyglobal.yello.co/jobs/ScWvvhAQZFvHMXityc1Mgw?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | AI Governance Strategy Product Manager Intern - Platform Trust and Ecosystem | San Jose, CA |  | Sep 3 | [Apply](https://lifeattiktok.com/search/7677493272788683013) |
 | [Shure](https://internscout.org/internships/at/shure/) | Global Product Management Intern - Conferencing | Niles, IL |  | Sep 3 | [Apply](https://careersus-shure.icims.com/jobs/4990/job?mobile=true&needsRedirect=false) |
 | [Shure](https://internscout.org/internships/at/shure/) | Global Product Management Data Intern | Niles, IL |  | Sep 3 | [Apply](https://careersus-shure.icims.com/jobs/5024/job?mobile=true&needsRedirect=false) |
-| Allied Solutions | Product Management Intern - Risk Management | St Paul, MN |  | Sep 2 | [Apply](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/St-Paul-MN/Product-Management-Intern---Risk-Management_R-011083) |
 | [American Express](https://internscout.org/internships/at/american-express/) | Product Development Intern - 2027 Product Development - US Consumer Services | NYC |  | Sep 1 | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011605) |
 | [Vanguard](https://internscout.org/internships/at/vanguard/) | Technical Product Manager Intern | Dallas, TX +2 |  | Sep 1 | [Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969) |
 | [Blackhawk Network Holdings](https://internscout.org/internships/at/blackhawk-network-holdings/) | Product Management Intern | Pleasanton, CA |  | Aug 31 | [Apply](https://careers-blackhawknetwork.icims.com/jobs/26869/job?mobile=true&needsRedirect=false) |
@@ -183,6 +182,7 @@
 | Appian | Product Manager Intern | McLean, Virginia +1 | \$50.00 per hour | Jul 23 | [Apply](https://job-boards.greenhouse.io/appian/jobs/8041243) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Data Analytics & Digital Products | New York, New York +1 | \$18.07 to \$30.31 | Dec 16 | [Apply](https://jobs.jobvite.com/panynj/job/ok3dBfwV/apply) |
 | [Tyler Technologies](https://internscout.org/internships/at/tyler-technologies/) | Product Analyst Intern, Summer 2027 | Plano, Texas |  | Sep 21 | [Apply](https://jobs.jobvite.com/tylertech/job/oSAPAfwB/apply) |
+| Allied Solutions | Product Management Intern - Risk Management | St. Paul, MN +1 | \$16 to \$22 | Sep 18 | [Apply](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/St-Paul-MN/Product-Management-Intern---Risk-Management_R-011083) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

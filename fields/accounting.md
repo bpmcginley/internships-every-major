@@ -1,6 +1,6 @@
 # Accounting: Summer 2027 Internships
 
-60 open Summer 2027 accounting roles, newest first (all 60). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 143 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+58 open Summer 2027 accounting roles, newest first (all 58). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 145 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -10,7 +10,7 @@
 | Panasonic North America | Data Analytics Internal Audit Intern | Newark, NJ |  | Dec 14 | [Apply](https://go.vansh.nyc/20D) |
 | Hyster-Yale Materials Handling | 2027 Summer Accounting Intern | HY US Greenville, NC (Headquarters) |  | Dec 12 | [Apply](https://hysteryale.wd1.myworkdayjobs.com/hyster-yalecareers/job/HY-US-Greenville-NC-Headquarters/XMLNAME-2027-Summer-Accounting-Intern_R8650) |
 | [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Design Assurance (Summer 2027) | Raleigh, NC |  | Dec 9 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Raleigh-NC/Intern---Design-Assurance--Summer-2027-_R044366) |
-| [DV Group](https://internscout.org/internships/at/dv-group/) | Accounting Intern - Summer 2027 | Chicago | \$30.00-\$35.00/hr | Dec 8 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4761840005) |
+| DV Group | Accounting Intern - Summer 2027 | Chicago | \$30.00-\$35.00/hr | Dec 8 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4761840005) |
 | [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | New York - Tax JD - Intern - Summer 2027 | NY-New York |  | Dec 7 | [Apply](https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/NY-New-York/New-York---Tax-JD---Intern---Summer-2027_6122612EIB-1) |
 | [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | Boston - Tax JD - Intern - Summer 2027 | MA-Boston |  | Dec 7 | [Apply](https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/MA-Boston/Boston---Tax-JD---Intern---Summer-2027_612262EIB-1) |
 | [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | Chicago - Tax JD - Intern - Summer 2027 | IL-Chicago |  | Dec 7 | [Apply](https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/IL-Chicago/Chicago---Tax-JD---Intern---Summer-2027_612263EIB-1) |
@@ -40,8 +40,6 @@
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Finance & Accounting Internship - Summer 2027 | San Diego, CA |  | Sep 18 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721159170) |
 | [Microsoft](https://internscout.org/internships/at/microsoft/) | Security Assurance Intern | Redmond, WA |  | Sep 11 | [Apply](https://go.vansh.nyc/15H) |
 | [Coinbase](https://internscout.org/internships/at/coinbase/) | Tax Operations Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8175453?gh_jid=8175453) |
-| [Coinbase](https://internscout.org/internships/at/coinbase/) | Internal Audit Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432) |
-| [Coinbase](https://internscout.org/internships/at/coinbase/) | Accounting Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Data and Intelligence Delivery Intern - Assurance | Salt Lake City, UT +11 |  | Sep 7 | [Apply](https://eyglobal.yello.co/jobs/Ps6DR65DB3hhb_XrmIxQjA?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Artificial Intelligence Intern - Tax - Tax Technology and Transformation | Dallas, TX +1 |  | Sep 4 | [Apply](https://eyglobal.yello.co/jobs/LGUG7W08QqkVXWnuqFB0TA?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Tax Technology and Transformation Products Intern - Tax | Dallas, TX +1 |  | Sep 4 | [Apply](https://eyglobal.yello.co/jobs/j21FS2VcGwQq6MZcPdNRoQ?job_board_id=c1riT--B2O-KySgYWsZO1Q) |

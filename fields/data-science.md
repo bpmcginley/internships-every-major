@@ -1,6 +1,6 @@
 # Data Science and Analytics: Summer 2027 Internships
 
-676 open Summer 2027 data science and analytics roles, newest first (the 200 newest of 676). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 1,050 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
+678 open Summer 2027 data science and analytics roles, newest first (the 200 newest of 678). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 1,055 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -9,6 +9,7 @@
 | Corbion | Data Lab Intern | Lenexa, KS |  | Dec 18 | [Apply](https://go.vansh.nyc/25Y) |
 | Tepa Companies | Environmental Data Analyst Intern | Denver, CO |  | Dec 18 | [Apply](https://go.vansh.nyc/255) |
 | Tanium | AI Data Scientist Intern | Emeryville, CA +1 |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8176472) |
+| Unanet | AI Data Strategy Intern | Remote +1 |  | Dec 18 | [Apply](https://go.vansh.nyc/26h) |
 | PODS | Marketing Analytics/Business Intelligence Intern | Clearwater, FL |  | Dec 18 | [Apply](https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=47170823-3853-4c9d-85f1-cd0ec2ff5f5a) |
 | Continental Properties | Data Governance Intern | Menomonee Falls, WI |  | Dec 18 | [Apply](https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699) |
 | [Corsair](https://internscout.org/internships/at/corsair/) | Data Scientist Intern | Milpitas, CA |  | Dec 18 | [Apply](https://go.vansh.nyc/24a) |
@@ -59,11 +60,11 @@
 | The Church of Jesus Christ of Latter-day Saints | Data Scientist Intern | Salt Lake City, UT |  | Dec 16 | [Apply](https://go.vansh.nyc/22N) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Summer Markets Data Analyst Intern | Toronto, ON, Canada |  | Dec 16 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Data Analytics Internship (Remote) – Summer 2027 (Undergraduate) | United States |  | Dec 16 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040160) |
+| [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Data Science & Engineering Intern - Market Planning & Operations | Redwood City, CA |  | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) |
 | ATSG | Enterprise Data Analytics Intern, ATG | Wilmington, OH |  | Dec 15 | [Apply](https://go.vansh.nyc/21s) |
 | Lands' End | Master's Level Intern - Data Science & AI | Dodgeville, WI |  | Dec 15 | [Apply](https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e) |
 | [Lockheed Martin](https://internscout.org/internships/at/lockheed-martin/) | Data Engineer Intern | Colorado Springs, CO +2 |  | Dec 15 | [Apply](https://go.vansh.nyc/22C) |
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Oncology Data Strategy, Digital & Infrastructure Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004) |
-| [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Data Science & Engineering Intern (Market Planning & Operations) | Redwood City, California, United States +1 | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) |
 | Catholic Charities Of The Archdiocese | Development Analytics Intern, Fund Development | Houston, TX |  | Dec 15 | [Apply](https://go.vansh.nyc/22k) |
 | Red Bull | Data Science Intern | Morristown, NJ |  | Dec 15 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167090889) |
 | [Celestica](https://internscout.org/internships/at/celestica/) | Engineering Data Analytics Intern | Toronto, ON, Canada +1 |  | Dec 15 | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors) |
@@ -203,7 +204,6 @@
 | [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Sales Analytics Intern | Phoenix, AZ |  | Dec 1 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=e5a6d7aa-444c-42e3-bfa9-402bbce503bf) |
 | [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Produce Analytics Intern | Phoenix, AZ |  | Dec 1 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=478bcd6d-2767-41e9-8488-2169115664ea) |
 | [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Data Analytics Engineer Intern | Phoenix, AZ |  | Dec 1 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef) |
-| [Centene Corporation](https://internscout.org/internships/at/centene-corporation/) | Undergraduate Data Analyst Intern | Remote +1 |  | Dec 1 | [Apply](https://go.vansh.nyc/1O9) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

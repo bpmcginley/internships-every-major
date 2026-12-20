@@ -1,6 +1,6 @@
 # Marketing: Summer 2027 Internships
 
-115 open Summer 2027 marketing roles, newest first (all 115). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 301 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+117 open Summer 2027 marketing roles, newest first (all 117). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 304 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -54,10 +54,12 @@
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Sycamore & Oak: Strategic Communications | Washington, D.C. | Paid | Nov 24 | [Apply](https://jobs.lever.co/emersoncollective/00834f7a-2a32-4d28-9bbb-f0778dc95275/apply) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Marketing Intern IS \| Summer 2027 | Deer Park, TX | \$20/hour | Nov 24 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/167976) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Technical Marketing Engineering Intern, Digital Biology and Scientific Computing | Santa Clara, CA |  | Nov 21 | [Apply](https://go.vansh.nyc/1Gd) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Marketing Events Logistics Intern (Summer 2027) | Somerville, MA |  | Nov 20 | [Apply](https://careers.formlabs.com/job/8400561/apply/?gh_jid=8400561) |
 | [DTCC](https://internscout.org/internships/at/dtcc/) | Marketing & Communications Intern \[2027 Internship Program\] | Jersey City, NJ |  | Nov 20 | [Apply](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215290) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Communications: Social Media | Washington, D.C. | Paid | Nov 19 | [Apply](https://jobs.lever.co/emersoncollective/01a2f791-a203-4867-9ff0-cc5d34fd39aa/apply) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Communications: Communications | Washington, D.C. | Paid | Nov 19 | [Apply](https://jobs.lever.co/emersoncollective/3d079905-7259-47ec-956b-de07e5ae51bc/apply) |
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Brand and Communications - Summer 2027 Intern | New York, New York, United States | \$43.50 per hour | Nov 19 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8949799002) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Social Media Intern (Summer 2027) | Somerville, MA |  | Nov 18 | [Apply](https://careers.formlabs.com/job/8400491/apply/?gh_jid=8400491) |
 | [Thorlabs](https://internscout.org/internships/at/thorlabs/) | Summer 2027 Technical Marketing Internship | Newton, New Jersey | \$20.00 - \$25.00 per hour | Nov 18 | [Apply](https://apply.workable.com/j/FD5D518250/apply) |
 | [Thorlabs](https://internscout.org/internships/at/thorlabs/) | Summer 2027 Marketing Internship | Newton, New Jersey | \$20.00 - \$25.00 per hour | Nov 17 | [Apply](https://apply.workable.com/j/5D42612F30/apply) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Wisconsin Health Plan) – Summer 2027 (Undergraduate) | WI |  | Nov 17 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040147) |
@@ -65,6 +67,7 @@
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Brand Marketing Intern | Costa Mesa, California, United States | Paid | Nov 13 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5261731007?gh_jid=5261731007) |
 | [M/I Homes](https://internscout.org/internships/at/m-i-homes/) | Marketing Intern - Summer 2027 | Naperville, Illinois | \$22.00 - \$26.00 per hour | Nov 11 | [Apply](https://apply.workable.com/j/A9DFFD2B2B/apply) |
 | [Tinder](https://internscout.org/internships/at/tinder/) | Social Marketing Intern | Los Angeles, California |  | Nov 6 | [Apply](https://jobs.lever.co/matchgroup/d4f57475-3ea3-4560-924b-5a5507d4f002/apply) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Marketing Strategy MBA Intern (Summer 2027) | Somerville, MA |  | Nov 5 | [Apply](https://careers.formlabs.com/job/8319365/apply/?gh_jid=8319365) |
 | [Peraton](https://internscout.org/internships/at/peraton/) | Social Media & Marketing Analyst Intern | San Diego, CA |  | Nov 5 | [Apply](https://careers-peraton.icims.com/jobs/171546/job?mobile=true&needsRedirect=false) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Nebraska Health Plan) – Summer 2027 (Undergraduate) | NE |  | Nov 4 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040148) |
 | Prologis | IT Customer Experience Technologies Intern | Denver, CO |  | Nov 4 | [Apply](https://go.vansh.nyc/1gs) |
@@ -94,7 +97,6 @@
 | [National Life](https://internscout.org/internships/at/national-life/) | Affiliated Distribution Strategy & Marketing Intern – Summer 2027 | Montpelier, VT | Paid | Sep 8 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4390937009) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Marketing Intern - Summer 2027 | United States |  | Aug 28 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119812) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Marketing Intern - Summer 2027 (U.S. Person Required) | United States |  | Aug 28 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119738) |
-| [Honeywell](https://internscout.org/internships/at/honeywell/) | Marketing - Summer 2027 Intern | United States |  | Aug 25 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155591) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Product Marketing Intern | Delaware, OH |  | Aug 21 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279046) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Product Manager Intern - Scaled Growth | San Jose, CA |  | Aug 14 | [Apply](https://lifeattiktok.com/search/7673559305519794437) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Data Science Intern - Advertisement Team | San Jose, CA |  | Aug 13 | [Apply](https://lifeattiktok.com/search/7673226686054107445) |

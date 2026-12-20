@@ -1,6 +1,6 @@
 # Chemical Engineering: Summer 2027 Internships
 
-19 open Summer 2027 chemical engineering roles, newest first (all 19). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 46 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
+18 open Summer 2027 chemical engineering roles, newest first (all 18). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 50 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -16,8 +16,7 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Process Engineering Intern – Energy & Resources (Summer 2027) | Bakersfield, CA |  | Oct 20 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008254) |
 | [Skydio](https://internscout.org/internships/at/skydio/) | Process Engineering Intern - Summer 2027 | Hayward, California, United States +2 | \$47/hr | Oct 14 | [Apply](https://jobs.ashbyhq.com/skydio/6e76d5fa-981e-4986-955b-602aa6ddcb1b/application) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Interns - Process Engineer - Whitehall, MI (Summer 2027) | Whitehall, MI |  | Sep 29 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119672) |
-| [Honeywell](https://internscout.org/internships/at/honeywell/) | Chemical Engineering - Summer 2027 Intern | United States |  | Aug 25 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155524) |
-| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Process Engineer (Summer 2027) | Nampa, ID | \$23 - \$27/hr | Dec 19 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Nampa-ID/Intern---Process-Engineer--Summer-2027-_R040433) |
+| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Process Engineer (Summer 2027) | Nampa, ID |  | Dec 19 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Nampa-ID/Intern---Process-Engineer--Summer-2027-_R040433) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Analytical Development Drug Substance Control Strategy | Boston, MA |  | Dec 18 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Analytical-Development-Drug-Substance-Control-Strategy_REQ-32003) |
 | [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Oligonucleotide Synthesis & Process Development | San Rafael, California | \$24/hr | Dec 11 | [Apply](https://jobs.jobvite.com/biomarin/job/oj0dBfwR/apply) |
 | [nLIGHT](https://internscout.org/internships/at/nlight/) | Process Development Engineering Intern | Camas, Washington | \$26 - 28/hr | Dec 10 | [Apply](https://jobs.jobvite.com/nlight/job/o4NaBfwm/apply) |
