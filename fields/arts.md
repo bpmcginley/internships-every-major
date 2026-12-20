@@ -1,0 +1,15 @@
+# Arts: Summer 2027 Internships
+
+5 open Summer 2027 arts roles, newest first (all 5). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 14 arts internships on InternScout](https://internscout.org/internships/arts/)
+
+| Company | Role | Location | Pay | Posted | Apply |
+|---|---|---|---|---|---|
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Museum Veterinary Medicine Internship (Mentorship Program) | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Museum-of-Veterinary-Medicine-Internship--Mentorship-Program-_JR-129615) |
+| [Hook Music](https://internscout.org/internships/at/hook-music/) | AI Music Research Intern | Remote +1 |  | Dec 2 | [Apply](https://go.vansh.nyc/1OQ) |
+| [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Creative & Illustration Intern | Seattle, WA, United States |  | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507814009) |
+| Blizzard Entertainment | Animation & Cinematic Tools Engineering Intern | Irvine, CA |  | Nov 13 | [Apply](https://go.vansh.nyc/1zQ) |
+| [Obsidian Entertainment](https://internscout.org/internships/at/obsidian-entertainment/) | Character Animator - 2027 Summer Internship | Irvine, CA | \$22.00 - 30.00 per hour | Dec 8 | [Apply](https://obsidian.applytojob.com/apply/ORpi233XSd/Character-Animator-2027-Summer-Internship) |
+
+Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
+
+**Built by one student, made for all students.**

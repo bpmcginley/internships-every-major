@@ -1,6 +1,6 @@
 # Lab Research: Summer 2027 Internships
 
-21 open Summer 2027 lab research roles, newest first (all 21). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 80 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
+22 open Summer 2027 lab research roles, newest first (all 22). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 80 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -12,6 +12,7 @@
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Lab Chemist Intern - Summer 2027 | Ryley, AB, Canada | Paid | Nov 30 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/169194) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Product Innovation (Material Development and Material Lab) | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Product-Innovation-%28Material-Development-and-Material-Lab%29-MD-21230/1434382800/) |
 | [Genentech](https://internscout.org/internships/at/genentech/) | Software Engineer Intern, Robotics Lab Automation | South San Francisco, CA |  | Nov 24 | [Apply](https://go.vansh.nyc/1KV) |
+| [Cell Signaling Technology](https://internscout.org/internships/at/cell-signaling-technology/) | Lab Internship | DANVERS, MA |  | Nov 22 | [Apply](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4730880006) |
 | [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | AI Engineer Intern, Mission Innovation Lab | Pittsburgh, PA |  | Nov 16 | [Apply](https://go.vansh.nyc/1Az) |
 | [Hewlett Packard Enterprise](https://internscout.org/internships/at/hewlett-packard-enterprise/) | Research Associate Intern, Systems Architecture Lab | Milpitas, CA |  | Nov 12 | [Apply](https://go.vansh.nyc/1w1) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Research Scientist Intern - Video and Edge - Multimedia Lab | San Jose, CA |  | Oct 30 | [Apply](https://jobs.bytedance.com/en/position/7702155940239264005/detail) |
