@@ -1,6 +1,6 @@
 # Electrical Engineering: Summer 2027 Internships
 
-138 open Summer 2027 electrical engineering roles, newest first (all 138). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 309 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
+135 open Summer 2027 electrical engineering roles, newest first (all 135). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 300 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -53,11 +53,11 @@
 | [Legrand](https://internscout.org/internships/at/legrand/) | Electrical Engineering Intern | Canonsburg, PA |  | Nov 23 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948) |
 | [Etched](https://internscout.org/internships/at/etched/) | Signal Integrity and Power Integrity Intern | San Jose, CA |  | Nov 21 | [Apply](https://jobs.ashbyhq.com/etched/45639738-0414-43e2-a5e7-b4acc928d62d/application?embed=true) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Power Electronics Control Engineer Intern, Summer 2027 | Newark, CA |  | Nov 20 | [Apply](https://lucidmotors.com/careers/search/5290949007?gh_jid=5290949007) |
+| [IMEG](https://internscout.org/internships/at/imeg/) | Electrical Engineering Intern \| Idaho Falls, ID | Idaho Falls, ID | Paid | Nov 20 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Idaho-Falls-ID/Electrical-Engineering-Intern---Idaho-Falls--ID_R-17029) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Electrical Design Engineer Intern | Beaverton, OR |  | Nov 19 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11169) |
 | V2X | Electrical Engineer Production Support Intern | Indianapolis, IN |  | Nov 19 | [Apply](https://careers.gov2x.com/jobs/63954?icims=1&lang=en-us) |
 | MSA Safety | Electrical Engineering Intern/Co-op | Cranberry Township, PA |  | Nov 19 | [Apply](https://careers.msasafety.com/jobs/10586?icims=1&lang=en-us) |
 | [Motorola Solutions](https://internscout.org/internships/at/motorola-solutions/) | Electrical Engineer Intern | Plantation, FL |  | Nov 19 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Electrical-Engineering-Intern-Summer-2027_R70793-1) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Electrical Engineering Intern \| Idaho Falls, ID | Idaho Falls, ID | Paid | Nov 19 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Idaho-Falls-ID/Electrical-Engineering-Intern---Idaho-Falls--ID_R-17029) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Electrical Engineering Intern/Co-op - Buildings (Summer 2027) | Rochester, NY +3 |  | Nov 16 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007840) |
 | [Southern States, LLC](https://internscout.org/internships/at/southern-states-llc/) | Summer 2027 Electrical Engineering Intern or Co-op | Hampton, GA |  | Nov 16 | [Apply](https://southernstatesllc.applytojob.com/apply/eo8El5ZgNU/Summer-2027-Electrical-Engineering-Intern-Or-Coop) |
 | [Southern States, LLC](https://internscout.org/internships/at/southern-states-llc/) | Summer 2027 Electrical Engineering Intern - SATD/1 | Hampton, GA |  | Nov 15 | [Apply](https://southernstatesllc.applytojob.com/apply/NL0wxVo8tr/Summer-2027-Electrical-Engineering-Intern-SATD1) |
@@ -80,7 +80,6 @@
 | [Marvell](https://internscout.org/internships/at/marvell/) | Hardware Signal Integrity Intern | Santa Clara, CA |  | Nov 3 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Hardware-Signal-Integrity-Intern--MS---Summer-2027_2603877) |
 | [Astro Mechanica](https://internscout.org/internships/at/astro-mechanica/) | Electrical/Avionics Engineering Intern | San Francisco +1 | Paid | Nov 2 | [Apply](https://jobs.ashbyhq.com/Astro-Mechanica/0916ad59-846f-4635-a68a-276da216a906/application) |
 | [Applied Materials](https://internscout.org/internships/at/applied-materials/) | Electrical Engineer Intern | Santa Clara, CA |  | Nov 2 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Summer-Electrical-Engineer-Intern--Master-s--Santa-Clara--CA-_R2629967) |
-| [Stratolaunch](https://internscout.org/internships/at/stratolaunch/) | Manufacturing (Electrical) Engineering Intern Summer 2027 | Mojave, California, United States | \$33.00/hr | Oct 30 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5467832008) |
 | FormFactor | Electrical Design Automation Intern, AI & EDA Automation | Livermore, CA |  | Oct 28 | [Apply](https://go.vansh.nyc/Y8) |
 | Burns Engineering | Electrical Engineering Intern - Summer 2027 | All Burns Locations, PA |  | Oct 26 | [Apply](https://www.burns-group.com/careers/current-openings/?gh_jid=4467816009) |
 | Upscale AI | Advanced SerDes & Analog/Mixed-Signal IC Design Intern – Summer 2027 | US - Santa Clara, CA +1 | Paid | Oct 23 | [Apply](https://jobs.lever.co/upscale-ai/2bad3e47-6c00-4ec2-94b5-feb4009619c9/apply) |
@@ -104,7 +103,6 @@
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Summer 2027 – Power Electronics Internship | El Segundo, CA |  | Oct 2 | [Apply](https://jobs.lever.co/CesiumAstro/9d308f2f-7a8a-4f04-b24e-bc6353875cfa/apply) |
 | [Muon Space](https://internscout.org/internships/at/muon-space/) | Electrical Engineering Intern (Summer 2027) | San Jose, CA | \$40/hour | Oct 1 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5255112007) |
 | [Xcimer Energy](https://internscout.org/internships/at/xcimer-energy/) | Summer 2027 Internship - Electrical Engineering | Denver, CO |  | Sep 30 | [Apply](https://jobs.lever.co/xcimer/87bceb04-faeb-4365-9fed-d8f5cd3fb8ac/apply) |
-| [Beta Technologies](https://internscout.org/internships/at/beta-technologies/) | Electrical, Battery & Propulsion Systems Internships - Summer 2027 | South Burlington, Vermont, United States | Paid | Sep 30 | [Apply](https://job-boards.greenhouse.io/summer2027/jobs/4399919009) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering (Substation) Intern - Summer 2027 | Meridian, ID +1 |  | Sep 30 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95808) |
 | [Mach Industries](https://internscout.org/internships/at/mach-industries/) | Summer 2027 Engineering Internship, Electrical | Huntington Beach, California, United States +1 | Paid | Sep 25 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4420623009) |
 | [Astranis](https://internscout.org/internships/at/astranis/) | Electrical Integration Intern - RF (Summer 2027) | San Francisco | \$29.00 per hour | Sep 24 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4715788006) |
@@ -133,7 +131,6 @@
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Electrical Engineering - Summer 2027 Intern | United States |  | Aug 25 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155540) |
 | [Skyworks](https://internscout.org/internships/at/skyworks/) | RF Modules Co-op | San Jose, CA |  | Aug 24 | [Apply](https://careers.skyworksinc.com/job/San-Jose-RF-Modules-SummerFall-Co-Op-%28June-Dec-'27%29-CA-95134/1422357700/?ats=successfactors) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering (ESSP) Intern - Summer 2027 | Ann Arbor, MI +4 |  | Aug 21 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/93546) |
-| [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Electrical Engineering (Buildings) | Los Angeles, CA | \$30–\$40 per hour | Aug 20 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376639008) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Hardware Physical Design / VLSI Intern | Santa Clara, CA |  | Aug 19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Physical-Design---VLSI_JR2023501) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Mixed Signal Design Intern | Santa Clara, CA |  | Aug 19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Mixed-Signal-Design_JR2023502) |
 | [Kairos Power](https://internscout.org/internships/at/kairos-power/) | Electrical Engineering Internship - Summer 2027 | Alameda, CA +2 | Paid | Jul 23 | [Apply](https://job-boards.greenhouse.io/kairospower/jobs/6123657004) |

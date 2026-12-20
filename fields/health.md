@@ -1,6 +1,6 @@
 # Health: Summer 2027 Internships
 
-30 open Summer 2027 health roles, newest first (all 30). **Updated December 19, 2026.** [Back to every major](../README.md) · [See all 83 health internships on InternScout](https://internscout.org/internships/health/)
+28 open Summer 2027 health roles, newest first (all 28). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 80 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -11,7 +11,6 @@
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Development (Neurology) Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290510004) |
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Development (Oncology) Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290524004) |
 | AstraZeneca | Research Assistant Intern - AI Drug Discovery in Preclinical Hematology | Cambridge, MA |  | Dec 9 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232) |
-| [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Patient Services Intern | Minneapolis, Minnesota | \$24/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4535008009) |
 | [Lilly USA](https://internscout.org/internships/at/lilly-usa/) | AI PhD Foundation Model for Clinical Imaging Intern | Indianapolis, IN |  | Dec 4 | [Apply](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/AI-PhD-Foundation-Model-for-Clinical-Imaging-Internship_R-110849) |
 | Blue Cross Blue Shield of Massachusetts | Healthcare Data Analytics & Cost Reporting Intern | Hingham, MA |  | Dec 3 | [Apply](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) |
 | Emergent Holdings | Patient Experience Intern | Detroit, MI |  | Nov 30 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065) |
@@ -25,7 +24,6 @@
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Epidemiology / Biostatistics Intern | Detroit, MI |  | Oct 6 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14949) |
 | [Medpace](https://internscout.org/internships/at/medpace/) | Clinical Informatics Intern | Cincinnati, OH |  | Sep 8 | [Apply](https://careers.medpace.com/jobs/12988?icims=1) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Trial Strategy & Delivery (Remote) | Boston, MA |  | Dec 18 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Trial-Strategy---Delivery--Remote-_REQ-31430) |
-| Versiti | Summer 2027 Student Internship Healthcare Operations | Aurora, CO (+1 other) | \$16.00/hr | Dec 18 | [Apply](https://www.talent.com/view?id=649932062496525545&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Data Management | Boston, MA |  | Dec 17 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417) |
 | [State of Nebraska](https://internscout.org/internships/at/state-of-nebraska/) | Public Health Internship (Summer 2027) | Lincoln, NE | \$15.000 | Dec 17 | [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Public-Health-Internship--Summer-2027-_JR2026-00029911) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Patient and Site Engagement | Boston, MA |  | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Patient-and-Site-Engagement_REQ-31415) |
