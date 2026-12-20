@@ -1,9 +1,14 @@
 # Data Science and Analytics: Summer 2027 Internships
 
-678 open Summer 2027 data science and analytics roles, newest first (the 200 newest of 678). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 1,055 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
+684 open Summer 2027 data science and analytics roles, newest first (the 200 newest of 684). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 1,061 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Saint-Gobain | Manufacturing Data & Business Intelligence Intern | New York, NY |  | Dec 19 | [Apply](https://go.vansh.nyc/26p) |
+| Chicago Transit Authority | Project and Data Analytics Intern | Chicago, IL |  | Dec 19 | [Apply](https://go.vansh.nyc/26o) |
+| Chicago Transit Authority | Safety Data Analyst Intern | Chicago, IL |  | Dec 19 | [Apply](https://go.vansh.nyc/26n) |
+| Chicago Transit Authority | Safety Computer Asset/Data Analysis Intern | Chicago, IL |  | Dec 19 | [Apply](https://go.vansh.nyc/26m) |
+| Chicago Transit Authority | Transit Data Analyst Intern | Chicago, IL |  | Dec 19 | [Apply](https://go.vansh.nyc/26l) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA |  | Dec 19 | [Apply](https://www.tesla.com/careers/search/job/293527) |
 | Revolution Medicines | R&D Information Operations Intern - Research Informatics | Redwood City, CA |  | Dec 19 | [Apply](https://www.revmed.com/careers-list/?gh_jid=8238215003) |
 | Corbion | Data Lab Intern | Lenexa, KS |  | Dec 18 | [Apply](https://go.vansh.nyc/25Y) |
@@ -199,11 +204,6 @@
 | [Tapestry](https://internscout.org/internships/at/tapestry/) | Data Analyst Intern | Jacksonville, FL |  | Dec 2 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) |
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Operation Data and Analytics Intern | Atlanta, GA |  | Dec 2 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034) |
 | Vibrantz Technologies | Business Intelligence Intern | Houston, TX |  | Dec 2 | [Apply](https://go.vansh.nyc/1Pb) |
-| [John Deere](https://internscout.org/internships/at/john-deere/) | Part-Time Student Intern, Data Science and Analytics | Urbandale, IA +1 |  | Dec 2 | [Apply](https://go.vansh.nyc/1P0) |
-| TRC Companies | Data Science Intern | Exton, PA |  | Dec 2 | [Apply](https://go.vansh.nyc/1P1) |
-| [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Sales Analytics Intern | Phoenix, AZ |  | Dec 1 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=e5a6d7aa-444c-42e3-bfa9-402bbce503bf) |
-| [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Produce Analytics Intern | Phoenix, AZ |  | Dec 1 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=478bcd6d-2767-41e9-8488-2169115664ea) |
-| [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Data Analytics Engineer Intern | Phoenix, AZ |  | Dec 1 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

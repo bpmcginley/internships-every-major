@@ -1,6 +1,6 @@
 # Quantitative Finance: Summer 2027 Internships
 
-89 open Summer 2027 quantitative finance roles, newest first (all 89). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 121 quantitative finance internships on InternScout](https://internscout.org/internships/quantitative-finance/)
+90 open Summer 2027 quantitative finance roles, newest first (all 90). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 124 quantitative finance internships on InternScout](https://internscout.org/internships/quantitative-finance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -16,6 +16,7 @@
 | Barclays | Markets Quantitative Analyst Intern | New York, NY |  | Nov 23 | [Apply](https://go.vansh.nyc/1LV) |
 | Piper Sandler | Equities Trading Technology Intern | Greenwich, CT |  | Nov 20 | [Apply](https://go.vansh.nyc/1G3) |
 | All Options | Graduate Quantitative Trader Intern | Austin, TX |  | Nov 17 | [Apply](https://alloptions.bamboohr.com/careers/85/) |
+| [Fanatics](https://internscout.org/internships/at/fanatics/) | Product Intern - Physical Trading Cards | Coppell, TX |  | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507757009) |
 | State of Maryland | Quantitative Analyst Intern | Baltimore, MD |  | Nov 13 | [Apply](https://go.vansh.nyc/1zI) |
 | [Susquehanna International Group](https://internscout.org/internships/at/susquehanna-international-group/) | Quantitative Research Intern | Bala Cynwyd, PA |  | Nov 5 | [Apply](https://careers-sig.icims.com/jobs/10819/job?mobile=true&needsRedirect=false) |
 | [Susquehanna International Group](https://internscout.org/internships/at/susquehanna-international-group/) | Quantitative Systematic Trading Intern | Bala Cynwyd, PA |  | Nov 5 | [Apply](https://careers-sig.icims.com/jobs/10823/job?mobile=true&needsRedirect=false) |
@@ -29,7 +30,7 @@
 | [Jain Global](https://internscout.org/internships/at/jain-global/) | Quant Modelling Intern | NYC |  | Oct 7 | [Apply](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Quant-Modelling-Intern_JR100616) |
 | [Jain Global](https://internscout.org/internships/at/jain-global/) | Quant Research Intern - Systematic Trading | NYC |  | Oct 5 | [Apply](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Quant-Research-Intern--Systematic-Trading_JR100603-1) |
 | [Tradeweb](https://internscout.org/internships/at/tradeweb/) | Quantitative Intern | NYC |  | Sep 24 | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301931) |
-| Five Rings | Summer 2027 - Trading Operations Engineer Intern | New York +1 | \$300,000 | Sep 15 | [Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5420708008) |
+| Five Rings Capital | Trading Operations Engineer Intern | NYC |  | Sep 15 | [Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5420708008) |
 | BlackRock | Quantitative Master’s Intern - Investments - Global Capital Markets | NYC |  | Sep 15 | [Apply](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/New-York-NY/XMLNAME-2027-Quantitative-Masters-Internship-Program---Investments---Global-Capital-Markets---New-York_R266468) |
 | SESCO | Quantitative Research and Trading Intern | Pittsburgh, PA |  | Sep 12 | [Apply](https://go.vansh.nyc/1gg) |
 | Energy Transfer Partners | Commodity Trading Analyst Intern | Overland Park, KS |  | Sep 12 | [Apply](https://energytransfer.taleo.net/careersection/etp_ext/jobdetail.ftl?job=2610003520) |
@@ -68,16 +69,16 @@
 | [Jane Street](https://internscout.org/internships/at/jane-street/) | Quantitative Researcher Intern | New York, NY |  | Jul 24 | [Apply](https://go.vansh.nyc/3Y) |
 | [Jane Street](https://internscout.org/internships/at/jane-street/) | Quantitative Trader Intern | New York, NY |  | Jul 24 | [Apply](https://go.vansh.nyc/3X) |
 | Virtu Financial | Quantitative Researcher Internship | NYC |  | Jul 22 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/8624424002) |
+| Five Rings Capital | Quantitative Researcher Intern | NYC |  | Jul 14 | [Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5349219008) |
+| Five Rings Capital | Quantitative Trader Intern - Quantitative Trader | NYC |  | Jul 14 | [Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5139668008) |
 | Voloridge | Quantitative Research Intern | Jupiter, FL |  | Jul 14 | [Apply](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009) |
-| Five Rings | Summer Intern 2027 - Quantitative Researcher (PhD) | New York +1 | \$300,000 | Jul 14 | [Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5349219008) |
-| Five Rings | Summer Intern 2027 - Quantitative Trader | New York +1 | \$300,000 | Jul 14 | [Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5139668008) |
 | [Hudson River Trading](https://internscout.org/internships/at/hudson-river-trading/) | Algorithm Development Intern - Quant Research | NYC |  | Jul 13 | [Apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062) |
 | Akuna Capital University | Quantitative Development & Strategy Intern | Chicago, IL |  | Jul 13 | [Apply](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481) |
 | Akunacapital | Quantitative Development & Strategy Intern, Summer 2027 | Chicago, IL | \$150,000 | Jul 13 | [Apply](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481) |
 | Arrowstreet Capital | Quantitative Researcher Intern | Boston, MA |  | Jul 10 | [Apply](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Researcher-Intern--Summer-2027_R1505) |
 | Tower Research | Quantitative Developer Intern | Chicago, IL +1 |  | Jul 7 | [Apply](https://go.vansh.nyc/38) |
-| [Tower Research Capital](https://internscout.org/internships/at/tower-research-capital/) | Quantitative Trader/Researcher Intern - Summer 2027 | New York +3 |  | Jul 5 | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8024128) |
-| [Tower Research Capital](https://internscout.org/internships/at/tower-research-capital/) | Quantitative Developer Intern - Summer 2027 | New York +3 |  | Jul 5 | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8044334) |
+| [Tower Research Capital](https://internscout.org/internships/at/tower-research-capital/) | Quantitative Developer Intern | Chicago, IL +1 |  | Jul 5 | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8044334) |
+| [Tower Research Capital](https://internscout.org/internships/at/tower-research-capital/) | Quantitative Trader Intern | Chicago, IL +1 |  | Jul 5 | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8024128) |
 | IMC Trading | Quantitative Research Intern | Chicago, IL |  | Jul 1 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907400101) |
 | Susquehanna International Group (SIG) | Quantitative Research Intern | Philadelphia, PA +1 |  | Jun 29 | [Apply](https://careers-sig.icims.com/jobs/10820/job?mobile=true&needsRedirect=false) |
 | Susquehanna International Group (SIG) | Quantitative Systematic Trading Intern | Philadelphia, PA +1 |  | Jun 29 | [Apply](https://careers-sig.icims.com/jobs/10824/job?mobile=true&needsRedirect=false) |

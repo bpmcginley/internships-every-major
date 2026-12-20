@@ -1,6 +1,6 @@
 # Software Engineering: Summer 2027 Internships
 
-1,613 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,613). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 2,595 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
+1,610 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,610). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 2,591 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -80,6 +80,7 @@
 | [RTX](https://internscout.org/internships/at/rtx/) | Software Engineer Intern | Cedar Rapids, IA |  | Dec 17 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1) |
 | Royal Caribbean Group | Intern, Global Enterprise Technology (Summer 2027) | Miami, FL |  | Dec 17 | [Apply](https://jobs.royalcaribbeangroup.com/job/Miami-Intern%2C-Global-Enterprise-Technology-%28Summer-2027%29-FL-33132/1442043300/) |
 | Figure AI | Embedded Software Engineering Intern | San Jose, CA |  | Dec 16 | [Apply](https://go.vansh.nyc/23e) |
+| [Figure](https://internscout.org/internships/at/figure/) | Embedded Software Engineer Intern | San Jose, CA |  | Dec 16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736969006) |
 | Panasonic Holdings | Data Analytics and AI Intern, Cloud Applications | Newark, NJ |  | Dec 16 | [Apply](https://go.vansh.nyc/23k) |
 | [Smartsheet](https://internscout.org/internships/at/smartsheet/) | Software Engineer Intern - Create, Onboarding & Learning Team | Bellevue, WA |  | Dec 16 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149) |
 | Figure AI | Developer Productivity Intern | San Jose, CA |  | Dec 16 | [Apply](https://go.vansh.nyc/235) |
@@ -88,8 +89,6 @@
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Software Engineer Intern | Irvine, CA |  | Dec 16 | [Apply](https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us) |
 | TerraPower | AI Developer Intern | Bellevue, WA |  | Dec 16 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Video-on-Demand Algorithm | San Jose, CA |  | Dec 16 | [Apply](https://lifeattiktok.com/search/7670281449669790005) |
-| [Figure](https://internscout.org/internships/at/figure/) | Embedded Software Engineering Intern \[Summer 2027\] | San Jose, CA | \$40.00 to \$45.00 per hour | Dec 16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736969006) |
-| [Figure](https://internscout.org/internships/at/figure/) | Developer Productivity Intern \[Summer 2027\] | San Jose, CA |  | Dec 16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736955006) |
 | [Lanteris Space](https://internscout.org/internships/at/lanteris-space/) | V&V Infrastructure Intern | San Jose, CA |  | Dec 16 | [Apply](https://go.vansh.nyc/24G) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Software Engineer Intern - Connected Warfare | Washington, District of Columbia, United States +1 |  | Dec 16 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) |
 | Arthrex | 3D Application Developer Intern | Naples, FL |  | Dec 16 | [Apply](https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors) |
@@ -204,6 +203,7 @@
 | [Leidos](https://internscout.org/internships/at/leidos/) | Software Engineering Intern | Huntsville, AL |  | Dec 12 | [Apply](https://go.vansh.nyc/1YO) |
 | [Johns Hopkins Applied Physics Laboratory](https://internscout.org/internships/at/johns-hopkins-applied-physics-laboratory/) | Software Development Intern, Multi-Mission Planning Development | Laurel, MD |  | Dec 11 | [Apply](https://go.vansh.nyc/1Yr) |
 | VT Industries | Software QA Intern | Holstein, IA |  | Dec 11 | [Apply](https://go.vansh.nyc/1Yo) |
+| [Smartsheet](https://internscout.org/internships/at/smartsheet/) | Software Engineer Intern - AI Experience Team | Bellevue, WA |  | Dec 11 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

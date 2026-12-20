@@ -1,6 +1,6 @@
 # Operations: Summer 2027 Internships
 
-169 open Summer 2027 operations roles, newest first (all 169). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 359 operations internships on InternScout](https://internscout.org/internships/operations/)
+169 open Summer 2027 operations roles, newest first (all 169). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 356 operations internships on InternScout](https://internscout.org/internships/operations/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -133,7 +133,7 @@
 | Bound | Revenue Operations Intern (Summer 2027) | Ames, IA |  | Sep 21 | [Apply](https://ats.rippling.com/bound/jobs/a19799d2-bd8e-49f3-bad6-a6674d2a1a47) |
 | Bound | IT Operations & Security Intern (Summer 2027) | Ames, IA |  | Sep 18 | [Apply](https://ats.rippling.com/bound/jobs/379531ae-64b1-45cb-811b-197ecb8fbd89) |
 | AI Intern to the CEO | Data Operations Intern (Summer 2027) | Boston, Massachusetts +3 |  | Sep 16 | [Apply](https://jobs.ashbyhq.com/cyvl/f44bb1cf-7100-46f7-b3c2-6d2a566d4b0d/application) |
-| Five Rings | Summer 2027 - Trading Operations Engineer Intern | New York +1 | \$300,000 | Sep 15 | [Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5420708008) |
+| Five Rings Capital | Trading Operations Engineer Intern | NYC |  | Sep 15 | [Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5420708008) |
 | [Lunar Outpost](https://internscout.org/internships/at/lunar-outpost/) | Project Management Intern - Summer 2027 | Golden, Colorado |  | Sep 15 | [Apply](https://lunaroutpost.bamboohr.com/careers/389) |
 | National Information Solutions Cooperative (NISC) | Intern - Operations Support | Lake Saint Louis, MO |  | Sep 11 | [Apply](https://job-boards.greenhouse.io/nisc/jobs/8193359) |
 | [Coinbase](https://internscout.org/internships/at/coinbase/) | Tax Operations Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8175453?gh_jid=8175453) |

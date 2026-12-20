@@ -1,6 +1,6 @@
 # Industrial Engineering: Summer 2027 Internships
 
-106 open Summer 2027 industrial engineering roles, newest first (all 106). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 255 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
+105 open Summer 2027 industrial engineering roles, newest first (all 105). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 254 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -31,7 +31,6 @@
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Manufacturing Engineering Intern | Del Rio, TX |  | Dec 3 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120897) |
 | [Samsung Semiconductor](https://internscout.org/internships/at/samsung-semiconductor/) | AI Storage Systems Engineering Intern | San Jose, CA |  | Dec 2 | [Apply](https://go.vansh.nyc/1Oz) |
 | [Staples](https://internscout.org/internships/at/staples/) | Supply Chain and Operations Intern, Denver CO - June 2027 | Denver, CO |  | Dec 2 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78284) |
-| [Charter Manufacturing](https://internscout.org/internships/at/charter-manufacturing/) | Smart Manufacturing Engineer Intern (Summer 2027) | Charter Steel - Saukville, WI +2 |  | Dec 2 | [Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Steel---Saukville-WI/Smart-Manufacturing-Engineer-Intern--Summer-2027-_R08133) |
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Site Reliability Engineering Intern, Supply Chain Technology | Atlanta, GA |  | Dec 1 | [Apply](https://go.vansh.nyc/1O1) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Supply Chain Commodity Intern (Summer 2027) | Beaverton, OR |  | Dec 1 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11314) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Process & Manufacturing Engineering Intern (Summer 2027) | Springfield, VA |  | Nov 30 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11308) |

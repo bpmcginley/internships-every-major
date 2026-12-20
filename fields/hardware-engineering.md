@@ -1,6 +1,6 @@
 # Hardware Engineering: Summer 2027 Internships
 
-300 open Summer 2027 hardware engineering roles, newest first (the 200 newest of 300). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 637 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
+301 open Summer 2027 hardware engineering roles, newest first (the 200 newest of 301). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 638 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -16,8 +16,8 @@
 | [Lanteris Space](https://internscout.org/internships/at/lanteris-space/) | Electrical Hardware Engineering Intern, Digital | San Jose, CA |  | Dec 17 | [Apply](https://go.vansh.nyc/24T) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Embedded Software Engineer Intern - Silicon Development | Palo Alto, CA |  | Dec 17 | [Apply](https://www.tesla.com/careers/search/job/289496) |
 | Figure AI | Embedded Software Engineering Intern | San Jose, CA |  | Dec 16 | [Apply](https://go.vansh.nyc/23e) |
+| [Figure](https://internscout.org/internships/at/figure/) | Embedded Software Engineer Intern | San Jose, CA |  | Dec 16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736969006) |
 | Antunes | Firmware Engineering Intern | Carol Stream, IL |  | Dec 16 | [Apply](https://go.vansh.nyc/23K) |
-| [Figure](https://internscout.org/internships/at/figure/) | Embedded Software Engineering Intern \[Summer 2027\] | San Jose, CA | \$40.00 to \$45.00 per hour | Dec 16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736969006) |
 | [CoBot](https://internscout.org/internships/at/cobot/) | SWE Intern, Agentic Robotics - Rising Senior Undergraduate | Santa Clara, CA |  | Dec 16 | [Apply](https://go.vansh.nyc/226) |
 | [CoBot](https://internscout.org/internships/at/cobot/) | SWE Intern, Agentic Robotics - Rising Senior | Santa Clara +2 | \$35-40/hr | Dec 16 | [Apply](https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application) |
 | [CoBot](https://internscout.org/internships/at/cobot/) | SWE Intern, Agentic Robotics - Graduate Level | Santa Clara +2 | \$45-50/hr | Dec 16 | [Apply](https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application) |
@@ -189,8 +189,8 @@
 | [ADT](https://internscout.org/internships/at/adt/) | Hardware Engineering & Connected Devices Intern | Boca Raton, FL |  | Oct 16 | [Apply](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022475) |
 | [Inversion Space](https://internscout.org/internships/at/inversion-space/) | Avionics Embedded Software Engineer Intern | Playa Vista, LA +1 |  | Oct 16 | [Apply](https://job-boards.greenhouse.io/inversionspace/jobs/4744391005) |
 | SiTime | ASIC Digital Verification Engineer Intern | Ottawa, Canada |  | Oct 16 | [Apply](https://go.vansh.nyc/1nc) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Hardware Systems Integration Intern | Somerville, MA |  | Oct 14 | [Apply](https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683) |
 | Indie | Design Verification Engineer Intern | Aliso Viejo, CA |  | Oct 14 | [Apply](https://go.vansh.nyc/1td) |
-| [Formlabs](https://internscout.org/internships/at/formlabs/) | Hardware Systems Integration Intern (Summer 2027) | Somerville, MA |  | Oct 14 | [Apply](https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683) |
 | [Amazon](https://internscout.org/internships/at/amazon/) | Hardware Development Engineer Intern | North Reading, MA +2 |  | Oct 14 | [Apply](https://amazon.jobs/en/jobs/10578090/hardware-development-engineer-intern-summer-2027) |
 | [Nissan Global](https://internscout.org/internships/at/nissan-global/) | AI Robotics Research Intern | Santa Clara, CA |  | Oct 14 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/AI-Robotics-Research-Intern---Summer-2027---Santa-Clara--CA_R00214267) |
 | [Rockwell Automation](https://internscout.org/internships/at/rockwell-automation/) | Hardware Development Engineer Co-op | Mayfield Heights, OH |  | Oct 14 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Co-op--Hardware-Development-Engineer--Jan---July-2027-_R26-6638-1) |

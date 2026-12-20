@@ -1,11 +1,11 @@
 # Design: Summer 2027 Internships
 
-36 open Summer 2027 design roles, newest first (all 36). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 87 design internships on InternScout](https://internscout.org/internships/design/)
+35 open Summer 2027 design roles, newest first (all 35). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 84 design internships on InternScout](https://internscout.org/internships/design/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Tesla](https://internscout.org/internships/at/tesla/) | Software Engineer Intern - Vehicle UI Development | Palo Alto, CA |  | Dec 18 | [Apply](https://www.tesla.com/careers/search/job/283995) |
-| Forward Networks | UI Engineer Intern | Santa Clara +1 |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) |
+| Forward Networks | UI Engineer Intern | Santa Clara, CA |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | Industrial Design Intern | Everett, WA |  | Dec 15 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11496) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | Canadian Banking - UX/Product Design Internship/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 14 | [Apply](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-UXProduct-Design-InternshipCo-op-Summer-2027-ON/608959217/) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Industrial Design Intern (Summer 2027) | Somerville, MA |  | Dec 11 | [Apply](https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744) |
@@ -38,7 +38,6 @@
 | [Mill](https://internscout.org/internships/at/mill/) | Product Design Engineering Intern, Summer 2027 | San Bruno, California | \$35 to \$45, | Sep 24 | [Apply](https://job-boards.greenhouse.io/mill/jobs/4737767005) |
 | [Google](https://internscout.org/internships/at/google/) | User Experience Engineer Intern - PhD - Summer 2027 | Palo Alto, CA +24 |  | Sep 14 | [Apply](https://www.google.com/about/careers/applications/jobs/results/117572151191446214) |
 | [Lyft](https://internscout.org/internships/at/lyft/) | UX Research Intern (Summer 2027) | Toronto, Canada | \$48 per hour | Sep 11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) |
-| Force Factor | Summer 2027 Digital Graphic Design Intern | Boston, MA +1 |  | Sep 9 | [Apply](https://forcefactor.com/pages/job-openings?gh_jid=6165087004) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | 2027 Summer Internship: Industrial Designer | Denton, TX |  | Nov 4 | [Apply](https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Industrial-Designer-TX-76205-7864/1454438233/) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

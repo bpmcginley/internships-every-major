@@ -1,6 +1,6 @@
 # Chemical Engineering: Summer 2027 Internships
 
-18 open Summer 2027 chemical engineering roles, newest first (all 18). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 50 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
+18 open Summer 2027 chemical engineering roles, newest first (all 18). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 49 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

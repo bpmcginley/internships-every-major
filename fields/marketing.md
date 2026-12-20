@@ -1,6 +1,6 @@
 # Marketing: Summer 2027 Internships
 
-117 open Summer 2027 marketing roles, newest first (all 117). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 304 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+116 open Summer 2027 marketing roles, newest first (all 116). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 301 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -11,7 +11,6 @@
 | Whisker | Consumer Insights Intern | Auburn Hills, MI |  | Dec 17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) |
 | Prophet | Software Engineer Intern, AI Foundry & Digital Growth | New York, NY |  | Dec 17 | [Apply](https://go.vansh.nyc/244) |
 | [Arcesium](https://internscout.org/internships/at/arcesium/) | Corporate Marketing Intern | New York | \$5,500 | Dec 17 | [Apply](https://job-boards.greenhouse.io/arcesiumllc/jobs/5326014007) |
-| Ensco | Marketing & Communications Intern | Vienna, Virginia, United States | Paid | Dec 17 | [Apply](https://job-boards.greenhouse.io/ensco/jobs/5512806008) |
 | CSAA Insurance Group | Marketing & Customer Experience Intern | Illinois - Home Teleworkers | \$29.00 | Dec 17 | [Apply](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Illinois---Home-Teleworkers/Marketing---Customer-Experience-Intern_R7990) |
 | Forterra | 2027 Intern - Growth | Arlington, VA | \$8,000/month | Dec 17 | [Apply](https://ats.rippling.com/forterra/jobs/890061e7-3f20-4b67-9a7c-a795ca1bf3f4) |
 | Red Bull | Data Analytics & CRM Intern | Harrison, NJ |  | Dec 16 | [Apply](https://go.vansh.nyc/230) |

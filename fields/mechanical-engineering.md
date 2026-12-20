@@ -1,9 +1,10 @@
 # Mechanical Engineering: Summer 2027 Internships
 
-130 open Summer 2027 mechanical engineering roles, newest first (all 130). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 310 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
+129 open Summer 2027 mechanical engineering roles, newest first (all 129). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 307 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Saint-Gobain | Manufacturing Data & Business Intelligence Intern | New York, NY |  | Dec 19 | [Apply](https://go.vansh.nyc/26p) |
 | [Synopsys](https://internscout.org/internships/at/synopsys/) | S&A Mechanical Intern | Canonsburg, PA |  | Dec 18 | [Apply](https://synopsys.avature.net/careers/JobDetail/20122) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Mechanical Engineering | Cranberry Township, PA +1 | \$25.40 to \$29.00 per hour | Dec 18 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Mechanical-Engineering-PA-16066/1422602200/) |
 | Intuitive | Manufacturing Software Engineering Intern | Sunnyvale, CA |  | Dec 16 | [Apply](https://go.vansh.nyc/22h) |
@@ -26,7 +27,6 @@
 | [Starfish Space](https://internscout.org/internships/at/starfish-space/) | Mechanical Engineering Intern | Tukwila, Washington +1 | \$1,200/week | Dec 3 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/9b4ba138-abe7-44a4-90e9-50fab227bd9d/application) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Manufacturing Engineering Intern | Del Rio, TX |  | Dec 3 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120897) |
 | Blue Robotics | Mechanical Design Co-op (Summer 2027) | Victoria, Canada | \$62,400 | Dec 2 | [Apply](https://ats.rippling.com/blue-robotics/jobs/7630c8c4-2dd7-4ff0-ad16-677db3ed7bd0) |
-| [Charter Manufacturing](https://internscout.org/internships/at/charter-manufacturing/) | Smart Manufacturing Engineer Intern (Summer 2027) | Charter Steel - Saukville, WI +2 |  | Dec 2 | [Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Steel---Saukville-WI/Smart-Manufacturing-Engineer-Intern--Summer-2027-_R08133) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Manufacturing Test and Engineering Software Intern - Manufacturing Test Engineering - Software | Palo Alto, CA +5 |  | Dec 1 | [Apply](https://www.tesla.com/careers/search/job/291706) |
 | [Corning](https://internscout.org/internships/at/corning/) | Product Development Engineer Intern - Summer 2027 | Kennebunk, ME | \$1,635.00 - \$3,185.00 | Dec 1 | [Apply](https://corningjobs.corning.com/job/Kennebunk-Product-Development-Engineer-Intern-Summer-2027-ME-04043/1446890900/) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Mechanical Engineering Intern \| Minneapolis, MN | Minneapolis, MN | \$22.00 - \$24.00 per hour | Dec 1 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Minneapolis-MN/Mechanical-Engineering-Intern---Minneapolis--MN_R-16463) |
@@ -99,7 +99,6 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mechanical Engineering Intern/Co-op - Buildings (Summer 2027) | Rochester, NY +2 |  | Sep 21 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007884) |
 | [Astranis](https://internscout.org/internships/at/astranis/) | Harness Manufacturing Intern (Summer 2027) | San Francisco | \$29.00 per hour | Sep 18 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4705255006) |
 | [Astranis](https://internscout.org/internships/at/astranis/) | Propulsion Manufacturing Intern (Summer 2027) | San Francisco | \$29.00 per hour | Sep 18 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4705648006) |
-| [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Mechanical Engineering Internship – Summer 2027 | San Diego, CA +2 |  | Sep 18 | [Apply](https://qualcomm.eightfold.ai/careers/job/446720741704) |
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Summer 2027 - Mechanical Engineering Internship | Austin, TX |  | Sep 16 | [Apply](https://jobs.lever.co/CesiumAstro/042f3a1d-5fc1-44ef-8f12-57044eaa4db2/apply) |
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Summer 2027 - Mechanical Engineering Internship | Westminster, CO |  | Sep 16 | [Apply](https://jobs.lever.co/CesiumAstro/c7217acc-8eb4-4431-9e90-f426ccca8d1f/apply) |
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Summer 2027 - Manufacturing Internship | Austin, TX |  | Sep 16 | [Apply](https://jobs.lever.co/CesiumAstro/79d56d02-19bb-42fa-a7c6-ae19659120d6/apply) |

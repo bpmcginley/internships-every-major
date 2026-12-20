@@ -1,12 +1,11 @@
 # Communications: Summer 2027 Internships
 
-21 open Summer 2027 communications roles, newest first (all 21). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 66 communications internships on InternScout](https://internscout.org/internships/communications/)
+20 open Summer 2027 communications roles, newest first (all 20). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 66 communications internships on InternScout](https://internscout.org/internships/communications/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | Antares Nuclear | Communications Intern - Summer 2027 | DC |  | Dec 18 | [Apply](https://jobs.ashbyhq.com/Antares/7f0f42b2-22f7-40aa-83ed-98a3a50216da/application) |
 | [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Marketing and Communications | Los Angeles CA +1 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/57190e57-9c97-42bc-8787-08e872fb95dd/application) |
-| Ensco | Marketing & Communications Intern | Vienna, Virginia, United States | Paid | Dec 17 | [Apply](https://job-boards.greenhouse.io/ensco/jobs/5512806008) |
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Corporate Communications Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290192004) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | Canadian Banking - Marketing & Communications Internship/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 14 | [Apply](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Marketing-&-Communications-InternshipCo-op-Summer-2027-ON/608956217/) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern - Communications | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-COMMUNICATIONS-Miss/1430056000/) |
