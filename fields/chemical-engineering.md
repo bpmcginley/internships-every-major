@@ -1,9 +1,11 @@
 # Chemical Engineering: Summer 2027 Internships
 
-21 open Summer 2027 chemical engineering roles, newest first (all 21). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 50 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
+21 open Summer 2027 chemical engineering roles, newest first (all 21). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 48 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Stantec](https://internscout.org/internships/at/stantec/) | Process Engineering Intern - Buildings (Summer 2027) | Denver, CO |  | Dec 21 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009460) |
+| [Stantec](https://internscout.org/internships/at/stantec/) | Process Engineering Intern - Buildings (Summer 2027) | Boise, ID |  | Dec 21 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009463) |
 | [Corning](https://internscout.org/internships/at/corning/) | MW Process Engineering Intern - Summer 2027 | Glendale, AZ | \$1,635.00 - \$3,185.00 | Dec 18 | [Apply](https://corningjobs.corning.com/job/Glendale-MW-Process-Engineering-Intern-Summer-2027-AZ-85301/1460037900/) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Chemical Engineering Intern \| Ann Arbor, MI | Ann Arbor, MI | Paid | Dec 16 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Ann-Arbor-MI/Chemical-Engineering-Intern---Ann-Arbor--MI_R-16668) |
 | [Corning](https://internscout.org/internships/at/corning/) | Chemical Engineering Intern - Summer 2027 | Kennebunk, ME | \$1,635.00 - \$3,185.00 | Dec 15 | [Apply](https://corningjobs.corning.com/job/Kennebunk-Chemical-Engineering-Intern-Summer-2027-ME-04043/1458651700/) |
@@ -11,7 +13,6 @@
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Process Engineering Intern | Del Rio, TX |  | Dec 3 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120893) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Process Engineer Intern - Summer 2027 | Breslau, ON, Canada | Paid | Dec 1 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/169199) |
 | [Texas Instruments](https://internscout.org/internships/at/texas-instruments/) | Plant Process Engineer Intern | Murray, KY | \$27.90 per hour | Nov 30 | [Apply](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/254368) |
-| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Chemical Engineering | Rock Hill, SC | \$25.40 to \$29.00 per hour | Nov 26 | [Apply](https://careers.westinghousenuclear.com/job/Rock-Hill-Summer-Intern-Chemical-Engineering-SC-29730/1425170000/) |
 | [Boston Scientific](https://internscout.org/internships/at/boston-scientific/) | Process Development Co-op - Summer/Fall 2027 | Arden Hills, MN |  | Nov 3 | [Apply](https://bostonscientific.eightfold.ai/careers/job/563602813554206) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Metallurgy & Process Engineering Intern - Energy & Resources (Summer 2027) | Reno, NV |  | Oct 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008551) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Process Engineering Intern – Energy & Resources (Summer 2027) | Bakersfield, CA |  | Oct 20 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008254) |
@@ -24,7 +25,6 @@
 | [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Oligonucleotide Synthesis & Process Development | San Rafael, California | \$24/hr | Dec 11 | [Apply](https://jobs.jobvite.com/biomarin/job/oj0dBfwR/apply) |
 | [nLIGHT](https://internscout.org/internships/at/nlight/) | Process Development Engineering Intern | Camas, Washington | \$26 - 28/hr | Dec 10 | [Apply](https://jobs.jobvite.com/nlight/job/o4NaBfwm/apply) |
 | [nLIGHT](https://internscout.org/internships/at/nlight/) | Process Engineering Intern | Camas, Washington | \$26 - 28/hr | Dec 10 | [Apply](https://jobs.jobvite.com/nlight/job/ogMaBfwx/apply) |
-| Mondelez International | Manufacturing- Process Engineering Co-Op(For Naperville, IL Local Candidates Only) | Naperville, Illinois, United States | \$1,000 - \$1,300, | Sep 18 | [Apply](https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Naperville-Illinois-United-States/Manufacturing--Process-Engineering-Co-Op-For-Naperville--IL-Local-Candidates-Only-_R-176632) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

@@ -1,10 +1,9 @@
 # Arts: Summer 2027 Internships
 
-6 open Summer 2027 arts roles, newest first (all 6). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 16 arts internships on InternScout](https://internscout.org/internships/arts/)
+5 open Summer 2027 arts roles, newest first (all 5). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 15 arts internships on InternScout](https://internscout.org/internships/arts/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Universal Music Group Careers | Universal Music Group 2027 Summer Internship Program: Global Technology (Graduate Student Program) | New York, New York |  | Dec 18 | [Apply](https://umusic.wd5.myworkdayjobs.com/umgus/job/New-York-New-York/Universal-Music-Group-2027-Summer-Internship-Program--Global-Technology--Graduate-Student-Program-_UMG-28535) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Museum Veterinary Medicine Internship (Mentorship Program) | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Museum-of-Veterinary-Medicine-Internship--Mentorship-Program-_JR-129615) |
 | [Hook Music](https://internscout.org/internships/at/hook-music/) | AI Music Research Intern | Remote +1 |  | Dec 2 | [Apply](https://go.vansh.nyc/1OQ) |
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Creative & Illustration Intern | Seattle, WA, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507814009) |

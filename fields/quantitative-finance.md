@@ -1,15 +1,16 @@
 # Quantitative Finance: Summer 2027 Internships
 
-90 open Summer 2027 quantitative finance roles, newest first (all 90). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 123 quantitative finance internships on InternScout](https://internscout.org/internships/quantitative-finance/)
+93 open Summer 2027 quantitative finance roles, newest first (all 93). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 125 quantitative finance internships on InternScout](https://internscout.org/internships/quantitative-finance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Quantitative Risk Intern - Group Risk Management | Toronto, ON, Canada |  | Dec 21 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) |
 | Schonfeld | Quantitative Research Intern | Greenwich, CT |  | Dec 17 | [Apply](https://go.vansh.nyc/23X) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Capital Markets Intern - Quantitative Technology Services, Software Developer | Bedford, NS, Canada |  | Dec 16 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Quantitative Technology Services Co-op - Software Developer | Montreal, QC, Canada |  | Dec 14 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Summer-Capital-Markets-QTS--Software-Developer--Montreal---4-Months_R-0000195042) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Quantitative Technology Services Co-op - Capital Markets | Toronto, ON, Canada |  | Dec 14 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1) |
 | [Mackenzie Investments](https://internscout.org/internships/at/mackenzie-investments/) | Quantitative Developer Intern - Investment Management - Fixed Income Platform Engineering | Ontario, Canada +1 |  | Dec 10 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6754/job?mobile=true&needsRedirect=false) |
-| [Kroll Bond Rating Agency](https://internscout.org/internships/at/kroll-bond-rating-agency/) | Quantitative Modeling Intern | NYC |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002) |
+| [Kroll Bond Rating Agency](https://internscout.org/internships/at/kroll-bond-rating-agency/) | 2027 Summer Intern - Quantitative Modeling (NY) | New York, New York +1 | \$37.50/hour | Dec 8 | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002) |
 | [JPMorgan Chase](https://internscout.org/internships/at/jpmorgan-chase/) | 2027 Quantitative Research – Markets – Summer Internship - Analyst – United States | New York, NY +1 |  | Dec 7 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774038) |
 | Teza Technologies | Teza 2027 "Quantitative Research" Internship | Yerevan, TX +3 |  | Dec 4 | [Apply](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | AI and Quant Devtech Engineering Intern | Canada +2 |  | Nov 25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517) |
@@ -20,6 +21,7 @@
 | State of Maryland | Quantitative Analyst Intern | Baltimore, MD |  | Nov 13 | [Apply](https://go.vansh.nyc/1zI) |
 | [Susquehanna International Group](https://internscout.org/internships/at/susquehanna-international-group/) | Quantitative Research Intern | Bala Cynwyd, PA |  | Nov 5 | [Apply](https://careers-sig.icims.com/jobs/10819/job?mobile=true&needsRedirect=false) |
 | [Susquehanna International Group](https://internscout.org/internships/at/susquehanna-international-group/) | Quantitative Systematic Trading Intern | Bala Cynwyd, PA |  | Nov 5 | [Apply](https://careers-sig.icims.com/jobs/10823/job?mobile=true&needsRedirect=false) |
+| [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Sales and Trading Internships - NYC | New York | \$55/hr | Nov 3 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6242350004) |
 | [JPMorgan Chase](https://internscout.org/internships/at/jpmorgan-chase/) | 2027 Machine Learning Center of Excellence (Quant AI) - Summer Associate | Palo Alto, CA |  | Oct 26 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803936) |
 | [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Quantitative Engineer Intern | Atlanta, GA |  | Oct 23 | [Apply](https://ice.jibeapply.com/jobs/14053?icims=1) |
 | [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Quantitative Financial Analytics Intern | Atlanta, GA |  | Oct 23 | [Apply](https://ice.jibeapply.com/jobs/14055?icims=1) |
@@ -79,7 +81,8 @@
 | Tower Research | Quantitative Developer Intern | Chicago, IL +1 |  | Jul 7 | [Apply](https://go.vansh.nyc/38) |
 | [Tower Research Capital](https://internscout.org/internships/at/tower-research-capital/) | Quantitative Developer Intern | Chicago, IL +1 |  | Jul 5 | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8044334) |
 | [Tower Research Capital](https://internscout.org/internships/at/tower-research-capital/) | Quantitative Trader Intern | Chicago, IL +1 |  | Jul 5 | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8024128) |
-| IMC Trading | Quantitative Research Intern | Chicago, IL |  | Jul 1 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907400101) |
+| [IMC Trading](https://internscout.org/internships/at/imc-trading/) | Quantitative Research Intern (PhD) - Summer 2027 | Chicago, United States +1 | \$250,000 | Jul 1 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907400101) |
+| [IMC Trading](https://internscout.org/internships/at/imc-trading/) | Quantitative Research Intern (BS/MS) - Summer 2027 | Chicago, United States +1 | \$250,000 | Jul 1 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907399101) |
 | Susquehanna International Group (SIG) | Quantitative Research Intern | Philadelphia, PA +1 |  | Jun 29 | [Apply](https://careers-sig.icims.com/jobs/10820/job?mobile=true&needsRedirect=false) |
 | Susquehanna International Group (SIG) | Quantitative Systematic Trading Intern | Philadelphia, PA +1 |  | Jun 29 | [Apply](https://careers-sig.icims.com/jobs/10824/job?mobile=true&needsRedirect=false) |
 | Susquehanna International Group (SIG) | Quantitative Systematic Trading Intern - PhD | Philadelphia, PA +1 |  | Jun 29 | [Apply](https://careers-sig.icims.com/jobs/10822/job?mobile=true&needsRedirect=false) |

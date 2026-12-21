@@ -1,6 +1,6 @@
 # Law and Legal: Summer 2027 Internships
 
-79 open Summer 2027 law and legal roles, newest first (all 79). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 131 law and legal internships on InternScout](https://internscout.org/internships/law/)
+79 open Summer 2027 law and legal roles, newest first (all 79). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 132 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -37,7 +37,7 @@
 | [OpenSesame](https://internscout.org/internships/at/opensesame/) | Legal Internship - Summer 2027 | Remote |  | Nov 25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418253?gh_jid=8418253) |
 | Superhuman | Commercial Legal Intern (New York) | Hub - New York +2 | \$38.00 | Nov 25 | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/27e71e6d-71a3-439d-8c1a-d918f6fb4917/application) |
 | Superhuman | Product Legal Intern (San Francisco) | Hub - San Francisco, NY +2 | \$38.00 | Nov 25 | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/67f2ea53-e05d-4924-81b7-96c928d29c45/application) |
-| [GoFundMe](https://internscout.org/internships/at/gofundme/) | Legal Associate Intern, Summer 2027 | San Francisco, CA |  | Nov 25 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380000) |
+| [GoFundMe](https://internscout.org/internships/at/gofundme/) | Legal Associate Intern, Summer 2027 | San Francisco, CA | \$50/hour | Nov 25 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380000) |
 | [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Legal Intern | Torrance, California, United States | \$34.73 | Nov 24 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5376576008) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Compliance Specialist Intern - Summer 2027 | La Porte, TX | Paid | Nov 24 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166661) |
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Legal Intern | New York, NY, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507830009) |
