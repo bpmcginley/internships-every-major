@@ -1,6 +1,6 @@
 # Electrical Engineering: Summer 2027 Internships
 
-138 open Summer 2027 electrical engineering roles, newest first (all 138). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 307 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
+139 open Summer 2027 electrical engineering roles, newest first (all 139). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 306 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -18,7 +18,6 @@
 | Crane Co. | Test Engineer Intern - Electrical Test | Burbank, CA |  | Dec 16 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012) |
 | Twenty-Six Defense | Electrical Engineer Intern | Roanoke, VA |  | Dec 15 | [Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753) |
 | Vantage MedTech | Medical Device Electrical Engineer Intern (Summer 2027) - KS | Olathe, KS | \$25 per hour | Dec 15 | [Apply](https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS) |
-| Parsons | Electrical Engineering Intern | Huntsville, AL |  | Dec 14 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Electrical-Engineering-Intern---Summer-2027_R188919) |
 | [Atoms](https://internscout.org/internships/at/atoms/) | Electrical Engineer Intern | SF |  | Dec 11 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980583002) |
 | [Johns Hopkins Applied Physics Laboratory](https://internscout.org/internships/at/johns-hopkins-applied-physics-laboratory/) | Electrical & Computer Engineer Intern, Miniature Device Technologies | United States |  | Dec 11 | [Apply](https://go.vansh.nyc/1YK) |
 | [Hyundai Motor Company](https://internscout.org/internships/at/hyundai-motor-company/) | Network/Electrical Validation Engineer Intern | Superior Township, MI |  | Dec 10 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-NetworkElectrical-Validation-Engineering-Intern-%28Internship-Summer-2027%29-MI-48198/1457637500/?ats=successfactors) |
@@ -130,6 +129,8 @@
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Electrical Engineering - Summer 2027 Intern | United States |  | Aug 28 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119813) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Electrical Engineering - Summer 2027 Intern (U.S. Person Required) | United States |  | Aug 28 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119690) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering (ESSP) Intern - Summer 2027 | Denver, CO |  | Aug 28 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/94029) |
+| [Honeywell](https://internscout.org/internships/at/honeywell/) | Electrical Engineering - Summer 2027 Intern (US Person Required) | United States |  | Aug 25 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155537) |
+| [Honeywell](https://internscout.org/internships/at/honeywell/) | Electrical Engineering - Summer 2027 Intern | United States |  | Aug 25 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155540) |
 | [Skyworks](https://internscout.org/internships/at/skyworks/) | RF Modules Co-op | San Jose, CA |  | Aug 24 | [Apply](https://careers.skyworksinc.com/job/San-Jose-RF-Modules-SummerFall-Co-Op-%28June-Dec-'27%29-CA-95134/1422357700/?ats=successfactors) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering (ESSP) Intern - Summer 2027 | Ann Arbor, MI +4 |  | Aug 21 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/93546) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Hardware Physical Design / VLSI Intern | Santa Clara, CA |  | Aug 19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Physical-Design---VLSI_JR2023501) |

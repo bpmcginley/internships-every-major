@@ -1,6 +1,6 @@
 # Government and Public Policy: Summer 2027 Internships
 
-45 open Summer 2027 government and public policy roles, newest first (all 45). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 183 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+44 open Summer 2027 government and public policy roles, newest first (all 44). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 183 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -14,9 +14,9 @@
 | Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys | Non-Law Student Volunteer | Alexandria, Virginia |  | Dec 16 | [Apply](https://www.usajobs.gov:443/job/897384700) |
 | Federal Energy Regulatory Commission | Student Trainee (Legal) | Washington, District of Columbia | \$70623 - \$91815 Per Year | Dec 16 | [Apply](https://www.usajobs.gov:443/job/896723900) |
 | Offices, Boards and Divisions | Law Student Volunteer | San Francisco, California +3 |  | Dec 15 | [Apply](https://www.usajobs.gov:443/job/896316800) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Legislative 2027 Summer Intern | Wake County, NC | Paid | Dec 15 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Legislative-2027-Summer-Intern_JR-129799) |
-| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - DevOps Engineer - Security & Government | California - San Francisco +1 | \$43 - \$52 per hour | Dec 11 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Legislative 2027 Summer Intern | Wake County, NC | Paid | Dec 14 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Legislative-2027-Summer-Intern_JR-129799) |
 | [Salesforce](https://internscout.org/internships/at/salesforce/) | DevOps Engineer Intern, Security & Government | San Francisco, CA +1 |  | Dec 10 | [Apply](https://go.vansh.nyc/1X0) |
+| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - DevOps Engineer - Security & Government | California - San Francisco +1 | \$43 - \$52 per hour | Dec 10 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
 | Dept Of Citywide Admin Svcs | Citywide Recruitment College Aide | New York, NY | \$17.5 - \$18 Hour | Dec 10 | [Apply](https://cityjobs.nyc.gov/job/814209) |
 | Department of Housing and Urban Development Headquarters | Student Volunteer (Intern) | Anchorage, Alaska +63 |  | Dec 8 | [Apply](https://www.usajobs.gov:443/job/895539200) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Physical Science) | Cedar Rapids, Iowa +5 | \$36464 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895497600) |
@@ -44,8 +44,7 @@
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Civil Engineering Intern, Federal - Summer 2027 | Jacksonville, FL |  | Oct 13 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310064) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | 2027 Summer Intern - Public Policy (Detroit) | Detroit, MI |  | Sep 30 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14729) |
 | [Hearst](https://internscout.org/internships/at/hearst/) | Local Government - Politics Intern - Summer 2027 | Dallas, TX |  | Sep 26 | [Apply](https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2027547) |
-| [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Government Technologies Engineering Intern - Qgov | Boulder, CO +1 |  | Sep 18 | [Apply](https://qualcomm.eightfold.ai/careers/job/446720740540) |
-| [Coinbase](https://internscout.org/internships/at/coinbase/) | Policy Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556) |
+| [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Qualcomm Government Technologies (QGOV) Engineering Internship – Summer 2027 (San Diego or Boulder) \| US CITIZENSHIP RE… | San Diego, CA +1 |  | Sep 18 | [Apply](https://qualcomm.eightfold.ai/careers/job/446720740540) |
 | [Air Force Civilian Career Training](https://internscout.org/internships/at/air-force-civilian-career-training/) | Student Trainee | Clear AFB, Alaska +83 | \$36409 - \$52957 Per Year | Sep 1 | [Apply](https://www.usajobs.gov:443/job/882786200) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Airport Parking | New York, New York | \$18.07 to \$30.31 | Dec 16 | [Apply](https://jobs.jobvite.com/panynj/job/opjdBfwg/apply) |
 | [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Software Engineer (Security/Government) | California - San Francisco +4 | \$43 - \$52 per hour | Oct 25 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911) |

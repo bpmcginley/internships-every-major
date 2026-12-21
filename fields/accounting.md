@@ -1,13 +1,14 @@
 # Accounting: Summer 2027 Internships
 
-49 open Summer 2027 accounting roles, newest first (all 49). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 132 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+48 open Summer 2027 accounting roles, newest first (all 48). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 137 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Digital Control | Accounting Intern | Kent, Washington | \$24 per hour | Dec 19 | [Apply](https://apply.workable.com/j/0E21848D61/apply) |
 | [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Tax | Los Angeles CA +1 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/8fb679ab-ff07-4260-828f-8ffdcdbfb39f/application) |
 | PricewaterhouseCoopers (PwC) | Tax Technology Enabled Delivery Co-op - Non-Cpa | Toronto, ON, Canada |  | Dec 15 | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) |
 | Panasonic North America | Data Analytics Internal Audit Intern | Newark, NJ |  | Dec 14 | [Apply](https://go.vansh.nyc/20D) |
-| Hyster-Yale Materials Handling | 2027 Summer Accounting Intern | HY US Greenville, NC (Headquarters) |  | Dec 12 | [Apply](https://hysteryale.wd1.myworkdayjobs.com/hyster-yalecareers/job/HY-US-Greenville-NC-Headquarters/XMLNAME-2027-Summer-Accounting-Intern_R8650) |
+| Hyster-Yale Materials Handling | 2027 Summer Accounting Intern | HY US Greenville, NC (Headquarters) |  | Dec 11 | [Apply](https://hysteryale.wd1.myworkdayjobs.com/hyster-yalecareers/job/HY-US-Greenville-NC-Headquarters/XMLNAME-2027-Summer-Accounting-Intern_R8650) |
 | [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Design Assurance (Summer 2027) | Raleigh, NC |  | Dec 9 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Raleigh-NC/Intern---Design-Assurance--Summer-2027-_R044366) |
 | [Illinois Housing Development Authority](https://internscout.org/internships/at/illinois-housing-development-authority/) | Internal Audit Intern | Chicago, IL | \$18.00–\$20.00 per hour | Dec 4 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&ccId=19000101_000001&jobId=526653&lang=en_US) |
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, Revenue Accounting (PCL) | Fort Lauderdale, FL | Paid | Dec 3 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14464) |
@@ -26,11 +27,10 @@
 | [Scout Clean Energy](https://internscout.org/internships/at/scout-clean-energy/) | Accounting Intern - Summer 2027 | Boulder, Colorado | \$25-30/hour | Oct 7 | [Apply](https://apply.workable.com/j/DFBEEB7A59/apply) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Tax Intern - Other Tax - Americas Tax Technology Group | Nashville, TN +3 |  | Oct 5 | [Apply](https://eyglobal.yello.co/jobs/yUI0hOKgEZ86mkIsV-EUdw?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
 | [The Aerospace Corporation](https://internscout.org/internships/at/the-aerospace-corporation/) | Software Engineering Intern - Software Tools and Assurance | El Segundo, CA |  | Sep 28 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Engineering-Grad-Intern_R016753) |
-| [Coinbase](https://internscout.org/internships/at/coinbase/) | Tax Information Reporting Intern | Hybrid - New York, NY | Paid | Sep 21 | [Apply](https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241) |
 | [UL Solutions](https://internscout.org/internships/at/ul-solutions/) | 2027 Summer Intern: Finance/Accounting/Tax Intern | Northbrook, IL +1 | \$25.00 | Sep 18 | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10627) |
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Finance & Accounting Internship - Summer 2027 | San Diego, CA |  | Sep 18 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721159170) |
 | [Microsoft](https://internscout.org/internships/at/microsoft/) | Security Assurance Intern | Redmond, WA |  | Sep 11 | [Apply](https://go.vansh.nyc/15H) |
-| [Coinbase](https://internscout.org/internships/at/coinbase/) | Tax Operations Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8175453?gh_jid=8175453) |
+| [Coinbase](https://internscout.org/internships/at/coinbase/) | Accounting Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Data and Intelligence Delivery Intern - Assurance | Salt Lake City, UT +11 |  | Sep 7 | [Apply](https://eyglobal.yello.co/jobs/Ps6DR65DB3hhb_XrmIxQjA?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Artificial Intelligence Intern - Tax - Tax Technology and Transformation | Dallas, TX +1 |  | Sep 4 | [Apply](https://eyglobal.yello.co/jobs/LGUG7W08QqkVXWnuqFB0TA?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Tax Technology and Transformation Products Intern - Tax | Dallas, TX +1 |  | Sep 4 | [Apply](https://eyglobal.yello.co/jobs/j21FS2VcGwQq6MZcPdNRoQ?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
@@ -47,7 +47,6 @@
 | [Cerity Partners](https://internscout.org/internships/at/cerity-partners/) | Summer 2027 Tax Intern | Cincinnati, OH | Paid | Dec 5 | [Apply](https://ceritypartners.wd12.myworkdayjobs.com/ceritypartnerscareers/job/Cincinnati-OH/Summer-2027-Tax-Intern_R835-1) |
 | [Withum](https://internscout.org/internships/at/withum/) | Tax Summer Internship 2027 | Irvine, CA +17 | \$25-38 per hour | Dec 5 | [Apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Princeton/Tax-Summer-Internship-2027_JR-100356) |
 | [Zekelman Industries](https://internscout.org/internships/at/zekelman-industries/) | Intern, Quality Systems & Assurance | Chandler, AZ +3 | Paid | Dec 5 | [Apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Chandler-AZ/Intern--Quality-Systems---Assurance_JR002855) |
-| UHY | 2027 Audit Summer Internship - Connecticut | West Hartford, CT | \$24–\$27 per hour | Dec 5 | [Apply](https://uhyus.wd12.myworkdayjobs.com/uhy/job/West-Hartford-CT/XMLNAME-2027-Audit-Summer-Internship---Connecticut_JR102337) |
 | [Cerity Partners](https://internscout.org/internships/at/cerity-partners/) | Summer 2027 Tax Intern | Louisville, KY | Paid | Dec 5 | [Apply](https://ceritypartners.wd12.myworkdayjobs.com/ceritypartnerscareers/job/Louisville-KY/Summer-2027-Tax-Intern_R836-1) |
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Finance and Accounting Intern | Seattle, Washington | \$24/hr | Dec 5 | [Apply](https://jobs.jobvite.com/mckinstry/job/oMt5AfwE/apply) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Purchasing Accounting Internship - Summer 2027 1 | Bellevue, WA |  | Dec 5 | [Apply](https://jobs.paccar.com/job/Bellevue-Purchasing-Accounting-Internship-Summer-2027-1-WA-98004/1463635433/) |
