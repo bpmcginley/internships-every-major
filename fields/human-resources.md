@@ -1,10 +1,10 @@
 # Human Resources: Summer 2027 Internships
 
-37 open Summer 2027 human resources roles, newest first (all 37). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 106 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
+37 open Summer 2027 human resources roles, newest first (all 37). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 113 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Menasha Corporation](https://internscout.org/internships/at/menasha-corporation/) | Talent Acquisition Intern | Neenah, Wisconsin |  | Dec 18 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Talent-Acquisition-Intern_R17314) |
+| [Menasha Corporation](https://internscout.org/internships/at/menasha-corporation/) | Talent Acquisition Intern | Neenah, Wisconsin |  | Dec 19 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Talent-Acquisition-Intern_R17314) |
 | [Corsair](https://internscout.org/internships/at/corsair/) | HR Analytics Intern | Milpitas, CA |  | Dec 18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) |
 | Federal Energy Regulatory Commission | Student Trainee (Human Resources Administration) | District of Columbia, District of Columbia | \$46610 - \$60593 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897037700) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Associate HR Systems Functional Analyst, Summer 2027 | Newark, CA | \$41 to \$57 | Dec 16 | [Apply](https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007) |

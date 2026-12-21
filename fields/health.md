@@ -1,11 +1,11 @@
 # Health: Summer 2027 Internships
 
-28 open Summer 2027 health roles, newest first (all 28). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 82 health internships on InternScout](https://internscout.org/internships/health/)
+28 open Summer 2027 health roles, newest first (all 28). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 75 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | CareSource | AI Healthcare Operations Intern | Remote |  | Dec 16 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
-| AbbVie | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL |  | Dec 15 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017463056) |
+| [AbbVie](https://internscout.org/internships/at/abbvie/) | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL |  | Dec 15 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017463056) |
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Operations Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6292418004) |
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Trial Safety Operations Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290456004) |
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Development (Neurology) Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290510004) |
@@ -23,9 +23,9 @@
 | [Tevora](https://internscout.org/internships/at/tevora/) | Cybersecurity Internship Summer 2027 - Healthcare | Irvine, CA +1 |  | Oct 31 | [Apply](https://jobs.lever.co/tevora/a18eeda5-4b39-4e8f-b3b3-e4d80e3601b0/apply) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Epidemiology / Biostatistics Intern | Detroit, MI |  | Oct 6 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14949) |
 | [Medpace](https://internscout.org/internships/at/medpace/) | Clinical Informatics Intern | Cincinnati, OH |  | Sep 8 | [Apply](https://careers.medpace.com/jobs/12988?icims=1) |
+| Pyramid Global Hospitality | Hospitality College Students - Summer 2027 Internship Program - Private Hotel & Training Center | Texas | Paid | Dec 21 | [Apply](https://bebee.com/us/jobs/hospitality-college-students-summer-2027-internship-program-private-hotel-training-center-pyramid-gl--t7xk-1064419992?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Trial Strategy & Delivery (Remote) | Boston, MA |  | Dec 18 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Trial-Strategy---Delivery--Remote-_REQ-31430) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Data Management | Boston, MA |  | Dec 17 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417) |
-| [State of Nebraska](https://internscout.org/internships/at/state-of-nebraska/) | Public Health Internship (Summer 2027) | Lincoln, NE | \$15.000 | Dec 17 | [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Public-Health-Internship--Summer-2027-_JR2026-00029911) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Patient and Site Engagement | Boston, MA |  | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Patient-and-Site-Engagement_REQ-31415) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Monitoring | Boston, MA |  | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Monitoring_REQ-31414) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Epidemiology (Remote) | Boston, MA |  | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Epidemiology--Remote-_REQ-31418-2) |

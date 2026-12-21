@@ -1,10 +1,10 @@
 # Arts: Summer 2027 Internships
 
-5 open Summer 2027 arts roles, newest first (all 5). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 14 arts internships on InternScout](https://internscout.org/internships/arts/)
+5 open Summer 2027 arts roles, newest first (all 5). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 15 arts internships on InternScout](https://internscout.org/internships/arts/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Museum Veterinary Medicine Internship (Mentorship Program) | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Museum-of-Veterinary-Medicine-Internship--Mentorship-Program-_JR-129615) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Museum Veterinary Medicine Internship (Mentorship Program) | Wake County, NC | Paid | Dec 10 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Museum-of-Veterinary-Medicine-Internship--Mentorship-Program-_JR-129615) |
 | [Hook Music](https://internscout.org/internships/at/hook-music/) | AI Music Research Intern | Remote +1 |  | Dec 2 | [Apply](https://go.vansh.nyc/1OQ) |
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Creative & Illustration Intern | Seattle, WA, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507814009) |
 | Blizzard Entertainment | Animation & Cinematic Tools Engineering Intern | Irvine, CA |  | Nov 13 | [Apply](https://go.vansh.nyc/1zQ) |

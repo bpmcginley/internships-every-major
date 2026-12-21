@@ -1,6 +1,6 @@
 # Sales: Summer 2027 Internships
 
-92 open Summer 2027 sales roles, newest first (all 92). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 175 sales internships on InternScout](https://internscout.org/internships/sales/)
+92 open Summer 2027 sales roles, newest first (all 92). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 174 sales internships on InternScout](https://internscout.org/internships/sales/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -29,7 +29,6 @@
 | [OpenSesame](https://internscout.org/internships/at/opensesame/) | Sales Internship - Summer 2027 | Remote |  | Nov 25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418206?gh_jid=8418206) |
 | [Celestica](https://internscout.org/internships/at/celestica/) | AI Agent Developer and Sales Enablement Intern | Remote +1 |  | Nov 25 | [Apply](https://go.vansh.nyc/1QW) |
 | [OpenSesame](https://internscout.org/internships/at/opensesame/) | Sales Operations Internship - Summer 2027 | Remote |  | Nov 25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8417908?gh_jid=8417908) |
-| [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Team Sports/Sales | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Team-SportsSales-MD-21230/1434355500/) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | Channel Sales Intern | Everett, WA |  | Nov 24 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10799) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Global Sales Intern | Kirkland, WA | Paid | Nov 24 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Global-Sales-Intern-WA-98033/1451436933/) |
 | [Capital Technology Group](https://internscout.org/internships/at/capital-technology-group/) | Summer Internship - Business Development | Hybrid (Silver Spring, MD) | \$800.00 to \$900.00 per week | Nov 23 | [Apply](https://boards.greenhouse.io/capitaltg/jobs/5307090007?gh_jid=5307090007) |
@@ -88,6 +87,7 @@
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Sales Data Analytics Intern - Summer 2027 | Westerville, OH |  | Aug 13 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279293) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Technical Sales Engineering Intern - IT Channel (Summer 2027) | Columbus, OH |  | Aug 13 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278720) |
 | Octaura | Intern, Sales GTM | New York |  | Apr 2, 2025 | [Apply](https://job-boards.greenhouse.io/octaura/jobs/4687402007) |
+| NWU | Summer Sales & Leadership Internship with Scholarship Potential | Oregon City, OR | \$18.50 per hour | Dec 21 | [Apply](https://www.jobleads.com/us/job/summer-sales-leadership-internship-with-scholarship-potential--oregon--e0d89587358d8fff3f79d60505eeb0414?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Sales Renewals Intern | Campbell, California | \$25.00 - \$31.00 per hour | Dec 18 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ojq8Afwb/apply) |
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Sales Excellence Intern | Dallas, Texas | \$26/hr | Dec 18 | [Apply](https://jobs.jobvite.com/mckinstry/job/ow82Afw0/apply) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Sales Enablement Intern | Alpharetta, Georgia |  | Dec 17 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/obt8Afw6/apply) |

@@ -1,6 +1,6 @@
 # Design: Summer 2027 Internships
 
-35 open Summer 2027 design roles, newest first (all 35). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 84 design internships on InternScout](https://internscout.org/internships/design/)
+35 open Summer 2027 design roles, newest first (all 35). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 82 design internships on InternScout](https://internscout.org/internships/design/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

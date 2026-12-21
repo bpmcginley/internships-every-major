@@ -1,13 +1,13 @@
 # Supply Chain: Summer 2027 Internships
 
-62 open Summer 2027 supply chain roles, newest first (all 62). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 149 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
+61 open Summer 2027 supply chain roles, newest first (all 61). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 146 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [TJX](https://internscout.org/internships/at/tjx/) | Supply Chain Loss Prevention Internship (Summer 2027) - Worcester, MA | Worcester, MA 01603 | \$24.00 to \$26.00 per hour | Dec 19 | [Apply](https://wd1.myworkdaysite.com/recruiting/tjx/TJX_EXTERNAL/job/Worcester-MA-01603/Supply-Chain-Loss-Prevention-Internship--Summer-2027----Worcester--MA_REQ183140) |
 | Crusoe | Procurement / Strategic Sourcing Intern, Summer 2027 | Denver, CO - US +1 |  | Dec 18 | [Apply](https://jobs.ashbyhq.com/Crusoe/e8033569-9faa-4432-9668-6d8e11d6b23e/application) |
-| [TJX](https://internscout.org/internships/at/tjx/) | Supply Chain Loss Prevention Internship (Summer 2027) - Worcester, MA | Worcester, MA 01603 | \$24.00 to \$26.00 per hour | Dec 18 | [Apply](https://wd1.myworkdaysite.com/recruiting/tjx/TJX_EXTERNAL/job/Worcester-MA-01603/Supply-Chain-Loss-Prevention-Internship--Summer-2027----Worcester--MA_REQ183140) |
 | Humana | Supply Chain & Business Intelligence Intern | Ohio +1 |  | Dec 17 | [Apply](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906) |
-| Republic Airways | Supply Chain Intern - Summer 2027 | Carmel Headquarters, IN |  | Dec 15 | [Apply](https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Carmel-Headquarters/Supply-Chain-Intern---Summer-2027_JR-007633) |
+| Republic Airways | Supply Chain Intern - Summer 2027 | Carmel Headquarters, IN |  | Dec 16 | [Apply](https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Carmel-Headquarters/Supply-Chain-Intern---Summer-2027_JR-007633) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Procurement Analyst Intern | Toronto, ON, Canada |  | Dec 15 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1) |
 | [Bloom Energy](https://internscout.org/internships/at/bloom-energy/) | Procurement Data Analyst Intern | San Jose, CA |  | Dec 14 | [Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 Summer College Intern - Supply Chain Management | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-SUPPLY-CHAIN-MANAGEMENT-Miss/1430057300/) |
@@ -22,7 +22,6 @@
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Supply Chain Commodity Intern (Summer 2027) | Beaverton, OR |  | Dec 1 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11314) |
 | [VITAL LYFE](https://internscout.org/internships/at/vital-lyfe/) | Supply Chain Engineer Internship - Summer 2027 | Los Angeles, California |  | Nov 26 | [Apply](https://jobs.ashbyhq.com/vital-lyfe/0a604bb1-8230-45fa-8f65-5101e5774a8c/application) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | Supply Chain Intern | Everett, WA |  | Nov 25 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10873) |
-| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Inventory Management | Blairsville, PA | \$23.00 to \$26.30 per hour | Nov 24 | [Apply](https://careers.westinghousenuclear.com/job/Blairsville-Summer-Intern-Inventory-Management-PA-15717/1453366100/) |
 | [Pivotal Software](https://internscout.org/internships/at/pivotal-software/) | Internship, Supply Chain Analyst (Summer 2027) | Palo Alto, CA |  | Nov 21 | [Apply](https://jobs.lever.co/pivotal/711d6c44-a1f9-4ab4-943f-b6e8d53194be/apply) |
 | [Zoox](https://internscout.org/internships/at/zoox/) | Supply Chain AI Intern \[Summer 2027\] | Foster City, CA |  | Nov 20 | [Apply](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8/apply) |
 | AtriCure, Inc. | Sourcing Project Engineer Co-op (Summer 2027) | Mason, OH |  | Nov 20 | [Apply](https://job-boards.greenhouse.io/atricure/jobs/4517172009) |

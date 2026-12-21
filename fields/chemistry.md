@@ -1,11 +1,11 @@
 # Chemistry: Summer 2027 Internships
 
-21 open Summer 2027 chemistry roles, newest first (all 21). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 25 chemistry internships on InternScout](https://internscout.org/internships/chemistry/)
+21 open Summer 2027 chemistry roles, newest first (all 21). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 25 chemistry internships on InternScout](https://internscout.org/internships/chemistry/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Receiving Chemist Intern - Summer 2027 | Dolton, IL | Paid | Dec 10 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166664) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | R&D Analytical Chemistry Intern – PFAS Research | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/R-D-Analytical-Chemistry-Intern---PFAS-Research_JR-129778) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | R&D Analytical Chemistry Intern – PFAS Research | Wake County, NC | Paid | Dec 10 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/R-D-Analytical-Chemistry-Intern---PFAS-Research_JR-129778) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Chemistry Projects Intern Industrial Services \| Summer 2027 | Calgary, AB, Canada | \$22.00-\$26.00/hour | Dec 4 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/169546) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Lab Chemist Intern - Summer 2027 | Ryley, AB, Canada | Paid | Nov 30 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/169194) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Receiving Chemist Intern - Summer 2027 | Phoenix, AZ | Paid | Nov 30 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166663) |

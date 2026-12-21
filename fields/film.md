@@ -1,11 +1,11 @@
 # Film: Summer 2027 Internships
 
-8 open Summer 2027 film roles, newest first (all 8). **Updated December 20, 2026.** [Back to every major](../README.md) · [See all 21 film internships on InternScout](https://internscout.org/internships/film/)
+8 open Summer 2027 film roles, newest first (all 8). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 20 film internships on InternScout](https://internscout.org/internships/film/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | Winklevoss Capital | Content Production Intern | New York City +2 | Paid | Dec 16 | [Apply](https://jobs.ashbyhq.com/winklevosscapital/fc79339f-9acb-4412-9cd2-b835da0260da/application) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | From Pixels to Populations: Using Computer Vision and Camera Traps to Track Mammal Reproduction Internship | Wake County, NC | Paid | Dec 10 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Historical-Resources-Internship_JR-129736) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | From Pixels to Populations: Using Computer Vision and Camera Traps to Track Mammal Reproduction Internship | Wake County, NC | Paid | Dec 11 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Historical-Resources-Internship_JR-129736) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Print Production Intern (Summer 2027) | Somerville, MA |  | Dec 2 | [Apply](https://careers.formlabs.com/job/8399923/apply/?gh_jid=8399923) |
 | JPL | Event & Production Intern (Summer 2027) | Harrisburg, PA |  | Dec 2 | [Apply](https://jpl.applytojob.com/apply/DOJtAS383K/Event-Production-Intern-Summer-2027) |
 | Blizzard Entertainment | Animation & Cinematic Tools Engineering Intern | Irvine, CA |  | Nov 13 | [Apply](https://go.vansh.nyc/1zQ) |
