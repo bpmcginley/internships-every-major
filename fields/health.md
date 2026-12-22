@@ -1,15 +1,11 @@
 # Health: Summer 2027 Internships
 
-28 open Summer 2027 health roles, newest first (all 28). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 77 health internships on InternScout](https://internscout.org/internships/health/)
+24 open Summer 2027 health roles, newest first (all 24). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 77 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | CareSource | AI Healthcare Operations Intern | Remote |  | Dec 16 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
 | [AbbVie](https://internscout.org/internships/at/abbvie/) | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL |  | Dec 15 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017463056) |
-| [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Operations Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6292418004) |
-| [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Trial Safety Operations Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290456004) |
-| [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Development (Neurology) Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290510004) |
-| [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Development (Oncology) Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290524004) |
 | AstraZeneca | Research Assistant Intern - AI Drug Discovery in Preclinical Hematology | Cambridge, MA |  | Dec 9 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232) |
 | [Lilly USA](https://internscout.org/internships/at/lilly-usa/) | AI PhD Foundation Model for Clinical Imaging Intern | Indianapolis, IN |  | Dec 4 | [Apply](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/AI-PhD-Foundation-Model-for-Clinical-Imaging-Internship_R-110849) |
 | Emergent Holdings | Patient Experience Intern | Detroit, MI |  | Nov 30 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065) |

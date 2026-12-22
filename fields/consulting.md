@@ -1,9 +1,10 @@
 # Consulting: Summer 2027 Internships
 
-65 open Summer 2027 consulting roles, newest first (all 65). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 104 consulting internships on InternScout](https://internscout.org/internships/consulting/)
+65 open Summer 2027 consulting roles, newest first (all 65). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 107 consulting internships on InternScout](https://internscout.org/internships/consulting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Acuity](https://internscout.org/internships/at/acuity/) | Data & Business Analyst Intern | Atlanta, GA |  | Dec 21 | [Apply](https://go.vansh.nyc/27e) |
 | Marsh | Government Health Consulting Financial Intern | Seattle, WA +2 |  | Dec 21 | [Apply](https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) |
 | Unanet | AI Data Strategy Intern | Remote +1 |  | Dec 18 | [Apply](https://go.vansh.nyc/26h) |
 | Continental Properties | Data Governance Intern | Menomonee Falls, WI |  | Dec 18 | [Apply](https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699) |
@@ -17,7 +18,7 @@
 | [Legend Biotech](https://internscout.org/internships/at/legend-biotech/) | Master Data Management & Governance Intern | Raritan, NJ |  | Dec 10 | [Apply](https://go.vansh.nyc/1Xn) |
 | City of New York | Business Analyst Intern, QA College Aide | New York, NY |  | Dec 10 | [Apply](https://go.vansh.nyc/1YJ) |
 | [WTW](https://internscout.org/internships/at/wtw/) | Early Careers: Intern, Actuarial Consulting, Retirement (Summer or Fall 2027) – Montreal | Montreal, QC, Canada |  | Dec 10 | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607828) |
-| [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, AI Strategy and Governance, Summer 2027 | Newark, CA |  | Dec 8 | [Apply](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) |
+| [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, AI Strategy and Governance, Summer 2027 | Newark, CA | \$53 to \$72 | Dec 8 | [Apply](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) |
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Data Governance, Engineering and Analytics - Summer 2027 Intern | New York, New York, United States +2 | \$55.00 per hour | Dec 7 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 4 | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-ON/605897917/) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027 (12-16 Months) | Toronto, ON, Canada |  | Dec 4 | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/) |
@@ -34,7 +35,6 @@
 | [CAS](https://internscout.org/internships/at/cas/) | Technology Intern, Business Data Governance | Columbus, OH |  | Nov 20 | [Apply](https://go.vansh.nyc/1E6) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Power Strategy Intern (MBA) (Summer 2027) | Delaware, OH |  | Nov 20 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285727) |
 | Sallie Mae | Data Lifecycle and Governance Intern | Newark, DE |  | Nov 18 | [Apply](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Data-Lifecycle-and-Governance-Intern_R26_000697) |
-| [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 MBA Internship - Strategy Intern | Los Angeles, CA, United States |  | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507770009) |
 | [SAS](https://internscout.org/internships/at/sas/) | IoT Product Strategy Intern | Cary, NC |  | Nov 14 | [Apply](https://careers-sas.icims.com/jobs/43309/job?mobile=true&needsRedirect=false) |
 | [UL Solutions](https://internscout.org/internships/at/ul-solutions/) | 2027 Summer Intern: Business Analyst Intern RC&S | Northbrook, IL +1 | \$25.50 | Nov 11 | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11495) |
 | PPL | AI Governance & Automation Intern | Louisville, KY +2 |  | Nov 5 | [Apply](https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us) |

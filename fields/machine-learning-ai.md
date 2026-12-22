@@ -1,10 +1,22 @@
 # Machine Learning and AI: Summer 2027 Internships
 
-673 open Summer 2027 machine learning and AI roles, newest first (the 200 newest of 673). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 1,220 machine learning and AI internships on InternScout](https://internscout.org/internships/machine-learning-ai/)
+682 open Summer 2027 machine learning and AI roles, newest first (the 200 newest of 682). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 1,233 machine learning and AI internships on InternScout](https://internscout.org/internships/machine-learning-ai/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Rolls-Royce Motorcars](https://internscout.org/internships/at/rolls-royce-motorcars/) | Software Engineer Co-op - Data/AI | Greenville, SC |  | Dec 22 | [Apply](https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-%28DataAI%29-Co-Op-%28Summer-2027%29-Sout/1463133533/?ats=successfactors) |
+| [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Research Intern - ML and Security | Shakopee, MN |  | Dec 22 | [Apply](https://seagatecareers.com/job/Shakopee-Research-Intern-%28Summer-2027%29,-ML-and-Security-MN/1439286800/?ats=successfactors) |
+| [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Generative AI & Machine Learning Engineer Intern | United States |  | Dec 22 | [Apply](https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-%28Summer-2027%29-MN/1449487200/?ats=successfactors) |
+| Riddell | AI and Automation Intern | Irving, TX |  | Dec 22 | [Apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
+| [Synopsys](https://internscout.org/internships/at/synopsys/) | AI for Power and Ground Design Intern | Sunnyvale, CA |  | Dec 21 | [Apply](https://synopsys.avature.net/careers/JobDetail/20154) |
+| Echo Neurotechnologies | Machine Learning Intern | San Francisco, CA |  | Dec 21 | [Apply](https://go.vansh.nyc/27b) |
 | [Siemens Digital Industries Software](https://internscout.org/internships/at/siemens-digital-industries-software/) | Strategic Student Program AI Software Development Intern | Mason, OH |  | Dec 21 | [Apply](https://go.vansh.nyc/26x) |
+| [NVIDIA](https://internscout.org/internships/at/nvidia/) | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA +1 |  | Dec 21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
+| Callaway Golf | Artificial Intelligence Intern | Carlsbad, CA |  | Dec 21 | [Apply](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029) |
+| GEICO | AI Applied Research & Machine Learning Intern | Palo Alto, CA |  | Dec 21 | [Apply](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Palo-Alto-CA/AI-Applied-Research---Machine-Learning-Internship--PhD-_R0067025) |
+| [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Product Manager Intern - AI Consumer Services | Bellevue, WA |  | Dec 21 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) |
+| [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | GenAI Engineer Co-op | Toronto, ON, Canada |  | Dec 21 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701) |
+| Ryder System | AI Intern | Remote +1 |  | Dec 21 | [Apply](https://go.vansh.nyc/27a) |
 | [State Street](https://internscout.org/internships/at/state-street/) | Software Engineer/AI Engineering Technology Intern | Boston, MA +1 |  | Dec 21 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) |
 | Spectrum Brands | AI & Automation Development Intern | United States |  | Dec 19 | [Apply](https://go.vansh.nyc/26k) |
 | Atlas Oil | AI Projects Intern | Houston, TX |  | Dec 18 | [Apply](https://go.vansh.nyc/25X) |
@@ -19,13 +31,13 @@
 | Medical Associates Clinic & Health Plans | IT AI Development Intern | Dubuque, IA |  | Dec 18 | [Apply](https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false) |
 | [Genentech](https://internscout.org/internships/at/genentech/) | Summer Intern: AI for Biology and Translation | SF |  | Dec 18 | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770) |
 | MillerKnoll | AI Solutions Engineering Intern | Holland, MI |  | Dec 18 | [Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2) |
-| [Corsair](https://internscout.org/internships/at/corsair/) | AI Innovation Intern | Milpitas, CA |  | Dec 18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) |
+| [Corsair](https://internscout.org/internships/at/corsair/) | AI Marketing Technology Intern | Milpitas, CA |  | Dec 18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) |
 | [Corsair](https://internscout.org/internships/at/corsair/) | AI & Automation Intern | Milpitas, CA |  | Dec 18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068) |
 | Prophet | Software Engineer Intern, AI Foundry & Digital Growth | New York, NY |  | Dec 17 | [Apply](https://go.vansh.nyc/244) |
 | IGM Financial | AI Intern | Canada |  | Dec 17 | [Apply](https://go.vansh.nyc/253) |
 | [Planet Labs](https://internscout.org/internships/at/planet-labs/) | Edge AI Intern | SF |  | Dec 17 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458821) |
 | [Skyworks](https://internscout.org/internships/at/skyworks/) | AI Engineering Co-op | United States |  | Dec 17 | [Apply](https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors) |
-| [PhysicsX](https://internscout.org/internships/at/physicsx/) | Research Scientist Intern | NYC |  | Dec 17 | [Apply](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101) |
+| PhysicsX | Research Scientist Intern | NYC |  | Dec 17 | [Apply](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Machine Learning Software Engineer Intern - Information Security | Bellevue, WA |  | Dec 17 | [Apply](https://www.tesla.com/careers/search/job/293242) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Cybersecurity Data Engineering & AI/Analytics Intern | Charlotte, NC |  | Dec 17 | [Apply](https://go.vansh.nyc/23Z) |
 | WPS Health Solutions | Data & AI Governance Analyst Intern | Madison, WI |  | Dec 17 | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) |
@@ -55,8 +67,8 @@
 | Lands' End | Master's Level Intern - Data Science & AI | Dodgeville, WI |  | Dec 15 | [Apply](https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e) |
 | Whisker | Machine Learning Engineer Intern | Auburn Hills, MI |  | Dec 15 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206) |
 | [Celestica](https://internscout.org/internships/at/celestica/) | AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence | Ontario, Canada |  | Dec 15 | [Apply](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors) |
-| AMETEK | Engineering Automation and AI Intern | San Diego, CA |  | Dec 15 | [Apply](https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/?ats=successfactors) |
-| AMETEK | AI Automation Intern | Orange, CA +1 |  | Dec 15 | [Apply](https://go.vansh.nyc/20U) |
+| [AMETEK](https://internscout.org/internships/at/ametek/) | Engineering Automation and AI Intern | San Diego, CA |  | Dec 15 | [Apply](https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/?ats=successfactors) |
+| [AMETEK](https://internscout.org/internships/at/ametek/) | AI Automation Intern | Orange, CA +1 |  | Dec 15 | [Apply](https://go.vansh.nyc/20U) |
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Casino Marketing Analytics & AI Automation Intern | Seattle, WA +3 |  | Dec 15 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Developer Relations Intern, Physical AI | Santa Clara, CA |  | Dec 15 | [Apply](https://go.vansh.nyc/23v) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Applied Physics ML Research Intern - Summer 2027 | Canada +2 |  | Dec 15 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239) |
@@ -84,16 +96,16 @@
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Machine Learning Software Engineer Co-op - Machine Learning Software Engineer | Toronto, ON, Canada +1 |  | Dec 14 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1) |
 | Invenergy | Applied AI Intern - Enterprise Analytics & AI | Chicago, IL |  | Dec 14 | [Apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) |
 | United Imaging | AI Engineer Intern | Bellevue, WA |  | Dec 13 | [Apply](https://go.vansh.nyc/1Zg) |
+| [The Clearing House](https://internscout.org/internships/at/the-clearing-house/) | Intern, Data & AI | Winston-Salem, NC +2 | \$23.00 - \$25.00 | Dec 12 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | AI Product Manager Intern | San Jose, CA |  | Dec 11 | [Apply](https://lifeattiktok.com/search/7717548092419442949) |
 | Atlas Copco Group | Applications Engineer Intern, AI | Houston, TX |  | Dec 11 | [Apply](https://go.vansh.nyc/1XY) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA |  | Dec 11 | [Apply](https://lifeattiktok.com/search/7716921021072296245) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - TikTok Privacy and Security | San Jose, CA |  | Dec 11 | [Apply](https://lifeattiktok.com/search/7717552744619428101) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern, Global Monetization Product and Technology | San Jose, CA |  | Dec 11 | [Apply](https://go.vansh.nyc/1XH) |
 | [Planet Labs](https://internscout.org/internships/at/planet-labs/) | Software Engineer Intern - Enterprise AI | SF |  | Dec 11 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) |
-| [The Clearing House](https://internscout.org/internships/at/the-clearing-house/) | Intern, Data & AI | Winston-Salem, NC +2 | \$23.00 - \$25.00 | Dec 11 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251) |
 | [Bose](https://internscout.org/internships/at/bose/) | Audio Machine Learning Research Intern - Summer 2027 | Framingham, MA |  | Dec 11 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | From Pixels to Populations: Using Computer Vision and Camera Traps to Track Mammal Reproduction Internship | Wake County, NC | Paid | Dec 11 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Historical-Resources-Internship_JR-129736) |
 | [Hyundai Motor Company](https://internscout.org/internships/at/hyundai-motor-company/) | ADAS Perception & Machine Learning Engineering Intern | Superior Township, MI |  | Dec 10 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-%28Internship-Summer-2027%29-MI-48198/1457639300/?ats=successfactors) |
-| [Synopsys](https://internscout.org/internships/at/synopsys/) | Hardware-Assisted Verification & Agentic AI Intern | Sunnyvale, CA |  | Dec 10 | [Apply](https://synopsys.avature.net/careers/JobDetail/20029) |
 | [Microsoft](https://internscout.org/internships/at/microsoft/) | Research Intern - Compiler and Runtime Optimization of LLM Inference | Redmond, WA +2 |  | Dec 10 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557132582) |
 | Basecamp Research | AI for Biology Fellowship Program | Boston +1 | \$4500 - \$10000 | Dec 10 | [Apply](https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f/application) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | From Pixels to Populations Intern, Computer Vision and Camera Traps for Mammal Reproduction | United States |  | Dec 10 | [Apply](https://go.vansh.nyc/1X1) |
@@ -106,7 +118,6 @@
 | AstraZeneca | Process Development AI & Data Science Engineer Intern | Santa Monica, CA |  | Dec 10 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331) |
 | [KLA](https://internscout.org/internships/at/kla/) | Edge AI / Smart Sensors Intern | Ann Arbor, MI |  | Dec 10 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1) |
 | [Idaho National Laboratory](https://internscout.org/internships/at/idaho-national-laboratory/) | Large Language Models (LLM) Testing and Analysis Intern | Idaho Falls, ID |  | Dec 10 | [Apply](https://go.vansh.nyc/1X5) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | From Pixels to Populations: Using Computer Vision and Camera Traps to Track Mammal Reproduction Internship | Wake County, NC | Paid | Dec 10 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Historical-Resources-Internship_JR-129736) |
 | Goaly | AI Research Scientist Intern - Summer 2027 (PHD/MS) | Palo Alto, CA, USA +2 |  | Dec 9 | [Apply](https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363/application) |
 | Goaly | Applied AI Engineer Intern — Summer 2027 | Palo Alto, CA, USA +2 |  | Dec 9 | [Apply](https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application) |
 | [Keysight Technologies](https://internscout.org/internships/at/keysight-technologies/) | Machine Learning Engineer Intern | Loveland, CO +1 |  | Dec 9 | [Apply](https://jobs.keysight.com/jobs/60402?icims=1&lang=en-us) |
@@ -121,18 +132,17 @@
 | [Keysight Technologies](https://internscout.org/internships/at/keysight-technologies/) | AI and Business Analytics Intern | Santa Rosa, CA |  | Dec 8 | [Apply](https://go.vansh.nyc/1Ve) |
 | [Waymo](https://internscout.org/internships/at/waymo/) | Machine Learning Engineer Intern | Mountain View, CA |  | Dec 8 | [Apply](https://go.vansh.nyc/1Vb) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, IT AI Engineering, Summer 2027 | Newark, CA |  | Dec 8 | [Apply](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) |
-| [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, AI Strategy and Governance, Summer 2027 | Newark, CA |  | Dec 8 | [Apply](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) |
-| [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, AI Strategy and Value Realization, Summer 2027 | Newark, CA |  | Dec 8 | [Apply](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) |
+| [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, AI Strategy and Governance, Summer 2027 | Newark, CA | \$53 to \$72 | Dec 8 | [Apply](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) |
+| [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, AI Strategy and Value Realization, Summer 2027 | Newark, CA | \$53 to \$72 | Dec 8 | [Apply](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) |
 | [Samsung Semiconductor](https://internscout.org/internships/at/samsung-semiconductor/) | Generative AI Software Engineer Intern | San Jose, CA |  | Dec 8 | [Apply](https://go.vansh.nyc/1UO) |
 | GEICO | Software and AI Intern | Palo Alto, CA +2 |  | Dec 8 | [Apply](https://go.vansh.nyc/222) |
-| [Marmon Holdings](https://internscout.org/internships/at/marmon-holdings/) | AI Development Intern, Data Services Intern | Chicago, IL |  | Dec 8 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460) |
+| [Marmon Holdings](https://internscout.org/internships/at/marmon-holdings/) | AI Development Intern - Data Services | Chicago, IL |  | Dec 8 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada +2 |  | Dec 8 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) |
 | IDT | AI Software Engineer Intern | Mount Laurel, NJ |  | Dec 8 | [Apply](https://go.vansh.nyc/1Vg) |
 | [Proofpoint](https://internscout.org/internships/at/proofpoint/) | AI Platform Engineer Intern, Enterprise AI Enablement | Sunnyvale, CA |  | Dec 8 | [Apply](https://go.vansh.nyc/1Vq) |
-| [Marmon Holdings](https://internscout.org/internships/at/marmon-holdings/) | AI Development Intern, Data Services | Chicago, IL |  | Dec 8 | [Apply](https://go.vansh.nyc/1V0) |
 | XPENG Motors | Research Scientist Intern, Foundation Models, World Models, and Closed-Loop RL | Santa Clara, CA |  | Dec 7 | [Apply](https://go.vansh.nyc/1Ul) |
 | [Lanteris Space](https://internscout.org/internships/at/lanteris-space/) | Quality Engineering Intern, AI Integration & Data Analytics | San Jose, CA +1 |  | Dec 7 | [Apply](https://go.vansh.nyc/1Um) |
-| [Intuitive Surgical](https://internscout.org/internships/at/intuitive-surgical/) | Computer Vision Engineer Intern | Sunnyvale, CA |  | Dec 7 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000165830379) |
+| Intuitive Surgical | Computer Vision Engineer Intern | Sunnyvale, CA |  | Dec 7 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000165830379) |
 | [Robert Bosch Venture Capital](https://internscout.org/internships/at/robert-bosch-venture-capital/) | AI for Embedded System Intern | Pittsburgh, PA |  | Dec 7 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165828909) |
 | [Pinterest](https://internscout.org/internships/at/pinterest/) | Software Engineer Intern, AI Enablement | San Francisco, CA +1 |  | Dec 7 | [Apply](https://go.vansh.nyc/1U7) |
 | [Shure](https://internscout.org/internships/at/shure/) | Artificial Intelligence (AI) Engineering Intern | Niles, IL |  | Dec 7 | [Apply](https://go.vansh.nyc/1TX) |
@@ -158,9 +168,9 @@
 | Waters | IT Intern - AI Center of Excellence | Milford, MA |  | Dec 3 | [Apply](https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false) |
 | Lazard | 2027 AI Engineer Summer Internship | New York +2 |  | Dec 3 | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6606) |
 | [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | AI Wireless Research Intern | Berkeley Heights, NJ |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002) |
+| [GoFundMe](https://internscout.org/internships/at/gofundme/) | Machine Learning Engineer Intern | SF |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8438752) |
 | [Rivian and Volkswagen Group Technologies](https://internscout.org/internships/at/rivian-and-volkswagen-group-technologies/) | Data Engineering Intern - AI & Analytics (May/June - December 2027) | Palo Alto, California +4 |  | Dec 2 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c/application) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Software Engineering Intern, AI Inference Systems | Toronto, Canada |  | Dec 2 | [Apply](https://go.vansh.nyc/1Pq) |
-| [GoFundMe](https://internscout.org/internships/at/gofundme/) | Machine Learning Engineer Intern, Summer 2027 | San Francisco, CA +1 | \$50.00 | Dec 2 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8438752) |
 | [Bosch Home Comfort](https://internscout.org/internships/at/bosch-home-comfort/) | AI Research Intern | Pittsburgh, PA |  | Dec 2 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164843655) |
 | [Samsung Semiconductor](https://internscout.org/internships/at/samsung-semiconductor/) | AI Storage Systems Engineering Intern | San Jose, CA |  | Dec 2 | [Apply](https://go.vansh.nyc/1Oz) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Software Engineer Intern - AI Inference Systems | Canada +2 |  | Dec 2 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) |
@@ -194,16 +204,6 @@
 | Aptima | AI Engineer Intern | Woburn, MA |  | Nov 30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689571) |
 | Aptima | Research Engineer Intern - Human-AI Systems | Woburn, MA |  | Nov 30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689641) |
 | [KPMG](https://internscout.org/internships/at/kpmg/) | AI Builder Intern/Co-op | Montreal, QC, Canada +7 |  | Nov 30 | [Apply](https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us) |
-| [Keysight Technologies](https://internscout.org/internships/at/keysight-technologies/) | R&D Software Engineer Intern, AI Developer Tooling | Colorado Springs, CO |  | Nov 30 | [Apply](https://go.vansh.nyc/1Mp) |
-| [NVIDIA](https://internscout.org/internships/at/nvidia/) | Hardware Applications Engineer Intern - Physical AI | Santa Clara, CA |  | Nov 30 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) |
-| [KLA](https://internscout.org/internships/at/kla/) | Engineering AI Analytics for Robotics Intern | Milpitas, CA |  | Nov 30 | [Apply](https://go.vansh.nyc/1N3) |
-| [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Data Science Analyst Co-op Intern - Audit AI & Analytics | Toronto, ON, Canada +1 |  | Nov 30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932) |
-| [Thornton Tomasetti](https://internscout.org/internships/at/thornton-tomasetti/) | AI & Computer Vision Intern | NYC +1 |  | Nov 30 | [Apply](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675) |
-| [Micron Technology](https://internscout.org/internships/at/micron-technology/) | Product Development AI Intern | Boise, ID |  | Nov 29 | [Apply](https://go.vansh.nyc/1Ma) |
-| [JPMorgan Chase](https://internscout.org/internships/at/jpmorgan-chase/) | 2027 Applied AI - HR CDAO - Summer Associate | New York, NY +1 |  | Nov 27 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806549) |
-| [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - PhD | Seattle, WA |  | Nov 26 | [Apply](https://lifeattiktok.com/search/7712192759532357893) |
-| Total Quality Logistics | AI Product Intern | Cincinnati, OH |  | Nov 25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19757) |
-| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Digital Pathology and AI Validation Intern | Boston, MA |  | Nov 25 | [Apply](https://go.vansh.nyc/1Lj) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

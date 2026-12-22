@@ -1,9 +1,11 @@
 # Architecture: Summer 2027 Internships
 
-52 open Summer 2027 architecture roles, newest first (all 52). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 93 architecture internships on InternScout](https://internscout.org/internships/architecture/)
+53 open Summer 2027 architecture roles, newest first (all 53). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 95 architecture internships on InternScout](https://internscout.org/internships/architecture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Lionakis](https://internscout.org/internships/at/lionakis/) | Student Intern Summer 2027 - Architecture | Irvine, CA | Paid | Dec 22 | [Apply](https://lionakis.applytojob.com/apply/g6AtcfvYrH/Student-Intern-Summer-2027-Architecture) |
+| [Lionakis](https://internscout.org/internships/at/lionakis/) | Student Intern Summer 2027 - Architecture | Sacramento, CA | Paid | Dec 22 | [Apply](https://lionakis.applytojob.com/apply/UrkVCxDLKJ/Student-Intern-Summer-2027-Architecture) |
 | [Microsoft](https://internscout.org/internships/at/microsoft/) | Research Intern - AI Systems Architecture & Codesign | Redmond, WA +2 |  | Dec 18 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557140508) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Engineering and Architecture) | Cedar Rapids, Iowa +5 | \$36464 - \$73333 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897153900) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Architecture Student - Summer 2027 | Regina, SK, Canada +1 |  | Dec 16 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009384) |
@@ -28,7 +30,6 @@
 | [Hewlett Packard Enterprise](https://internscout.org/internships/at/hewlett-packard-enterprise/) | Research Associate Intern, Systems Architecture Lab | Milpitas, CA |  | Nov 12 | [Apply](https://go.vansh.nyc/1w1) |
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Chip Architecture Intern – Summer 2027 | Boston, MA +1 | Paid | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5468924008?gh_jid=5468924008) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Recommendation Architecture AI/ML Infrastructure Engineer Intern, Data-Arch-TikTok Live | San Jose, CA |  | Nov 1 | [Apply](https://go.vansh.nyc/18h) |
-| [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Learning Architecture and Design Intern | Torrance, California, United States | Paid | Oct 29 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393542008) |
 | [Highmark Health](https://internscout.org/internships/at/highmark-health/) | Enterprise Architecture Software Engineer & Architect Intern | Pittsburgh, PA |  | Oct 26 | [Apply](https://go.vansh.nyc/SS) |
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Edge AI and Display Hardware Architecture Intern | Markham, ON, Canada |  | Oct 21 | [Apply](https://go.vansh.nyc/dY) |
 | [Adobe](https://internscout.org/internships/at/adobe/) | AI & Architecture Intern | San Jose, CA |  | Oct 19 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998) |
@@ -40,7 +41,7 @@
 | [Astera Labs](https://internscout.org/internships/at/astera-labs/) | Design Architecture Engineer Intern | San Jose, CA |  | Oct 6 | [Apply](https://go.vansh.nyc/Fe) |
 | [RosaicLabs](https://internscout.org/internships/at/rosaiclabs/) | CPU Architecture & Performance Engineer Intern | Santa Clara, CA +1 |  | Oct 5 | [Apply](https://go.vansh.nyc/1Fj) |
 | [Oceaneering](https://internscout.org/internships/at/oceaneering/) | IT Security Architecture Intern | Houston, TX |  | Sep 30 | [Apply](https://go.vansh.nyc/H2) |
-| [Muon Space](https://internscout.org/internships/at/muon-space/) | Mission Architecture Intern (Summer 2027) | Woodbridge, VA | \$40/hour | Sep 29 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5252672007) |
+| [Muon Space](https://internscout.org/internships/at/muon-space/) | Mission Architecture Intern (Summer 2027) | Woodbridge, VA |  | Sep 29 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5252672007) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Landscape Architecture + Planning (Summer 2027) | San Jose, California, United States |  | Sep 21 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4402948009) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Architecture Research Intern - Architecture - 2027 | Seattle, WA +2 |  | Sep 17 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Architecture---2027_JR2025395) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - Landscape Architecture & Planning (Summer 2027) | Chicago, IL +1 |  | Sep 16 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403145009) |

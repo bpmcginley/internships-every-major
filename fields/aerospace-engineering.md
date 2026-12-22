@@ -1,11 +1,11 @@
 # Aerospace Engineering: Summer 2027 Internships
 
-26 open Summer 2027 aerospace engineering roles, newest first (all 26). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 35 aerospace engineering internships on InternScout](https://internscout.org/internships/aerospace-engineering/)
+24 open Summer 2027 aerospace engineering roles, newest first (all 24). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 33 aerospace engineering internships on InternScout](https://internscout.org/internships/aerospace-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | Summer 2027 - Flight Test Engineering Intern - 001 | Dallas, TX, US +1 |  | Dec 18 | [Apply](https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f/application) |
-| [Echodyne](https://internscout.org/internships/at/echodyne/) | Radar Verification & Flight Test Intern | Kirkland, WA |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) |
+| Echodyne | Radar Verification & Flight Test Intern | Kirkland, WA |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | 2027 Summer Intern - X-BAT Engineering Avionics - 5923 | Dallas, TX, US +1 |  | Nov 25 | [Apply](https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application) |
 | [Koch Industries](https://internscout.org/internships/at/koch-industries/) | Product Management Intern - Aerospace & Defense Solutions | Georgetown, TX |  | Nov 13 | [Apply](https://koch.avature.net/en_US/careers/JobDetail/197821) |
 | [Reliable Robotics](https://internscout.org/internships/at/reliable-robotics/) | Flight Test Integration Engineer Intern (Summer 2027) | Mountain View, CA +1 |  | Nov 13 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/1d020651-71bb-4e47-baa6-2286dc780d96/application) |
@@ -20,7 +20,6 @@
 | Varda Space | Avionics Engineering Intern | El Segundo, CA |  | Oct 1 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010158003) |
 | [Mach Industries](https://internscout.org/internships/at/mach-industries/) | Summer 2027 Engineering Internship, Aerospace | Huntington Beach, California, United States +1 | Paid | Sep 25 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4420631009) |
 | [Hermeus](https://internscout.org/internships/at/hermeus/) | Propulsion Test Engineering Intern - Summer/Fall 2027 | Jacksonville, FL |  | Sep 23 | [Apply](https://jobs.lever.co/hermeus/d2651ecb-9aab-4d84-8e69-cbcf7cece28d/apply) |
-| [Astranis](https://internscout.org/internships/at/astranis/) | Propulsion Test Intern (Summer 2027) | San Francisco |  | Sep 22 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4705640006) |
 | [Astranis](https://internscout.org/internships/at/astranis/) | Propulsion Manufacturing Intern (Summer 2027) | San Francisco | \$29.00 per hour | Sep 18 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4705648006) |
 | [Apex Technology, Inc.](https://internscout.org/internships/at/apex-technology-inc/) | Avionics Test Engineering Internship (Summer 2027) | Los Angeles +1 | \$100k | Sep 9 | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/aea24b77-7673-4478-83af-4f16f5337673/application) |
 | [Hermeus](https://internscout.org/internships/at/hermeus/) | Avionics Electrical Engineering Intern - Summer 2027 | Atlanta, GA |  | Sep 9 | [Apply](https://jobs.lever.co/hermeus/b7babdb5-64ee-49ad-a193-918d6a31c462/apply) |
@@ -28,7 +27,6 @@
 | [Blue Origin](https://internscout.org/internships/at/blue-origin/) | Avionics Software Intern | Washington +2 |  | Sep 1 | [Apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Avionics-Software-Internship---Graduate_R71423) |
 | [Blue Origin](https://internscout.org/internships/at/blue-origin/) | Software Developer Intern - Avionics Software | Washington +3 |  | Sep 1 | [Apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Software-Developer-Internship---Graduate_R71434) |
 | [Blue Origin](https://internscout.org/internships/at/blue-origin/) | Avionics Software Intern - Undergraduate | Seattle, WA +3 |  | Sep 1 | [Apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Avionics-Software-Internship---Undergraduate_R71424) |
-| [Sierra Space](https://internscout.org/internships/at/sierra-space/) | 2027 Summer Internship - Aerospace Engineering | Vancouver, BC (+1 other) | \$29.75/hr | Dec 20 | [Apply](https://ca.talent.com/fr/view?id=650359074239286505&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Aeronautical Airport Operations | Flushing, New York | \$18.07 to \$30.31 | Dec 10 | [Apply](https://jobs.jobvite.com/panynj/job/oWRaBfwi/apply) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

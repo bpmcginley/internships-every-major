@@ -1,12 +1,12 @@
 # Media: Summer 2027 Internships
 
-35 open Summer 2027 media roles, newest first (all 35). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 93 media internships on InternScout](https://internscout.org/internships/media/)
+29 open Summer 2027 media roles, newest first (all 29). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 86 media internships on InternScout](https://internscout.org/internships/media/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Health Network (Creative Roles), Summer 2027 | New York - Midtown +1 | \$18 – \$22 | Dec 21 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Midtown/Summer-Internship-Program--Health-Network--Creative-Roles---Summer-2027_JR0102200) |
-| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (General Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 21 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--General-Roles---Summer-2027_JR0102202) |
-| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (Creative Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 21 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--Creative-Roles---Summer-2027_JR0102201-1) |
+| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Health Network (Creative Roles), Summer 2027 | New York - Midtown +1 | \$18 – \$22 | Dec 22 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Midtown/Summer-Internship-Program--Health-Network--Creative-Roles---Summer-2027_JR0102200) |
+| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (General Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 22 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--General-Roles---Summer-2027_JR0102202) |
+| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (Creative Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 22 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--Creative-Roles---Summer-2027_JR0102201-1) |
 | [Netflix](https://internscout.org/internships/at/netflix/) | Video Algorithms & Media Systems Intern | LA +1 |  | Dec 18 | [Apply](https://explore.jobs.netflix.net/careers/job/790320138886) |
 | [Hearst](https://internscout.org/internships/at/hearst/) | Audience Team Intern - Summer 2027 | Dallas, TX, United States |  | Dec 17 | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4555944009) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Video-on-Demand Algorithm | San Jose, CA |  | Dec 16 | [Apply](https://lifeattiktok.com/search/7670281449669790005) |
@@ -16,12 +16,6 @@
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Brand Creative Studio: Production & Operations | Los Angeles, CA | Paid | Dec 1 | [Apply](https://jobs.lever.co/emersoncollective/ce4fe650-722f-4b66-8c09-dbef5f7c7247/apply) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Brand Creative Studio: Creative & Brand Insights | Los Angeles, CA | Paid | Dec 1 | [Apply](https://jobs.lever.co/emersoncollective/89650721-83c9-45a6-8f39-92fd082d1fa6/apply) |
 | Roto | Creative Developer Intern | Dublin, OH |  | Nov 25 | [Apply](https://go.vansh.nyc/1Kx) |
-| Ogilvy | 2027 Ogilvy Creative Summer Internship | Chicago, United States | Paid | Nov 21 | [Apply](https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005) |
-| Ogilvy | 2027 Ogilvy Creative Summer Internship | New York, New York | Paid | Nov 21 | [Apply](https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005) |
-| Ogilvy | 2027 The Ogilvy Group General Summer Internship | Chicago, United States |  | Nov 21 | [Apply](https://www.ogilvy.com/careers/4757341005?gh_jid=4757341005) |
-| Ogilvy | 2027 The Ogilvy Group General Summer Internship | New York, New York | Paid | Nov 21 | [Apply](https://www.ogilvy.com/careers/4757274005?gh_jid=4757274005) |
-| [Formlabs](https://internscout.org/internships/at/formlabs/) | Video Content Creator Intern (Summer 2027) | Somerville, MA |  | Nov 18 | [Apply](https://careers.formlabs.com/job/8395549/apply/?gh_jid=8395549) |
-| [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Creative & Illustration Intern | Seattle, WA, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507814009) |
 | [IPConfigure](https://internscout.org/internships/at/ipconfigure/) | Software Development Intern, Video Surveillance Software | Norfolk, VA |  | Nov 13 | [Apply](https://go.vansh.nyc/1yE) |
 | [Bask Health](https://internscout.org/internships/at/bask-health/) | Creative Engineering Intern | Remote +1 |  | Nov 12 | [Apply](https://go.vansh.nyc/1w8) |
 | Deeplocal | Creative Technology Intern | Pittsburgh, PA |  | Nov 6 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8360330) |

@@ -1,11 +1,11 @@
 # Hospitality: Summer 2027 Internships
 
-17 open Summer 2027 hospitality roles, newest first (all 17). **Updated December 21, 2026.** [Back to every major](../README.md) · [See all 41 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
+17 open Summer 2027 hospitality roles, newest first (all 17). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 41 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, Food & Beverage Product Development | Seattle, WA | Paid | Dec 15 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14323) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Public Science Events Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Public-Science-Events-Intern_JR-129666) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Public Science Events Intern | Wake County, NC | Paid | Dec 10 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Public-Science-Events-Intern_JR-129666) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Biomechanics | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Biomechanics-MD-21230/1434382000/) |
 | Royal Caribbean Group | Intern, Deployment Strategy (Summer 2027) | Miami, FL |  | Nov 25 | [Apply](https://jobs.royalcaribbeangroup.com/job/Miami-Intern%2C-Deployment-Strategy-%28Summer-2027%29-FL-33132/1453773400/) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Product Line Management | Baltimore, MD | \$23 per hour | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Product-Line-Management-MD-21230/1434387800/) |
