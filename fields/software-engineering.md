@@ -1,9 +1,11 @@
 # Software Engineering: Summer 2027 Internships
 
-1,612 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,612). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 2,565 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
+1,614 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,614). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 2,575 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Illinois Tool Works](https://internscout.org/internships/at/illinois-tool-works/) | Software Development Intern | Florida |  | Dec 22 | [Apply](https://careers.itw.com/global/en/job/JR11781) |
+| [Bosch](https://internscout.org/internships/at/bosch/) | Software Engineer Intern, Agentic AI Platform | Sunnyvale, CA |  | Dec 22 | [Apply](https://go.vansh.nyc/27t) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Software Engineer Intern - Integration Tools | Palo Alto, CA |  | Dec 22 | [Apply](https://www.tesla.com/careers/search/job/293543) |
 | [Rolls-Royce Motorcars](https://internscout.org/internships/at/rolls-royce-motorcars/) | IT Innovation & Research Intern - Summer 2027 | Greenville, SC |  | Dec 22 | [Apply](https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-%28Summer-2027%29-Sout/1463127333/?ats=successfactors) |
 | [Rolls-Royce Motorcars](https://internscout.org/internships/at/rolls-royce-motorcars/) | Digitalization Software Developer Intern | Woodruff, SC |  | Dec 22 | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-%28Summer-2027%29-ID-83252/1463551533/?ats=successfactors) |
@@ -11,7 +13,12 @@
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | AFM Software and Data Analytics Development Intern | United States |  | Dec 22 | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors) |
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Embedded Software Engineer Intern | Shakopee, MN +1 |  | Dec 22 | [Apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-%28Bachelor's-Level,-Summer-2027-Intern%29-CO-80501/1440885900/?ats=successfactors) |
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Software Engineer Intern - Edge Engineering, Client Software | Bloomington, MN +5 |  | Dec 22 | [Apply](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors) |
-| ManTech | C/C++ Developer Intern | Lexington Park, MD |  | Dec 21 | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67703) |
+| [Idaho National Laboratory](https://internscout.org/internships/at/idaho-national-laboratory/) | Embedded Software Engineering Intern | Idaho Falls, ID |  | Dec 22 | [Apply](https://go.vansh.nyc/27x) |
+| PNC Financial Services | Technology Undergraduate Intern | Cleveland, OH +5 |  | Dec 22 | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1) |
+| [Stantec](https://internscout.org/internships/at/stantec/) | Transportation Planning Intern/Co-op - Infrastructure (Summer 2027) | Boston, MA |  | Dec 22 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009441) |
+| [Savannah River National Laboratory](https://internscout.org/internships/at/savannah-river-national-laboratory/) | Global Security Software Engineer Undergraduate Intern | Aiken, SC |  | Dec 22 | [Apply](https://go.vansh.nyc/27v) |
+| Kodiak Robotics | Software Intern | Mountain View, CA |  | Dec 22 | [Apply](https://go.vansh.nyc/27p) |
+| [Ralliant](https://internscout.org/internships/at/ralliant/) | Software Engineering Intern (Summer 2027) | Beaverton, OR |  | Dec 22 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11231) |
 | Bessemer Trust | Software Engineer Intern | Woodbridge Township, NJ |  | Dec 21 | [Apply](https://myjobs.adp.com/bessemer/job/5001244571500) |
 | Element Biosciences | Software Development Intern | San Diego, CA |  | Dec 21 | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Embedded Software Engineer Intern | Palo Alto, CA |  | Dec 21 | [Apply](https://www.tesla.com/careers/search/job/293546) |
@@ -152,9 +159,8 @@
 | [RAVE Aerospace](https://internscout.org/internships/at/rave-aerospace/) | Manufacturing Software Engineering Intern | Brea, CA |  | Dec 15 | [Apply](https://go.vansh.nyc/21v) |
 | [CACI](https://internscout.org/internships/at/caci/) | Application Developer Intern | King George, VA |  | Dec 15 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149) |
 | PricewaterhouseCoopers (PwC) | Tax Technology Enabled Delivery Co-op - Non-Cpa | Toronto, ON, Canada |  | Dec 15 | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) |
-| [CACI](https://internscout.org/internships/at/caci/) | Software Development/Engineer Intern | Remote |  | Dec 15 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752) |
 | [Motorola Solutions](https://internscout.org/internships/at/motorola-solutions/) | Software Developer Intern | Utah +1 |  | Dec 15 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446) |
-| Savannah River National Laboratory | Undergraduate Software Developer Intern, ASPIRE | Aiken, SC |  | Dec 15 | [Apply](https://go.vansh.nyc/21q) |
+| [Savannah River National Laboratory](https://internscout.org/internships/at/savannah-river-national-laboratory/) | Undergraduate Software Developer Intern, ASPIRE | Aiken, SC |  | Dec 15 | [Apply](https://go.vansh.nyc/21q) |
 | [Infleqtion](https://internscout.org/internships/at/infleqtion/) | Summer 2027 Software Engineering Intern | Boulder, Colorado +2 | Paid | Dec 15 | [Apply](https://apply.workable.com/j/C9C9A6A200/apply) |
 | [CarMax](https://internscout.org/internships/at/carmax/) | Software Engineering & AI Intern | Richmond, VA |  | Dec 15 | [Apply](https://go.vansh.nyc/21c) |
 | [CarMax](https://internscout.org/internships/at/carmax/) | Software Engineering Intern, HR Platform | Richmond, VA |  | Dec 15 | [Apply](https://go.vansh.nyc/21b) |
@@ -198,12 +204,6 @@
 | Freddie Mac | Software Engineering and Data Intern | McLean, VA |  | Dec 14 | [Apply](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) |
 | [The State Bar of California](https://internscout.org/internships/at/the-state-bar-of-california/) | Summer Internship in the Office of Information Technology | San Francisco, CA |  | Dec 14 | [Apply](https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21158) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Quantitative Technology Services Co-op - Software Developer | Montreal, QC, Canada |  | Dec 14 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Summer-Capital-Markets-QTS--Software-Developer--Montreal---4-Months_R-0000195042) |
-| [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Machine Learning Software Engineer Co-op | Toronto, ON, Canada +1 |  | Dec 14 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-2) |
-| [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Technology & Operations Developer Co-op - Software Developer | Montreal, QC, Canada +4 |  | Dec 14 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-2) |
-| [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Quantitative Technology Services Co-op - Capital Markets | Toronto, ON, Canada |  | Dec 14 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1) |
-| [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Wealth Management Intern - Technology/Developer | Toronto, ON, Canada +1 |  | Dec 14 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-2) |
-| [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Technology Intern - Developer | Toronto, ON, Canada |  | Dec 14 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-1) |
-| [General Dynamics Information Technology](https://internscout.org/internships/at/general-dynamics-information-technology/) | Cloud Services Intern | Chantilly, VA |  | Dec 14 | [Apply](https://go.vansh.nyc/1ZB) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

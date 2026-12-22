@@ -1,9 +1,11 @@
 # Civil Engineering: Summer 2027 Internships
 
-198 open Summer 2027 civil engineering roles, newest first (all 198). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 337 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
+200 open Summer 2027 civil engineering roles, newest first (all 200). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 337 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Stantec](https://internscout.org/internships/at/stantec/) | Civil/Geotechnical Engineering Intern - Energy & Resources (Summer 2027) | Denver, CO +1 |  | Dec 22 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008075) |
+| [WSP](https://internscout.org/internships/at/wsp/) | Construction Management Intern- Summer 2027 | Seattle, WA +3 | Paid | Dec 22 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101667) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Intern, Civil Engineering - Summer 2027 - 4 Months | Thornhill, ON, Canada |  | Dec 21 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101384) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Civil Engineering Intern- Summer 2027 | Minneapolis, MN | Paid | Dec 18 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101221) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Structural Engineering Student - Summer 2027 | Fredericton, NB, Canada +2 |  | Dec 18 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009230) |

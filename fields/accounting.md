@@ -1,12 +1,13 @@
 # Accounting: Summer 2027 Internships
 
-46 open Summer 2027 accounting roles, newest first (all 46). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 133 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+48 open Summer 2027 accounting roles, newest first (all 48). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 138 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA +1 |  | Dec 21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
 | Digital Control | Accounting Intern | Kent, Washington | \$24 per hour | Dec 19 | [Apply](https://apply.workable.com/j/0E21848D61/apply) |
 | [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Tax | Los Angeles CA +1 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/8fb679ab-ff07-4260-828f-8ffdcdbfb39f/application) |
+| EisnerAmper | 2027 Tech Assurance Summer Intern | Minneapolis |  | Dec 15 | [Apply](https://eisneramper.wd1.myworkdayjobs.com/EisnerAmperEarlyCareers/job/Minneapolis/XMLNAME-2027-Tech-Assurance-Summer-Intern_Req-8501) |
 | PricewaterhouseCoopers (PwC) | Tax Technology Enabled Delivery Co-op - Non-Cpa | Toronto, ON, Canada |  | Dec 15 | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) |
 | Panasonic North America | Data Analytics Internal Audit Intern | Newark, NJ |  | Dec 14 | [Apply](https://go.vansh.nyc/20D) |
 | Hyster-Yale Materials Handling | 2027 Summer Accounting Intern | HY US Greenville, NC (Headquarters) |  | Dec 11 | [Apply](https://hysteryale.wd1.myworkdayjobs.com/hyster-yalecareers/job/HY-US-Greenville-NC-Headquarters/XMLNAME-2027-Summer-Accounting-Intern_R8650) |
@@ -35,6 +36,7 @@
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Artificial Intelligence Intern - Tax - Tax Technology and Transformation | Dallas, TX +1 |  | Sep 4 | [Apply](https://eyglobal.yello.co/jobs/LGUG7W08QqkVXWnuqFB0TA?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Tax Technology and Transformation Products Intern - Tax | Dallas, TX +1 |  | Sep 4 | [Apply](https://eyglobal.yello.co/jobs/j21FS2VcGwQq6MZcPdNRoQ?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Product Manager Intern - Tax - Other Tax | NYC |  | Sep 4 | [Apply](https://eyglobal.yello.co/jobs/ScWvvhAQZFvHMXityc1Mgw?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
+| EisnerAmper | 2027 Tax Summer Intern - Private Client Services (PCS) | San Francisco |  | Dec 22 | [Apply](https://eisneramper.wd1.myworkdayjobs.com/EisnerAmperEarlyCareers/job/San-Francisco/XMLNAME-2027-Tax-Summer-Intern---Private-Client-Services--PCS-_Req-8584) |
 | Hilcorp | I-26136 - Tax Intern - Summer 2027 | Houston, TX |  | Dec 18 | [Apply](https://hec.wd5.myworkdayjobs.com/hilcorp_energy_company/job/Houston-TX/I-26136---Tax-Intern---Summer-2027_R006520-1) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Accounting Intern | Campbell, California | Paid | Dec 18 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/oa27AfwD/apply) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Tax Intern | Campbell, California | Paid | Dec 18 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/orh7Afw9/apply) |

@@ -1,9 +1,10 @@
 # Business: Summer 2027 Internships
 
-21 open Summer 2027 business roles, newest first (all 21). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 41 business internships on InternScout](https://internscout.org/internships/business/)
+22 open Summer 2027 business roles, newest first (all 22). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 41 business internships on InternScout](https://internscout.org/internships/business/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Takeda | Business Excellence Intern | Round Lake, IL |  | Dec 21 | [Apply](https://go.vansh.nyc/27u) |
 | [General Dynamics Information Technology](https://internscout.org/internships/at/general-dynamics-information-technology/) | GDIT Summer Internship Program – Summer 2027 Business Analysis Associate Internship | Falls Church, VA |  | Dec 16 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Business-Analysis-Associate-Internship_RQ233970) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 Summer College Intern - Business | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-BUSINESS-Miss/1430057000/) |
 | [Commonwealth Fusion Systems](https://internscout.org/internships/at/commonwealth-fusion-systems/) | Intern - Business Strategy - Summer 2027 | Devens, MA | Paid | Dec 9 | [Apply](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c/apply) |

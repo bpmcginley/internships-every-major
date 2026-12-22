@@ -1,13 +1,14 @@
 # Machine Learning and AI: Summer 2027 Internships
 
-681 open Summer 2027 machine learning and AI roles, newest first (the 200 newest of 681). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 1,234 machine learning and AI internships on InternScout](https://internscout.org/internships/machine-learning-ai/)
+680 open Summer 2027 machine learning and AI roles, newest first (the 200 newest of 680). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 1,232 machine learning and AI internships on InternScout](https://internscout.org/internships/machine-learning-ai/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Bosch](https://internscout.org/internships/at/bosch/) | Software Engineer Intern, Agentic AI Platform | Sunnyvale, CA |  | Dec 22 | [Apply](https://go.vansh.nyc/27t) |
 | [Rolls-Royce Motorcars](https://internscout.org/internships/at/rolls-royce-motorcars/) | Software Engineer Co-op - Data/AI | Greenville, SC |  | Dec 22 | [Apply](https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-%28DataAI%29-Co-Op-%28Summer-2027%29-Sout/1463133533/?ats=successfactors) |
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Research Intern - ML and Security | Shakopee, MN |  | Dec 22 | [Apply](https://seagatecareers.com/job/Shakopee-Research-Intern-%28Summer-2027%29,-ML-and-Security-MN/1439286800/?ats=successfactors) |
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Generative AI & Machine Learning Engineer Intern | United States |  | Dec 22 | [Apply](https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-%28Summer-2027%29-MN/1449487200/?ats=successfactors) |
-| Bosch | Foundation Models Intern, AI/ML | Sunnyvale, CA |  | Dec 22 | [Apply](https://go.vansh.nyc/27h) |
+| [Bosch](https://internscout.org/internships/at/bosch/) | Foundation Models Intern, AI/ML | Sunnyvale, CA |  | Dec 22 | [Apply](https://go.vansh.nyc/27h) |
 | Riddell | AI and Automation Intern | Irving, TX |  | Dec 22 | [Apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
 | [Synopsys](https://internscout.org/internships/at/synopsys/) | AI for Power and Ground Design Intern | Sunnyvale, CA |  | Dec 21 | [Apply](https://synopsys.avature.net/careers/JobDetail/20154) |
 | Echo Neurotechnologies | Machine Learning Intern | San Francisco, CA |  | Dec 21 | [Apply](https://go.vansh.nyc/27b) |
@@ -102,7 +103,7 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern, Global Monetization Product and Technology | San Jose, CA |  | Dec 11 | [Apply](https://go.vansh.nyc/1XH) |
 | [Planet Labs](https://internscout.org/internships/at/planet-labs/) | Software Engineer Intern - Enterprise AI | SF |  | Dec 11 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) |
 | [The Clearing House](https://internscout.org/internships/at/the-clearing-house/) | Intern, Data & AI | Winston-Salem, NC +2 | \$23.00 - \$25.00 | Dec 11 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251) |
-| [Bose](https://internscout.org/internships/at/bose/) | Audio Machine Learning Research Intern - Summer 2027 | Framingham, MA |  | Dec 11 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455) |
+| [Bose](https://internscout.org/internships/at/bose/) | Audio Machine Learning Research Intern \| Summer 2027 | US, MA - Framingham +1 |  | Dec 11 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455) |
 | [Hyundai Motor Company](https://internscout.org/internships/at/hyundai-motor-company/) | ADAS Perception & Machine Learning Engineering Intern | Superior Township, MI |  | Dec 10 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-%28Internship-Summer-2027%29-MI-48198/1457639300/?ats=successfactors) |
 | [Microsoft](https://internscout.org/internships/at/microsoft/) | Research Intern - Compiler and Runtime Optimization of LLM Inference | Redmond, WA +2 |  | Dec 10 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557132582) |
 | Basecamp Research | AI for Biology Fellowship Program | Boston +1 | \$4500 - \$10000 | Dec 10 | [Apply](https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f/application) |
@@ -176,7 +177,6 @@
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | FY27 Intern - AI/ML Research - Autonomous Agents - Canada (4 Months) | Markham, ON, Canada +1 |  | Dec 2 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722470696) |
 | [Hook Music](https://internscout.org/internships/at/hook-music/) | AI Music Research Intern | Remote +1 |  | Dec 2 | [Apply](https://go.vansh.nyc/1OQ) |
 | Calpion/Plutus Health | AI Engineering Intern, Python & Agentic AI | Dallas, TX |  | Dec 2 | [Apply](https://go.vansh.nyc/1OS) |
-| [General Dynamics Information Technology](https://internscout.org/internships/at/general-dynamics-information-technology/) | GDIT Summer Internship Program - Summer 2027 AI/ML Software Development and Engineering Internship | Bossier City, LA |  | Dec 2 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023) |
 | [Netflix](https://internscout.org/internships/at/netflix/) | Machine Learning Engineer Intern | LA +2 |  | Dec 1 | [Apply](https://explore.jobs.netflix.net/careers/job/790319819644) |
 | [Netflix](https://internscout.org/internships/at/netflix/) | Machine Learning/Artificial Intelligence Scientist Intern | LA +2 |  | Dec 1 | [Apply](https://explore.jobs.netflix.net/careers/job/790319819645) |
 | [W.W. Grainger](https://internscout.org/internships/at/w-w-grainger/) | Applied Machine Learning Intern - Applied Machine Learning | Chicago, IL |  | Dec 1 | [Apply](https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors) |

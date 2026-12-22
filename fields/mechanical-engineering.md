@@ -1,6 +1,6 @@
 # Mechanical Engineering: Summer 2027 Internships
 
-126 open Summer 2027 mechanical engineering roles, newest first (all 126). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 300 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
+127 open Summer 2027 mechanical engineering roles, newest first (all 127). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 303 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -16,7 +16,7 @@
 | [Infleqtion](https://internscout.org/internships/at/infleqtion/) | Summer 2027 Opto-Mechanical Engineer Intern | Louisville, Colorado | Paid | Dec 15 | [Apply](https://apply.workable.com/j/175ACD2F04/apply) |
 | [RAVE Aerospace](https://internscout.org/internships/at/rave-aerospace/) | Manufacturing Software Engineering Intern | Brea, CA |  | Dec 15 | [Apply](https://go.vansh.nyc/21v) |
 | Vantage MedTech | Medical Device Systems/Mechanical Engineering Intern (Summer 2027) - NJ | Lyndhurst, NJ | \$25 per hour | Dec 15 | [Apply](https://vantagemedtech.applytojob.com/apply/5IxLZ3Rfyf/Medical-Device-SystemsMechanical-Engineering-Intern-Summer-2027-NJ) |
-| Epiroc | Intern - Manufacturing Engineer (Summer 2027) | Dexter, MI | \$20.00 | Dec 15 | [Apply](https://www.careerprofile.epiroc.com/job/Dexter-Intern-Manufacturing-Engineer-%28Summer-2027%29-MI-48103/1466532233/) |
+| [Epiroc](https://internscout.org/internships/at/epiroc/) | Intern - Manufacturing Engineer (Summer 2027) | Dexter, MI | \$20.00 | Dec 15 | [Apply](https://www.careerprofile.epiroc.com/job/Dexter-Intern-Manufacturing-Engineer-%28Summer-2027%29-MI-48103/1466532233/) |
 | [Xcimer Energy](https://internscout.org/internships/at/xcimer-energy/) | Summer 2027 Internship - Manufacturing | Denver, CO |  | Dec 14 | [Apply](https://jobs.lever.co/xcimer/5b1bad22-07c6-423e-9fe5-33926f05fe44/apply) |
 | [Terranova](https://internscout.org/internships/at/terranova/) | Mechanical/Test Engineering Intern – Summer 2027 | Berkeley, CA +1 | Paid | Dec 12 | [Apply](https://jobs.ashbyhq.com/Terranova/9839405f-c1f8-4a98-8801-0ec5bf603ccf/application) |
 | [VITAL LYFE](https://internscout.org/internships/at/vital-lyfe/) | Mechanical Engineering Internship - Summer 2027 | Los Angeles, California |  | Dec 11 | [Apply](https://jobs.ashbyhq.com/vital-lyfe/47fae5bd-29f1-4c67-ab09-071a34d5247a/application) |
@@ -82,7 +82,6 @@
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | 2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426 | Seattle, WA, US +2 |  | Oct 13 | [Apply](https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b/application) |
 | [Nissan Global](https://internscout.org/internships/at/nissan-global/) | Manufacturing Digital Data Intern | Decherd, TN |  | Oct 8 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Decherd-Tennessee---United-States-of-America/Manufacturing-Digital-Data-Intern---Summer-2027---Decherd--TN_R00214881) |
 | [Nissan](https://internscout.org/internships/at/nissan/) | Manufacturing Digital Data Intern | Decherd, TN |  | Oct 8 | [Apply](https://go.vansh.nyc/G4) |
-| Arc | Mechanical Engineering Intern - Powertrain | Torrance, CA | \$36 per hour | Oct 5 | [Apply](https://job-boards.greenhouse.io/arcboatcompany/jobs/5442958008) |
 | [Mach Industries](https://internscout.org/internships/at/mach-industries/) | Summer 2027 Engineering Internship, Manufacturing | Huntington Beach, California, United States +1 | Paid | Oct 1 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4429928009) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Mechanical Engineering Intern (Summer 2027) | Lincoln, NE |  | Oct 1 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279251) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mechanical Engineering Intern - Water (Summer 2027) | Lexington, KY |  | Oct 1 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008122) |
@@ -119,6 +118,8 @@
 | [Kairos Power](https://internscout.org/internships/at/kairos-power/) | Mechanical and Manufacturing Engineering Internship - Summer 2027 | Alameda, CA +2 | Paid | Jul 23 | [Apply](https://job-boards.greenhouse.io/kairospower/jobs/6123676004) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Manufacturing Engineer Intern | Atlanta, Georgia, United States +7 | Paid | Jun 11 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Mechanical Engineer Intern | Atlanta, Georgia, United States +8 | Paid | Jun 11 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5153187007?gh_jid=5153187007) |
+| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Mechanical Engineer (Summer 2027) | Raleigh, NC |  | Dec 22 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Raleigh-NC/Intern---Mechanical-Engineer--Summer-2027-_R040417) |
+| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Digital Manufacturing Operations Engineer (Summer 2027) | Neenah, WI |  | Dec 22 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Digital-Manufacturing-Operations-Engineer--Summer-2027-_R040062) |
 | [Applied Materials](https://internscout.org/internships/at/applied-materials/) | 2027 Manufacturing Engineer Summer Internship (Bachelors Austin, TX) | Austin, TX | Paid | Dec 21 | [Apply](https://jobs.appliedmaterials.com/job/austin/2027-manufacturing-engineer-summer-internship-bachelors-austin-tx/95/100333621984?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Mechanical Engineering Intern | Seattle, Washington | \$26/hr | Dec 18 | [Apply](https://jobs.jobvite.com/mckinstry/job/oTt5AfwL/apply) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Advanced Manufacturing Engineer Intern | Kirkland, WA |  | Dec 14 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Advanced-Manufacturing-Engineer-Intern-WA-98033/1449527033/) |

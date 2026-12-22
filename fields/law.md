@@ -1,9 +1,10 @@
 # Law and Legal: Summer 2027 Internships
 
-76 open Summer 2027 law and legal roles, newest first (all 76). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 130 law and legal internships on InternScout](https://internscout.org/internships/law/)
+77 open Summer 2027 law and legal roles, newest first (all 77). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 132 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys | Summer College Interns (Student Non-Law Volunteer) | Abilene, Texas +3 |  | Dec 22 | [Apply](https://www.usajobs.gov:443/job/897646200) |
 | [Airbnb](https://internscout.org/internships/at/airbnb/) | Legal Intern, Policy | United States | Paid | Dec 21 | [Apply](https://careers.airbnb.com/positions/8501658?gh_jid=8501658) |
 | Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys | Summer Law Interns (Student Volunteer) | Dallas, Texas +2 |  | Dec 18 | [Apply](https://www.usajobs.gov:443/job/897258000) |
 | [The State Bar of California](https://internscout.org/internships/at/the-state-bar-of-california/) | Tech Internship in the Office of Chief Trial Counsel | Los Angeles, CA +1 |  | Dec 18 | [Apply](https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21155) |

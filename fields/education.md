@@ -1,6 +1,6 @@
 # Education: Summer 2027 Internships
 
-24 open Summer 2027 education roles, newest first (all 24). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 114 education internships on InternScout](https://internscout.org/internships/education/)
+22 open Summer 2027 education roles, newest first (all 22). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 117 education internships on InternScout](https://internscout.org/internships/education/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -26,8 +26,6 @@
 | [Johns Hopkins Applied Physics Laboratory](https://internscout.org/internships/at/johns-hopkins-applied-physics-laboratory/) | 2027 Internship - Weapon Control | Laurel, MD |  | Sep 1 | [Apply](https://careers.jhuapl.edu/jobs/59901?icims=1) |
 | [The Pennsylvania State University](https://internscout.org/internships/at/pennsylvania-state-university/) | Pennsylvania Sea Grant 2027 Summer Undergraduate Internship Program – Great Lakes Literacy Education | Remote | \$17 per hour | Dec 22 | [Apply](https://psu.wd1.myworkdayjobs.com/en-US/PSU_Staff/job/Pennsylvania-Sea-Grant-2027-Summer-Undergraduate-Internship-Program---Great-Lakes-Literacy-Education_REQ_0000085015-1?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [The Pennsylvania State University](https://internscout.org/internships/at/pennsylvania-state-university/) | Part Time - Digital Foundry Workforce Development - Summer Intern | New Kensington, PA |  | Dec 22 | [Apply](https://psu.wd1.myworkdayjobs.com/en-US/PSU_Staff/job/Part-Time---Digital-Foundry-Workforce-Development---Summer-Intern_REQ_0000084715?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | Enabling Edge Intelligence (E2I) Intern - Summer 2027 | Pittsburgh, PA |  | Dec 20 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Edge-Intelligence--E2I--Intern---Summer-2027_2025308-1) |
-| [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | Enabling Mission Capability at Scale Intern - Summer 2027 | Pittsburgh, PA |  | Oct 30 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300-1) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 
