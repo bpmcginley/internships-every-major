@@ -4,8 +4,8 @@
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [TJX](https://internscout.org/internships/at/tjx/) | Retail Management Internship (Stores) \| Scottsdale, AZ - Summer 2027 | Scottsdale, AZ 85258 | \$23.00 per hour | Dec 22 | [Apply](https://wd1.myworkdaysite.com/recruiting/tjx/TJX_EXTERNAL/job/Scottsdale-AZ-85258/Retail-Management-Internship--Stores----Scottsdale--AZ---Summer-2027_REQ182975) |
-| [TJX](https://internscout.org/internships/at/tjx/) | Retail Management Internship (Stores) \| Tucson, AZ - Summer 2027 | Tucson, AZ 85704 | \$23.00 per hour | Dec 22 | [Apply](https://wd1.myworkdaysite.com/recruiting/tjx/TJX_EXTERNAL/job/Tucson-AZ-85704/Retail-Management-Internship--Stores----Tucson--AZ---Summer-2027_REQ183437) |
+| [TJX](https://internscout.org/internships/at/tjx/) | Retail Management Internship (Stores) \| Scottsdale, AZ - Summer 2027 | Scottsdale, AZ 85258 | \$23.00 per hour | Dec 21 | [Apply](https://wd1.myworkdaysite.com/recruiting/tjx/TJX_EXTERNAL/job/Scottsdale-AZ-85258/Retail-Management-Internship--Stores----Scottsdale--AZ---Summer-2027_REQ182975) |
+| [TJX](https://internscout.org/internships/at/tjx/) | Retail Management Internship (Stores) \| Tucson, AZ - Summer 2027 | Tucson, AZ 85704 | \$23.00 per hour | Dec 21 | [Apply](https://wd1.myworkdaysite.com/recruiting/tjx/TJX_EXTERNAL/job/Tucson-AZ-85704/Retail-Management-Internship--Stores----Tucson--AZ---Summer-2027_REQ183437) |
 | [Corsair](https://internscout.org/internships/at/corsair/) | Software Engineering: eCommerce Platform Intern | Milpitas, CA |  | Dec 18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065) |
 | [Corsair](https://internscout.org/internships/at/corsair/) | E-commerce Data Analytics Intern | Milpitas, CA |  | Dec 18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038) |
 | Avis Budget Group | Ecommerce Intern | Parsippany-Troy Hills, NJ |  | Dec 15 | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) |

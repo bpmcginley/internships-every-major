@@ -1,10 +1,11 @@
 # Accounting: Summer 2027 Internships
 
-44 open Summer 2027 accounting roles, newest first (all 44). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 131 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+46 open Summer 2027 accounting roles, newest first (all 46). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 133 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA +1 |  | Dec 21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
+| Digital Control | Accounting Intern | Kent, Washington | \$24 per hour | Dec 19 | [Apply](https://apply.workable.com/j/0E21848D61/apply) |
 | [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Tax | Los Angeles CA +1 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/8fb679ab-ff07-4260-828f-8ffdcdbfb39f/application) |
 | PricewaterhouseCoopers (PwC) | Tax Technology Enabled Delivery Co-op - Non-Cpa | Toronto, ON, Canada |  | Dec 15 | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) |
 | Panasonic North America | Data Analytics Internal Audit Intern | Newark, NJ |  | Dec 14 | [Apply](https://go.vansh.nyc/20D) |
@@ -14,6 +15,7 @@
 | PricewaterhouseCoopers (PwC) | Data Engineering Intern, State and Local Tax (SALT) | Rosemont, IL +5 |  | Dec 1 | [Apply](https://go.vansh.nyc/1NH) |
 | [Airbnb](https://internscout.org/internships/at/airbnb/) | Legal Intern, Tax | United States | \$48.00 per hour | Dec 1 | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Data Science Analyst Co-op Intern - Audit AI & Analytics | Toronto, ON, Canada +1 |  | Nov 30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932) |
+| [OpenSesame](https://internscout.org/internships/at/opensesame/) | Accounting & Finance Internship - Summer 2027 | Remote | Paid | Nov 25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418223?gh_jid=8418223) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Accounting AI Solution Engineer Intern | Canada +2 |  | Nov 25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Finance and Accounting | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Finance-and-Accounting-MD-21230/1434330100/) |
 | [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Finance (Internal Audit) Intern - NYC | New York | \$55/hr | Nov 19 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266826004) |

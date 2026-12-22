@@ -1,10 +1,10 @@
 # Sports: Summer 2027 Internships
 
-5 open Summer 2027 sports roles, newest first (all 5). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 36 sports internships on InternScout](https://internscout.org/internships/sports/)
+5 open Summer 2027 sports roles, newest first (all 5). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 38 sports internships on InternScout](https://internscout.org/internships/sports/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Major League Baseball | Baseball Operations Intern - Development & Analysis | Cleveland, OH |  | Dec 15 | [Apply](https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002) |
+| Major League Baseball | 2027 Intern, Baseball Operations (Development & Analysis) | Cleveland, Ohio, United States +1 | \$24/hour | Dec 15 | [Apply](https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002) |
 | Nex | Software Engineer Intern - Sports & Fitness - Game Development | San Jose, CA |  | Nov 3 | [Apply](https://job-boards.greenhouse.io/nex/jobs/5421056008) |
 | City and County of San Francisco | Capital & Planning Division - Student Intern Program, Summer 2027 – Open Space Planning & Project Management - Recreati… | San Francisco, CA | \$37.95 per hour | Dec 22 | [Apply](https://careers.sf.gov/role/?id=3743990016745446&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | PGA TOUR | 2027 PGA Tour Summer Internship Program | PGA TOUR Global Home - Ponte Vedra Beach, FL |  | Dec 21 | [Apply](https://pgatour.wd5.myworkdayjobs.com/PGATOURExternal/job/PGA-TOUR-Global-Home---Ponte-Vedra-Beach-FL/XMLNAME-2027-PGA-Tour-Summer-Internship-Program_R015374) |

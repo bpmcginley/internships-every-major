@@ -1,11 +1,11 @@
 # Insurance: Summer 2027 Internships
 
-14 open Summer 2027 insurance roles, newest first (all 14). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 26 insurance internships on InternScout](https://internscout.org/internships/insurance/)
+14 open Summer 2027 insurance roles, newest first (all 14). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 25 insurance internships on InternScout](https://internscout.org/internships/insurance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| RLI | Underwriting Intern - Broadview Heights, OH (Summer 2027) | Broadview Heights, OH | \$20/hour | Dec 18 | [Apply](https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Broadview-Heights-OH/Underwriting-Intern---Broadview-Heights--OH--Summer-2027-_R1945) |
-| [National Life](https://internscout.org/internships/at/national-life/) | Insurance Systems Intern - Summer 2027 | Addison, TX +1 |  | Dec 16 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4556489009) |
+| RLI | Underwriting Intern - Broadview Heights, OH (Summer 2027) | Broadview Heights, OH | \$20/hour | Dec 17 | [Apply](https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Broadview-Heights-OH/Underwriting-Intern---Broadview-Heights--OH--Summer-2027-_R1945) |
+| [National Life](https://internscout.org/internships/at/national-life/) | Insurance Systems Intern - Summer 2027 | Addison, TX +1 | Paid | Dec 16 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4556489009) |
 | [Zurich Insurance](https://internscout.org/internships/at/zurich-insurance/) | Underwriting Internship - Summer 2027 - Denver | Denver, CO | \$21.00 - \$23.00 | Dec 11 | [Apply](https://www.careers.zurich.com/job/Denver-Underwriting-Internship-Summer-2027-Denver-CO-80002/1372139757/) |
 | [Zurich Insurance](https://internscout.org/internships/at/zurich-insurance/) | Underwriting Internship - Summer 2027 - Boston | Boston, MA | \$21.00 - \$23.00 | Dec 11 | [Apply](https://www.careers.zurich.com/job/Boston-Underwriting-Internship-Summer-2027-Boston-MA-02108/1372139457/) |
 | [Zurich Insurance](https://internscout.org/internships/at/zurich-insurance/) | Underwriting Internship - Summer 2027 - Maitland | Maitland, FL | \$21.00 - \$23.00 | Dec 11 | [Apply](https://www.careers.zurich.com/job/Maitland-Underwriting-Internship-Summer-2027-Maitland-FL-32751/1372140057/) |

@@ -1,9 +1,10 @@
 # Electrical Engineering: Summer 2027 Internships
 
-138 open Summer 2027 electrical engineering roles, newest first (all 138). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 299 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
+135 open Summer 2027 electrical engineering roles, newest first (all 135). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 301 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Nucor](https://internscout.org/internships/at/nucor/) | NTP Decatur - Summer 2027 Electrical Engineer Internship | Decatur, AL |  | Dec 22 | [Apply](https://jobs.nucor.com/job/Decatur-NTP-Decatur-Summer-2027-Electrical-Engineer-Internship-AL-35601/1435727400/) |
 | [Baxter International](https://internscout.org/internships/at/baxter-international/) | R&D Intern - Electrical Engineering | Round Lake, IL |  | Dec 21 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering (Power Generation) - Summer 2027 | Oradell, NJ | \$24.76 - \$32.22 per hour | Dec 21 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101401) |
 | [Planet Labs](https://internscout.org/internships/at/planet-labs/) | Electrical Engineer Intern | SF |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) |
@@ -54,7 +55,6 @@
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Power Electronics Control Engineer Intern, Summer 2027 | Newark, CA |  | Nov 20 | [Apply](https://lucidmotors.com/careers/search/5290949007?gh_jid=5290949007) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Electrical Design Engineer Intern | Beaverton, OR |  | Nov 19 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11169) |
 | V2X | Electrical Engineer Production Support Intern | Indianapolis, IN |  | Nov 19 | [Apply](https://careers.gov2x.com/jobs/63954?icims=1&lang=en-us) |
-| MSA Safety | Electrical Engineering Intern/Co-op | Cranberry Township, PA |  | Nov 19 | [Apply](https://careers.msasafety.com/jobs/10586?icims=1&lang=en-us) |
 | [Motorola Solutions](https://internscout.org/internships/at/motorola-solutions/) | Electrical Engineer Intern | Plantation, FL |  | Nov 19 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Electrical-Engineering-Intern-Summer-2027_R70793-1) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Electrical Engineering Intern/Co-op - Buildings (Summer 2027) | Rochester, NY +3 |  | Nov 16 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007840) |
 | [Southern States, LLC](https://internscout.org/internships/at/southern-states-llc/) | Summer 2027 Electrical Engineering Intern or Co-op | Hampton, GA |  | Nov 16 | [Apply](https://southernstatesllc.applytojob.com/apply/eo8El5ZgNU/Summer-2027-Electrical-Engineering-Intern-Or-Coop) |
@@ -62,12 +62,11 @@
 | [Southern States, LLC](https://internscout.org/internships/at/southern-states-llc/) | Summer 2027 Electrical Engineering Intern - SATD/2 | Hampton, GA |  | Nov 15 | [Apply](https://southernstatesllc.applytojob.com/apply/z1rnz6IAjB/Summer-2027-Electrical-Engineering-Intern-SATD2) |
 | [Southern States, LLC](https://internscout.org/internships/at/southern-states-llc/) | Summer and Fall 2027 Electrical/Mechanical Engineering Intern /Coop | Hampton, GA |  | Nov 15 | [Apply](https://southernstatesllc.applytojob.com/apply/LTp42nh0Xb/Summer-And-Fall-2027-ElectricalMechanical-Engineering-Intern-Coop) |
 | [Reliable Robotics](https://internscout.org/internships/at/reliable-robotics/) | Electrical Systems Integration Intern (Summer 2027) | Mountain View, CA +1 |  | Nov 13 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/b5068379-a36c-4b10-ab38-1c0282f24a69/application) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Physical Design, Intern (Summer 2027) | Boston, MA |  | Nov 13 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5481668008?gh_jid=5481668008) |
+| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Physical Design Intern | Boston, MA |  | Nov 13 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5481668008) |
+| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Electrical Engineer Intern | Mountain View, CA |  | Nov 12 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479814008) |
+| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Electrical Engineer Intern | Boston, MA |  | Nov 12 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473816008) |
 | [VITAL LYFE](https://internscout.org/internships/at/vital-lyfe/) | Electrical Engineering Internship - Summer 2027 | Los Angeles, California |  | Nov 12 | [Apply](https://jobs.ashbyhq.com/vital-lyfe/e18ed2cd-2172-4971-8de0-c52a875b9fd0/application) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | Summer 2027 - Electrical Engineering Intern | Dallas, TX, US +1 |  | Nov 12 | [Apply](https://jobs.ashbyhq.com/shield/c546e532-4378-41d3-8ef3-4861cc3427e6/application) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Electrical Engineering Intern – Summer 2027 | Mountain View, CA | Paid | Nov 12 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479814008?gh_jid=5479814008) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Electrical Engineering Intern - Summer 2027 | Boston, MA | Paid | Nov 12 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473816008?gh_jid=5473816008) |
-| MSA Safety | Electrical Engineering Technology Intern Co-op | Cranberry Township, PA |  | Nov 11 | [Apply](https://careers.msasafety.com/jobs/10392?icims=1&lang=en-us) |
 | [RTX](https://internscout.org/internships/at/rtx/) | Electrical Components Engineer Intern | Tucson, AZ |  | Nov 11 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-M10--3360-E-Hemisphere-Loop--BLDG-M10/Electrical-Components-Engineer-Intern--Summer-2027---Onsite-_01888885) |
 | [Pivotal Software](https://internscout.org/internships/at/pivotal-software/) | Internship, Electrical Engineering (Summer 2027) | Palo Alto, CA |  | Nov 9 | [Apply](https://jobs.lever.co/pivotal/442a0450-f911-4ac1-a112-03374217f7fb/apply) |
 | York Space Systems | Space Vehicle Electrical Engineer Intern | Greenwood Village, CO |  | Nov 6 | [Apply](https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/4730) |
@@ -100,8 +99,7 @@
 | Skyband Systems | Summer 2027 Internship: Electrical Engineering | Kirkland, WA +1 | \$50.00/hour | Oct 7 | [Apply](https://jobs.ashbyhq.com/Skyband%20Systems/74d42f88-5265-4879-9c6d-61f532e89b20/application) |
 | [Astera Labs](https://internscout.org/internships/at/astera-labs/) | Physical Design Engineer Intern | San Jose, CA +1 |  | Oct 6 | [Apply](https://go.vansh.nyc/Fp) |
 | [CesiumAstro](https://internscout.org/internships/at/cesiumastro/) | Summer 2027 – Power Electronics Internship | El Segundo, CA |  | Oct 2 | [Apply](https://jobs.lever.co/CesiumAstro/9d308f2f-7a8a-4f04-b24e-bc6353875cfa/apply) |
-| [Muon Space](https://internscout.org/internships/at/muon-space/) | Electrical Engineering Intern (Summer 2027) | San Jose, CA | \$40/hour | Oct 1 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5255112007) |
-| [Nucor](https://internscout.org/internships/at/nucor/) | NTP Decatur - Summer 2027 Electrical Engineer Internship | Decatur, AL |  | Oct 1 | [Apply](https://jobs.nucor.com/job/Decatur-NTP-Decatur-Summer-2027-Electrical-Engineer-Internship-AL-35601/1435727400/) |
+| [Muon Space](https://internscout.org/internships/at/muon-space/) | Electrical Engineer Intern | San Jose, CA |  | Oct 2 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5255112007) |
 | [Xcimer Energy](https://internscout.org/internships/at/xcimer-energy/) | Summer 2027 Internship - Electrical Engineering | Denver, CO |  | Sep 30 | [Apply](https://jobs.lever.co/xcimer/87bceb04-faeb-4365-9fed-d8f5cd3fb8ac/apply) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering (Substation) Intern - Summer 2027 | Meridian, ID +1 |  | Sep 30 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95808) |
 | [Mach Industries](https://internscout.org/internships/at/mach-industries/) | Summer 2027 Engineering Internship, Electrical | Huntington Beach, California, United States +1 | Paid | Sep 25 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4420623009) |
@@ -141,7 +139,6 @@
 | [IMEG](https://internscout.org/internships/at/imeg/) | Electrical Engineering Intern \| Idaho Falls, ID | Idaho Falls, ID | Paid | Nov 19 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Idaho-Falls-ID/Electrical-Engineering-Intern---Idaho-Falls--ID_R-17029) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Electrical Engineering Intern \| Scottsdale, AZ | Phoenix, AZ | Paid | Oct 24 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Phoenix-AZ/Electrical-Engineering-Intern---Scottsdale--AZ_R-16745) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Electrical Design Engineer Intern | Kirkland, WA |  | Oct 20 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Electrical-Design-Engineer-Intern-WA-98033/1449527533/) |
-| iRhythm Technologies | Electrical Test Engineering Co-op Intern January-June 2027 | San Francisco, CA +1 | \$35.00 per hour | Sep 25 | [Apply](https://irhythmtech.wd5.myworkdayjobs.com/irhythm/job/San-Francisco-CA/Electrical-Test-Engineering-Co-op-Intern-January-June-2027_JR1785) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

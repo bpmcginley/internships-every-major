@@ -1,13 +1,13 @@
 # Agriculture: Summer 2027 Internships
 
-6 open Summer 2027 agriculture roles, newest first (all 6). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 33 agriculture internships on InternScout](https://internscout.org/internships/agriculture/)
+6 open Summer 2027 agriculture roles, newest first (all 6). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 32 agriculture internships on InternScout](https://internscout.org/internships/agriculture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | Province of Nova Scotia | Summer Students, Forestry | TRURO, NS, Canada | \$19.41 - \$26.03 Hour | Dec 18 | [Apply](https://jobs.novascotia.ca/job/TRURO-Summer-Students%2C-Forestry-NS-B2N-0G9/609132117/) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Wildlife Rehabilitation Intern | NC ZOO Randolph | Paid | Dec 10 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/NC-ZOO-Randolph/Wildlife-Rehabilitation-Internship_JR-129962-1) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Archaeological Conservation Intern | Pitt County, NC | Paid | Dec 10 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Pitt-County-NC/Archaeological-Conservation-Intern_JR-129873) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Museum Veterinary Medicine Internship (Mentorship Program) | Wake County, NC | Paid | Dec 10 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Museum-of-Veterinary-Medicine-Internship--Mentorship-Program-_JR-129615) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Wildlife Rehabilitation Intern | NC ZOO Randolph | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/NC-ZOO-Randolph/Wildlife-Rehabilitation-Internship_JR-129962-1) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Archaeological Conservation Intern | Pitt County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Pitt-County-NC/Archaeological-Conservation-Intern_JR-129873) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Museum Veterinary Medicine Internship (Mentorship Program) | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Museum-of-Veterinary-Medicine-Internship--Mentorship-Program-_JR-129615) |
 | Ruekert & Mielke | Agricultural Engineering Student Intern (Summer 2027) | Madison, Wisconsin |  | Nov 20 | [Apply](https://ruekertmielke.bamboohr.com/careers/310) |
 | [Hormel Foods](https://internscout.org/internships/at/hormel-foods/) | Food Safety & Quality Intern - Summer 2027 - Campus Recruiting (Multiple Locations) | Austin, MN +11 |  | Sep 4 | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35738) |
 
