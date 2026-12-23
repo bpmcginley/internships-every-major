@@ -1,13 +1,17 @@
 # Hardware Engineering: Summer 2027 Internships
 
-307 open Summer 2027 hardware engineering roles, newest first (the 200 newest of 307). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 638 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
+309 open Summer 2027 hardware engineering roles, newest first (the 200 newest of 309). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 640 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [CoBot](https://internscout.org/internships/at/cobot/) | Robotics Integration Engineering Intern | Santa Clara +1 | \$35-\$40/hr | Dec 22 | [Apply](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application) |
+| Kepler Communications Inc. | Embedded Software Engineering Intern | Toronto, Canada |  | Dec 22 | [Apply](https://go.vansh.nyc/27O) |
+| [Element Biosciences](https://internscout.org/internships/at/element-biosciences/) | Embedded System Intern | San Diego, CA |  | Dec 22 | [Apply](https://go.vansh.nyc/27N) |
+| [Element Biosciences](https://internscout.org/internships/at/element-biosciences/) | Embedded Systems Intern | San Diego, CA |  | Dec 22 | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004) |
+| [CoBot](https://internscout.org/internships/at/cobot/) | Robotics Integration Engineering Intern | Santa Clara +2 | \$35-\$40/hr | Dec 22 | [Apply](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application) |
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Hardware Engineering Design Intern | Shakopee, MN |  | Dec 22 | [Apply](https://seagatecareers.com/job/Shakopee-Hardware-Engineering-Design-Summer-Internship-MN/1447935400/?ats=successfactors) |
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Embedded Software Engineer Intern | Shakopee, MN +1 |  | Dec 22 | [Apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-%28Bachelor's-Level,-Summer-2027-Intern%29-CO-80501/1440885900/?ats=successfactors) |
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Semiconductor Equipment Engineering Intern | United States |  | Dec 22 | [Apply](https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors) |
+| [AeroVironment](https://internscout.org/internships/at/aerovironment/) | Software Engineering Intern - Underwater Robotics | Pottstown, PA |  | Dec 22 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626) |
 | [Idaho National Laboratory](https://internscout.org/internships/at/idaho-national-laboratory/) | Embedded Software Engineering Intern | Idaho Falls, ID |  | Dec 22 | [Apply](https://go.vansh.nyc/27x) |
 | [Verkada](https://internscout.org/internships/at/verkada/) | Hardware Engineer Co-op | San Mateo, CA |  | Dec 21 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5331186007) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Embedded Software Engineer Intern | Palo Alto, CA |  | Dec 21 | [Apply](https://www.tesla.com/careers/search/job/293546) |
@@ -35,9 +39,6 @@
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | June 2027 Co-Op Software Engineer - Hardware Test - 6381 | Seattle, WA, US +2 |  | Dec 15 | [Apply](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application) |
 | [Celestica](https://internscout.org/internships/at/celestica/) | Student Intern - Software & Hardware Engineer | Austin, TX |  | Dec 15 | [Apply](https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors) |
 | [AMETEK](https://internscout.org/internships/at/ametek/) | FPGA Engineer Intern | San Diego, CA |  | Dec 15 | [Apply](https://go.vansh.nyc/20W) |
-| [Infleqtion](https://internscout.org/internships/at/infleqtion/) | Summer 2027 Embedded Systems Intern - Distributed Online Decoders | Louisville, Colorado +5 | Paid | Dec 15 | [Apply](https://apply.workable.com/j/27D1E1EC6A/apply) |
-| [Infleqtion](https://internscout.org/internships/at/infleqtion/) | Summer 2027 Embedded Systems Intern - Time-Sensitive Networks | Louisville, Colorado +5 | Paid | Dec 15 | [Apply](https://apply.workable.com/j/08C5925B21/apply) |
-| [Infleqtion](https://internscout.org/internships/at/infleqtion/) | Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC | Louisville, Colorado +5 | Paid | Dec 15 | [Apply](https://apply.workable.com/j/588EF5FDD7/apply) |
 | 7-Eleven | Robotics Engineer Intern | Irving, TX |  | Dec 14 | [Apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Embedded Software Engineer Intern - High Voltage Systems | Palo Alto, CA |  | Dec 14 | [Apply](https://www.tesla.com/careers/search/job/283996) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Content Integration Engineer Intern - Vehicle Firmware | Palo Alto, CA |  | Dec 14 | [Apply](https://www.tesla.com/careers/search/job/292993) |
@@ -203,7 +204,6 @@
 | [Amazon](https://internscout.org/internships/at/amazon/) | Hardware Development Engineer Intern Co-op - Robotics | North Reading, MA +1 |  | Oct 13 | [Apply](https://amazon.jobs/en/jobs/10535282/hardware-development-engineer-intern-co-op-robotics-2027) |
 | [Astera Labs](https://internscout.org/internships/at/astera-labs/) | Design Verification Engineer Intern | San Jose, CA +1 |  | Oct 13 | [Apply](https://go.vansh.nyc/C9) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | 2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426 | Seattle, WA, US +2 |  | Oct 13 | [Apply](https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b/application) |
-| [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Firmware Engineer Intern | Costa Mesa, California, United States +1 | Paid | Oct 13 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

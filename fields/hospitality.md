@@ -1,6 +1,6 @@
 # Hospitality: Summer 2027 Internships
 
-17 open Summer 2027 hospitality roles, newest first (all 17). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 40 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
+16 open Summer 2027 hospitality roles, newest first (all 16). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 35 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -13,7 +13,6 @@
 | [Hearst](https://internscout.org/internships/at/hearst/) | Food & Events Intern - Summer 2027 | Dallas, TX |  | Sep 23 | [Apply](https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2027546) |
 | [Marriott International](https://internscout.org/internships/at/marriott-international/) | Front Desk University Intern-US Summer 2027 | Park City, UT |  | Sep 9 | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26115549) |
 | [Marriott International](https://internscout.org/internships/at/marriott-international/) | Butler University Intern-US Summer 2027 | Park City, UT |  | Sep 9 | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26115552) |
-| Pyramid Global Hospitality | Hospitality College Students - Summer 2027 Internship Program - Private Hotel & Training Center | Texas | Paid | Dec 21 | [Apply](https://bebee.com/us/jobs/hospitality-college-students-summer-2027-internship-program-private-hotel-training-center-pyramid-gl--t7xk-1064419992?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Concessions | New York, New York | \$18.07 to \$30.31 | Dec 17 | [Apply](https://jobs.jobvite.com/panynj/job/othdBfwi/apply) |
 | [Hyatt](https://internscout.org/internships/at/hyatt/) | Turf Internship – The Club at Spruce Peak – Summer 2027 | Stowe, Vermont | \$25 per hour | Dec 4 | [Apply](https://hyatt.taleo.net/careersection/10780/jobdetail.ftl?job=STO000948) |
 | [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Phoenix, AZ - Hotel Franchise Finance | Phoenix, AZ | Paid | Sep 28 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---Hotel-Franchise-Finance_R13954) |

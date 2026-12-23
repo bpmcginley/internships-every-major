@@ -1,9 +1,10 @@
 # Architecture: Summer 2027 Internships
 
-53 open Summer 2027 architecture roles, newest first (all 53). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 96 architecture internships on InternScout](https://internscout.org/internships/architecture/)
+53 open Summer 2027 architecture roles, newest first (all 53). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 98 architecture internships on InternScout](https://internscout.org/internships/architecture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Encepta | Data Architecture Co-op | Burnaby, BC, Canada |  | Dec 22 | [Apply](https://encepta.bamboohr.com/careers/190/) |
 | [Lionakis](https://internscout.org/internships/at/lionakis/) | Student Intern Summer 2027 - Architecture | Irvine, CA | Paid | Dec 22 | [Apply](https://lionakis.applytojob.com/apply/g6AtcfvYrH/Student-Intern-Summer-2027-Architecture) |
 | [Lionakis](https://internscout.org/internships/at/lionakis/) | Student Intern Summer 2027 - Architecture | Sacramento, CA | Paid | Dec 22 | [Apply](https://lionakis.applytojob.com/apply/UrkVCxDLKJ/Student-Intern-Summer-2027-Architecture) |
 | [Microsoft](https://internscout.org/internships/at/microsoft/) | Research Intern - AI Systems Architecture & Codesign | Redmond, WA +2 |  | Dec 18 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557140508) |
@@ -49,7 +50,6 @@
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Landscape Architecture & Planning (Summer 2027) | Houston, TX |  | Sep 15 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393425009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Landscape Architecture + Planning (Summer 2027) | Bellevue, WA |  | Sep 10 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386081009) |
 | [Textron](https://internscout.org/internships/at/textron/) | 2027 Intern - Naval Architecture Engineer (Marine) - New Orleans, LA | New Orleans, Louisiana |  | Sep 1 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342579) |
-| [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Architectural Engineering | Los Angeles, CA | \$28–\$40 per hour | Aug 26 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5377117008) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure | Seattle, WA +1 |  | Aug 20 | [Apply](https://lifeattiktok.com/search/7672926068681951493) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - TikTok Search Architecture | San Jose, CA |  | Aug 20 | [Apply](https://lifeattiktok.com/search/7675517686256863541) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Deep Learning Computer Architecture Intern | Santa Clara, CA |  | Aug 19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning-Computer-Architecture_JR2023491) |

@@ -1,6 +1,6 @@
 # Nonprofit: Summer 2027 Internships
 
-11 open Summer 2027 nonprofit roles, newest first (all 11). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 36 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
+10 open Summer 2027 nonprofit roles, newest first (all 10). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 33 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -13,7 +13,6 @@
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Philanthropy: Global Health & Opportunity | Palo Alto, CA +1 | Paid | Nov 24 | [Apply](https://jobs.lever.co/emersoncollective/d2f7f2b4-6d41-4da0-802a-b823c2f32c1c/apply) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Wisconsin Health Plan) – Summer 2027 (Undergraduate) | WI |  | Nov 17 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040147) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Nebraska Health Plan) – Summer 2027 (Undergraduate) | NE |  | Nov 4 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040148) |
-| [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Undergraduate Intern, National Security Project | New York, NY | \$20/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8842752002) |
 | Equitable Holdings | 2027 Summer Intern - Equitable Foundation, Social Impact Team | Charlotte, NC | \$23/hour | Dec 18 | [Apply](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000FD) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

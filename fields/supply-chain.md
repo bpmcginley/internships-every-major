@@ -1,16 +1,17 @@
 # Supply Chain: Summer 2027 Internships
 
-62 open Summer 2027 supply chain roles, newest first (all 62). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 150 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
+63 open Summer 2027 supply chain roles, newest first (all 63). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 148 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Charter Manufacturing](https://internscout.org/internships/at/charter-manufacturing/) | Supply Chain Intern | Charter Dura-Bar - Woodstock, IL | \$21.50 per hour | Dec 22 | [Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Dura-Bar---Woodstock-IL/Supply-Chain-Intern_R08258) |
+| Coherent Corp. | Supply Chain Data Management & APS Readiness Intern | Santa Clara, CA |  | Dec 22 | [Apply](https://go.vansh.nyc/27M) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Procurement Intern Summer 2027 | Rochester, NY | \$24.00/hr | Dec 22 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121188) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | AME Intern - Logistics Engineering | Phoenix, AZ |  | Dec 21 | [Apply](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Procurement Intern - Summer 2027 | LaPorte, IN |  | Dec 21 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121282) |
 | Crusoe | Procurement / Strategic Sourcing Intern, Summer 2027 | Denver, CO - US +1 |  | Dec 18 | [Apply](https://jobs.ashbyhq.com/Crusoe/e8033569-9faa-4432-9668-6d8e11d6b23e/application) |
-| [TJX](https://internscout.org/internships/at/tjx/) | Supply Chain Loss Prevention Internship (Summer 2027) - Worcester, MA | Worcester, MA 01603 | \$24.00 to \$26.00 per hour | Dec 18 | [Apply](https://wd1.myworkdaysite.com/recruiting/tjx/TJX_EXTERNAL/job/Worcester-MA-01603/Supply-Chain-Loss-Prevention-Internship--Summer-2027----Worcester--MA_REQ183140) |
 | Humana | Supply Chain & Business Intelligence Intern | Ohio +1 |  | Dec 17 | [Apply](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906) |
-| Republic Airways | Supply Chain Intern - Summer 2027 | Carmel Headquarters, IN |  | Dec 15 | [Apply](https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Carmel-Headquarters/Supply-Chain-Intern---Summer-2027_JR-007633) |
+| Republic Airways | Supply Chain Intern - Summer 2027 | Carmel Headquarters, IN |  | Dec 16 | [Apply](https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Carmel-Headquarters/Supply-Chain-Intern---Summer-2027_JR-007633) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Procurement Analyst Intern | Toronto, ON, Canada |  | Dec 15 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1) |
 | [Bloom Energy](https://internscout.org/internships/at/bloom-energy/) | Procurement Data Analyst Intern | San Jose, CA |  | Dec 14 | [Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 Summer College Intern - Supply Chain Management | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-SUPPLY-CHAIN-MANAGEMENT-Miss/1430057300/) |
@@ -57,7 +58,7 @@
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Supply Chain – Summer 2027 Intern (US Person Required) | United States |  | Aug 25 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155586) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Supply Chain – Summer 2027 Intern | United States |  | Aug 25 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155585) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - PhD | Seattle, WA |  | Aug 20 | [Apply](https://lifeattiktok.com/search/7675845333947812149) |
-| L.L.Bean | Planning & Inventory Management Intern- Supply Chain (Summer 2027) | Freeport, ME | \$20 - \$22 /hour | Dec 22 | [Apply](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Supply-Chain-Intern--Summer-2027-_JR11270) |
+| Kroger Co. | Summer 2027 Network Planning Intern - Supply Chain | Cincinnati, OH |  | Dec 23 | [Apply](https://careercenter.bauer.uh.edu/jobs/kroger-co-summer-2027-network-planning-intern-supply-chain/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Supply Chain (Summer 2027) | Buffalo Grove, IL |  | Dec 22 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Buffalo-Grove-IL/Intern---Supply-Chain--Summer-2027-_R041055) |
 | [Zekelman Industries](https://internscout.org/internships/at/zekelman-industries/) | Intern, Logistics | Austin, TX +1 | Paid | Dec 5 | [Apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Austin-TX/Intern--Logistics_JR002768) |
 | [Zekelman Industries](https://internscout.org/internships/at/zekelman-industries/) | Intern, Supply Chain | Farrell, PA - Church | Paid | Dec 5 | [Apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Farrell-PA---Church/Intern--Supply-Chain_JR002844) |

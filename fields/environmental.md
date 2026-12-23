@@ -1,6 +1,6 @@
 # Environmental Science and Engineering: Summer 2027 Internships
 
-85 open Summer 2027 environmental science and engineering roles, newest first (all 85). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 159 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+82 open Summer 2027 environmental science and engineering roles, newest first (all 82). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 158 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -39,7 +39,6 @@
 | The Allen Institute for AI | Research Intern - Climate Modeling | Seattle, WA |  | Nov 20 | [Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Policy & Government Affairs: Climate and Energy | Washington, D.C. | Paid | Nov 19 | [Apply](https://jobs.lever.co/emersoncollective/8d604cbf-9a73-42b8-ad5c-d5558809d260/apply) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil/Environmental Engineering Co-op/Intern – Water (Summer 2027) | Richmond, VA +2 |  | Nov 17 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008928) |
-| [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Environmental Health & Safety Engineer Intern-Afton Texas | Afton, Texas |  | Nov 16 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6262681004) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil/Environmental Engineering Co-op/Intern – Water (Summer 2027) | Fairfax, VA +1 |  | Nov 10 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008828) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | On-Site Environmental Chemist Intern - Summer 2027 | Fort Mcmurray, AB, Canada | \$20/ hr | Nov 6 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/168577) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - Environmental (Summer 2027) | Philadelphia, PA |  | Nov 5 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4371114009) |
@@ -57,7 +56,6 @@
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering (Renewable Transmission Interconnections) Intern – Summer 2027 | Billings, MT |  | Oct 16 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96761) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Civil/Structural Engineering Intern (Renewable Transmission Interconnections) - Summer 2027 | Billings, MT |  | Oct 16 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96768) |
 | TRC Companies | Safety Intern | Exton, PA |  | Oct 13 | [Apply](https://careers.trccompanies.com/jobs/27074?icims=1) |
-| [Scout Clean Energy](https://internscout.org/internships/at/scout-clean-energy/) | Geospatial Intern | Boulder, CO |  | Oct 12 | [Apply](https://apply.workable.com/scout-clean-energy/j/56C8F2E503/apply) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Geological/Environmental Engineering Intern - Energy & Resources (Summer 2027) | Denver, CO |  | Oct 9 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008076) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - Environmental (Summer 2027) | Syracuse, NY | Paid | Oct 6 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4429571009) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Hydrogeology Intern - Energy & Resources (Summer 2027) | Denver, CO +1 |  | Oct 5 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008074) |
@@ -83,7 +81,6 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Geology/Geological Engineering - Hydro & Dams Intern(Summer 2027) | Denver, CO |  | Sep 3 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007472) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | ISC University Relations Development Program (URDP) - HSE Engineering - Summer 2027 Intern (U.S. Person Required) | United States |  | Aug 31 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/122188) |
 | [Elk Valley Resources](https://internscout.org/internships/at/elk-valley-resources/) | May 2027 Geographic Information Systems (GIS) Co-op | Calgary, AB +1 |  | Aug 26 | [Apply](https://jobs.lever.co/evr/5e458beb-48ae-4035-b9d2-684047241896/apply) |
-| [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Environmental, Health & Safety (EHS) | Los Angeles, CA | \$28–\$36 per hour | Aug 26 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376633008) |
 | Penn State University | Pennsylvania Sea Grant 2027 Summer Undergraduate Internship Program – Environmental Literacy | Erie, PA | \$17 per hour | Dec 22 | [Apply](https://www.indeed.com/viewjob?jk=b6fb3d2be2747dae&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Climate Resilience & Sustainable Design | New York, New York | \$18.07 to \$30.31 | Dec 11 | [Apply](https://jobs.jobvite.com/panynj/job/oWUcBfwn/apply) |
 | [nLIGHT](https://internscout.org/internships/at/nlight/) | Environmental Health and Safety Intern | Camas, Washington | \$26 - 28/hr | Dec 10 | [Apply](https://jobs.jobvite.com/nlight/job/oSKbBfw8/apply) |

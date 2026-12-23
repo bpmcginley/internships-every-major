@@ -1,6 +1,6 @@
 # Biology: Summer 2027 Internships
 
-18 open Summer 2027 biology roles, newest first (all 18). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 50 biology internships on InternScout](https://internscout.org/internships/biology/)
+15 open Summer 2027 biology roles, newest first (all 15). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 46 biology internships on InternScout](https://internscout.org/internships/biology/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -16,11 +16,8 @@
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Technical Marketing Engineering Intern, Digital Biology and Scientific Computing | Santa Clara, CA |  | Nov 21 | [Apply](https://go.vansh.nyc/1Gd) |
 | [Vizient](https://internscout.org/internships/at/vizient/) | Pharmacy Aggregation Intern | Washington, DC +7 |  | Nov 4 | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Pharmacy-Aggregation_35995R-1) |
 | Emergent Holdings | Summer 2027 Intern - Pharmacy Services | United States | Paid | Oct 8 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/14811) |
-| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Drug Metabolism & Pharmacokinetics | San Diego, CA |  | Dec 21 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/San-Diego-CA/Summer-Intern-2027--Drug-Metabolism---Pharmacokinetics_REQ-31305) |
 | [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Genomics | San Rafael, California | \$24/hr | Dec 18 | [Apply](https://jobs.jobvite.com/biomarin/job/oCTcBfw2/apply) |
-| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Chemistry/Chemical Biology | San Diego, CA |  | Dec 17 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/San-Diego-CA/Summer-Intern-2027--Chemistry-Chemical-Biology_REQ-32001) |
 | [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Biologics | San Rafael, California | \$24/hr | Dec 16 | [Apply](https://jobs.jobvite.com/biomarin/job/oA1dBfw9/apply) |
-| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Pharmacology/Pharmacometrics | Boston, MA |  | Dec 15 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Pharmacology-Pharmacometrics_REQ-31404) |
 | [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Genomics Core | San Rafael, California | \$24/hr | Dec 12 | [Apply](https://jobs.jobvite.com/biomarin/job/ovXdBfw0/apply) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

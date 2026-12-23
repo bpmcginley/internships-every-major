@@ -1,6 +1,6 @@
 # Law and Legal: Summer 2027 Internships
 
-77 open Summer 2027 law and legal roles, newest first (all 77). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 132 law and legal internships on InternScout](https://internscout.org/internships/law/)
+75 open Summer 2027 law and legal roles, newest first (all 75). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 129 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -23,11 +23,11 @@
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Regulatory Concepts for Solid Waste and Coal Ash Management Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Solid-Waste-and-Coal-Ash-Management-Intern_JR-129855) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | DNCR Legal Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/DNCR-Legal-Intern_JR-129949) |
 | [Kroll Bond Rating Agency](https://internscout.org/internships/at/kroll-bond-rating-agency/) | 2027 Summer Intern - Legal (NY) | New York, New York | \$37.50/hour | Dec 8 | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8972251002) |
+| [OATEY](https://internscout.org/internships/at/oatey/) | Compliance Intern (Quality & EHSS) | Omaha, NE (Manufacturing) |  | Dec 8 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Compliance--Intern--Quality---EHSS-_R7305) |
 | Crusoe | Legal Intern | Denver, CO - US +1 | \$45/hour | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/ffe60cf3-0ddc-4227-9f51-72794e36f4e6/application) |
 | Bronx District Attorney | Law School Summer (1L) Intern 2027 | New York, NY | \$25 - \$25 Hour | Dec 7 | [Apply](https://cityjobs.nyc.gov/job/814543) |
-| [OATEY](https://internscout.org/internships/at/oatey/) | Compliance Intern (Quality & EHSS) | Omaha, NE (Manufacturing) |  | Dec 7 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Compliance--Intern--Quality---EHSS-_R7305) |
 | [Investment Company Institute](https://internscout.org/internships/at/investment-company-institute/) | Summer Law Intern 2027 | Washington, DC |  | Dec 5 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&ccId=19000101_000001&jobId=560605&lang=en_US) |
-| [The Clearing House](https://internscout.org/internships/at/the-clearing-house/) | Legal Intern | North Carolina - Winston-Salem Office | Paid | Dec 4 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Legal-Intern_JR100243) |
+| [The Clearing House](https://internscout.org/internships/at/the-clearing-house/) | Legal Intern | North Carolina - Winston-Salem Office | Paid | Dec 5 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Legal-Intern_JR100243) |
 | DEKA Research & Development | IP Law Internship- Summer 2027 | Manchester, NH |  | Dec 3 | [Apply](https://deka.applytojob.com/apply/7VSLIof3Fq/IP-Law-Internship-Summer-2027) |
 | Brennan Center for Justice | Summer 2027 Office of the General Counsel Legal Internship | Washington D.C. +1 | \$8,360 | Dec 3 | [Apply](https://brennancenter.applytojob.com/apply/i55jwcNz72/Summer-2027-Office-Of-The-General-Counsel-Legal-Internship) |
 | [Airbnb](https://internscout.org/internships/at/airbnb/) | Legal Intern, Privacy | United States | Paid | Dec 1 | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
@@ -38,7 +38,6 @@
 | [OpenSesame](https://internscout.org/internships/at/opensesame/) | Legal Internship - Summer 2027 | Remote |  | Nov 25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418253?gh_jid=8418253) |
 | Superhuman | Commercial Legal Intern (New York) | Hub - New York +2 | \$38.00 | Nov 25 | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/27e71e6d-71a3-439d-8c1a-d918f6fb4917/application) |
 | Superhuman | Product Legal Intern (San Francisco) | Hub - San Francisco, NY +2 | \$38.00 | Nov 25 | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/67f2ea53-e05d-4924-81b7-96c928d29c45/application) |
-| [GoFundMe](https://internscout.org/internships/at/gofundme/) | Legal Associate Intern, Summer 2027 | San Francisco, CA | \$50/hour | Nov 25 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380000) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Compliance Specialist Intern - Summer 2027 | La Porte, TX | Paid | Nov 24 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166661) |
 | [Duetti](https://internscout.org/internships/at/duetti/) | 2027 Summer Internship - Legal | New York, NY | Paid | Nov 13 | [Apply](https://jobs.lever.co/duetti/473392d1-a6ea-4b4a-a72a-65d6f36f2e26/apply) |
 | [Reliable Robotics](https://internscout.org/internships/at/reliable-robotics/) | Flight Control Law Intern (Summer 2027) | Mountain View, CA +1 |  | Nov 13 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/5f247482-543f-4b65-8b22-7b4f3a31776c/application) |
@@ -73,7 +72,6 @@
 | Road Commission for Oakland County | Legal Internship | Beverly Hills, Michigan |  | Sep 25 | [Apply](https://rcoc.bamboohr.com/careers/317) |
 | [Cummins Stránka pro zahájení kariéry](https://internscout.org/internships/at/cummins-str-nka-pro-zah-jen-kari-ry/) | Legal / Law Summer Internship Positions | Columbus, IN |  | Sep 24 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2437767) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Environmental Permitting & Compliance (Summer 2027) | Houston, TX |  | Sep 10 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393453009) |
-| Northern District of Texas | Summer Law Interns (Student Volunteer) | Fort Worth, TX (+2 others) |  | Dec 21 | [Apply](https://www.usajobs.gov/job/897258000?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | Ministry of the Attorney General | 2027 Summer Law Student (1L) - Various positions (1) | Ontario | \$30.35 - \$30.35 Per hour | Dec 19 | [Apply](https://www.careerbeacon.com/en/job-4/4190047/ministry-of-the-attorney-general/2027-summer-law-student-1l-various-positions-1/canada-on?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | Ministry of the Attorney General | Aboriginal Law Summer Student Program (MAG) 2027 - (1L, 2L, graduate and NCA students) - Various positions (1) | Ontario | \$30.35 - \$30.35 Per hour | Dec 18 | [Apply](https://www.careerbeacon.com/en/job-4/4183574/ministry-of-the-attorney-general/aboriginal-law-summer-student-program-mag-2027-1l-2l-graduate-and-nca-students-various-positions-1/canada-on?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Regulatory Affairs | San Rafael, California | \$24/hr | Dec 17 | [Apply](https://jobs.jobvite.com/biomarin/job/ogneBfwc/apply) |

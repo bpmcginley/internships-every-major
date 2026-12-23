@@ -1,16 +1,16 @@
 # Product Management: Summer 2027 Internships
 
-177 open Summer 2027 product management roles, newest first (all 177). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 274 product management internships on InternScout](https://internscout.org/internships/product-management/)
+174 open Summer 2027 product management roles, newest first (all 174). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 270 product management internships on InternScout](https://internscout.org/internships/product-management/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Product Development Intern | Needham, MA |  | Dec 21 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) |
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Product Manager Intern - AI Consumer Services | Bellevue, WA |  | Dec 21 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) |
 | Santander | Digital Product Management Intern | Boston, MA |  | Dec 21 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) |
+| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Product & Program Management | California - San Francisco +3 | \$57 - \$57 per hour | Dec 19 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808) |
 | Rubrik | Product Management Intern - Identity Resilience | Palo Alto, CA |  | Dec 18 | [Apply](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) |
 | Rubrik | Product Management Intern - MBA | Palo Alto, CA |  | Dec 18 | [Apply](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) |
 | Roblox | Analytics Data Product Intern | San Mateo, CA |  | Dec 18 | [Apply](https://go.vansh.nyc/247) |
-| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Product & Program Management | California - San Francisco +3 | \$57 - \$57 per hour | Dec 18 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808) |
 | Santander | Digital Product Management & Transformation Intern | Miami, FL +1 |  | Dec 18 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) |
 | WEG | Product Management Intern | Duluth, GA |  | Dec 17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) |
 | [Trimble](https://internscout.org/internships/at/trimble/) | Product Management Intern | Westminster, CO |  | Dec 17 | [Apply](https://go.vansh.nyc/24C) |
@@ -158,13 +158,11 @@
 | Springs Window Fashions | Product Management Intern | Long Island City, Queens, NY |  | Aug 22 | [Apply](https://careers-springswindowfashions.icims.com/jobs/12892/job?mobile=true&needsRedirect=false) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | AI Product Manager Intern - Product Social | San Jose, CA |  | Aug 22 | [Apply](https://lifeattiktok.com/search/7675616554318596357) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Product Manager Intern - Content and Service Ads | San Jose, CA |  | Aug 22 | [Apply](https://lifeattiktok.com/search/7676283436713593093) |
-| [Vertiv](https://internscout.org/internships/at/vertiv/) | Product Management Intern, MBA | Delaware, OH |  | Aug 21 | [Apply](https://go.vansh.nyc/7y) |
 | [American Express](https://internscout.org/internships/at/american-express/) | Product Management Intern, Global Merchant & Network Services | Phoenix, AZ |  | Aug 21 | [Apply](https://go.vansh.nyc/7u) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Product Manager Intern - Content and Services | San Jose, CA |  | Aug 14 | [Apply](https://lifeattiktok.com/search/7673337777708550405) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Product Manager Intern - Scaled Growth | San Jose, CA |  | Aug 14 | [Apply](https://lifeattiktok.com/search/7673559305519794437) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | IT Systems Product Management Intern - Summer 2027 | Westerville, OH |  | Aug 12 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279239) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Product Management Intern - MBA - Power Solutions & Distribution | Delaware, OH |  | Aug 12 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278959) |
-| [Vertiv](https://internscout.org/internships/at/vertiv/) | Product Management Intern | Delaware, OH |  | Aug 12 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278958) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Product Manager Intern - Signal and Identity Product | San Jose, CA |  | Aug 12 | [Apply](https://lifeattiktok.com/search/7672554809555192117) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Product Manager Intern - Commerce Ads | San Jose, CA |  | Aug 12 | [Apply](https://lifeattiktok.com/search/7672557943224961333) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Product Manager Intern - Ads Interface and Platform | San Jose, CA +1 |  | Aug 12 | [Apply](https://lifeattiktok.com/search/7672562486917286149) |
@@ -177,7 +175,6 @@
 | [American Express](https://internscout.org/internships/at/american-express/) | Product Development Intern - US Consumer Services | NYC |  | Aug 4 | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012174) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Recommendation Product Manager Intern - Content Ecosystem | San Jose, CA |  | Aug 4 | [Apply](https://lifeattiktok.com/search/7667874197682899205) |
 | Appian | Product Manager Intern | McLean, Virginia +1 | \$50.00 per hour | Jul 23 | [Apply](https://job-boards.greenhouse.io/appian/jobs/8041243) |
-| AMD | Short Term 2027 Program Management Intern/Co-Op | Calgary, AB |  | Dec 21 | [Apply](https://www.jobs.ca/advanced-micro-devices-inc/jobs/short-term-2027-program-management-intern-co-op-calgary-ab-a86f60676103?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Data Analytics & Digital Products | New York, New York +1 | \$18.07 to \$30.31 | Dec 16 | [Apply](https://jobs.jobvite.com/panynj/job/ok3dBfwV/apply) |
 | [Tyler Technologies](https://internscout.org/internships/at/tyler-technologies/) | Product Analyst Intern, Summer 2027 | Plano, Texas |  | Sep 21 | [Apply](https://jobs.jobvite.com/tylertech/job/oSAPAfwB/apply) |
 | Allied Solutions | Product Management Intern - Risk Management | St. Paul, MN +1 |  | Sep 18 | [Apply](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/St-Paul-MN/Product-Management-Intern---Risk-Management_R-011083) |

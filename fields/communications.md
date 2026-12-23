@@ -1,6 +1,6 @@
 # Communications: Summer 2027 Internships
 
-16 open Summer 2027 communications roles, newest first (all 16). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 58 communications internships on InternScout](https://internscout.org/internships/communications/)
+14 open Summer 2027 communications roles, newest first (all 14). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 50 communications internships on InternScout](https://internscout.org/internships/communications/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -18,8 +18,6 @@
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Communications: Communications | Washington, D.C. | Paid | Nov 19 | [Apply](https://jobs.lever.co/emersoncollective/3d079905-7259-47ec-956b-de07e5ae51bc/apply) |
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Brand and Communications - Summer 2027 Intern | New York, New York, United States | \$43.50 per hour | Nov 19 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8949799002) |
 | OTTO Engineering | Embedded Software Intern, Communications | Carpentersville, IL |  | Oct 30 | [Apply](https://go.vansh.nyc/122) |
-| Hyster-Yale Materials Handling | Summer 2027 Human Resource & Communications Intern | HY US Greenville, NC (Headquarters) |  | Dec 20 | [Apply](https://hysteryale.wd1.myworkdayjobs.com/hyster-yalecareers/job/HY-US-Greenville-NC-Headquarters/Summer-2027-Human-Resource---Communications-Intern_R8537) |
-| Hyster-Yale Materials Handling | Summer 2027 Business Marketing & Communications Intern | HY US Greenville, NC (Headquarters) |  | Dec 20 | [Apply](https://hysteryale.wd1.myworkdayjobs.com/hyster-yalecareers/job/HY-US-Greenville-NC-Headquarters/Summer-2027-Business-Marketing---Communications-Intern_R8540) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

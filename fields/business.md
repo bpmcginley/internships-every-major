@@ -1,6 +1,6 @@
 # Business: Summer 2027 Internships
 
-22 open Summer 2027 business roles, newest first (all 22). **Updated December 22, 2026.** [Back to every major](../README.md) · [See all 41 business internships on InternScout](https://internscout.org/internships/business/)
+23 open Summer 2027 business roles, newest first (all 23). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 41 business internships on InternScout](https://internscout.org/internships/business/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -25,6 +25,7 @@
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | 2027 Summer Intern - Business Partner Optimization | Detroit, MI |  | Oct 8 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14782) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Business Management – Summer 2027 Intern | United States |  | Aug 27 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155593) |
 | Weatherford | USA - Weatherford Summer Business Internship | Houston, TX |  | Aug 12 | [Apply](https://fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/107149) |
+| Cincinnati Insurance Co. | Summer 2027 Undergraduate Business Ops Intern (Hybrid) | Fairfield, OH | \$18 per hour | Dec 23 | [Apply](https://www.jobleads.com/us/job/summer-2027-undergraduate-business-ops-intern-hybrid--fairfield--e36a6e3aadb73cb8558a82a278a9a6e5f?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [AAR](https://internscout.org/internships/at/aar/) | Product Line Intern - Business & General Aviation | Chicago, Illinois | \$22/hr | Nov 16 | [Apply](https://aarcorp.taleo.net/careersection/aar_mobile/jobdetail.ftl?job=18992) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
