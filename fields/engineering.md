@@ -1,6 +1,6 @@
 # Engineering: Summer 2027 Internships
 
-288 open Summer 2027 engineering roles, newest first (the 200 newest of 288). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 703 engineering internships on InternScout](https://internscout.org/internships/engineering/)
+285 open Summer 2027 engineering roles, newest first (the 200 newest of 285). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 699 engineering internships on InternScout](https://internscout.org/internships/engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -32,7 +32,6 @@
 | WEG | Application Engineer Intern | Duluth, GA |  | Dec 17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741106) |
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Test Engineering Intern (Summer 2027) | Huntsville, AL |  | Dec 17 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284957) |
 | [Extant Aerospace](https://internscout.org/internships/at/extant-aerospace/) | Test Engineering Summer Intern | Melbourne, Florida +1 |  | Dec 17 | [Apply](https://extantaero.bamboohr.com/careers/206) |
-| [Epiroc](https://internscout.org/internships/at/epiroc/) | Intern - Design Engineer (Summer 2027) | Delhi, IA | \$20.00 | Dec 17 | [Apply](https://www.careerprofile.epiroc.com/job/Delhi-Intern-Design-Engineer-%28Summer-2027%29-IA-52223/1467469933/) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 Summer Engineering Co-Op - Morrow, GA | Morrow, GA |  | Dec 17 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625171) |
 | Figure AI | Test Automation Intern | San Jose, CA |  | Dec 16 | [Apply](https://go.vansh.nyc/23f) |
 | [Synopsys](https://internscout.org/internships/at/synopsys/) | R&D Engineering Intern | Sunnyvale, CA |  | Dec 16 | [Apply](https://synopsys.avature.net/careers/JobDetail/20028) |
@@ -57,14 +56,13 @@
 | International | Engineer Intern | Lisle, IL |  | Dec 9 | [Apply](https://go.vansh.nyc/23d) |
 | Forward Networks | Productivity Engineering Intern | Santa Clara, CA |  | Dec 9 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) |
 | [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Process Quality Engineer (Summer 2027) | Neenah, WI |  | Dec 9 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Process-Quality-Engineer--Summer-2027-_R040377-1) |
-| [Crane Co.](https://internscout.org/internships/at/crane-co/) | Test Engineer Intern | Lynnwood, WA |  | Dec 9 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024) |
+| Crane Co. | Test Engineer Intern | Lynnwood, WA |  | Dec 9 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Audio Electronic Design Engineer Intern | Palo Alto, CA +1 |  | Dec 8 | [Apply](https://www.tesla.com/careers/search/job/291563) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Product Support Engineer Intern - Service Engineering | Palo Alto, CA |  | Dec 8 | [Apply](https://www.tesla.com/careers/search/job/292388) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Supplier Industrialization Engineer, Summer 2027 | Southfield, MI |  | Dec 8 | [Apply](https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007) |
 | MerQube | Financial Engineering Intern | NYC +1 |  | Dec 7 | [Apply](https://job-boards.greenhouse.io/merqube/jobs/4734604006) |
 | [Parspec](https://internscout.org/internships/at/parspec/) | Application Engineer Intern | Hybrid - San Mateo, California +2 |  | Dec 7 | [Apply](https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application) |
 | [Ericsson](https://internscout.org/internships/at/ericsson/) | Integration Engineer Intern | Plano, TX |  | Dec 7 | [Apply](https://go.vansh.nyc/1VK) |
-| [Austin Sensing Company](https://internscout.org/internships/at/austin-sensing-company/) | R&D Special Projects Engineering Intern | Austin, TX +1 | Paid | Dec 7 | [Apply](https://jobs.ashbyhq.com/austinsensing/abaff9ac-1f80-49de-b56d-fd776b74e3e6/application) |
 | Firefly Aerospace | Guidance, Navigation, & Controls (GNC) Intern | Cedar Park, TX |  | Dec 7 | [Apply](https://go.vansh.nyc/1Vp) |
 | [Aramco Americas](https://internscout.org/internships/at/aramco-americas/) | R&D - Graduate Internship Summer 2027 | Houston, TX |  | Dec 7 | [Apply](https://aramcoservices.applytojob.com/apply/mopznIzKPj/RD-Graduate-Internship-Summer-2027) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer Internship 2027 - Vehicle Validation Engineer | Mount Vernon, WA | \$25.00/hour | Dec 7 | [Apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Vehicle-Validation-Engineer-WA-98273-9671/1464001533/) |
@@ -204,6 +202,8 @@
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Intern - Health & Safety Engineer - Whitehall, MI (Summer 2027) | Whitehall, MI |  | Oct 13 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119920) |
 | [KLA](https://internscout.org/internships/at/kla/) | Algorithm Engineering Intern, GPU/CUDA | Milpitas, CA |  | Oct 12 | [Apply](https://go.vansh.nyc/8h) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Mining Engineering Intern - Energy & Resources (Summer 2027) | Denver, CO |  | Oct 12 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008019) |
+| [Stantec](https://internscout.org/internships/at/stantec/) | Mining Engineering Intern - Energy & Resources (Summer 2027) | Phoenix, AZ |  | Oct 9 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008018) |
+| [Astera Labs](https://internscout.org/internships/at/astera-labs/) | Emulation Engineer Intern | San Jose, CA |  | Oct 6 | [Apply](https://go.vansh.nyc/Fl) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

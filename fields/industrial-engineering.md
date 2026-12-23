@@ -1,9 +1,11 @@
 # Industrial Engineering: Summer 2027 Internships
 
-104 open Summer 2027 industrial engineering roles, newest first (all 104). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 251 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
+105 open Summer 2027 industrial engineering roles, newest first (all 105). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 251 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Logistics Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/5B8D74A0EA/apply) |
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Supply Chain Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/2B006C7FB1/apply) |
 | [Charter Manufacturing](https://internscout.org/internships/at/charter-manufacturing/) | Supply Chain Intern | Charter Dura-Bar - Woodstock, IL | \$21.50 per hour | Dec 22 | [Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Dura-Bar---Woodstock-IL/Supply-Chain-Intern_R08258) |
 | Coherent Corp. | Supply Chain Data Management & APS Readiness Intern | Santa Clara, CA |  | Dec 22 | [Apply](https://go.vansh.nyc/27M) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | AME Intern - Logistics Engineering | Phoenix, AZ |  | Dec 21 | [Apply](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) |
@@ -79,7 +81,6 @@
 | Teledyne | Systems Engineering Intern - Summer 2027 | Huntsville, AL |  | Sep 16 | [Apply](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/EADSIM-MBSE-Intern--Summer-2027-_REQ36670-1) |
 | [General Dynamics Mission Systems](https://internscout.org/internships/at/general-dynamics-mission-systems/) | Payload Control System Software/Systems Engineering Intern - Summer 2027 | Middletown, RI +1 |  | Sep 9 | [Apply](https://careers-gdms.icims.com/jobs/74848/job?mobile=true&needsRedirect=false) |
 | [Saronic](https://internscout.org/internships/at/saronic/) | Manufacturing Engineer Intern (Summer 2027) | Franklin, LA +3 |  | Sep 9 | [Apply](https://jobs.ashbyhq.com/saronic/2b037fca-754c-4077-b224-eb35cf2b2b97/application) |
-| [Vertiv](https://internscout.org/internships/at/vertiv/) | Logistics Intern (Summer 2027) | Westerville, OH |  | Sep 8 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20280079) |
 | [Hermeus](https://internscout.org/internships/at/hermeus/) | Manufacturing Engineering Intern - Summer/Fall 2027 | Los Angeles, CA |  | Sep 2 | [Apply](https://jobs.lever.co/hermeus/5f6a6e79-9836-4c33-b40b-a2bb6c27bd06/apply) |
 | [Hermeus](https://internscout.org/internships/at/hermeus/) | Supply Chain Intern - Summer 2027 | Atlanta, GA +1 |  | Sep 1 | [Apply](https://jobs.lever.co/hermeus/17a0b249-c6c4-4361-ab9c-1aa7c4472591/apply) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | ISC University Relations Development Program (URDP) - Supply Chain - Summer 2027 Intern Minneapolis, MN and Clearwater,… | Minneapolis, MN +1 |  | Sep 1 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120533) |

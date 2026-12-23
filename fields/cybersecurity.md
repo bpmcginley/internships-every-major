@@ -1,16 +1,16 @@
 # Cybersecurity: Summer 2027 Internships
 
-229 open Summer 2027 cybersecurity roles, newest first (the 200 newest of 229). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 302 cybersecurity internships on InternScout](https://internscout.org/internships/cybersecurity/)
+228 open Summer 2027 cybersecurity roles, newest first (the 200 newest of 228). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 301 cybersecurity internships on InternScout](https://internscout.org/internships/cybersecurity/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | Kontoor Brands | Information Security Intern | Greensboro, NC |  | Dec 23 | [Apply](https://go.vansh.nyc/280) |
+| Koniag Cyber | Cybersecurity Intern | Minneapolis, MN |  | Dec 22 | [Apply](https://go.vansh.nyc/28b) |
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | CyberSecurity Engineer Intern | Atlanta, GA |  | Dec 22 | [Apply](https://go.vansh.nyc/27G) |
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Research Intern - ML and Security | Shakopee, MN |  | Dec 22 | [Apply](https://seagatecareers.com/job/Shakopee-Research-Intern-%28Summer-2027%29,-ML-and-Security-MN/1439286800/?ats=successfactors) |
 | [Savannah River National Laboratory](https://internscout.org/internships/at/savannah-river-national-laboratory/) | Global Security Software Engineer Undergraduate Intern | Aiken, SC |  | Dec 22 | [Apply](https://go.vansh.nyc/27v) |
 | Acima | Cybersecurity Intern | Plano, TX |  | Dec 21 | [Apply](https://go.vansh.nyc/26J) |
 | [Siemens Digital Industries Software](https://internscout.org/internships/at/siemens-digital-industries-software/) | Strategic Student Program Infrastructure Security Software Engineering Intern | Huntsville, AL |  | Dec 21 | [Apply](https://go.vansh.nyc/26y) |
-| Upbound Group | Cybersecurity Intern | Plano, TX | \$23.00 per hour | Dec 21 | [Apply](https://upbound.wd501.myworkdayjobs.com/Upbound/job/Plano-TX/Cybersecurity-Intern_R-100776) |
 | PKFOD | Cybersecurity Intern | New York, NY |  | Dec 18 | [Apply](https://go.vansh.nyc/25W) |
 | [Ambiq](https://internscout.org/internships/at/ambiq/) | MCU Software Security Summer Intern | Austin, Texas, United States +1 |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) |
 | [GoFundMe](https://internscout.org/internships/at/gofundme/) | Infrastructure Security Intern | San Francisco, CA |  | Dec 18 | [Apply](https://go.vansh.nyc/24W) |
@@ -104,7 +104,6 @@
 | [MITRE](https://internscout.org/internships/at/mitre/) | Cyber Operations Engineer Intern | McLean, VA |  | Nov 23 | [Apply](https://go.vansh.nyc/1HS) |
 | [MITRE](https://internscout.org/internships/at/mitre/) | Cybersecurity and Information Security Intern | McLean, VA |  | Nov 23 | [Apply](https://go.vansh.nyc/1GC) |
 | [MITRE](https://internscout.org/internships/at/mitre/) | Embedded Security Intern, Electronics Prototype | Bedford, MA |  | Nov 22 | [Apply](https://go.vansh.nyc/1GA) |
-| Fabri | DevOps, IT & Cybersecurity Intern | Billerica, MA |  | Nov 21 | [Apply](https://go.vansh.nyc/1Gk) |
 | [Calamos Investments](https://internscout.org/internships/at/calamos-investments/) | Information Security Intern | Naperville, IL |  | Nov 21 | [Apply](https://go.vansh.nyc/1FV) |
 | [Southern Farm Bureau Life Insurance](https://internscout.org/internships/at/southern-farm-bureau-life-insurance/) | Cyber Security Intern | Jackson, MS |  | Nov 21 | [Apply](https://go.vansh.nyc/1G1) |
 | Southwest Power Pool | Identity and Access Management (IAM) Analyst Intern, Information Security and Access Management | Little Rock, AR |  | Nov 21 | [Apply](https://go.vansh.nyc/1FI) |
@@ -204,6 +203,7 @@
 | ibotta | Information Security Intern | Hybrid - Denver +2 | \$26.92 per hour | Sep 22 | [Apply](https://jobs.ashbyhq.com/ibotta/bc7c532d-931a-40fb-8c6c-b6939dd98582/application) |
 | [Idaho National Laboratory](https://internscout.org/internships/at/idaho-national-laboratory/) | Computer Security Research Intern | Idaho Falls, ID |  | Sep 22 | [Apply](https://go.vansh.nyc/1jX) |
 | [Idaho National Laboratory](https://internscout.org/internships/at/idaho-national-laboratory/) | Cyber Security Research Intern | Idaho Falls, ID |  | Sep 22 | [Apply](https://go.vansh.nyc/1jY) |
+| EHC | IT Security Intern | Birmingham, AL |  | Sep 21 | [Apply](https://go.vansh.nyc/JW) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

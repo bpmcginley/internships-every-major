@@ -1,9 +1,10 @@
 # Business: Summer 2027 Internships
 
-24 open Summer 2027 business roles, newest first (all 24). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 44 business internships on InternScout](https://internscout.org/internships/business/)
+25 open Summer 2027 business roles, newest first (all 25). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 46 business internships on InternScout](https://internscout.org/internships/business/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Overview Energy](https://internscout.org/internships/at/overview-energy/) | MBA Summer Associate | Ashburn HQ, VA +2 | \$30-\$50/hr | Dec 23 | [Apply](https://jobs.ashbyhq.com/overviewenergy/f7a6f0da-9fe9-4026-8cd8-25c74ed3291d/application) |
 | Acushnet Holdings | Summer 2027 Business Planning and Strategic Initiatives MBA Internship \| Titleist | Fairhaven, Massachusetts, United States of America | \$40/hr | Dec 23 | [Apply](https://acushnetgolf.wd12.myworkdayjobs.com/ACU/job/Fairhaven-Massachusetts-United-States-of-America/Business-Planning-and-Strategic-Initiatives-MBA-Internship_Req102314-1) |
 | Takeda | Business Excellence Intern | Round Lake, IL |  | Dec 21 | [Apply](https://go.vansh.nyc/27u) |
 | [General Dynamics Information Technology](https://internscout.org/internships/at/general-dynamics-information-technology/) | GDIT Summer Internship Program – Summer 2027 Business Analysis Associate Internship | Falls Church, VA |  | Dec 16 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Business-Analysis-Associate-Internship_RQ233970) |

@@ -1,9 +1,13 @@
 # Media: Summer 2027 Internships
 
-33 open Summer 2027 media roles, newest first (all 33). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 93 media internships on InternScout](https://internscout.org/internships/media/)
+37 open Summer 2027 media roles, newest first (all 37). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 97 media internships on InternScout](https://internscout.org/internships/media/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Content - Video Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/2592370DBC/apply) |
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Creative - Digital Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/790B8DF70A/apply) |
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Creative - Print Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/31DC7F7564/apply) |
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Creative - Visual Merchandising Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/9D309C60E3/apply) |
 | [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Health Network (Creative Roles), Summer 2027 | New York - Midtown +1 | \$18 – \$22 | Dec 21 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Midtown/Summer-Internship-Program--Health-Network--Creative-Roles---Summer-2027_JR0102200) |
 | [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (General Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 21 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--General-Roles---Summer-2027_JR0102202) |
 | [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (Creative Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 21 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--Creative-Roles---Summer-2027_JR0102201-1) |

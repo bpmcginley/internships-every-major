@@ -1,6 +1,6 @@
 # Civil Engineering: Summer 2027 Internships
 
-197 open Summer 2027 civil engineering roles, newest first (all 197). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 304 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
+196 open Summer 2027 civil engineering roles, newest first (all 196). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 306 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -87,7 +87,6 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil/Geotechnical Engineering Intern - Water (Summer 2027) | Saint Louis, MO |  | Oct 1 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008115) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Water (Summer 2027) | Charlotte, NC |  | Oct 1 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008120) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil/Geotechnical Engineering Intern - Water (Summer 2027) | Atlanta, GA +1 |  | Oct 1 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008114) |
-| [Stantec](https://internscout.org/internships/at/stantec/) | Geotechnical Engineering Intern (Summer 2027) – 12 or 16 Month Term | Calgary, AB, Canada |  | Sep 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008094) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Roadway Design Intern, Summer 2027 | Tampa, FL +3 |  | Sep 30 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309973) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Bridge Inspection Intern, Summer 2027 | Tampa, FL +3 |  | Sep 30 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309972) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - Site/Civil Engineering (Summer 2027) | Philadelphia, PA |  | Sep 29 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4371151009) |

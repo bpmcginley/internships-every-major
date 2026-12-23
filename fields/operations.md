@@ -1,11 +1,16 @@
 # Operations: Summer 2027 Internships
 
-167 open Summer 2027 operations roles, newest first (all 167). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 358 operations internships on InternScout](https://internscout.org/internships/operations/)
+172 open Summer 2027 operations roles, newest first (all 172). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 360 operations internships on InternScout](https://internscout.org/internships/operations/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Retail Operations Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/3A1F0C68BB/apply) |
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Marketing Operations Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/3B13FC879C/apply) |
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Quality Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/7D5F5373B1/apply) |
+| [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Operations Undergraduate Internship | New York, NY | \$18.40 per hour | Dec 23 | [Apply](https://brennancenter.applytojob.com/apply/318RDlDxJn/Summer-2027-Operations-Undergraduate-Internship) |
+| Keyera | Operations Engineering Co-op Student | Fort Saskatchewan 125 Street |  | Dec 23 | [Apply](https://keyera.wd10.myworkdayjobs.com/Keyera_Careers/job/Fort-Saskatchewan-125-Street/Operations-Engineering-Co-op-Student_JR3022) |
 | Techo-Bloc | Data Management Intern - Operations | Saint-Hubert, Longueuil, QC, Canada |  | Dec 22 | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168564360) |
-| [Crane Co.](https://internscout.org/internships/at/crane-co/) | Operations Analyst Intern | Lynnwood, WA |  | Dec 22 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198) |
+| Crane Co. | Operations Analyst Intern | Lynnwood, WA |  | Dec 22 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198) |
 | [Self-Help Credit Union](https://internscout.org/internships/at/self-help-credit-union/) | CRL Operations Management Intern | NC-Durham-302 W Main | \$24 per hour | Dec 22 | [Apply](https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-302-W-Main/CRL-Operations-Management-Intern_R-100614) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Procurement Intern Summer 2027 | Rochester, NY | \$24.00/hr | Dec 22 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121188) |
 | [Eaton](https://internscout.org/internships/at/eaton/) | Operations 2027 Summer Intern | Asheville, NC |  | Dec 21 | [Apply](https://eaton.eightfold.ai/careers/job/687240737875) |

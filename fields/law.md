@@ -1,9 +1,12 @@
 # Law and Legal: Summer 2027 Internships
 
-75 open Summer 2027 law and legal roles, newest first (all 75). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 128 law and legal internships on InternScout](https://internscout.org/internships/law/)
+77 open Summer 2027 law and legal roles, newest first (all 77). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 128 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Office of the General Counsel Undergraduate Internship | Washington D.C. +1 | \$18.40 per hour | Dec 23 | [Apply](https://brennancenter.applytojob.com/apply/2f0qVEQ11y/Summer-2027-Office-Of-The-General-Counsel-Undergraduate-Internship) |
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Compliance Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/6B5A5FD04A/apply) |
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Regulatory Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/F512EDDF8E/apply) |
 | Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys | Summer College Interns (Student Non-Law Volunteer) | Abilene, Texas +3 |  | Dec 22 | [Apply](https://www.usajobs.gov:443/job/897646200) |
 | [Airbnb](https://internscout.org/internships/at/airbnb/) | Legal Intern, Policy | United States | Paid | Dec 21 | [Apply](https://careers.airbnb.com/positions/8501658?gh_jid=8501658) |
 | Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys | Summer Law Interns (Student Volunteer) | Dallas, Texas +2 |  | Dec 18 | [Apply](https://www.usajobs.gov:443/job/897258000) |
@@ -28,8 +31,7 @@
 | [OATEY](https://internscout.org/internships/at/oatey/) | Compliance Intern (Quality & EHSS) | Omaha, NE (Manufacturing) |  | Dec 7 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Compliance--Intern--Quality---EHSS-_R7305) |
 | [Investment Company Institute](https://internscout.org/internships/at/investment-company-institute/) | Summer Law Intern 2027 | Washington, DC |  | Dec 5 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&ccId=19000101_000001&jobId=560605&lang=en_US) |
 | [The Clearing House](https://internscout.org/internships/at/the-clearing-house/) | Legal Intern | North Carolina - Winston-Salem Office | Paid | Dec 4 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Legal-Intern_JR100243) |
-| DEKA Research & Development | IP Law Internship- Summer 2027 | Manchester, NH |  | Dec 3 | [Apply](https://deka.applytojob.com/apply/7VSLIof3Fq/IP-Law-Internship-Summer-2027) |
-| Brennan Center for Justice | Summer 2027 Office of the General Counsel Legal Internship | Washington D.C. +1 | \$8,360 | Dec 3 | [Apply](https://brennancenter.applytojob.com/apply/i55jwcNz72/Summer-2027-Office-Of-The-General-Counsel-Legal-Internship) |
+| [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Office of the General Counsel Legal Internship | Washington D.C. +1 | \$8,360 | Dec 3 | [Apply](https://brennancenter.applytojob.com/apply/i55jwcNz72/Summer-2027-Office-Of-The-General-Counsel-Legal-Internship) |
 | [Airbnb](https://internscout.org/internships/at/airbnb/) | Legal Intern, Privacy | United States | Paid | Dec 1 | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
 | [Airbnb](https://internscout.org/internships/at/airbnb/) | Legal Intern, General Counsel | United States | Paid | Dec 1 | [Apply](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
 | [Airbnb](https://internscout.org/internships/at/airbnb/) | Legal Intern, Tax | United States | \$48.00 per hour | Dec 1 | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
@@ -51,9 +53,9 @@
 | [Strada Education Foundation](https://internscout.org/internships/at/strada-education-foundation/) | Strada Education Foundation Internship: Legal Intern | Indianapolis, Indiana +1 | \$22.75/hour | Oct 28 | [Apply](https://jobs.lever.co/stradaeducation/cf1023bd-5d9f-4caa-a6ed-270bd965eb25/apply) |
 | Lawyers' Committee for Civil Rights Under Law | 2027 Summer Legal Intern | Washington, DC | \$7,500 | Oct 7 | [Apply](https://lawyerscommitteeforcivilrightsunderlaw.applytojob.com/apply/ulxzBuFrWs/2027-Summer-Legal-Intern) |
 | [Aramco Americas](https://internscout.org/internships/at/aramco-americas/) | Law Graduate Internship - Summer 2027 | 77002, TX |  | Oct 5 | [Apply](https://aramcoservices.applytojob.com/apply/Rpx0aiDVNd/Law-Graduate-Internship-Summer-2027) |
-| Brennan Center for Justice | Summer 2027 Democracy Legal Internship - NYC and DC | New York, NY | \$8,360 | Oct 3 | [Apply](https://brennancenter.applytojob.com/apply/3h3CdiEdLS/Summer-2027-Democracy-Legal-Internship-NYC-And-DC) |
-| Brennan Center for Justice | Summer 2027 Justice Legal Internship | New York, NY | \$8,360 | Oct 3 | [Apply](https://brennancenter.applytojob.com/apply/6pmeKxkyUe/Summer-2027-Justice-Legal-Internship) |
-| Brennan Center for Justice | Summer 2027 Liberty and National Security Legal Internship - NYC and DC | New York, NY | \$8,360 | Oct 3 | [Apply](https://brennancenter.applytojob.com/apply/n9gOj5sxRx/Summer-2027-Liberty-And-National-Security-Legal-Internship-NYC-And-DC) |
+| [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Democracy Legal Internship - NYC and DC | New York, NY | \$8,360 | Oct 3 | [Apply](https://brennancenter.applytojob.com/apply/3h3CdiEdLS/Summer-2027-Democracy-Legal-Internship-NYC-And-DC) |
+| [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Justice Legal Internship | New York, NY | \$8,360 | Oct 3 | [Apply](https://brennancenter.applytojob.com/apply/6pmeKxkyUe/Summer-2027-Justice-Legal-Internship) |
+| [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Liberty and National Security Legal Internship - NYC and DC | New York, NY | \$8,360 | Oct 3 | [Apply](https://brennancenter.applytojob.com/apply/n9gOj5sxRx/Summer-2027-Liberty-And-National-Security-Legal-Internship-NYC-And-DC) |
 | [Muon Space](https://internscout.org/internships/at/muon-space/) | Legal Intern (Summer 2027) | Remote | \$50/hour | Sep 30 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5253395007) |
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, Voting Rights Project | Hybrid-New York City +1 | \$24/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8853159002) |
 | [ACLU](https://internscout.org/internships/at/aclu/) | Summer 2027 Legal Intern, LGBTQ & HIV Project | Remote/Hybrid- New York, NY | \$24/hour | Sep 28 | [Apply](https://job-boards.greenhouse.io/acluinternships/jobs/8853077002) |

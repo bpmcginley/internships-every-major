@@ -1,12 +1,13 @@
 # Mechanical Engineering: Summer 2027 Internships
 
-128 open Summer 2027 mechanical engineering roles, newest first (all 128). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 302 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
+129 open Summer 2027 mechanical engineering roles, newest first (all 129). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 300 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Overview Energy](https://internscout.org/internships/at/overview-energy/) | Mechanical Engineering Intern | Ashburn HQ, VA +1 | Paid | Dec 23 | [Apply](https://jobs.ashbyhq.com/overviewenergy/15c4733e-c3ac-43c1-8cf6-d2442b67b0aa/application) |
 | [Charter Manufacturing](https://internscout.org/internships/at/charter-manufacturing/) | Mechanical Engineer Intern (Summer 2027) | Charter Wire - Menomonee Valley - Milwaukee, WI |  | Dec 23 | [Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Wire---Menomonee-Valley---Milwaukee-WI/Mechanical-Engineer-Intern--Summer-2027-_R08115) |
+| [WSP](https://internscout.org/internships/at/wsp/) | Mechanical Engineering Intern- Summer 2027 | New York, NY | Paid | Dec 23 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101688) |
 | Radiance Technologies | Mechanical Engineer Intern | Huntsville, AL |  | Dec 22 | [Apply](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631) |
-| [WSP](https://internscout.org/internships/at/wsp/) | Mechanical Engineering Intern- Summer 2027 | New York, NY | Paid | Dec 21 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101688) |
 | Saint-Gobain | Manufacturing Data & Business Intelligence Intern | New York, NY |  | Dec 19 | [Apply](https://go.vansh.nyc/26p) |
 | [Synopsys](https://internscout.org/internships/at/synopsys/) | S&A Mechanical Intern | Canonsburg, PA |  | Dec 18 | [Apply](https://synopsys.avature.net/careers/JobDetail/20122) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Mechanical Engineering | Cranberry Township, PA +1 | \$25.40 to \$29.00 per hour | Dec 18 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Mechanical-Engineering-PA-16066/1422602200/) |

@@ -1,9 +1,17 @@
 # Marketing: Summer 2027 Internships
 
-105 open Summer 2027 marketing roles, newest first (all 105). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 274 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+113 open Summer 2027 marketing roles, newest first (all 113). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 280 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 PR Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/D77532DBED/apply) |
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Influencer Marketing - Affiliate Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/213D950525/apply) |
+| [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Communications, Brennan en Español Undergraduate Internship | New York, NY | \$18.40 per hour | Dec 23 | [Apply](https://brennancenter.applytojob.com/apply/mUp0SyZQKi/Summer-2027-Communications-Brennan-En-Espaol-Undergraduate-Internship) |
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Marketing Operations Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/3B13FC879C/apply) |
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Social Media Internship to Founder & CEO | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/9184805511/apply) |
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Social Media Internship to Founder & CEO (NJ based) | Manasquan, New Jersey | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/3F48E77AE0/apply) |
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Brand Marketing Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/59215C2B9F/apply) |
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Influencer Marketing Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/7B3A6F4391/apply) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Technical Marketing Engineer Intern - Physical AI | Santa Clara, CA |  | Dec 22 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675) |
 | [Hormel Foods](https://internscout.org/internships/at/hormel-foods/) | Foodservice Marketing Intern - Summer 2027 - Campus Recruiting | Austin, MN | \$24.50 | Dec 21 | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35268) |
 | Antares Nuclear | Communications Intern - Summer 2027 | DC |  | Dec 18 | [Apply](https://jobs.ashbyhq.com/Antares/7f0f42b2-22f7-40aa-83ed-98a3a50216da/application) |

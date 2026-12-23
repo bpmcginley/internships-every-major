@@ -1,9 +1,10 @@
 # Electrical Engineering: Summer 2027 Internships
 
-136 open Summer 2027 electrical engineering roles, newest first (all 136). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 302 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
+135 open Summer 2027 electrical engineering roles, newest first (all 135). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 296 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Overview Energy](https://internscout.org/internships/at/overview-energy/) | Electrical Engineering Intern | Ashburn HQ, VA +1 | Paid | Dec 23 | [Apply](https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0/application) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | NTP Decatur - Summer 2027 Electrical Engineer Internship | Decatur, AL |  | Dec 22 | [Apply](https://jobs.nucor.com/job/Decatur-NTP-Decatur-Summer-2027-Electrical-Engineer-Internship-AL-35601/1435727400/) |
 | [Baxter International](https://internscout.org/internships/at/baxter-international/) | R&D Intern - Electrical Engineering | Round Lake, IL |  | Dec 21 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering (Power Generation) - Summer 2027 | Oradell, NJ | \$24.76 - \$32.22 per hour | Dec 21 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101401) |
@@ -16,7 +17,6 @@
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering Intern - Summer 2027 | Seattle, WA | \$24.76 - \$32.22 | Dec 17 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100815) |
 | [Analog Devices](https://internscout.org/internships/at/analog-devices/) | RF Design Engineer Intern | Wilmington, MA |  | Dec 17 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/RF-Design-Engineering-Intern_R267549-1) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Electrical Engineer | Warrendale, PA | \$25.40 to \$29.00 per hour | Dec 17 | [Apply](https://careers.westinghousenuclear.com/job/Warrendale-Summer-Intern-Electrical-Engineer-PA-15086/1451729000/) |
-| [Crane Co.](https://internscout.org/internships/at/crane-co/) | Test Engineer Intern - Electrical Test | Burbank, CA |  | Dec 16 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012) |
 | Twenty-Six Defense | Electrical Engineer Intern | Roanoke, VA |  | Dec 15 | [Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753) |
 | Vantage MedTech | Medical Device Electrical Engineer Intern (Summer 2027) - KS | Olathe, KS | \$25 per hour | Dec 15 | [Apply](https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS) |
 | [Atoms](https://internscout.org/internships/at/atoms/) | Electrical Engineer Intern | SF |  | Dec 11 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980583002) |
@@ -26,7 +26,6 @@
 | [Ambiq](https://internscout.org/internships/at/ambiq/) | Physical Design Summer Intern | Austin, Texas, United States +1 |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469598009) |
 | Banner Engineering | Electrical Engineer Intern | Plymouth, MN |  | Dec 8 | [Apply](https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2) |
 | [Boston Dynamics](https://internscout.org/internships/at/boston-dynamics/) | Compute Electrical Engineer Co-op | Waltham, MA |  | Dec 8 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488) |
-| [Austin Sensing Company](https://internscout.org/internships/at/austin-sensing-company/) | Electrical Engineering Intern | Austin, TX +1 | Paid | Dec 7 | [Apply](https://jobs.ashbyhq.com/austinsensing/b0945ce8-1064-40c1-9715-2ea9cee12e4f/application) |
 | [Boston Dynamics](https://internscout.org/internships/at/boston-dynamics/) | Platform Electrical Engineer Co-op | Waltham, MA |  | Dec 7 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465) |
 | [KLA](https://internscout.org/internships/at/kla/) | Electrical Engineer Intern | Milpitas, CA |  | Dec 7 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Electrical-Engineering-Intern_2643759) |
 | Firefly Aerospace | Electrical Engineer Intern | Cedar Park, TX |  | Dec 7 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493) |

@@ -1,19 +1,21 @@
 # Government and Public Policy: Summer 2027 Internships
 
-50 open Summer 2027 government and public policy roles, newest first (all 50). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 195 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+52 open Summer 2027 government and public policy roles, newest first (all 52). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 199 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Development Undergraduate Internship | New York, NY | \$18.40 per hour | Dec 23 | [Apply](https://brennancenter.applytojob.com/apply/mNpO4wqHaF/Summer-2027-Development-Undergraduate-Internship) |
+| [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Programs Undergraduate Internships | New York, NY | \$18.40 per hour | Dec 23 | [Apply](https://brennancenter.applytojob.com/apply/XsShg1WfWS/Summer-2027-Programs-Undergraduate-Internships) |
 | [Port Authority NY NJ](https://internscout.org/internships/at/port-authority-ny-nj/) | Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery | NYC |  | Dec 22 | [Apply](https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false) |
 | [Veterans Health Administration](https://internscout.org/internships/at/veterans-health-administration/) | Student Nurse Technician (VA-STEP) | West Haven, Connecticut | \$70534 - \$70534 Per Year | Dec 22 | [Apply](https://www.usajobs.gov:443/job/897741700) |
 | Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys | Summer College Interns (Student Non-Law Volunteer) | Abilene, Texas +3 |  | Dec 22 | [Apply](https://www.usajobs.gov:443/job/897646200) |
 | Henry Ford Health | Product Operations Intern - Government Products | Remote +1 |  | Dec 21 | [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) |
 | Marsh | Government Health Consulting Financial Intern | Seattle, WA +2 |  | Dec 21 | [Apply](https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) |
-| [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (General) | Monroe City, Missouri | \$35749 - \$44780 Per Year | Dec 21 | [Apply](https://www.usajobs.gov:443/job/897736400) |
+| [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (General) | Monroe City, Missouri +4 | \$35749 - \$44780 Per Year | Dec 21 | [Apply](https://www.usajobs.gov:443/job/897736400) |
 | [Investment Company Institute](https://internscout.org/internships/at/investment-company-institute/) | Government Affairs Intern Summer 2027 | Washington, DC |  | Dec 19 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&ccId=19000101_000001&jobId=561033&lang=en_US) |
 | Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys | Summer Law Interns (Student Volunteer) | Dallas, Texas +2 |  | Dec 18 | [Apply](https://www.usajobs.gov:443/job/897258000) |
 | Department of Energy Headquarters | Law Clerk | Washington, District of Columbia | \$85447 - \$111087 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897161800) |
-| [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Engineering and Architecture) | Cedar Rapids, Iowa +5 | \$36464 - \$73333 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897153900) |
+| [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Engineering and Architecture) | Cedar Rapids, Iowa +6 | \$36464 - \$73333 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897153900) |
 | InterSystems | Government Affairs Intern | Boston, MA |  | Dec 17 | [Apply](https://job-boards.greenhouse.io/intersystems/jobs/8237331003) |
 | Federal Energy Regulatory Commission | Student Trainee (Human Resources Administration) | District of Columbia, District of Columbia | \$46610 - \$60593 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897037700) |
 | [Port Authority NY NJ](https://internscout.org/internships/at/port-authority-ny-nj/) | Summer Intern - Strategic Analysis & Forecasting | NYC +1 |  | Dec 16 | [Apply](https://jobs.jobvite.com/panynj/job/o5gdBfwT?nl=1&nl=1&fr=false) |

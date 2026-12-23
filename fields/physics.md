@@ -1,9 +1,10 @@
 # Physics: Summer 2027 Internships
 
-28 open Summer 2027 physics roles, newest first (all 28). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 81 physics internships on InternScout](https://internscout.org/internships/physics/)
+29 open Summer 2027 physics roles, newest first (all 29). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 82 physics internships on InternScout](https://internscout.org/internships/physics/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Overview Energy](https://internscout.org/internships/at/overview-energy/) | Optics Intern | Ashburn HQ, VA +1 | Paid | Dec 23 | [Apply](https://jobs.ashbyhq.com/overviewenergy/9f956f52-1058-4bd9-ba03-7fabcac1016f/application) |
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Device Physics Intern | Bloomington, MN |  | Dec 22 | [Apply](https://seagatecareers.com/job/Bloomington-Device-Physics-Summer-Intern-%28PhD%29-MN/1442391800/?ats=successfactors) |
 | [General Motors](https://internscout.org/internships/at/general-motors/) | Summer Intern - Research and Development, Display Optical Simulation | Warren, MI |  | Dec 21 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740) |
 | [Hewlett Packard Enterprise](https://internscout.org/internships/at/hewlett-packard-enterprise/) | Quantum Computing Research Associate Intern | Milpitas, CA |  | Dec 16 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Quantum-Computing-Research-Associate-Intern_1218730) |
