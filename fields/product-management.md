@@ -1,17 +1,18 @@
 # Product Management: Summer 2027 Internships
 
-174 open Summer 2027 product management roles, newest first (all 174). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 270 product management internships on InternScout](https://internscout.org/internships/product-management/)
+175 open Summer 2027 product management roles, newest first (all 175). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 268 product management internships on InternScout](https://internscout.org/internships/product-management/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Product Development Intern | Needham, MA |  | Dec 21 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) |
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Product Manager Intern - AI Consumer Services | Bellevue, WA |  | Dec 21 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) |
 | Santander | Digital Product Management Intern | Boston, MA |  | Dec 21 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) |
-| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Product & Program Management | California - San Francisco +3 | \$57 - \$57 per hour | Dec 19 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808) |
 | Rubrik | Product Management Intern - Identity Resilience | Palo Alto, CA |  | Dec 18 | [Apply](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) |
 | Rubrik | Product Management Intern - MBA | Palo Alto, CA |  | Dec 18 | [Apply](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) |
 | Roblox | Analytics Data Product Intern | San Mateo, CA |  | Dec 18 | [Apply](https://go.vansh.nyc/247) |
+| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Product & Program Management | California - San Francisco +3 | \$57 - \$57 per hour | Dec 18 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808) |
 | Santander | Digital Product Management & Transformation Intern | Miami, FL +1 |  | Dec 18 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) |
+| [Salesforce](https://internscout.org/internships/at/salesforce/) | Product & Program Management Intern | SF +1 |  | Dec 18 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1) |
 | WEG | Product Management Intern | Duluth, GA |  | Dec 17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) |
 | [Trimble](https://internscout.org/internships/at/trimble/) | Product Management Intern | Westminster, CO |  | Dec 17 | [Apply](https://go.vansh.nyc/24C) |
 | 3M | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN |  | Dec 17 | [Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) |
@@ -177,7 +178,7 @@
 | Appian | Product Manager Intern | McLean, Virginia +1 | \$50.00 per hour | Jul 23 | [Apply](https://job-boards.greenhouse.io/appian/jobs/8041243) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Data Analytics & Digital Products | New York, New York +1 | \$18.07 to \$30.31 | Dec 16 | [Apply](https://jobs.jobvite.com/panynj/job/ok3dBfwV/apply) |
 | [Tyler Technologies](https://internscout.org/internships/at/tyler-technologies/) | Product Analyst Intern, Summer 2027 | Plano, Texas |  | Sep 21 | [Apply](https://jobs.jobvite.com/tylertech/job/oSAPAfwB/apply) |
-| Allied Solutions | Product Management Intern - Risk Management | St. Paul, MN +1 |  | Sep 18 | [Apply](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/St-Paul-MN/Product-Management-Intern---Risk-Management_R-011083) |
+| Allied Solutions | Product Management Intern - Risk Management | St. Paul, MN +1 | \$16 to \$22 | Sep 18 | [Apply](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/St-Paul-MN/Product-Management-Intern---Risk-Management_R-011083) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

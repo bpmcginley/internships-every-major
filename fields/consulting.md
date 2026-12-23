@@ -1,6 +1,6 @@
 # Consulting: Summer 2027 Internships
 
-63 open Summer 2027 consulting roles, newest first (all 63). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 107 consulting internships on InternScout](https://internscout.org/internships/consulting/)
+63 open Summer 2027 consulting roles, newest first (all 63). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 108 consulting internships on InternScout](https://internscout.org/internships/consulting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

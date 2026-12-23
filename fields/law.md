@@ -1,6 +1,6 @@
 # Law and Legal: Summer 2027 Internships
 
-75 open Summer 2027 law and legal roles, newest first (all 75). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 129 law and legal internships on InternScout](https://internscout.org/internships/law/)
+75 open Summer 2027 law and legal roles, newest first (all 75). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 128 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -23,11 +23,11 @@
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Regulatory Concepts for Solid Waste and Coal Ash Management Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Solid-Waste-and-Coal-Ash-Management-Intern_JR-129855) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | DNCR Legal Intern | Wake County, NC | Paid | Dec 9 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/DNCR-Legal-Intern_JR-129949) |
 | [Kroll Bond Rating Agency](https://internscout.org/internships/at/kroll-bond-rating-agency/) | 2027 Summer Intern - Legal (NY) | New York, New York | \$37.50/hour | Dec 8 | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8972251002) |
-| [OATEY](https://internscout.org/internships/at/oatey/) | Compliance Intern (Quality & EHSS) | Omaha, NE (Manufacturing) |  | Dec 8 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Compliance--Intern--Quality---EHSS-_R7305) |
 | Crusoe | Legal Intern | Denver, CO - US +1 | \$45/hour | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/ffe60cf3-0ddc-4227-9f51-72794e36f4e6/application) |
 | Bronx District Attorney | Law School Summer (1L) Intern 2027 | New York, NY | \$25 - \$25 Hour | Dec 7 | [Apply](https://cityjobs.nyc.gov/job/814543) |
+| [OATEY](https://internscout.org/internships/at/oatey/) | Compliance Intern (Quality & EHSS) | Omaha, NE (Manufacturing) |  | Dec 7 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Compliance--Intern--Quality---EHSS-_R7305) |
 | [Investment Company Institute](https://internscout.org/internships/at/investment-company-institute/) | Summer Law Intern 2027 | Washington, DC |  | Dec 5 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&ccId=19000101_000001&jobId=560605&lang=en_US) |
-| [The Clearing House](https://internscout.org/internships/at/the-clearing-house/) | Legal Intern | North Carolina - Winston-Salem Office | Paid | Dec 5 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Legal-Intern_JR100243) |
+| [The Clearing House](https://internscout.org/internships/at/the-clearing-house/) | Legal Intern | North Carolina - Winston-Salem Office | Paid | Dec 4 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Legal-Intern_JR100243) |
 | DEKA Research & Development | IP Law Internship- Summer 2027 | Manchester, NH |  | Dec 3 | [Apply](https://deka.applytojob.com/apply/7VSLIof3Fq/IP-Law-Internship-Summer-2027) |
 | Brennan Center for Justice | Summer 2027 Office of the General Counsel Legal Internship | Washington D.C. +1 | \$8,360 | Dec 3 | [Apply](https://brennancenter.applytojob.com/apply/i55jwcNz72/Summer-2027-Office-Of-The-General-Counsel-Legal-Internship) |
 | [Airbnb](https://internscout.org/internships/at/airbnb/) | Legal Intern, Privacy | United States | Paid | Dec 1 | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |

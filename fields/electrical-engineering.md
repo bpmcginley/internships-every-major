@@ -1,6 +1,6 @@
 # Electrical Engineering: Summer 2027 Internships
 
-136 open Summer 2027 electrical engineering roles, newest first (all 136). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 300 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
+136 open Summer 2027 electrical engineering roles, newest first (all 136). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 302 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -10,6 +10,7 @@
 | [Planet Labs](https://internscout.org/internships/at/planet-labs/) | Electrical Engineer Intern | SF |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering Intern - Summer 2027 | New York, NY | \$24.76 - \$32.22 | Dec 18 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100512) |
 | Mortenson | Electrical Engineering Intern – Summer 2027 | United States | Paid | Dec 18 | [Apply](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23239) |
+| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern -Electrical Engineering | Cranberry Township, PA +1 | \$25.40 to \$29.00 per hour | Dec 18 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Electrical-Engineering-PA-16066/1422604000/) |
 | [Skyworks](https://internscout.org/internships/at/skyworks/) | Analog Mixed-Signal Integrated Circuit Design Intern | Hillsboro, OR |  | Dec 17 | [Apply](https://careers.skyworksinc.com/job/Hillsboro-Analog-Mixed-Signal-Integrated-Circuit-Design-Summer-Intern-%28May-Aug-'27%29-OR-97006/1459492700/?ats=successfactors) |
 | [Lanteris Space](https://internscout.org/internships/at/lanteris-space/) | Electrical Hardware Engineering Intern, Digital | San Jose, CA |  | Dec 17 | [Apply](https://go.vansh.nyc/24T) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering Intern - Summer 2027 | Seattle, WA | \$24.76 - \$32.22 | Dec 17 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100815) |
@@ -44,7 +45,6 @@
 | [Nucor](https://internscout.org/internships/at/nucor/) | NSMEM 2027 Electrical Summer Intern Program | Memphis, TN |  | Nov 30 | [Apply](https://jobs.nucor.com/job/Memphis-NSMEM-2027-Electrical-Summer-Intern-Program-TN-38109/1454609800/) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer Internship 2027 - Electrical Validation Engineer | Mount Vernon, WA | \$25.00/hour | Nov 30 | [Apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/) |
 | [Hershey](https://internscout.org/internships/at/hershey/) | Future Opportunities Electrical Controls Co-Op (Summer 2027) | Hershey, PA |  | Nov 29 | [Apply](https://careers.thehersheycompany.com/job/Hershey-Future-Opportunities-Electrical-Controls-Co-Op-%28Summer-2027%29-PA-17033/1436178400/) |
-| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern -Electrical Engineering | Rock Hill, SC +1 | \$25.40 to \$29.00 per hour | Nov 26 | [Apply](https://careers.westinghousenuclear.com/job/Rock-Hill-Summer-Intern-Electrical-Engineering-SC-29730/1425168400/) |
 | SambaNova Systems | Physical Design Engineer Intern | Austin, TX +1 |  | Nov 25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271338004) |
 | [SambaNova](https://internscout.org/internships/at/sambanova/) | Physical Design Engineer Intern | Austin, TX +1 |  | Nov 25 | [Apply](https://go.vansh.nyc/1JK) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Electrical Engineering Intern - Buildings (Summer 2027) | Lynnwood, WA |  | Nov 25 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009013) |

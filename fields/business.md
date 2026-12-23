@@ -1,9 +1,10 @@
 # Business: Summer 2027 Internships
 
-23 open Summer 2027 business roles, newest first (all 23). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 41 business internships on InternScout](https://internscout.org/internships/business/)
+24 open Summer 2027 business roles, newest first (all 24). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 44 business internships on InternScout](https://internscout.org/internships/business/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Acushnet Holdings | Summer 2027 Business Planning and Strategic Initiatives MBA Internship \| Titleist | Fairhaven, Massachusetts, United States of America | \$40/hr | Dec 23 | [Apply](https://acushnetgolf.wd12.myworkdayjobs.com/ACU/job/Fairhaven-Massachusetts-United-States-of-America/Business-Planning-and-Strategic-Initiatives-MBA-Internship_Req102314-1) |
 | Takeda | Business Excellence Intern | Round Lake, IL |  | Dec 21 | [Apply](https://go.vansh.nyc/27u) |
 | [General Dynamics Information Technology](https://internscout.org/internships/at/general-dynamics-information-technology/) | GDIT Summer Internship Program – Summer 2027 Business Analysis Associate Internship | Falls Church, VA |  | Dec 16 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Business-Analysis-Associate-Internship_RQ233970) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 Summer College Intern - Business | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-BUSINESS-Miss/1430057000/) |
