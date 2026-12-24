@@ -1,9 +1,10 @@
 # Aerospace Engineering: Summer 2027 Internships
 
-20 open Summer 2027 aerospace engineering roles, newest first (all 20). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 30 aerospace engineering internships on InternScout](https://internscout.org/internships/aerospace-engineering/)
+21 open Summer 2027 aerospace engineering roles, newest first (all 21). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 31 aerospace engineering internships on InternScout](https://internscout.org/internships/aerospace-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Business Development (Aerospace & Defense) Intern | Washington, District of Columbia, United States | Paid | Dec 21 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5510181008) |
 | Echodyne | Radar Verification & Flight Test Intern | Kirkland, WA |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | 2027 Summer Intern - X-BAT Engineering Avionics - 5923 | Dallas, TX, US +2 |  | Nov 25 | [Apply](https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application) |
 | [Koch Industries](https://internscout.org/internships/at/koch-industries/) | Product Management Intern - Aerospace & Defense Solutions | Georgetown, TX |  | Nov 13 | [Apply](https://koch.avature.net/en_US/careers/JobDetail/197821) |

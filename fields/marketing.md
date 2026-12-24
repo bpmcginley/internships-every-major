@@ -1,6 +1,6 @@
 # Marketing: Summer 2027 Internships
 
-104 open Summer 2027 marketing roles, newest first (all 104). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 260 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+104 open Summer 2027 marketing roles, newest first (all 104). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 259 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -14,7 +14,6 @@
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Brand Marketing Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/59215C2B9F/apply) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Influencer Marketing Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/7B3A6F4391/apply) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Technical Marketing Engineer Intern - Physical AI | Santa Clara, CA |  | Dec 22 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675) |
-| [Hormel Foods](https://internscout.org/internships/at/hormel-foods/) | Foodservice Marketing Intern - Summer 2027 - Campus Recruiting | Austin, MN | \$24.50 | Dec 21 | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35268) |
 | Antares Nuclear | Communications Intern - Summer 2027 | DC |  | Dec 18 | [Apply](https://jobs.ashbyhq.com/Antares/7f0f42b2-22f7-40aa-83ed-98a3a50216da/application) |
 | [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Marketing and Communications | Los Angeles CA +1 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/57190e57-9c97-42bc-8787-08e872fb95dd/application) |
 | Learfield Amplify | Marketing Data & Analyst Intern | Irvine, CA |  | Dec 18 | [Apply](https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1) |
@@ -27,6 +26,7 @@
 | Red Bull | Data Analytics & CRM Intern | Harrison, NJ |  | Dec 16 | [Apply](https://go.vansh.nyc/230) |
 | Red Bull | Data Analytics & CRM Intern - Data Analytics & CRM | Harrison, NJ |  | Dec 16 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167524309) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Technical Marketing Engineer Intern | United States |  | Dec 16 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938) |
+| [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Corporate Communications Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290192004) |
 | [Celestica](https://internscout.org/internships/at/celestica/) | AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence | Ontario, Canada |  | Dec 15 | [Apply](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors) |
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Casino Marketing Analytics & AI Automation Intern | Seattle, WA +3 |  | Dec 15 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624) |
 | [Staples](https://internscout.org/internships/at/staples/) | Marketing Technology Software Engineer Intern | Framingham, MA |  | Dec 14 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77119) |
@@ -36,6 +36,7 @@
 | [Epiroc](https://internscout.org/internships/at/epiroc/) | Intern - Product Application & Marketing Engineer (Summer 2027) | Garland, TX |  | Dec 12 | [Apply](https://www.careerprofile.epiroc.com/job/Garland-Intern-Product-Application-&-Marketing-Engineer-%28Summer-2027%29-TX-75040/1457345533/) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern - Communications | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-COMMUNICATIONS-Miss/1430056000/) |
 | [Lunar Outpost](https://internscout.org/internships/at/lunar-outpost/) | Marketing Intern - Summer 2027 | Golden, Colorado |  | Dec 10 | [Apply](https://lunaroutpost.bamboohr.com/careers/421) |
+| [Lansing Board of Water & Light](https://internscout.org/internships/at/lansing-board-of-water-light/) | Intern, Public Relations & Mktg. | Lansing, MI | \$23.00 - \$23.00 | Dec 9 | [Apply](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--Photographer_JR100494) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Product & Market Intelligence Intern | Renton, WA |  | Dec 8 | [Apply](https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors) |
 | [Investment Company Institute](https://internscout.org/internships/at/investment-company-institute/) | Strategic Communications Intern Summer 2027 | Washington, DC |  | Dec 8 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&ccId=19000101_000001&jobId=560677&lang=en_US) |
 | Iridium Communications | Product Management (Sales & Marketing) Intern | McLean, VA |  | Dec 7 | [Apply](https://go.vansh.nyc/1Uh) |
@@ -93,7 +94,6 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - Brand Ads | San Jose, CA |  | Aug 4 | [Apply](https://lifeattiktok.com/search/7668654528822954245) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Backend Software Engineer Intern - Innovative Growth | San Jose, CA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7667934860750063925) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Creative Intelligence and Brand Innovation | San Jose, CA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7668642761473902901) |
-| McKesson | Digital Marketing Intern - Summer 2027 | USA, TX |  | Dec 24 | [Apply](https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-TX-The-Woodlands/Digital-Marketing-Intern---Summer-2027_JR0153094-1) |
 | [Whitney Museum of American Art](https://internscout.org/internships/at/whitney-museum-of-american-art/) | \[Summer 2027\] Digital Content Internship | New York, NY | \$6500 | Dec 24 | [Apply](https://jobs.whitney.org/apply/wOagFGZMvo/Summer-2027-Digital-Content-Internship?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Whitney Museum of American Art](https://internscout.org/internships/at/whitney-museum-of-american-art/) | \[Summer 2027\] Event Marketing Internship | New York, NY | \$6,500 | Dec 24 | [Apply](https://jobs.whitney.org/apply/N2p8HeiEQY/Summer-2027-Event-Marketing-Internship?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [State of Nebraska](https://internscout.org/internships/at/state-of-nebraska/) | Marketing Internship (Summer 2027) | Lincoln, NE | \$15.000 | Dec 21 | [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Marketing-Internship--Summer-2027-_JR2026-00030323) |

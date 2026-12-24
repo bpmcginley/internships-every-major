@@ -1,6 +1,6 @@
 # Human Resources: Summer 2027 Internships
 
-34 open Summer 2027 human resources roles, newest first (all 34). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 104 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
+33 open Summer 2027 human resources roles, newest first (all 33). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 103 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -8,7 +8,6 @@
 | [KIPP DC](https://internscout.org/internships/at/kipp-dc/) | Human Resources Intern (Summer 2027) | Washington, DC | \$18.00 | Dec 23 | [Apply](https://kippdc.applytojob.com/apply/i3oe1yefkD/Human-Resources-Intern-Summer-2027) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | Talent & HR Intern | Rock Hill, SC |  | Dec 22 | [Apply](https://jobs.nucor.com/job/Rock-Hill-Talent-&-HR-Intern-SC-29730/1453146400/) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Human Resources Internship - Summer 2027 | LaPorte, IN |  | Dec 21 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121289) |
-| [Hormel Foods](https://internscout.org/internships/at/hormel-foods/) | Foodservice Marketing Intern - Summer 2027 - Campus Recruiting | Austin, MN | \$24.50 | Dec 21 | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35268) |
 | [Menasha Corporation](https://internscout.org/internships/at/menasha-corporation/) | Talent Acquisition Intern | Neenah, Wisconsin |  | Dec 18 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Talent-Acquisition-Intern_R17314) |
 | [Corsair](https://internscout.org/internships/at/corsair/) | HR Analytics Intern | Milpitas, CA |  | Dec 18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) |
 | Federal Energy Regulatory Commission | Student Trainee (Human Resources Administration) | District of Columbia, District of Columbia | \$46610 - \$60593 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897037700) |
@@ -24,18 +23,18 @@
 | The Marzetti Company | AI Solutions Intern - Human Resources | Columbus, OH |  | Nov 11 | [Apply](https://careers.marzetticompany.com/jobs/8128?icims=1&lang=en-us) |
 | [Tradeweb](https://internscout.org/internships/at/tradeweb/) | Summer 2027 Human Resources Internship | New York, NY |  | Oct 26 | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301986) |
 | [Tradeweb](https://internscout.org/internships/at/tradeweb/) | Summer 2027 Human Resources Data & Analytics Internship | New York, NY +1 |  | Oct 26 | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301987) |
-| [Coinbase](https://internscout.org/internships/at/coinbase/) | Forward Deployed Engineer Intern - HR Technology | NYC +1 |  | Oct 9 | [Apply](https://boards.greenhouse.io/embed/job_app?token=8175510) |
+| [Coinbase](https://internscout.org/internships/at/coinbase/) | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY +2 | Paid | Oct 9 | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Human Resources Intern \| Summer 2027 | Norwell, MA | \$20/hour | Oct 5 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166904) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Human Resources Intern IS \| Summer 2027 | Deer Park, TX |  | Oct 5 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166743) |
 | Domino Data Lab | Software Engineer Intern, Campus Recruiting | New York, NY |  | Sep 23 | [Apply](https://go.vansh.nyc/1q4) |
-| [Hormel Foods](https://internscout.org/internships/at/hormel-foods/) | Ecommerce Intern - Summer 2027 - Campus Recruiting | Austin, MN | \$24.50 | Sep 9 | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35361) |
+| Domino Data Lab | Software Engineer, Intern - Campus Recruiting 2027 | New York City, New York +1 |  | Sep 9 | [Apply](https://job-boards.greenhouse.io/dominodatalab/jobs/7992560) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | Future HR Leaders - Summer 2027 Internship (US Person Required) | United States |  | Sep 8 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120544) |
-| [Hormel Foods](https://internscout.org/internships/at/hormel-foods/) | Maintenance Engineering Intern - Summer 2027 - Campus Recruiting (Multiple Locations) | Austin, MN +9 |  | Sep 4 | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35729) |
+| Hormel Foods | Maintenance Engineering Intern - Summer 2027 - Campus Recruiting (Multiple Locations) | Austin, MN +9 |  | Sep 4 | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35729) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | 2027 Summer Intern - Human Resources | Detroit, MI |  | Sep 1 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14626) |
-| [Hormel Foods](https://internscout.org/internships/at/hormel-foods/) | Retail Sales Intern - Summer 2027 (Multiple Locations) - Campus Recruiting | Austin, MN +2 | \$24.50 | Sep 1 | [Apply](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35338) |
 | [iA](https://internscout.org/internships/at/ia/) | Human Resources Intern | Johnson City, NY | \$18.00 to \$26.00 per hour | Aug 28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&ccId=19000101_000001&jobId=578204&lang=en_US) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Future HR Leaders - Summer 2027 Intern | United States |  | Aug 27 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/152206) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Intelligent Sensing Intern - Global Frontier Tech Recruitment Program | San Jose, CA |  | Jun 4 | [Apply](https://jobs.bytedance.com/en/position/7629210458173556997/detail) |
+| [Lansing Board of Water & Light](https://internscout.org/internships/at/lansing-board-of-water-light/) | Intern, Human Resources | Lansing, MI | \$23.00 - \$23.00 | Dec 24 | [Apply](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--Human-Resources_JR100470) |
 | [Siemens](https://internscout.org/internships/at/siemens/) | Strategic Student Program: Learning & Development Internship (Summer 2027, GSCS) | Maryland Heights, MO | Paid | Dec 24 | [Apply](https://jobs.sw.siemens.com/maryland-heights-mo/strategic-student-program-learning-development-internship-summer-2027-gscs/229EC5436F7F4CD28DFAE91CD2B46404/job/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [AAR](https://internscout.org/internships/at/aar/) | Human Resources Intern | Chicago, Illinois | \$22/hr | Dec 3 | [Apply](https://aarcorp.taleo.net/careersection/aar_mobile/jobdetail.ftl?job=19075) |
 

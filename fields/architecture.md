@@ -1,6 +1,6 @@
 # Architecture: Summer 2027 Internships
 
-40 open Summer 2027 architecture roles, newest first (all 40). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 84 architecture internships on InternScout](https://internscout.org/internships/architecture/)
+41 open Summer 2027 architecture roles, newest first (all 41). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 85 architecture internships on InternScout](https://internscout.org/internships/architecture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -28,6 +28,7 @@
 | [Hewlett Packard Enterprise](https://internscout.org/internships/at/hewlett-packard-enterprise/) | Research Associate Intern, Systems Architecture Lab | Milpitas, CA |  | Nov 12 | [Apply](https://go.vansh.nyc/1w1) |
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Chip Architecture Intern | Boston, MA +1 |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5468924008) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Recommendation Architecture AI/ML Infrastructure Engineer Intern, Data-Arch-TikTok Live | San Jose, CA |  | Nov 1 | [Apply](https://go.vansh.nyc/18h) |
+| [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Learning Architecture and Design Intern | Torrance, California, United States |  | Oct 29 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393542008) |
 | [Highmark Health](https://internscout.org/internships/at/highmark-health/) | Enterprise Architecture Software Engineer & Architect Intern | Pittsburgh, PA |  | Oct 26 | [Apply](https://go.vansh.nyc/SS) |
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Edge AI and Display Hardware Architecture Intern | Markham, ON, Canada |  | Oct 21 | [Apply](https://go.vansh.nyc/dY) |
 | [Adobe](https://internscout.org/internships/at/adobe/) | AI & Architecture Intern | San Jose, CA |  | Oct 19 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998) |

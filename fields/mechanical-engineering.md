@@ -1,6 +1,6 @@
 # Mechanical Engineering: Summer 2027 Internships
 
-124 open Summer 2027 mechanical engineering roles, newest first (all 124). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 282 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
+124 open Summer 2027 mechanical engineering roles, newest first (all 124). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 284 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

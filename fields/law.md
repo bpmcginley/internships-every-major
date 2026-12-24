@@ -1,6 +1,6 @@
 # Law and Legal: Summer 2027 Internships
 
-74 open Summer 2027 law and legal roles, newest first (all 74). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 117 law and legal internships on InternScout](https://internscout.org/internships/law/)
+76 open Summer 2027 law and legal roles, newest first (all 76). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 120 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -39,6 +39,7 @@
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Regulatory Data Analyst Co-op Intern | Chicago, IL |  | Nov 30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860) |
 | Superhuman | Commercial Legal Intern (New York) | Hub - New York +2 | \$38.00 | Nov 25 | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/27e71e6d-71a3-439d-8c1a-d918f6fb4917/application) |
 | Superhuman | Product Legal Intern (San Francisco) | Hub - San Francisco, NY +2 | \$38.00 | Nov 25 | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/67f2ea53-e05d-4924-81b7-96c928d29c45/application) |
+| [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Legal Intern | Torrance, California, United States |  | Nov 24 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5376576008) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Compliance Specialist Intern - Summer 2027 | La Porte, TX | Paid | Nov 24 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166661) |
 | [Duetti](https://internscout.org/internships/at/duetti/) | 2027 Summer Internship - Legal | New York, NY | Paid | Nov 13 | [Apply](https://jobs.lever.co/duetti/473392d1-a6ea-4b4a-a72a-65d6f36f2e26/apply) |
 | [Reliable Robotics](https://internscout.org/internships/at/reliable-robotics/) | Flight Control Law Intern (Summer 2027) | Mountain View, CA +1 |  | Nov 13 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/5f247482-543f-4b65-8b22-7b4f3a31776c/application) |
@@ -70,6 +71,7 @@
 | Democratic National Committee | Summer 2027 DNC Civic Engagement and Voter Protection Legal Internship | Washington, DC | \$3,700 | Sep 28 | [Apply](https://ats.rippling.com/democratic-national-committee/jobs/152213e1-54d9-4b2c-9511-96eb02f38241) |
 | Democratic National Committee | Summer 2027 DNC Legal Internship | Washington, DC | \$3,700 | Sep 28 | [Apply](https://ats.rippling.com/democratic-national-committee/jobs/05aee341-a46e-4a53-8bb0-ee4a45187219) |
 | Road Commission for Oakland County | Legal Internship | Beverly Hills, Michigan |  | Sep 25 | [Apply](https://rcoc.bamboohr.com/careers/317) |
+| [Coinbase](https://internscout.org/internships/at/coinbase/) | Policy Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556) |
 | State of Missouri | Law Student Legal Intern - Missouri State Public Defender System Summer 2027 | Missouri |  | Dec 24 | [Apply](https://www.indeed.com/viewjob?jk=28bd8dad2226fd6e&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | Ministry of the Attorney General | 2027 Summer Law Student (1L) - Various positions (1) | Ontario | \$30.35 - \$30.35 Per hour | Dec 19 | [Apply](https://www.careerbeacon.com/en/job-4/4190047/ministry-of-the-attorney-general/2027-summer-law-student-1l-various-positions-1/canada-on?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | Ministry of the Attorney General | Aboriginal Law Summer Student Program (MAG) 2027 - (1L, 2L, graduate and NCA students) - Various positions (1) | Ontario | \$30.35 - \$30.35 Per hour | Dec 18 | [Apply](https://www.careerbeacon.com/en/job-4/4183574/ministry-of-the-attorney-general/aboriginal-law-summer-student-program-mag-2027-1l-2l-graduate-and-nca-students-various-positions-1/canada-on?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |

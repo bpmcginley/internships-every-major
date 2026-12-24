@@ -1,10 +1,11 @@
 # Design: Summer 2027 Internships
 
-26 open Summer 2027 design roles, newest first (all 26). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 67 design internships on InternScout](https://internscout.org/internships/design/)
+27 open Summer 2027 design roles, newest first (all 27). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 70 design internships on InternScout](https://internscout.org/internships/design/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Graphic Design Internship to Founder & CEO | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/2C513D160E/apply) |
+| CYLNDR Studios | CYLNDR Studios Internship - Jr. Designer | Durham, NC +1 |  | Dec 22 | [Apply](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510099) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Software Engineer Intern - Vehicle UI Development | Palo Alto, CA |  | Dec 18 | [Apply](https://www.tesla.com/careers/search/job/283995) |
 | Forward Networks | UI Engineer Intern | Santa Clara, CA |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | Industrial Design Intern | Everett, WA |  | Dec 15 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11496) |

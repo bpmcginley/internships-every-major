@@ -1,6 +1,6 @@
 # Operations: Summer 2027 Internships
 
-151 open Summer 2027 operations roles, newest first (all 151). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 326 operations internships on InternScout](https://internscout.org/internships/operations/)
+156 open Summer 2027 operations roles, newest first (all 156). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 334 operations internships on InternScout](https://internscout.org/internships/operations/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -25,11 +25,14 @@
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Lodging Operations Project Manager Industrial Services Intern \| Summer 2027 | Edmonton, AB, Canada | \$20.00-\$25.00 Hour | Dec 18 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/170075) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Co-op Student, Project Management - Track & Civil - Summer 2027 - 12 Months | Thornhill, ON, Canada |  | Dec 18 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100980) |
 | Mortenson | Field/Operations Intern - Summer 2027 (Engineering, Operations, Estimating) | MN | Paid | Dec 18 | [Apply](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23240) |
+| [Salesforce](https://internscout.org/internships/at/salesforce/) | Finance Intern - Finance Operations Associate | Indianapolis, IN +1 |  | Dec 16 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) |
 | CareSource | AI Healthcare Operations Intern | Remote |  | Dec 16 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
-| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Finance Operations Associate | Indiana - Indianapolis +3 |  | Dec 16 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Technical Systems Analyst Co-op - Technology & Operations | Toronto, ON, Canada |  | Dec 16 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3) |
+| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Finance Operations Associate | Indiana - Indianapolis +3 |  | Dec 16 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Intern, Engineering Project Management - Summer 2027 - 4 Months | Toronto, ON, Canada |  | Dec 16 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99809) |
-| Corcept Therapeutics | Data Science & Engineering Intern - Market Planning & Operations | Redwood City, CA |  | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) |
+| [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Operations Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6292418004) |
+| [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Trial Safety Operations Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290456004) |
+| [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Data Science & Engineering Intern (Market Planning & Operations) | Redwood City, California, United States +1 |  | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) |
 | Major League Baseball | 2027 Intern, Baseball Operations (Development & Analysis) | Cleveland, Ohio, United States +1 | \$24/hour | Dec 15 | [Apply](https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Procurement Analyst Intern | Toronto, ON, Canada |  | Dec 15 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1) |
 | Smartsheet | Revenue Operations Analytics Intern | Bellevue, WA |  | Dec 14 | [Apply](https://go.vansh.nyc/22w) |
@@ -128,10 +131,12 @@
 | AI Intern to the CEO | Data Operations Intern (Summer 2027) | Boston, Massachusetts +3 |  | Sep 16 | [Apply](https://jobs.ashbyhq.com/cyvl/f44bb1cf-7100-46f7-b3c2-6d2a566d4b0d/application) |
 | Five Rings Capital | Trading Operations Engineer Intern | NYC |  | Sep 15 | [Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5420708008) |
 | [Lunar Outpost](https://internscout.org/internships/at/lunar-outpost/) | Project Management Intern - Summer 2027 | Golden, Colorado |  | Sep 15 | [Apply](https://lunaroutpost.bamboohr.com/careers/389) |
+| [Coinbase](https://internscout.org/internships/at/coinbase/) | Institutional Operations Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569) |
 | [Hermeus](https://internscout.org/internships/at/hermeus/) | Flight Operations & Airworthiness Engineering Intern - Summer/Fall 2027 | Atlanta, GA |  | Sep 8 | [Apply](https://jobs.lever.co/hermeus/944918b0-17ca-46ec-9413-5acd7086addf/apply) |
 | [Royal Electric Company](https://internscout.org/internships/at/royal-electric-company/) | Project Management Internship - Summer 2027 | Dallas, Texas +4 | Paid | Sep 8 | [Apply](https://apply.workable.com/j/A3114AA5B9/apply) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | 2027 Summer Intern - Procurement | Detroit, MI |  | Sep 8 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14726) |
 | Bound | Quality Assurance Intern (Summer 2027) | Ames, IA |  | Sep 4 | [Apply](https://ats.rippling.com/bound/jobs/f34367a8-2849-412e-a691-2d608df0f651) |
+| [Compeer Financial](https://internscout.org/internships/at/compeer-financial/) | Intern Appraisal Operations | WI-Janesville +3 | Paid | Aug 31 | [Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5409802008) |
 | [iA](https://internscout.org/internships/at/ia/) | Supply Chain Operations Intern | Johnson City, NY | \$18.00 to \$26.00 per hour | Aug 28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&ccId=19000101_000001&jobId=578207&lang=en_US) |
 | Rheem | Operations Intern - Summer 2027 | Dayton, OH | Paid | Aug 24 | [Apply](https://hdde.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4334) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Product Solutions and Operations Intern - Commerce Ads | San Jose, CA |  | Aug 14 | [Apply](https://lifeattiktok.com/search/7673340525029673221) |

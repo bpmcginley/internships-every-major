@@ -1,12 +1,11 @@
 # Environmental Science and Engineering: Summer 2027 Internships
 
-60 open Summer 2027 environmental science and engineering roles, newest first (all 60). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 131 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+59 open Summer 2027 environmental science and engineering roles, newest first (all 59). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 129 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | INTERA | Environmental Science Intern - Data Management & Technology | Richland, WA |  | Dec 23 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187) |
 | [Eaton](https://internscout.org/internships/at/eaton/) | EHS Summer 2027 Intern | Asheville, NC |  | Dec 21 | [Apply](https://eaton.eightfold.ai/careers/job/687240739496) |
-| [Stantec](https://internscout.org/internships/at/stantec/) | Environmental Services Student/Intern - Summer 2027 | Regina, SK, Canada +1 |  | Dec 21 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009186) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Environmental Engineering Co-op Student - Summer 2027 | AB, Canada |  | Dec 20 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100111) |
 | [Corning](https://internscout.org/internships/at/corning/) | Environment, Health, and Safety Intern - Summer 2027 | Hickory, NC | \$1,635.00 - \$3,185.00 | Dec 19 | [Apply](https://corningjobs.corning.com/job/Hickory-Environment%2C-Health%2C-and-Safety-Intern-Summer-2027-NC-28601/1452784500/) |
 | [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Innovation, Sustainability, and Social Impact | Los Angeles CA +2 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5/application) |
