@@ -1,11 +1,12 @@
 # Physics: Summer 2027 Internships
 
-29 open Summer 2027 physics roles, newest first (all 29). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 82 physics internships on InternScout](https://internscout.org/internships/physics/)
+29 open Summer 2027 physics roles, newest first (all 29). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 80 physics internships on InternScout](https://internscout.org/internships/physics/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Overview Energy](https://internscout.org/internships/at/overview-energy/) | Optics Intern | Ashburn HQ, VA +1 | Paid | Dec 23 | [Apply](https://jobs.ashbyhq.com/overviewenergy/9f956f52-1058-4bd9-ba03-7fabcac1016f/application) |
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Device Physics Intern | Bloomington, MN |  | Dec 22 | [Apply](https://seagatecareers.com/job/Bloomington-Device-Physics-Summer-Intern-%28PhD%29-MN/1442391800/?ats=successfactors) |
+| MACOM | Linear Photonics Software Engineering Intern | Hamilton Township, NJ |  | Dec 21 | [Apply](https://go.vansh.nyc/28r) |
 | [General Motors](https://internscout.org/internships/at/general-motors/) | Summer Intern - Research and Development, Display Optical Simulation | Warren, MI |  | Dec 21 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740) |
 | [Hewlett Packard Enterprise](https://internscout.org/internships/at/hewlett-packard-enterprise/) | Quantum Computing Research Associate Intern | Milpitas, CA |  | Dec 16 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Quantum-Computing-Research-Associate-Intern_1218730) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Applied Physics ML Research Intern - Summer 2027 | Canada +2 |  | Dec 15 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239) |
@@ -21,7 +22,6 @@
 | [Hewlett Packard Enterprise](https://internscout.org/internships/at/hewlett-packard-enterprise/) | Product Line Manager Intern, Photonics & Optical Networking | Westford, MA |  | Nov 19 | [Apply](https://go.vansh.nyc/25S) |
 | [ASML](https://internscout.org/internships/at/asml/) | Optical Engineering Intern - Non Product Metrology | San Diego, CA |  | Nov 17 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Optical-Engineering--Non-Product-Metrology_J-00355369) |
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Optical Packaging Integration Intern | Mountain View, CA |  | Nov 16 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5478834008) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Photonics Layout Intern | Boston, MA |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479611008) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Optical Payload Engineer Intern | Costa Mesa, California, United States | Paid | Nov 10 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5291546007?gh_jid=5291546007) |
 | [Booz Allen Hamilton](https://internscout.org/internships/at/booz-allen/) | Quantum Computing Research Intern | Washington, DC |  | Nov 10 | [Apply](https://go.vansh.nyc/1qt) |
 | Metalenz | Optical Metrology Intern Summer 2027 | Boston, MA +1 | \$5,500 - \$8,500 per month | Nov 5 | [Apply](https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4/application) |

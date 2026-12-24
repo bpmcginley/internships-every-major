@@ -1,16 +1,17 @@
 # Quantitative Finance: Summer 2027 Internships
 
-90 open Summer 2027 quantitative finance roles, newest first (all 90). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 122 quantitative finance internships on InternScout](https://internscout.org/internships/quantitative-finance/)
+91 open Summer 2027 quantitative finance roles, newest first (all 91). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 121 quantitative finance internships on InternScout](https://internscout.org/internships/quantitative-finance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Engelhart | Quantitative Research Intern | Houston, TX |  | Dec 23 | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8267059) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Quantitative Risk Intern - Group Risk Management | Toronto, ON, Canada |  | Dec 21 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) |
 | Schonfeld | Quantitative Research Intern | Greenwich, CT |  | Dec 17 | [Apply](https://go.vansh.nyc/23X) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Capital Markets Intern - Quantitative Technology Services, Software Developer | Bedford, NS, Canada |  | Dec 16 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Quantitative Technology Services Co-op - Software Developer | Montreal, QC, Canada |  | Dec 14 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Summer-Capital-Markets-QTS--Software-Developer--Montreal---4-Months_R-0000195042) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Quantitative Technology Services Co-op - Capital Markets | Toronto, ON, Canada |  | Dec 14 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1) |
 | [Mackenzie Investments](https://internscout.org/internships/at/mackenzie-investments/) | Quantitative Developer Intern - Investment Management - Fixed Income Platform Engineering | Ontario, Canada +1 |  | Dec 10 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6754/job?mobile=true&needsRedirect=false) |
-| [Kroll Bond Rating Agency](https://internscout.org/internships/at/kroll-bond-rating-agency/) | Quantitative Modeling Intern | NYC |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002) |
+| Kroll Bond Rating Agency | Quantitative Modeling Intern | NYC |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002) |
 | [JPMorgan Chase](https://internscout.org/internships/at/jpmorgan-chase/) | 2027 Quantitative Research – Markets – Summer Internship - Analyst – United States | New York, NY +1 |  | Dec 7 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774038) |
 | Teza Technologies | Teza 2027 "Quantitative Research" Internship | Yerevan, TX +3 |  | Dec 4 | [Apply](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | AI and Quant Devtech Engineering Intern | Canada +2 |  | Nov 25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517) |

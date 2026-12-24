@@ -1,9 +1,10 @@
 # Health: Summer 2027 Internships
 
-24 open Summer 2027 health roles, newest first (all 24). **Updated December 23, 2026.** [Back to every major](../README.md) · [See all 81 health internships on InternScout](https://internscout.org/internships/health/)
+24 open Summer 2027 health roles, newest first (all 24). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 74 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Neurocrine Biosciences | Clinical Solutions Data Engineering Intern | San Diego, CA |  | Dec 23 | [Apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597) |
 | CareSource | AI Healthcare Operations Intern | Remote |  | Dec 16 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
 | [AbbVie](https://internscout.org/internships/at/abbvie/) | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL |  | Dec 15 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017463056) |
 | [Lilly USA](https://internscout.org/internships/at/lilly-usa/) | AI PhD Foundation Model for Clinical Imaging Intern | Indianapolis, IN |  | Dec 4 | [Apply](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/AI-PhD-Foundation-Model-for-Clinical-Imaging-Internship_R-110849) |
@@ -15,7 +16,6 @@
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Nebraska Health Plan) – Summer 2027 (Undergraduate) | NE |  | Nov 4 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040148) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Services Internship (Nebraska Health Plan) – Summer 2027 (Undergraduate) | NE |  | Nov 3 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040150) |
 | [Tevora](https://internscout.org/internships/at/tevora/) | Cybersecurity Internship Summer 2027 - Healthcare | Irvine, CA +1 |  | Oct 31 | [Apply](https://jobs.lever.co/tevora/a18eeda5-4b39-4e8f-b3b3-e4d80e3601b0/apply) |
-| [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Epidemiology / Biostatistics Intern | Detroit, MI |  | Oct 6 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14949) |
 | Moderna | Biometrics Intern | Cambridge, MA |  | Sep 29 | [Apply](https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/Intern--Biometrics_R19865) |
 | [Medpace](https://internscout.org/internships/at/medpace/) | Clinical Informatics Intern | Cincinnati, OH |  | Sep 8 | [Apply](https://careers.medpace.com/jobs/12988?icims=1) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Trial Strategy & Delivery (Remote) | Boston, MA |  | Dec 23 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Trial-Strategy---Delivery--Remote-_REQ-31430) |
