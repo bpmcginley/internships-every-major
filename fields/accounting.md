@@ -1,11 +1,13 @@
 # Accounting: Summer 2027 Internships
 
-37 open Summer 2027 accounting roles, newest first (all 37). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 112 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+38 open Summer 2027 accounting roles, newest first (all 38). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 113 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Finance and Accounting | Baltimore, MD |  | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Finance-and-Accounting-MD-21230/1434330100/) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Accounting Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/FEE0E64EE9/apply) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA +1 |  | Dec 21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
+| Digital Control | Accounting Intern | Kent, Washington | \$24 per hour | Dec 19 | [Apply](https://apply.workable.com/j/0E21848D61/apply) |
 | [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Tax | Los Angeles CA +1 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/8fb679ab-ff07-4260-828f-8ffdcdbfb39f/application) |
 | PricewaterhouseCoopers (PwC) | Tax Technology Enabled Delivery Co-op - Non-Cpa | Toronto, ON, Canada |  | Dec 15 | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) |
 | [Illinois Housing Development Authority](https://internscout.org/internships/at/illinois-housing-development-authority/) | Internal Audit Intern | Chicago, IL | \$18.00–\$20.00 per hour | Dec 4 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&ccId=19000101_000001&jobId=526653&lang=en_US) |
@@ -14,7 +16,6 @@
 | [Airbnb](https://internscout.org/internships/at/airbnb/) | Legal Intern, Tax | United States | \$48.00 per hour | Dec 1 | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Data Science Analyst Co-op Intern - Audit AI & Analytics | Toronto, ON, Canada +1 |  | Nov 30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Accounting AI Solution Engineer Intern | Canada +2 |  | Nov 25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1) |
-| [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Finance and Accounting | Baltimore, MD |  | Nov 25 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Finance-and-Accounting-MD-21230/1434330100/) |
 | Burns Engineering | Accounting & Finance Intern - Summer 2027 | Philadelphia, PA |  | Nov 17 | [Apply](https://www.burns-group.com/careers/current-openings/?gh_jid=4510491009) |
 | Federal Home Loan Bank of Dallas | Accounting Tech Solutions Intern | Irving, TX |  | Oct 26 | [Apply](https://fhlb.wd1.myworkdayjobs.com/FHLB_Careers/job/Irving-TX/Accounting-Tech-Solutions-Intern_REQ-444) |
 | [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Audit Analytics Intern | Atlanta, GA |  | Oct 23 | [Apply](https://ice.jibeapply.com/jobs/14069?icims=1) |

@@ -1,6 +1,6 @@
 # Industrial Engineering: Summer 2027 Internships
 
-97 open Summer 2027 industrial engineering roles, newest first (all 97). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 238 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
+96 open Summer 2027 industrial engineering roles, newest first (all 96). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 235 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -10,15 +10,14 @@
 | Coherent Corp. | Supply Chain Data Management & APS Readiness Intern | Santa Clara, CA |  | Dec 22 | [Apply](https://go.vansh.nyc/27M) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Continuous Improvement Internship - Summer 2027 | LaPorte, IN |  | Dec 21 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121283) |
 | Applied Visions & Software Design Solutions | Embedded Systems Engineering Intern | Pittsburgh, PA |  | Dec 18 | [Apply](https://go.vansh.nyc/25U) |
-| [Synopsys](https://internscout.org/internships/at/synopsys/) | Simulation and Analysis Design Intern | Canonsburg, PA |  | Dec 17 | [Apply](https://synopsys.avature.net/careers/JobDetail/20126) |
 | Antares Nuclear | Systems Engineering Intern - Summer 2027 | Los Angeles +1 |  | Dec 17 | [Apply](https://jobs.ashbyhq.com/Antares/08f923d7-9989-4e4e-8e45-81dbfb95e483/application) |
-| Republic Airways | Supply Chain Intern - Summer 2027 | Carmel Headquarters, IN |  | Dec 16 | [Apply](https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Carmel-Headquarters/Supply-Chain-Intern---Summer-2027_JR-007633) |
 | [Skydio](https://internscout.org/internships/at/skydio/) | Camera Systems Engineering Intern - Summer 2027 | San Mateo, California, United States +3 | \$47/hr | Dec 15 | [Apply](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Industrial Automation and Simulation Intern - Omniverse Product Management | Canada +2 |  | Dec 15 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) |
+| Republic Airways | Supply Chain Intern - Summer 2027 | Carmel Headquarters, IN |  | Dec 15 | [Apply](https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Carmel-Headquarters/Supply-Chain-Intern---Summer-2027_JR-007633) |
 | [Epiroc](https://internscout.org/internships/at/epiroc/) | Intern - Manufacturing Engineer (Summer 2027) | Dexter, MI | \$20.00 | Dec 15 | [Apply](https://www.careerprofile.epiroc.com/job/Dexter-Intern-Manufacturing-Engineer-%28Summer-2027%29-MI-48103/1466532233/) |
 | [Xcimer Energy](https://internscout.org/internships/at/xcimer-energy/) | Summer 2027 Internship - Systems Engineering | Denver, CO |  | Dec 14 | [Apply](https://jobs.lever.co/xcimer/90cbe0ea-243b-452a-b132-5806fdcf0e84/apply) |
-| [Menasha Corporation](https://internscout.org/internships/at/menasha-corporation/) | Continuous Improvement Intern | Lakeville, Minnesota |  | Dec 11 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Lakeville-Minnesota/Continuous-Improvement-Intern_R16576) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 Summer College Intern - Supply Chain Management | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-SUPPLY-CHAIN-MANAGEMENT-Miss/1430057300/) |
+| [Menasha Corporation](https://internscout.org/internships/at/menasha-corporation/) | Continuous Improvement Intern | Lakeville, Minnesota |  | Dec 10 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Lakeville-Minnesota/Continuous-Improvement-Intern_R16576) |
 | [KLA](https://internscout.org/internships/at/kla/) | Systems Engineering Intern | Milpitas, CA |  | Dec 9 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Systems-Engineering-Intern_2643794) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Continuous Improvement Intern Summer 2027 | Rochester, NY | Paid | Dec 9 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120853) |
 | Allegiant Air | Intern, Material Supply Chain Mgmt (Repairs) - Summer 2027 | Las Vegas, NV |  | Dec 8 | [Apply](https://jobs.lever.co/allegiantair/c53a133e-b93c-4b6b-aaa7-d6622b5c84cb/apply) |

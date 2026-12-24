@@ -1,6 +1,6 @@
 # Consulting: Summer 2027 Internships
 
-60 open Summer 2027 consulting roles, newest first (all 60). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 102 consulting internships on InternScout](https://internscout.org/internships/consulting/)
+59 open Summer 2027 consulting roles, newest first (all 59). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 101 consulting internships on InternScout](https://internscout.org/internships/consulting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -36,7 +36,6 @@
 | [UL Solutions](https://internscout.org/internships/at/ul-solutions/) | 2027 Summer Intern: Business Analyst Intern RC&S | Northbrook, IL +1 | \$25.50 | Nov 11 | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11495) |
 | PPL | AI Governance & Automation Intern | Louisville, KY +2 |  | Nov 5 | [Apply](https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us) |
 | [Hunt Oil Company](https://internscout.org/internships/at/hunt-oil-company/) | IT Business Analyst Intern - Summer 2027 | Dallas, TX |  | Oct 30 | [Apply](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1100) |
-| [Amazon](https://internscout.org/internships/at/amazon/) | Associate Delivery Consultant Intern - AWS Professional Services | Arlington County, Arlington, VA +1 |  | Oct 23 | [Apply](https://amazon.jobs/en/jobs/10585774/associate-delivery-consultant-intern-aws-professional-services) |
 | [Danaher Corporation](https://internscout.org/internships/at/danaher-corporation/) | CCM Data Governance Intern | Logan, UT |  | Oct 15 | [Apply](https://go.vansh.nyc/9F) |
 | [Danaher](https://internscout.org/internships/at/danaher-corporation/) | Data Governance Intern - CCM | Logan, UT |  | Oct 15 | [Apply](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Logan-Utah-United-States/CCM-Data-Governance---Intern-Summer-2027_R1318977) |
 | [Nissan](https://internscout.org/internships/at/nissan/) | Cross Car Line Feature Strategy Intern | Franklin, TN |  | Oct 15 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Cross-Car-Line-Feature-Strategy-Intern---Summer-2027---Franklin--TN_R00214296) |

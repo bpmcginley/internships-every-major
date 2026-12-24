@@ -1,18 +1,18 @@
 # Electrical Engineering: Summer 2027 Internships
 
-133 open Summer 2027 electrical engineering roles, newest first (all 133). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 286 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
+134 open Summer 2027 electrical engineering roles, newest first (all 134). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 286 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Evolve Technology](https://internscout.org/internships/at/evolve-technology/) | Electrical Engineer Intern | Waltham, MA |  | Dec 23 | [Apply](https://apply.workable.com/evolv-technology/j/0419C27B80/apply) |
 | [Overview Energy](https://internscout.org/internships/at/overview-energy/) | Electrical Engineering Intern | Ashburn HQ, VA +2 | Paid | Dec 23 | [Apply](https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0/application) |
+| [Evolve Technology](https://internscout.org/internships/at/evolve-technology/) | Electrical Engineering Intern (Summer 27') | Waltham, Massachusetts | \$20- \$27/hr | Dec 23 | [Apply](https://apply.workable.com/j/0419C27B80/apply) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | NTP Decatur - Summer 2027 Electrical Engineer Internship | Decatur, AL |  | Dec 22 | [Apply](https://jobs.nucor.com/job/Decatur-NTP-Decatur-Summer-2027-Electrical-Engineer-Internship-AL-35601/1435727400/) |
 | [Baxter International](https://internscout.org/internships/at/baxter-international/) | R&D Intern - Electrical Engineering | Round Lake, IL |  | Dec 21 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering (Power Generation) - Summer 2027 | Oradell, NJ | \$24.76 - \$32.22 per hour | Dec 21 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101401) |
 | [Planet Labs](https://internscout.org/internships/at/planet-labs/) | Electrical Engineer Intern | SF |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering Intern - Summer 2027 | New York, NY | \$24.76 - \$32.22 | Dec 18 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100512) |
 | Mortenson | Electrical Engineering Intern – Summer 2027 | United States | Paid | Dec 18 | [Apply](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23239) |
-| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern -Electrical Engineering | Cranberry Township, PA +1 | \$25.40 to \$29.00 per hour | Dec 18 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Electrical-Engineering-PA-16066/1422604000/) |
 | [Skyworks](https://internscout.org/internships/at/skyworks/) | Analog Mixed-Signal Integrated Circuit Design Intern | Hillsboro, OR |  | Dec 17 | [Apply](https://careers.skyworksinc.com/job/Hillsboro-Analog-Mixed-Signal-Integrated-Circuit-Design-Summer-Intern-%28May-Aug-'27%29-OR-97006/1459492700/?ats=successfactors) |
 | [Lanteris Space](https://internscout.org/internships/at/lanteris-space/) | Electrical Hardware Engineering Intern, Digital | San Jose, CA |  | Dec 17 | [Apply](https://go.vansh.nyc/24T) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering Intern - Summer 2027 | Seattle, WA | \$24.76 - \$32.22 | Dec 17 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100815) |
@@ -45,6 +45,7 @@
 | [Nucor](https://internscout.org/internships/at/nucor/) | NSMEM 2027 Electrical Summer Intern Program | Memphis, TN |  | Nov 30 | [Apply](https://jobs.nucor.com/job/Memphis-NSMEM-2027-Electrical-Summer-Intern-Program-TN-38109/1454609800/) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer Internship 2027 - Electrical Validation Engineer | Mount Vernon, WA | \$25.00/hour | Nov 30 | [Apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/) |
 | [Hershey](https://internscout.org/internships/at/hershey/) | Future Opportunities Electrical Controls Co-Op (Summer 2027) | Hershey, PA |  | Nov 29 | [Apply](https://careers.thehersheycompany.com/job/Hershey-Future-Opportunities-Electrical-Controls-Co-Op-%28Summer-2027%29-PA-17033/1436178400/) |
+| [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern -Electrical Engineering | Rock Hill, SC +1 | \$25.40 to \$29.00 per hour | Nov 26 | [Apply](https://careers.westinghousenuclear.com/job/Rock-Hill-Summer-Intern-Electrical-Engineering-SC-29730/1425168400/) |
 | SambaNova Systems | Physical Design Engineer Intern | Austin, TX +1 |  | Nov 25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271338004) |
 | [SambaNova](https://internscout.org/internships/at/sambanova/) | Physical Design Engineer Intern | Austin, TX +1 |  | Nov 25 | [Apply](https://go.vansh.nyc/1JK) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Electrical Engineering Intern - Buildings (Summer 2027) | Lynnwood, WA |  | Nov 25 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009013) |
@@ -78,7 +79,7 @@
 | [Applied Materials](https://internscout.org/internships/at/applied-materials/) | Electrical Engineer Intern | Santa Clara, CA |  | Nov 2 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Summer-Electrical-Engineer-Intern--Master-s--Santa-Clara--CA-_R2629967) |
 | FormFactor | Electrical Design Automation Intern, AI & EDA Automation | Livermore, CA |  | Oct 28 | [Apply](https://go.vansh.nyc/Y8) |
 | Burns Engineering | Electrical Engineering Intern - Summer 2027 | All Burns Locations, PA |  | Oct 26 | [Apply](https://www.burns-group.com/careers/current-openings/?gh_jid=4467816009) |
-| Upscale AI | Advanced SerDes & Analog/Mixed-Signal IC Design Intern – Summer 2027 | US - Santa Clara, CA +1 | Paid | Oct 23 | [Apply](https://jobs.lever.co/upscale-ai/2bad3e47-6c00-4ec2-94b5-feb4009619c9/apply) |
+| Upscale AI | Advanced SerDes & Analog/Mixed-Signal IC Design Intern | United States |  | Oct 23 | [Apply](https://jobs.lever.co/upscale-ai/2bad3e47-6c00-4ec2-94b5-feb4009619c9/apply) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Electrical Engineer Intern - Summer 2027 | El Dorado, AR | Paid | Oct 22 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/167556) |
 | [Ambarella](https://internscout.org/internships/at/ambarella/) | Physical Design Engineer Intern | United States |  | Oct 22 | [Apply](https://go.vansh.nyc/gy) |
 | [Skydio](https://internscout.org/internships/at/skydio/) | Electrical Engineer Intern | San Mateo, California, United States +3 | \$47/hr | Oct 20 | [Apply](https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4/application) |
