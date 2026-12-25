@@ -1,6 +1,6 @@
 # Industrial Engineering: Summer 2027 Internships
 
-96 open Summer 2027 industrial engineering roles, newest first (all 96). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 229 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
+97 open Summer 2027 industrial engineering roles, newest first (all 97). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 231 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -10,13 +10,13 @@
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Continuous Improvement Internship - Summer 2027 | LaPorte, IN |  | Dec 21 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121283) |
 | Applied Visions & Software Design Solutions | Embedded Systems Engineering Intern | Pittsburgh, PA |  | Dec 18 | [Apply](https://go.vansh.nyc/25U) |
 | Antares Nuclear | Systems Engineering Intern - Summer 2027 | Los Angeles +1 |  | Dec 17 | [Apply](https://jobs.ashbyhq.com/Antares/08f923d7-9989-4e4e-8e45-81dbfb95e483/application) |
-| Republic Airways | Supply Chain Intern - Summer 2027 | Carmel Headquarters, IN |  | Dec 16 | [Apply](https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Carmel-Headquarters/Supply-Chain-Intern---Summer-2027_JR-007633) |
 | [Skydio](https://internscout.org/internships/at/skydio/) | Camera Systems Engineering Intern - Summer 2027 | San Mateo, California, United States +3 | \$47/hr | Dec 15 | [Apply](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Industrial Automation and Simulation Intern - Omniverse Product Management | Canada +2 |  | Dec 15 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) |
+| Republic Airways | Supply Chain Intern - Summer 2027 | Carmel Headquarters, IN |  | Dec 15 | [Apply](https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Carmel-Headquarters/Supply-Chain-Intern---Summer-2027_JR-007633) |
 | [Epiroc](https://internscout.org/internships/at/epiroc/) | Intern - Manufacturing Engineer (Summer 2027) | Dexter, MI | \$20.00 | Dec 15 | [Apply](https://www.careerprofile.epiroc.com/job/Dexter-Intern-Manufacturing-Engineer-%28Summer-2027%29-MI-48103/1466532233/) |
 | [Xcimer Energy](https://internscout.org/internships/at/xcimer-energy/) | Summer 2027 Internship - Systems Engineering | Denver, CO |  | Dec 14 | [Apply](https://jobs.lever.co/xcimer/90cbe0ea-243b-452a-b132-5806fdcf0e84/apply) |
-| [Menasha Corporation](https://internscout.org/internships/at/menasha-corporation/) | Continuous Improvement Intern | Lakeville, Minnesota |  | Dec 11 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Lakeville-Minnesota/Continuous-Improvement-Intern_R16576) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 Summer College Intern - Supply Chain Management | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-SUPPLY-CHAIN-MANAGEMENT-Miss/1430057300/) |
+| [Menasha Corporation](https://internscout.org/internships/at/menasha-corporation/) | Continuous Improvement Intern | Lakeville, Minnesota |  | Dec 10 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Lakeville-Minnesota/Continuous-Improvement-Intern_R16576) |
 | [KLA](https://internscout.org/internships/at/kla/) | Systems Engineering Intern | Milpitas, CA |  | Dec 9 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Systems-Engineering-Intern_2643794) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Continuous Improvement Intern Summer 2027 | Rochester, NY | Paid | Dec 9 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120853) |
 | Allegiant Air | Intern, Material Supply Chain Mgmt (Repairs) - Summer 2027 | Las Vegas, NV |  | Dec 8 | [Apply](https://jobs.lever.co/allegiantair/c53a133e-b93c-4b6b-aaa7-d6622b5c84cb/apply) |
@@ -93,6 +93,7 @@
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Supply Chain – Summer 2027 Intern | United States |  | Aug 25 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155585) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - PhD | Seattle, WA |  | Aug 20 | [Apply](https://lifeattiktok.com/search/7675845333947812149) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Manufacturing Engineer Intern | Atlanta, Georgia, United States +7 | Paid | Jun 11 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007) |
+| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Supply Chain (Summer 2027) | Buffalo Grove, IL |  | Dec 25 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Buffalo-Grove-IL/Intern---Supply-Chain--Summer-2027-_R041055) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Advanced Manufacturing Engineer Intern | Kirkland, WA |  | Dec 14 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Advanced-Manufacturing-Engineer-Intern-WA-98033/1449527033/) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Continuous Improvement | New York, New York | \$18.07 to \$30.31 | Dec 10 | [Apply](https://jobs.jobvite.com/panynj/job/oz5cBfwb/apply) |
 | [Zekelman Industries](https://internscout.org/internships/at/zekelman-industries/) | Intern, Logistics | Austin, TX +1 | Paid | Dec 5 | [Apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Austin-TX/Intern--Logistics_JR002768) |

@@ -1,6 +1,6 @@
 # Human Resources: Summer 2027 Internships
 
-33 open Summer 2027 human resources roles, newest first (all 33). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 93 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
+33 open Summer 2027 human resources roles, newest first (all 33). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 95 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -8,7 +8,7 @@
 | [KIPP DC](https://internscout.org/internships/at/kipp-dc/) | Human Resources Intern (Summer 2027) | Washington, DC | \$18.00 | Dec 23 | [Apply](https://kippdc.applytojob.com/apply/i3oe1yefkD/Human-Resources-Intern-Summer-2027) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | Talent & HR Intern | Rock Hill, SC |  | Dec 22 | [Apply](https://jobs.nucor.com/job/Rock-Hill-Talent-&-HR-Intern-SC-29730/1453146400/) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Human Resources Internship - Summer 2027 | LaPorte, IN |  | Dec 21 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121289) |
-| [Menasha Corporation](https://internscout.org/internships/at/menasha-corporation/) | Talent Acquisition Intern | Neenah, Wisconsin |  | Dec 19 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Talent-Acquisition-Intern_R17314) |
+| [Menasha Corporation](https://internscout.org/internships/at/menasha-corporation/) | Talent Acquisition Intern | Neenah, Wisconsin |  | Dec 18 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Talent-Acquisition-Intern_R17314) |
 | [Corsair](https://internscout.org/internships/at/corsair/) | HR Analytics Intern | Milpitas, CA |  | Dec 18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) |
 | Federal Energy Regulatory Commission | Student Trainee (Human Resources Administration) | District of Columbia, District of Columbia | \$46610 - \$60593 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897037700) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Human Resources | Hopkins, SC | \$23.00 to \$26.30 per hour | Dec 15 | [Apply](https://careers.westinghousenuclear.com/job/Hopkins-Summer-Intern-Human-Resources-SC-29061/1458754000/) |

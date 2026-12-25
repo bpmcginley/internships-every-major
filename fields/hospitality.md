@@ -1,9 +1,10 @@
 # Hospitality: Summer 2027 Internships
 
-14 open Summer 2027 hospitality roles, newest first (all 14). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 32 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
+15 open Summer 2027 hospitality roles, newest first (all 15). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 33 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Biomechanics | Baltimore, MD |  | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Biomechanics-MD-21230/1434382000/) |
 | Royal Caribbean Group | Intern, Deployment Strategy (Summer 2027) | Miami, FL |  | Dec 24 | [Apply](https://jobs.royalcaribbeangroup.com/job/Miami-Intern%2C-Deployment-Strategy-%28Summer-2027%29-FL-33132/1453773400/) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Product Line Management | Baltimore, MD | \$23 per hour | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Product-Line-Management-MD-21230/1434387800/) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Events Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/61C5D920A4/apply) |

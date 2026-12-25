@@ -1,6 +1,6 @@
 # Sales: Summer 2027 Internships
 
-89 open Summer 2027 sales roles, newest first (all 89). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 163 sales internships on InternScout](https://internscout.org/internships/sales/)
+91 open Summer 2027 sales roles, newest first (all 91). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 167 sales internships on InternScout](https://internscout.org/internships/sales/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -22,9 +22,11 @@
 | [Nucor](https://internscout.org/internships/at/nucor/) | Sales Development Intern (Summer 2027) | Cincinnati, OH |  | Dec 11 | [Apply](https://jobs.nucor.com/job/Cincinnati-Sales-Development-Intern-%28Summer-2027%29-OH-45202/1420213000/) |
 | [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Business Analytics Intern - Commercial Sales | Phoenix, AZ |  | Dec 8 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=0b98575b-143b-4a47-b337-ee3c7a330e07) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 Management and Sales Intern - Indianapolis | Indianapolis, IN +5 |  | Dec 8 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2619769) |
+| Graybar | Summer 2027 Intern - Sales | Manchester, NH | \$20.00 per hour | Dec 7 | [Apply](https://graybar.wd1.myworkdayjobs.com/Careers/job/Manchester-NH/Summer-2027-Intern---Sales_R264613) |
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, Sales Strategy | Seattle, WA | Paid | Dec 7 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14510) |
 | Iridium Communications | Product Management (Sales & Marketing) Intern | McLean, VA |  | Dec 7 | [Apply](https://go.vansh.nyc/1Uh) |
 | Kawartha Dairy | Sales Analytics Student Intern - Sales Strategy & Business Analytics | Kawartha Lakes, ON, Canada |  | Dec 4 | [Apply](https://kawartha.bamboohr.com/careers/694/) |
+| Graybar | Summer 2027 Intern - Sales | Albany, NY | \$20.00 per hour | Dec 4 | [Apply](https://graybar.wd1.myworkdayjobs.com/Careers/job/Albany-NY/Summer-2027-Intern---Sales_R264755) |
 | [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Sales Analytics Intern | Phoenix, AZ |  | Dec 1 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=e5a6d7aa-444c-42e3-bfa9-402bbce503bf) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | Sales & Business Development Intern (Summer 2027) | Kansas City, KS | Paid | Dec 1 | [Apply](https://jobs.nucor.com/job/Kansas-City-Sales-&-Business-Development-Intern-%28Summer-2027%29-KS-64118/1454926400/) |
 | iHeartMedia | Sales Research Insights Intern | NYC |  | Dec 1 | [Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3) |

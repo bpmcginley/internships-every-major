@@ -1,6 +1,6 @@
 # Environmental Science and Engineering: Summer 2027 Internships
 
-62 open Summer 2027 environmental science and engineering roles, newest first (all 62). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 132 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+64 open Summer 2027 environmental science and engineering roles, newest first (all 64). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 138 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -24,6 +24,7 @@
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Geographic Information System Intern | North Carolina |  | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Geographic-Information-System-GIS-Intern_JR-129706) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Geographic Information System Technician Intern | North Carolina |  | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Environmental Intern (Summer 2027) | Farmington Hills, MI |  | Dec 3 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009181) |
+| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Environmental, Health & Safety (Summer 2027) | Neenah, WI |  | Dec 2 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Environmental--Health---Safety--Summer-2027-_R044184) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | EHS Specialist Intern | Keene, NH |  | Dec 1 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11174) |
 | [Corning](https://internscout.org/internships/at/corning/) | Environmental Health & Safety Intern - Summer 2027 | Wilmington, NC +2 | \$1,635.00 - \$3,185.00 | Dec 1 | [Apply](https://corningjobs.corning.com/job/Wilmington-Environmental-Health-&-Safety-Intern-Summer-2027-NC-28405/1454886600/) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | NSMEM 2027 Summer Environmental Engineer Intern | Memphis, TN |  | Nov 30 | [Apply](https://jobs.nucor.com/job/Memphis-NSMEM-2027-Summer-Environmental-Engineer-Intern-TN-38109/1454609300/) |
@@ -59,6 +60,7 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Geology/Geological Engineering - Hydro & Dams Intern(Summer 2027) | Denver, CO |  | Sep 3 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007472) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | ISC University Relations Development Program (URDP) - HSE Engineering - Summer 2027 Intern (U.S. Person Required) | United States |  | Aug 31 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/122188) |
 | [Elk Valley Resources](https://internscout.org/internships/at/elk-valley-resources/) | May 2027 Geographic Information Systems (GIS) Co-op | Calgary, AB +1 |  | Aug 26 | [Apply](https://jobs.lever.co/evr/5e458beb-48ae-4035-b9d2-684047241896/apply) |
+| [Granite Construction](https://internscout.org/internships/at/granite-construction/) | Safety Intern - Summer 2027 | Indio, California |  | Dec 25 | [Apply](https://granite.wd1.myworkdayjobs.com/careers/job/Indio-California/Safety-Intern---Summer-2027_R0000008215-1) |
 | [Tepa](https://internscout.org/internships/at/tepa/) | Environmental Scientist Intern - Summer 2027 | Sacramento, CA | \$21.00- \$25.00/HR | Dec 25 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Sacramento-CA/Environmental-Scientist-Intern---Summer-2027_R-00275) |
 | [Tepa](https://internscout.org/internships/at/tepa/) | Environmental Data Analyst Intern - Summer 2027 | Denver, CO | \$21- \$23/HR | Dec 25 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274) |
 | [Tepa](https://internscout.org/internships/at/tepa/) | Environmental GIS Intern - Summer 2027 | Denver, CO | \$21.00- \$25.00/HR | Dec 25 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-GIS-Intern---Summer-2027_R-00277) |

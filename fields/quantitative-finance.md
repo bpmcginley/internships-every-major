@@ -1,6 +1,6 @@
 # Quantitative Finance: Summer 2027 Internships
 
-91 open Summer 2027 quantitative finance roles, newest first (all 91). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 123 quantitative finance internships on InternScout](https://internscout.org/internships/quantitative-finance/)
+91 open Summer 2027 quantitative finance roles, newest first (all 91). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 122 quantitative finance internships on InternScout](https://internscout.org/internships/quantitative-finance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
