@@ -1,6 +1,6 @@
 # Environmental Science and Engineering: Summer 2027 Internships
 
-64 open Summer 2027 environmental science and engineering roles, newest first (all 64). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 139 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+67 open Summer 2027 environmental science and engineering roles, newest first (all 67). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 142 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -35,6 +35,7 @@
 | The Allen Institute for AI | Research Intern - Climate Modeling | Seattle, WA |  | Nov 20 | [Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Policy & Government Affairs: Climate and Energy | Washington, D.C. | Paid | Nov 19 | [Apply](https://jobs.lever.co/emersoncollective/8d604cbf-9a73-42b8-ad5c-d5558809d260/apply) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil/Environmental Engineering Co-op/Intern – Water (Summer 2027) | Richmond, VA +2 |  | Nov 17 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008928) |
+| [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Environmental Health & Safety Engineer Intern-Afton Texas | Afton, Texas |  | Nov 16 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6262681004) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | On-Site Environmental Chemist Intern - Summer 2027 | Fort Mcmurray, AB, Canada | \$20/ hr | Nov 6 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/168577) |
 | [Berkshire Hathaway Energy](https://internscout.org/internships/at/berkshire-hathaway-energy/) | Renewable Generation Performance Intern | Des Moines, IA |  | Nov 5 | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006008) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | Renewable Energy Intern | Houston, TX |  | Nov 4 | [Apply](https://jobs.constellationenergy.com/jobs/141851?icims=1&lang=en-us) |
@@ -58,8 +59,10 @@
 | [Saronic](https://internscout.org/internships/at/saronic/) | EHS Intern (Summer 2027) | Austin, TX +3 |  | Sep 9 | [Apply](https://jobs.ashbyhq.com/saronic/45058422-8f60-426d-af8a-a5567d68deb7/application) |
 | [Arcadis](https://internscout.org/internships/at/arcadis/) | Environmental Geologist/Scientist Intern | Cary, NC | \$16.50- \$35.00/hour | Sep 9 | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/44000) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Geology/Geological Engineering - Hydro & Dams Intern(Summer 2027) | Denver, CO |  | Sep 3 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007472) |
+| [Mapei](https://internscout.org/internships/at/mapei/) | Sustainability Specialist, Intern (Summer 2027) FL | Deerfield Beach, FL |  | Sep 1 | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4939) |
 | [Honeywell Aerospace](https://internscout.org/internships/at/honeywell-aerospace/) | ISC University Relations Development Program (URDP) - HSE Engineering - Summer 2027 Intern (U.S. Person Required) | United States |  | Aug 31 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/122188) |
 | [Elk Valley Resources](https://internscout.org/internships/at/elk-valley-resources/) | May 2027 Geographic Information Systems (GIS) Co-op | Calgary, AB +1 |  | Aug 26 | [Apply](https://jobs.lever.co/evr/5e458beb-48ae-4035-b9d2-684047241896/apply) |
+| [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Environmental, Health & Safety (EHS) | Los Angeles, CA | \$28–\$36 per hour | Aug 26 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376633008) |
 | [Granite Construction](https://internscout.org/internships/at/granite-construction/) | Safety Intern - Summer 2027 | Indio, California |  | Dec 25 | [Apply](https://granite.wd1.myworkdayjobs.com/careers/job/Indio-California/Safety-Intern---Summer-2027_R0000008215-1) |
 | [Tepa](https://internscout.org/internships/at/tepa/) | Environmental Scientist Intern - Summer 2027 | Sacramento, CA | \$21.00- \$25.00/HR | Dec 25 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Sacramento-CA/Environmental-Scientist-Intern---Summer-2027_R-00275) |
 | [Tepa](https://internscout.org/internships/at/tepa/) | Environmental Data Analyst Intern - Summer 2027 | Denver, CO | \$21- \$23/HR | Dec 25 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274) |

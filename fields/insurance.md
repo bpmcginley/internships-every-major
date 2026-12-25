@@ -1,6 +1,6 @@
 # Insurance: Summer 2027 Internships
 
-11 open Summer 2027 insurance roles, newest first (all 11). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 25 insurance internships on InternScout](https://internscout.org/internships/insurance/)
+19 open Summer 2027 insurance roles, newest first (all 19). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 34 insurance internships on InternScout](https://internscout.org/internships/insurance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -14,6 +14,14 @@
 | [Chubb](https://internscout.org/internships/at/chubb/) | Insurance Specialist - Internship (Summer 2027) | Johnston, IA |  | Dec 2 | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/37382) |
 | Revantage Corporate Services | Insurance Technology & AI Analytics Intern | Dallas, TX +1 |  | Oct 28 | [Apply](https://revantage.wd1.myworkdayjobs.com/Revantage/job/Chicago-IL/Insurance-Technology---AI-Analytics-Intern--Summer-2027_JR104539) |
 | [SCOR](https://internscout.org/internships/at/scor/) | Actuarial Intern | Charlotte, North Carolina |  | Sep 25 | [Apply](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5435) |
+| American National | Actuarial Intern - Annuity Earnings Analysis | Houston, TX +1 |  | Sep 15 | [Apply](https://jobs.dayforcehcm.com/en-US/anico/CANDIDATEPORTAL/jobs/3448) |
+| [New York Life Insurance Company](https://internscout.org/internships/at/new-york-life-insurance-company/) | 2027 Group Benefit Solutions (GBS) Underwriting Summer Internship Program (Farmington, CT) | Farmington, CT |  | Jul 30 | [Apply](https://newyorklife.eightfold.ai/careers/job/43598287) |
+| [New York Life Insurance Company](https://internscout.org/internships/at/new-york-life-insurance-company/) | 2027 Group Benefit Solutions (GBS) Underwriting Summer Internship Program (Chattanooga, TN) | Chattanooga, TN |  | Jul 30 | [Apply](https://newyorklife.eightfold.ai/careers/job/43598282) |
+| [New York Life Insurance Company](https://internscout.org/internships/at/new-york-life-insurance-company/) | 2027 Group Benefit Solutions (GBS) Underwriting Summer Internship Program (Phoenix, AZ) | Phoenix, AZ |  | Jul 30 | [Apply](https://newyorklife.eightfold.ai/careers/job/43598289) |
+| [New York Life Insurance Company](https://internscout.org/internships/at/new-york-life-insurance-company/) | 2027 Group Benefit Solutions (GBS) Underwriting Summer Internship Program (Philadelphia, PA) | Philadelphia, PA |  | Jul 30 | [Apply](https://newyorklife.eightfold.ai/careers/job/43598325) |
+| [New York Life Insurance Company](https://internscout.org/internships/at/new-york-life-insurance-company/) | 2027 Group Benefit Solutions (GBS) Underwriting Summer Internship Program (Overland Park, KS) | Overland Park, KS |  | Jul 30 | [Apply](https://newyorklife.eightfold.ai/careers/job/43598350) |
+| [Conning](https://internscout.org/internships/at/conning/) | Insurance Solutions Intern (Summer 2027) | Hartford, CT | \$25 per hour | Dec 25 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Solutions-Intern--Summer-2027-_JR1139) |
+| [Conning](https://internscout.org/internships/at/conning/) | Insurance Research Intern (Summer 2027) | Hartford, CT | \$25 per hour | Dec 25 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Research-Intern--Summer-2027-_JR1141) |
 | The Cincinnati Insurance Companies | Student Opportunities - Insurance Operations Internships - Summer 2027 (Hybrid) | Fairfield, OH | \$18 per hour | Dec 23 | [Apply](https://www.indeed.com/viewjob?jk=593a431a542a1b77&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

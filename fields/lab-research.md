@@ -1,6 +1,6 @@
 # Lab Research: Summer 2027 Internships
 
-22 open Summer 2027 lab research roles, newest first (all 22). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 82 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
+22 open Summer 2027 lab research roles, newest first (all 22). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 84 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -22,7 +22,7 @@
 | National Institute of Standards and Technology | Summer Undergraduate Research Fellowship (SURF) Program - Gaithersburg, MD (STEM and Related Fields) | Gaithersburg, Maryland | \$6390 - \$7810 | Oct 16 | [Apply](https://www.usajobs.gov:443/job/889003500) |
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Lab Chemist Intern - Summer 2027 | Sawyer, ND | Paid | Oct 6 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166917) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Lab Chemist Intern - Summer 2027 | Buttonwillow, CA |  | Oct 1 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166506) |
-| Ginkgo Bioworks | Software Intern, Autonomous Lab | Emeryville, CA |  | Apr 1 | [Apply](https://go.vansh.nyc/Qz) |
+| [Ginkgo Bioworks](https://internscout.org/internships/at/ginkgo-bioworks/) | Software Intern, Autonomous Lab | Emeryville, CA |  | Apr 1 | [Apply](https://go.vansh.nyc/Qz) |
 | Indiana Biosciences Research Institute Inc | Summer Biology Research Intern - Translational Lab Experience | Indianapolis, IN | \$9,650 | Dec 25 | [Apply](https://www.jobleads.com/us/job/summer-biology-research-intern-translational-lab-experience--indianapolis--e041ddaa067851a1a1431f511e8067df7?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | Pharmascience Inc. | Laboratory Intern (Summer 2027) | Candiac, Quebec | Paid | Dec 25 | [Apply](https://ca.indeed.com/viewjob?jk=21b2af41b8598f32&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | University of Toronto | T-CAIREM Summer Research Program | Toronto, ON | \$7,200 | Dec 24 | [Apply](https://interninsider.me/internships/university-of-toronto/t-cairem-summer-research-program-d56b6246-27a4-4ac1-9d79-01662a566f5c?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |

@@ -1,6 +1,6 @@
 # Civil Engineering: Summer 2027 Internships
 
-133 open Summer 2027 civil engineering roles, newest first (all 133). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 246 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
+135 open Summer 2027 civil engineering roles, newest first (all 135). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 249 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -43,6 +43,7 @@
 | [WSP](https://internscout.org/internships/at/wsp/) | Bridge Inspection Intern- Summer 2027 | Baltimore, MD |  | Nov 25 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99738) |
 | [M/I Homes](https://internscout.org/internships/at/m-i-homes/) | Construction Internship - Columbus Summer 2027 | Columbus, Ohio |  | Nov 24 | [Apply](https://apply.workable.com/j/D2155C8742/apply) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Infrastructure (Summer 2027) | Charleston, SC |  | Nov 19 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008995) |
+| [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Construction Intern-Afton, Texas | Afton, Texas |  | Nov 12 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6256113004) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Construction Intern, Summer 2027 | Harrisburg, PA |  | Nov 11 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310191) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Geomatics Co-op Student - Summer 2027 | Ottawa, ON, Canada +2 |  | Nov 9 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008786) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Construction Intern, Summer 2027 | Moon Township, PA |  | Nov 5 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310165) |
@@ -97,6 +98,7 @@
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Construction Intern, Summer 2027 | Madison, WI +1 |  | Sep 9 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309859) |
 | [Royal Electric Company](https://internscout.org/internships/at/royal-electric-company/) | Virtual Construction Internship - Summer 2027 | Dallas, Texas +1 | Paid | Sep 8 | [Apply](https://apply.workable.com/j/1D2ECD8A74/apply) |
 | Ruekert & Mielke | Civil Engineering Student Intern (Summer 2027) | Waukesha, Wisconsin |  | Sep 3 | [Apply](https://ruekertmielke.bamboohr.com/careers/313) |
+| [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Civil Engineering | Los Angeles, CA | \$30–\$40 per hour | Sep 2 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5377122008) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Civil Intern, Bridge & Highway/Roadway | Indianapolis, IN |  | Aug 31 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/309785) |
 | Ruekert & Mielke | Civil Engineering Student Intern (Summer 2027) | Green Bay, Wisconsin |  | Aug 28 | [Apply](https://ruekertmielke.bamboohr.com/careers/299) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Roadway Design Intern - Infrastructure (Summer 2027) | Raleigh, NC |  | Aug 28 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007361) |
