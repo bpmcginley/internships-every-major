@@ -1,9 +1,10 @@
 # Cybersecurity: Summer 2027 Internships
 
-236 open Summer 2027 cybersecurity roles, newest first (the 200 newest of 236). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 304 cybersecurity internships on InternScout](https://internscout.org/internships/cybersecurity/)
+237 open Summer 2027 cybersecurity roles, newest first (the 200 newest of 237). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 305 cybersecurity internships on InternScout](https://internscout.org/internships/cybersecurity/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Siemens](https://internscout.org/internships/at/siemens/) | Infrastructure & Security Software Engineer Intern - Electronic Board Systems | Remote +1 |  | Dec 25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532871) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Software Engineer Project Intern, AI Agent Security | San Jose, CA |  | Dec 24 | [Apply](https://go.vansh.nyc/28L) |
 | Fannie Mae | Cybersecurity Program Intern, Enterprise | Reston, VA |  | Dec 24 | [Apply](https://go.vansh.nyc/297) |
 | Wavestone | Undergraduate Cybersecurity Intern | Pittsburgh, PA |  | Dec 23 | [Apply](https://go.vansh.nyc/28y) |
@@ -200,7 +201,6 @@
 | [National Laboratory of the Rockies](https://internscout.org/internships/at/national-laboratory-of-the-rockies/) | AI/ML for Cybersecurity Intern | Golden, CO |  | Oct 15 | [Apply](https://go.vansh.nyc/CB) |
 | [Lawrence Livermore National Laboratory (LLNL)](https://internscout.org/internships/at/lawrence-livermore-national-laboratory-llnl/) | Power Systems Undergraduate Intern, Cyber and Critical Infrastructure | Livermore, CA |  | Oct 15 | [Apply](https://go.vansh.nyc/gj) |
 | [UL Solutions](https://internscout.org/internships/at/ul-solutions/) | Cyber Security Intern | Northbrook, IL |  | Oct 12 | [Apply](https://go.vansh.nyc/CU) |
-| Allison Transmission | IT Security Analyst Intern | Indianapolis, IN |  | Oct 9 | [Apply](https://go.vansh.nyc/Hl) |
 | Qube Research and Technologies | Security Engineer Intern | New York, NY |  | Oct 6 | [Apply](https://go.vansh.nyc/QJ) |
 | Manitowoc | Cybersecurity Intern | Shady Grove, PA |  | Oct 6 | [Apply](https://go.vansh.nyc/Vt) |
 | [Oceaneering](https://internscout.org/internships/at/oceaneering/) | IT/OT Cybersecurity Intern | Houston, TX |  | Oct 1 | [Apply](https://go.vansh.nyc/V3) |

@@ -1,9 +1,10 @@
 # Design: Summer 2027 Internships
 
-29 open Summer 2027 design roles, newest first (all 29). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 72 design internships on InternScout](https://internscout.org/internships/design/)
+30 open Summer 2027 design roles, newest first (all 30). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 73 design internships on InternScout](https://internscout.org/internships/design/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [IBM](https://internscout.org/internships/at/ibm/) | AI-Native Hardware-Software Co-design Research Intern | San Jose, CA +1 |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725) |
 | [Pegasystems](https://internscout.org/internships/at/pegasystems/) | UX Engineering Intern | Waltham, MA |  | Dec 23 | [Apply](https://go.vansh.nyc/296) |
 | [Pegasystems](https://internscout.org/internships/at/pegasystems/) | UI Engineering Intern | United States |  | Dec 23 | [Apply](https://go.vansh.nyc/291) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Graphic Design Internship to Founder & CEO | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/2C513D160E/apply) |

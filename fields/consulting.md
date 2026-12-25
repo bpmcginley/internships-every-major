@@ -1,9 +1,11 @@
 # Consulting: Summer 2027 Internships
 
-58 open Summer 2027 consulting roles, newest first (all 58). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 98 consulting internships on InternScout](https://internscout.org/internships/consulting/)
+61 open Summer 2027 consulting roles, newest first (all 61). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 102 consulting internships on InternScout](https://internscout.org/internships/consulting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [IBM](https://internscout.org/internships/at/ibm/) | Digital Product and Delivery Consultant Intern | Toronto, ON, Canada |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) |
+| [IBM](https://internscout.org/internships/at/ibm/) | Data Services Consultant Intern | Toronto, ON, Canada |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574) |
 | West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern | New York, NY +2 |  | Dec 23 | [Apply](https://go.vansh.nyc/28T) |
 | BDO Canada | Technical Consulting Co-op Intern - Multiple Teams | Toronto, ON, Canada +5 |  | Dec 23 | [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) |
 | [Acuity](https://internscout.org/internships/at/acuity/) | Data & Business Analyst Intern | Atlanta, GA |  | Dec 21 | [Apply](https://go.vansh.nyc/27e) |
@@ -62,6 +64,7 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Backend Software Engineer Intern - LIVE Foundation Governance Engineering | San Jose, CA |  | Aug 4 | [Apply](https://lifeattiktok.com/search/7667935150530840837) |
 | Akuna Capital University | Quantitative Development & Strategy Intern | Chicago, IL |  | Jul 13 | [Apply](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481) |
 | Akunacapital | Quantitative Development & Strategy Intern, Summer 2027 | Chicago, IL | \$150,000 | Jul 13 | [Apply](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481) |
+| [Allison Transmission](https://internscout.org/internships/at/allison-transmission/) | Business Analyst Intern - Summer 2027 | Indianapolis, IN |  | Dec 25 | [Apply](https://allisontransmission.wd1.myworkdayjobs.com/ATI-External/job/Indianapolis-IN/Business-Analyst-Intern---Summer-2027_R008356) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

@@ -1,9 +1,19 @@
 # Hardware Engineering: Summer 2027 Internships
 
-309 open Summer 2027 hardware engineering roles, newest first (the 200 newest of 309). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 626 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
+322 open Summer 2027 hardware engineering roles, newest first (the 200 newest of 322). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 638 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [IBM](https://internscout.org/internships/at/ibm/) | AI-Native Hardware-Software Co-design Research Intern | San Jose, CA +1 |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725) |
+| [IBM](https://internscout.org/internships/at/ibm/) | Hardware and Systems Developer Intern | Austin, TX |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110) |
+| [IBM](https://internscout.org/internships/at/ibm/) | Power Firmware Developer Intern | Austin, TX +1 |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788) |
+| [IBM](https://internscout.org/internships/at/ibm/) | Quantum Control Systems FPGA Developer Intern | Yorktown Heights, NY |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140) |
+| [IBM](https://internscout.org/internships/at/ibm/) | Quantum Hardware Test Engineer Intern | Poughkeepsie, NY |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130) |
+| [IBM](https://internscout.org/internships/at/ibm/) | Hardware Developer Intern - Supply Chain | Rochester, NY +1 |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135) |
+| [IBM](https://internscout.org/internships/at/ibm/) | Research Intern - Superconducting Circuit Design for Quantum Computing | Yorktown Heights, NY |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133129) |
+| [IBM](https://internscout.org/internships/at/ibm/) | Quantum Hardware EDA & Circuit Design Intern | Yorktown Heights, NY |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131901) |
+| [IBM](https://internscout.org/internships/at/ibm/) | Hardware Developer Intern | Austin, TX |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094) |
+| Brady | Embedded Firmware Engineer Intern | Lexington, KY |  | Dec 25 | [Apply](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806) |
 | [Overview Energy](https://internscout.org/internships/at/overview-energy/) | Embedded Systems Intern | Ashburn HQ, VA +2 | Paid | Dec 23 | [Apply](https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849/application) |
 | [Element Biosciences](https://internscout.org/internships/at/element-biosciences/) | Embedded System Intern | San Diego, CA |  | Dec 22 | [Apply](https://go.vansh.nyc/27N) |
 | [Element Biosciences](https://internscout.org/internships/at/element-biosciences/) | Embedded Systems Intern | San Diego, CA |  | Dec 22 | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004) |
@@ -194,16 +204,6 @@
 | The Allen Institute for AI | Research Intern - Robotics | Seattle, WA |  | Oct 19 | [Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641) |
 | [Keysight Technologies](https://internscout.org/internships/at/keysight-technologies/) | R&D Hardware Engineer Intern | Santa Clara, CA |  | Oct 19 | [Apply](https://go.vansh.nyc/ce) |
 | [Hewlett Packard Enterprise](https://internscout.org/internships/at/hewlett-packard-enterprise/) | Hardware Engineering Design Intern | Roseville, CA |  | Oct 19 | [Apply](https://go.vansh.nyc/c3) |
-| [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Hardware Engineering Intern, CPU, GPU, SoC, Digital Design, DV | San Diego, CA +4 |  | Oct 18 | [Apply](https://go.vansh.nyc/Ru) |
-| [ADT](https://internscout.org/internships/at/adt/) | Hardware Engineering & Connected Devices Intern | Boca Raton, FL |  | Oct 16 | [Apply](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022475) |
-| Inversion Space | Avionics Embedded Software Engineer Intern | Playa Vista, LA +1 |  | Oct 16 | [Apply](https://job-boards.greenhouse.io/inversionspace/jobs/4744391005) |
-| SiTime | ASIC Digital Verification Engineer Intern | Ottawa, Canada |  | Oct 16 | [Apply](https://go.vansh.nyc/1nc) |
-| [Formlabs](https://internscout.org/internships/at/formlabs/) | Hardware Systems Integration Intern | Somerville, MA |  | Oct 14 | [Apply](https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683) |
-| Indie | Design Verification Engineer Intern | Aliso Viejo, CA |  | Oct 14 | [Apply](https://go.vansh.nyc/1td) |
-| [Amazon](https://internscout.org/internships/at/amazon/) | Hardware Development Engineer Intern | North Reading, MA +2 |  | Oct 14 | [Apply](https://amazon.jobs/en/jobs/10578090/hardware-development-engineer-intern-summer-2027) |
-| [Nissan Global](https://internscout.org/internships/at/nissan-global/) | AI Robotics Research Intern | Santa Clara, CA |  | Oct 14 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/AI-Robotics-Research-Intern---Summer-2027---Santa-Clara--CA_R00214267) |
-| [Rockwell Automation](https://internscout.org/internships/at/rockwell-automation/) | Hardware Development Engineer Co-op | Mayfield Heights, OH |  | Oct 14 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Co-op--Hardware-Development-Engineer--Jan---July-2027-_R26-6638-1) |
-| [Amazon](https://internscout.org/internships/at/amazon/) | Hardware Development Engineer Intern Co-op - Robotics | North Reading, MA +1 |  | Oct 13 | [Apply](https://amazon.jobs/en/jobs/10535282/hardware-development-engineer-intern-co-op-robotics-2027) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

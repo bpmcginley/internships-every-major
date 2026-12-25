@@ -1,9 +1,12 @@
 # Product Management: Summer 2027 Internships
 
-178 open Summer 2027 product management roles, newest first (all 178). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 271 product management internships on InternScout](https://internscout.org/internships/product-management/)
+180 open Summer 2027 product management roles, newest first (all 180). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 279 product management internships on InternScout](https://internscout.org/internships/product-management/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [IBM](https://internscout.org/internships/at/ibm/) | Digital Product and Delivery Consultant Intern | Toronto, ON, Canada |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) |
+| [IBM](https://internscout.org/internships/at/ibm/) | Product Manager Intern | Austin, TX +3 |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509) |
+| [iA](https://internscout.org/internships/at/ia/) | Product Management Intern | Binghamton, NY |  | Dec 25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1) |
 | Consumers Credit Union | Product Management Intern | Lake Forest, IL |  | Dec 24 | [Apply](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) |
 | INNIO | Product Management Intern | Waukesha, WI |  | Dec 23 | [Apply](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) |
 | [Pegasystems](https://internscout.org/internships/at/pegasystems/) | Product Management Intern | Waltham, MA |  | Dec 23 | [Apply](https://go.vansh.nyc/293) |
@@ -19,7 +22,6 @@
 | Santander | Digital Product Management & Transformation Intern | Miami, FL +1 |  | Dec 18 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) |
 | [Salesforce](https://internscout.org/internships/at/salesforce/) | Product & Program Management Intern | SF +1 |  | Dec 18 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1) |
 | WEG | Product Management Intern | Duluth, GA |  | Dec 17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) |
-| CSAA Insurance Group | Insurance Product Analyst Intern | Arizona - Home Teleworkers | \$29.00 | Dec 17 | [Apply](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Arizona---Home-Teleworkers/Insurance-Product-Analyst-Intern_R7999) |
 | [Trimble](https://internscout.org/internships/at/trimble/) | Product Management Intern | Westminster, CO |  | Dec 17 | [Apply](https://go.vansh.nyc/24C) |
 | 3M | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN |  | Dec 17 | [Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) |
 | [State Street](https://internscout.org/internships/at/state-street/) | Product Intern - Data Intelligence | Boston, MA |  | Dec 17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) |
@@ -72,7 +74,6 @@
 | Jewelers Mutual Group | Product Intern | Neenah, WI |  | Nov 20 | [Apply](https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=73e636fd-4bf6-45be-9b83-3f5d3a9315ea) |
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Product Management Intern | NYC |  | Nov 20 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944694002) |
 | [CAS](https://internscout.org/internships/at/cas/) | Product Management Intern | Columbus, OH |  | Nov 20 | [Apply](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=446d0048-3a4f-48d6-afd7-7cc59e589336) |
-| CSAA Insurance Group | Product Strategy & Development Intern | Arizona |  | Nov 20 | [Apply](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Arizona---Home-Teleworkers/PS-D-Innovation-Intern_R8004) |
 | [State Street](https://internscout.org/internships/at/state-street/) | Data Engineering & Product Intern | Quincy, MA |  | Nov 18 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276) |
 | [Uber](https://internscout.org/internships/at/uber/) | Product Management Intern | SF |  | Nov 17 | [Apply](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304983) |
 | Lumentum | SW Developer Support Intern, Program Management Office | San Jose, CA |  | Nov 17 | [Apply](https://go.vansh.nyc/1BA) |
@@ -180,6 +181,7 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Recommendation Product Manager Intern - Content Ecosystem | San Jose, CA |  | Aug 4 | [Apply](https://lifeattiktok.com/search/7667874197682899205) |
 | Appian | Product Manager Intern | McLean, Virginia +1 | \$50.00 per hour | Jul 23 | [Apply](https://job-boards.greenhouse.io/appian/jobs/8041243) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Data Analytics & Digital Products | New York, New York +1 | \$18.07 to \$30.31 | Dec 16 | [Apply](https://jobs.jobvite.com/panynj/job/ok3dBfwV/apply) |
+| CSAA Insurance Group | Product Strategy & Development Intern | Arizona - Home Teleworkers +1 |  | Nov 23 | [Apply](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Arizona---Home-Teleworkers/PS-D-Innovation-Intern_R8004) |
 | [Tyler Technologies](https://internscout.org/internships/at/tyler-technologies/) | Product Analyst Intern, Summer 2027 | Plano, Texas |  | Sep 21 | [Apply](https://jobs.jobvite.com/tylertech/job/oSAPAfwB/apply) |
 | Allied Solutions | Product Management Intern - Risk Management | St. Paul, MN +1 | \$16 to \$22 | Sep 18 | [Apply](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/St-Paul-MN/Product-Management-Intern---Risk-Management_R-011083) |
 

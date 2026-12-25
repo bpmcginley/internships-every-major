@@ -1,6 +1,6 @@
 # Urban Planning: Summer 2027 Internships
 
-35 open Summer 2027 urban planning roles, newest first (all 35). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 53 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
+35 open Summer 2027 urban planning roles, newest first (all 35). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 55 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

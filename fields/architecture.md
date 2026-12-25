@@ -1,9 +1,10 @@
 # Architecture: Summer 2027 Internships
 
-40 open Summer 2027 architecture roles, newest first (all 40). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 84 architecture internships on InternScout](https://internscout.org/internships/architecture/)
+41 open Summer 2027 architecture roles, newest first (all 41). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 84 architecture internships on InternScout](https://internscout.org/internships/architecture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [IBM](https://internscout.org/internships/at/ibm/) | Microarchitecture / Software Intern - AI Accelerators Research | Yorktown Heights, NY |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416) |
 | Connor, Clark & Lunn Financial Group | Investment Data Architecture Intern | Vancouver, BC, Canada |  | Dec 23 | [Apply](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) |
 | Encepta | Data Architecture Co-op | Burnaby, BC, Canada |  | Dec 22 | [Apply](https://encepta.bamboohr.com/careers/190/) |
 | [Lionakis](https://internscout.org/internships/at/lionakis/) | Student Intern Summer 2027 - Architecture | Irvine, CA | Paid | Dec 22 | [Apply](https://lionakis.applytojob.com/apply/g6AtcfvYrH/Student-Intern-Summer-2027-Architecture) |

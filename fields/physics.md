@@ -1,9 +1,10 @@
 # Physics: Summer 2027 Internships
 
-29 open Summer 2027 physics roles, newest first (all 29). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 80 physics internships on InternScout](https://internscout.org/internships/physics/)
+30 open Summer 2027 physics roles, newest first (all 30). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 81 physics internships on InternScout](https://internscout.org/internships/physics/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [IBM](https://internscout.org/internships/at/ibm/) | Research Intern - Superconducting Circuit Design for Quantum Computing | Yorktown Heights, NY |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133129) |
 | [Corning](https://internscout.org/internships/at/corning/) | R&D Intern, Glass Development & Optical Fiber Technologies - Summer 2027 | Corning, NY | \$1,635.00 - \$3,185.00 | Dec 25 | [Apply](https://corningjobs.corning.com/job/Corning-R&D-Intern%2C-Glass-Development-&-Optical-Fiber-Technologies-Summer-2027-NY-14831/1453977400/) |
 | [Overview Energy](https://internscout.org/internships/at/overview-energy/) | Optics Intern | Ashburn HQ, VA +1 | Paid | Dec 23 | [Apply](https://jobs.ashbyhq.com/overviewenergy/9f956f52-1058-4bd9-ba03-7fabcac1016f/application) |
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Device Physics Intern | Bloomington, MN |  | Dec 22 | [Apply](https://seagatecareers.com/job/Bloomington-Device-Physics-Summer-Intern-%28PhD%29-MN/1442391800/?ats=successfactors) |

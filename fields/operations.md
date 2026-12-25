@@ -1,6 +1,6 @@
 # Operations: Summer 2027 Internships
 
-157 open Summer 2027 operations roles, newest first (all 157). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 331 operations internships on InternScout](https://internscout.org/internships/operations/)
+159 open Summer 2027 operations roles, newest first (all 159). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 334 operations internships on InternScout](https://internscout.org/internships/operations/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -10,6 +10,7 @@
 | [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Operations Undergraduate Internship | New York, NY | \$18.40 per hour | Dec 23 | [Apply](https://brennancenter.applytojob.com/apply/318RDlDxJn/Summer-2027-Operations-Undergraduate-Internship) |
 | Keyera | Operations Engineering Co-op Student | Fort Saskatchewan 125 Street |  | Dec 23 | [Apply](https://keyera.wd10.myworkdayjobs.com/Keyera_Careers/job/Fort-Saskatchewan-125-Street/Operations-Engineering-Co-op-Student_JR3022) |
 | Techo-Bloc | Data Management Intern - Operations | Saint-Hubert, Longueuil, QC, Canada |  | Dec 22 | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168564360) |
+| [Takeda](https://internscout.org/internships/at/takeda/) | Deviation Data Analysis and Continuous Improvement Intern | Brooklyn Park, MN |  | Dec 22 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743) |
 | Crane Co. | Operations Analyst Intern | Lynnwood, WA |  | Dec 22 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198) |
 | [Self-Help Credit Union](https://internscout.org/internships/at/self-help-credit-union/) | CRL Operations Management Intern | NC-Durham-302 W Main | \$24 per hour | Dec 22 | [Apply](https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-302-W-Main/CRL-Operations-Management-Intern_R-100614) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Procurement Intern Summer 2027 | Rochester, NY | \$24.00/hr | Dec 22 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121188) |
@@ -27,6 +28,7 @@
 | Mortenson | Field/Operations Intern - Summer 2027 (Engineering, Operations, Estimating) | MN | Paid | Dec 18 | [Apply](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23240) |
 | [Salesforce](https://internscout.org/internships/at/salesforce/) | Finance Intern - Finance Operations Associate | Indianapolis, IN +1 |  | Dec 16 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) |
 | CareSource | AI Healthcare Operations Intern | Remote |  | Dec 16 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
+| [Takeda](https://internscout.org/internships/at/takeda/) | Quality Systems Intern | Lexington, MA |  | Dec 16 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Quality-Systems-Intern_R0193999) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Technical Systems Analyst Co-op - Technology & Operations | Toronto, ON, Canada |  | Dec 16 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3) |
 | [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Finance Operations Associate | Indiana - Indianapolis +3 |  | Dec 16 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Intern, Engineering Project Management - Summer 2027 - 4 Months | Toronto, ON, Canada |  | Dec 16 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99809) |

@@ -1,9 +1,10 @@
 # Supply Chain: Summer 2027 Internships
 
-57 open Summer 2027 supply chain roles, newest first (all 57). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 136 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
+58 open Summer 2027 supply chain roles, newest first (all 58). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 137 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [IBM](https://internscout.org/internships/at/ibm/) | Hardware Developer Intern - Supply Chain | Rochester, NY +1 |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Logistics Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/5B8D74A0EA/apply) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Supply Chain Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/2B006C7FB1/apply) |
 | Coherent Corp. | Supply Chain Data Management & APS Readiness Intern | Santa Clara, CA |  | Dec 22 | [Apply](https://go.vansh.nyc/27M) |

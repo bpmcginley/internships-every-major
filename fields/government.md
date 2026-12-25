@@ -1,9 +1,10 @@
 # Government and Public Policy: Summer 2027 Internships
 
-51 open Summer 2027 government and public policy roles, newest first (all 51). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 187 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+52 open Summer 2027 government and public policy roles, newest first (all 52). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 189 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [IBM](https://internscout.org/internships/at/ibm/) | Federal Software Engineer Intern - Software Engineering | Ottawa, ON, Canada |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558) |
 | [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Development Undergraduate Internship | New York, NY | \$18.40 per hour | Dec 23 | [Apply](https://brennancenter.applytojob.com/apply/mNpO4wqHaF/Summer-2027-Development-Undergraduate-Internship) |
 | [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Programs Undergraduate Internships | New York, NY | \$18.40 per hour | Dec 23 | [Apply](https://brennancenter.applytojob.com/apply/XsShg1WfWS/Summer-2027-Programs-Undergraduate-Internships) |
 | [Port Authority NY NJ](https://internscout.org/internships/at/port-authority-ny-nj/) | Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery | NYC |  | Dec 22 | [Apply](https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false) |

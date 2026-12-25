@@ -1,9 +1,10 @@
 # Engineering: Summer 2027 Internships
 
-277 open Summer 2027 engineering roles, newest first (the 200 newest of 277). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 684 engineering internships on InternScout](https://internscout.org/internships/engineering/)
+280 open Summer 2027 engineering roles, newest first (the 200 newest of 280). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 688 engineering internships on InternScout](https://internscout.org/internships/engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Shape Corp | Digital Transformation Engineer Intern | Grand Haven, MI |  | Dec 25 | [Apply](https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237300900) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Nuclear Engineering | Rock Hill, SC +1 | \$25.40 to \$29.00 per hour | Dec 25 | [Apply](https://careers.westinghousenuclear.com/job/Rock-Hill-Summer-Intern-Nuclear-Engineering-SC-29730/1425158800/) |
 | CLO Virtual Fashion | R&D, Summer Intern (2027) - US (On-Site) | United States |  | Dec 24 | [Apply](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply) |
 | [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | Research Intern - Agentic Browser Research Engineer | Mountain View, CA |  | Dec 23 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002) |
@@ -82,6 +83,7 @@
 | [Tesla](https://internscout.org/internships/at/tesla/) | CAE Engineer Intern - Drive Systems | Palo Alto, CA |  | Dec 2 | [Apply](https://www.tesla.com/careers/search/job/291767) |
 | [Celestica](https://internscout.org/internships/at/celestica/) | Development Engineer Intern | Austin, TX +1 |  | Dec 2 | [Apply](https://go.vansh.nyc/1OM) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Test Engineer Intern - Vehicle Engineering | Palo Alto, CA +2 |  | Dec 2 | [Apply](https://www.tesla.com/careers/search/job/291555) |
+| [Allison Transmission](https://internscout.org/internships/at/allison-transmission/) | Product Engineering Intern - Summer 2027 | Indianapolis, IN |  | Dec 2 | [Apply](https://allisontransmission.wd1.myworkdayjobs.com/ATI-External/job/Indianapolis-IN/Product-Engineering-Intern---Summer-2027_R008017) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | NSMEM Level 2 Automation & Controls Engineering Intern- Summer 2027 | Memphis, TN |  | Dec 2 | [Apply](https://jobs.nucor.com/job/Memphis-NSMEM-Level-2-Automation-&-Controls-Engineering-Intern-Summer-2027-TN-38109/1455294400/) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Bridge Engineering Intern, Summer 2027 | Baltimore, MD |  | Dec 2 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310254) |
 | [Esri](https://internscout.org/internships/at/esri/) | ArcGIS Product Engineering Intern | Redlands, CA |  | Dec 2 | [Apply](https://go.vansh.nyc/1OV) |
@@ -106,7 +108,6 @@
 | [Legrand](https://internscout.org/internships/at/legrand/) | Certification Engineering Intern | Canonsburg, PA |  | Nov 24 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1978) |
 | Blueprint AI (Mental Health) | Product Engineering Intern | Remote +1 |  | Nov 23 | [Apply](https://go.vansh.nyc/20y) |
 | Zebra Technologies | WWAN Cellular Engineer Intern | Holtsville, NY |  | Nov 23 | [Apply](https://go.vansh.nyc/1GV) |
-| ASRC Federal | Super Intelligence Engineering Intern | Aberdeen Proving Ground, MD |  | Nov 23 | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31988) |
 | Metamorphic | Research and Engineering PhD Intern (Summer 2027) | Palo Alto +2 | \$6-8k/month | Nov 21 | [Apply](https://jobs.ashbyhq.com/metamorphic/cf518648-4e65-4f7d-aa05-f01066d8bd8a/application) |
 | [Smule](https://internscout.org/internships/at/smule/) | Research Engineer Intern | Salt Lake City, UT |  | Nov 20 | [Apply](https://go.vansh.nyc/1Eo) |
 | [Lawrence Livermore National Laboratory (LLNL)](https://internscout.org/internships/at/lawrence-livermore-national-laboratory-llnl/) | Engineering Intern | Livermore, CA |  | Nov 20 | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990016986011) |
@@ -203,7 +204,6 @@
 | [Vertiv](https://internscout.org/internships/at/vertiv/) | Quality Engineer Intern (Summer 2027) | Ironton, OH |  | Oct 6 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279268) |
 | Center for AI Safety (CAIS) | Research Engineer Intern | San Francisco, CA |  | Oct 5 | [Apply](https://go.vansh.nyc/1mP) |
 | [Micron Technology](https://internscout.org/internships/at/micron-technology/) | HBM Memory Design Engineer Intern | Richardson, TX |  | Oct 4 | [Apply](https://go.vansh.nyc/Ev) |
-| [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Modular Engineering Internship – Summer 2027 | Los Altos, CA |  | Oct 2 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721246663) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

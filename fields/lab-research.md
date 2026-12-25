@@ -1,6 +1,6 @@
 # Lab Research: Summer 2027 Internships
 
-23 open Summer 2027 lab research roles, newest first (all 23). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 81 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
+22 open Summer 2027 lab research roles, newest first (all 22). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 82 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -26,7 +26,6 @@
 | Indiana Biosciences Research Institute Inc | Summer Biology Research Intern - Translational Lab Experience | Indianapolis, IN | \$9,650 | Dec 25 | [Apply](https://www.jobleads.com/us/job/summer-biology-research-intern-translational-lab-experience--indianapolis--e041ddaa067851a1a1431f511e8067df7?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | Pharmascience Inc. | Laboratory Intern (Summer 2027) | Candiac, Quebec | Paid | Dec 25 | [Apply](https://ca.indeed.com/viewjob?jk=21b2af41b8598f32&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | University of Toronto | T-CAIREM Summer Research Program | Toronto, ON | \$7,200 | Dec 24 | [Apply](https://interninsider.me/internships/university-of-toronto/t-cairem-summer-research-program-d56b6246-27a4-4ac1-9d79-01662a566f5c?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | AI Engineer Intern - Mission Innovation Lab (Summer 2027) | Pittsburgh, PA |  | Nov 16 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

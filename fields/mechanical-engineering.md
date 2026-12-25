@@ -1,12 +1,14 @@
 # Mechanical Engineering: Summer 2027 Internships
 
-124 open Summer 2027 mechanical engineering roles, newest first (all 124). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 283 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
+126 open Summer 2027 mechanical engineering roles, newest first (all 126). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 289 mechanical engineering internships on InternScout](https://internscout.org/internships/mechanical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Siemens](https://internscout.org/internships/at/siemens/) | Cross-Domain Manufacturing Systems Engineering Intern - T&I | Detroit, MI +1 |  | Dec 25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/519896) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Reactor Core Thermal Hydraulic Design | Cranberry Township, PA | \$25.40 to \$29.00 per hour | Dec 25 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reactor-Core-Thermal-Hydraulic-Design-PA-16066/1444646300/) |
 | [Overview Energy](https://internscout.org/internships/at/overview-energy/) | Mechanical Engineering Intern | Ashburn HQ, VA +1 | Paid | Dec 23 | [Apply](https://jobs.ashbyhq.com/overviewenergy/15c4733e-c3ac-43c1-8cf6-d2442b67b0aa/application) |
 | Veolia | Manufacturing Software Engineer Intern | Boulder, CO |  | Dec 23 | [Apply](https://jobs.smartrecruiters.com/Veolia/744000168774989) |
+| [Takeda](https://internscout.org/internships/at/takeda/) | Manufacturing Science AI/ML Intern | Round Lake, IL |  | Dec 23 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Mechanical Engineering Intern - Summer 2027 | Milwaukee, WI | \$23.03 - \$29.96 | Dec 23 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101862) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Mechanical Engineering Intern- Summer 2027 | New York, NY | Paid | Dec 23 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101688) |
 | Radiance Technologies | Mechanical Engineer Intern | Huntsville, AL |  | Dec 22 | [Apply](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Huntsville-AL/Mechanical-Engineer-Intern_HR102631) |

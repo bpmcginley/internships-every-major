@@ -1,9 +1,10 @@
 # Finance: Summer 2027 Internships
 
-177 open Summer 2027 finance roles, newest first (all 177). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 284 finance internships on InternScout](https://internscout.org/internships/finance/)
+178 open Summer 2027 finance roles, newest first (all 178). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 287 finance internships on InternScout](https://internscout.org/internships/finance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Trinity | Information Risk Management Intern | Dallas, TX |  | Dec 24 | [Apply](https://go.vansh.nyc/29y) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Finance and Accounting | Baltimore, MD |  | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Finance-and-Accounting-MD-21230/1434330100/) |
 | Connor, Clark & Lunn Financial Group | Investment Data Architecture Intern | Vancouver, BC, Canada |  | Dec 23 | [Apply](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) |
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | FP&A Intern, Summer 2027 | San Francisco, CA - US +1 | \$36/hour | Dec 23 | [Apply](https://jobs.ashbyhq.com/Crusoe/ace18f53-5eb1-4701-8d94-08d0bdd6bc80/application) |

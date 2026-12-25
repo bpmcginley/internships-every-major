@@ -1,9 +1,10 @@
 # Electrical Engineering: Summer 2027 Internships
 
-134 open Summer 2027 electrical engineering roles, newest first (all 134). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 284 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
+136 open Summer 2027 electrical engineering roles, newest first (all 136). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 285 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Siemens](https://internscout.org/internships/at/siemens/) | Physical Design & Product Engineering Intern - EDA | Santa Clara, CA |  | Dec 25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531573) |
 | [Evolve Technology](https://internscout.org/internships/at/evolve-technology/) | Electrical Engineer Intern | Waltham, MA |  | Dec 23 | [Apply](https://apply.workable.com/evolv-technology/j/0419C27B80/apply) |
 | [Overview Energy](https://internscout.org/internships/at/overview-energy/) | Electrical Engineering Intern | Ashburn HQ, VA +2 | Paid | Dec 23 | [Apply](https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0/application) |
 | [Evolve Technology](https://internscout.org/internships/at/evolve-technology/) | Electrical Engineering Intern (Summer 27') | Waltham, Massachusetts | \$20- \$27/hr | Dec 23 | [Apply](https://apply.workable.com/j/0419C27B80/apply) |
@@ -91,7 +92,7 @@
 | [Rivian](https://internscout.org/internships/at/rivian/) | Electrical & Software Systems Intern | Palo Alto, CA +2 |  | Oct 18 | [Apply](https://go.vansh.nyc/1Q3) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Electrical Engineering (Renewable Transmission Interconnections) Intern – Summer 2027 | Billings, MT |  | Oct 16 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96761) |
 | [Lawrence Livermore National Laboratory (LLNL)](https://internscout.org/internships/at/lawrence-livermore-national-laboratory-llnl/) | Power Systems Undergraduate Intern, Cyber and Critical Infrastructure | Livermore, CA |  | Oct 15 | [Apply](https://go.vansh.nyc/gj) |
-| [Rockwell Automation](https://internscout.org/internships/at/rockwell-automation/) | Electrical Engineer Co-op | Chelmsford, MA |  | Oct 14 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Chelmsford-Massachusetts-United-States/Co-op--Electrical-Engineer--June---Dec-2027-_R26-7706) |
+| [Rockwell Automation](https://internscout.org/internships/at/rockwell-automation/) | Electrical Engineer Co-op | Chelmsford, MA |  | Oct 14 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Chelmsford-Massachusetts-United-States/Co-op--Electrical-Engineer--June---Dec-2027-_R26-7706-1) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Intern & Co-op – Electrical/Controls Engineer - Whitehall, MI (2027) | Whitehall, MI |  | Oct 13 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/119924) |
 | [Rivian](https://internscout.org/internships/at/rivian/) | Electrical Hardware Intern - Design & Test | Palo Alto, CA +2 |  | Oct 9 | [Apply](https://careers.rivian.com/jobs/34307?icims=1&lang=en-us) |
 | [Applied Materials](https://internscout.org/internships/at/applied-materials/) | Electrical Engineer Intern - Controls/PCB | Gloucester, MA |  | Oct 9 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Electrical-Engineer--Intern--Controls-PCB----BS-or-MS--Gloucester--MA-_R2630658) |
@@ -138,6 +139,7 @@
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Electrical Engineering Intern | Seattle, Washington | \$26 /hr | Dec 5 | [Apply](https://jobs.jobvite.com/mckinstry/job/odo5Afw0/apply) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Electrical Engineering Intern \| Idaho Falls, ID | Idaho Falls, ID | Paid | Nov 19 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Idaho-Falls-ID/Electrical-Engineering-Intern---Idaho-Falls--ID_R-17029) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Electrical Design Engineer Intern | Kirkland, WA |  | Oct 20 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Electrical-Design-Engineer-Intern-WA-98033/1449527533/) |
+| [Rockwell Automation](https://internscout.org/internships/at/rockwell-automation/) | Co-op, Electrical Engineer (June - Dec 2027) | Chelmsford, Massachusetts, United States +1 |  | Oct 15 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Chelmsford-Massachusetts-United-States/Co-op--Electrical-Engineer--June---Dec-2027-_R26-7706) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

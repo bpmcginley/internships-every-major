@@ -1,11 +1,14 @@
 # Industrial Engineering: Summer 2027 Internships
 
-97 open Summer 2027 industrial engineering roles, newest first (all 97). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 231 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
+100 open Summer 2027 industrial engineering roles, newest first (all 100). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 236 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Siemens](https://internscout.org/internships/at/siemens/) | Cross-Domain Manufacturing Systems Engineering Intern - T&I | Detroit, MI +1 |  | Dec 25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/519896) |
+| [IBM](https://internscout.org/internships/at/ibm/) | Hardware Developer Intern - Supply Chain | Rochester, NY +1 |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Logistics Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/5B8D74A0EA/apply) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Supply Chain Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/2B006C7FB1/apply) |
+| [Takeda](https://internscout.org/internships/at/takeda/) | Deviation Data Analysis and Continuous Improvement Intern | Brooklyn Park, MN |  | Dec 22 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743) |
 | Coherent Corp. | Supply Chain Data Management & APS Readiness Intern | Santa Clara, CA |  | Dec 22 | [Apply](https://go.vansh.nyc/27M) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Continuous Improvement Internship - Summer 2027 | LaPorte, IN |  | Dec 21 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121283) |
 | Applied Visions & Software Design Solutions | Embedded Systems Engineering Intern | Pittsburgh, PA |  | Dec 18 | [Apply](https://go.vansh.nyc/25U) |

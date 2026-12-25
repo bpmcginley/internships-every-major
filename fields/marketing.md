@@ -1,9 +1,10 @@
 # Marketing: Summer 2027 Internships
 
-105 open Summer 2027 marketing roles, newest first (all 105). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 269 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+108 open Summer 2027 marketing roles, newest first (all 108). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 277 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [IBM](https://internscout.org/internships/at/ibm/) | Customer Experience Developer Intern | Toronto, ON, Canada |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Marketing and Communications | Baltimore, MD |  | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Marketing-and-Communications-MD-21230/1434386400/) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 PR Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/D77532DBED/apply) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Influencer Marketing - Affiliate Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/213D950525/apply) |
@@ -34,6 +35,7 @@
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | Velocity - Tangerine Marketing Internship/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 14 | [Apply](https://jobs.scotiabank.com/Tangerine/job/Toronto-Velocity-Tangerine-Marketing-InternshipCo-op-Summer-2027-ON/608970917/) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | Canadian Banking - Marketing & Communications Internship/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 14 | [Apply](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Marketing-&-Communications-InternshipCo-op-Summer-2027-ON/608956217/) |
 | [Epiroc](https://internscout.org/internships/at/epiroc/) | Intern - Product Application & Marketing Engineer (Summer 2027) | Garland, TX |  | Dec 12 | [Apply](https://www.careerprofile.epiroc.com/job/Garland-Intern-Product-Application-&-Marketing-Engineer-%28Summer-2027%29-TX-75040/1457345533/) |
+| Ipsos | Market Research Intern - Summer 2027 | New York, NY +5 |  | Dec 11 | [Apply](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/9777) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern - Communications | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-COMMUNICATIONS-Miss/1430056000/) |
 | [Lunar Outpost](https://internscout.org/internships/at/lunar-outpost/) | Marketing Intern - Summer 2027 | Golden, Colorado |  | Dec 10 | [Apply](https://lunaroutpost.bamboohr.com/careers/421) |
 | [Lansing Board of Water & Light](https://internscout.org/internships/at/lansing-board-of-water-light/) | Intern, Public Relations & Mktg. | Lansing, MI | \$23.00 - \$23.00 | Dec 9 | [Apply](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--Photographer_JR100494) |
@@ -93,6 +95,7 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Data Science Intern - Advertisement Team | San Jose, CA |  | Aug 13 | [Apply](https://lifeattiktok.com/search/7673226686054107445) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - Brand Ads | San Jose, CA |  | Aug 4 | [Apply](https://lifeattiktok.com/search/7668654528822954245) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Creative Intelligence and Brand Innovation | San Jose, CA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7668642761473902901) |
+| [Allison Transmission](https://internscout.org/internships/at/allison-transmission/) | Summer 2027 Global Strategic Marketing Intern | Indianapolis, IN |  | Dec 25 | [Apply](https://allisontransmission.wd1.myworkdayjobs.com/ATI-External/job/Indianapolis-IN/Summer-2027-Global-Strategic-Marketing-Intern_R008322) |
 | [Tepa](https://internscout.org/internships/at/tepa/) | Multimedia Communications Intern - Summer 2027 | Kansas City, MO | \$21.00- \$25.00/HR | Dec 25 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Kansas-City-MO/Multimedia-Communications-Intern---Summer-2027_R-00268) |
 | [Siemens](https://internscout.org/internships/at/siemens/) | Strategic Student Program: Content Marketing Intern (Summer 2027, EDA) \[Remote\] | Remote | \$18 - \$50 per hour | Dec 25 | [Apply](https://jooble.org/jdp/5243704145891342140?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Whitney Museum of American Art](https://internscout.org/internships/at/whitney-museum-of-american-art/) | \[Summer 2027\] Digital Content Internship | New York, NY | \$6500 | Dec 24 | [Apply](https://jobs.whitney.org/apply/wOagFGZMvo/Summer-2027-Digital-Content-Internship?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
