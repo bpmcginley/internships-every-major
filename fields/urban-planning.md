@@ -1,12 +1,12 @@
 # Urban Planning: Summer 2027 Internships
 
-34 open Summer 2027 urban planning roles, newest first (all 34). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 52 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
+34 open Summer 2027 urban planning roles, newest first (all 34). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 52 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Stantec](https://internscout.org/internships/at/stantec/) | Transportation Planning Intern/Co-op - Infrastructure (Summer 2027) | Boston, MA |  | Dec 22 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009441) |
 | [Chicago Transit Authority](https://internscout.org/internships/at/chicago-transit-authority/) | Transportation Planning Analytics Intern | Chicago, IL |  | Dec 19 | [Apply](https://go.vansh.nyc/26r) |
-| VELCO | Intern - GIS | Rutland, VT | \$15.00 - \$18.50 | Dec 17 | [Apply](https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77) |
+| VELCO | Intern - GIS | Rutland, VT | \$15.00 - \$18.50 | Dec 18 | [Apply](https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77) |
 | CoServ | GIS Real Estate Intern | Corinth, TX |  | Dec 16 | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd) |
 | [City of Woodstock](https://internscout.org/internships/at/city-of-woodstock/) | GIS Co-op | Woodstock, ON, Canada |  | Dec 14 | [Apply](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies) |
 | Mott MacDonald | GIS Intern | Charleston, WV |  | Dec 11 | [Apply](https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors) |
@@ -34,8 +34,8 @@
 | Southern Star Central Gas Pipeline | GIS Analyst Intern | Owensboro, KY |  | Sep 1 | [Apply](https://careers-sscgp.icims.com/jobs/3036/job?mobile=true&needsRedirect=false) |
 | [Elk Valley Resources](https://internscout.org/internships/at/elk-valley-resources/) | May 2027 Geographic Information Systems (GIS) Co-op | Calgary, AB +1 |  | Aug 26 | [Apply](https://jobs.lever.co/evr/5e458beb-48ae-4035-b9d2-684047241896/apply) |
 | [Esri](https://internscout.org/internships/at/esri/) | GIS Engineer Intern | Redlands, CA |  | Aug 25 | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217904007) |
+| [Tepa](https://internscout.org/internships/at/tepa/) | Environmental GIS Intern - Summer 2027 | Denver, CO | \$21.00- \$25.00/HR | Dec 25 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-GIS-Intern---Summer-2027_R-00277) |
 | [Lansing Board of Water & Light](https://internscout.org/internships/at/lansing-board-of-water-light/) | Intern, GIS | Lansing, MI | \$23.00 - \$23.00 | Dec 24 | [Apply](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--GIS_JR100506) |
-| Kroger Co. | Summer 2027 Network Planning Intern - Supply Chain | Cincinnati, OH |  | Dec 23 | [Apply](https://careercenter.bauer.uh.edu/jobs/kroger-co-summer-2027-network-planning-intern-supply-chain/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Construction Financial Planning Intern | Portland, Oregon | \$26/hr | Dec 5 | [Apply](https://jobs.jobvite.com/mckinstry/job/o8JaBfwm/apply) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Planning Intern \| Fort Lauderdale, FL | Fort Lauderdale, FL | Paid | Sep 18 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Fort-Lauderdale-FL/Planning-Intern---Fort-Lauderdale--FL_R-16509) |
 

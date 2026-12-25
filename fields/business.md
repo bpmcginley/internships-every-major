@@ -1,12 +1,12 @@
 # Business: Summer 2027 Internships
 
-23 open Summer 2027 business roles, newest first (all 23). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 42 business internships on InternScout](https://internscout.org/internships/business/)
+23 open Summer 2027 business roles, newest first (all 23). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 42 business internships on InternScout](https://internscout.org/internships/business/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Acushnet Holdings | Summer 2027 Business Planning and Strategic Initiatives MBA Internship \| Titleist | Fairhaven, Massachusetts, United States of America | \$40/hr | Dec 24 | [Apply](https://acushnetgolf.wd12.myworkdayjobs.com/ACU/job/Fairhaven-Massachusetts-United-States-of-America/Business-Planning-and-Strategic-Initiatives-MBA-Internship_Req102314-1) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | Business Systems Intern | Rock Hill, SC |  | Dec 24 | [Apply](https://jobs.nucor.com/job/Rock-Hill-Business-Systems-Intern-SC-29730/1453767400/) |
 | [Overview Energy](https://internscout.org/internships/at/overview-energy/) | MBA Summer Associate | Ashburn HQ, VA +2 | \$30-\$50/hr | Dec 23 | [Apply](https://jobs.ashbyhq.com/overviewenergy/f7a6f0da-9fe9-4026-8cd8-25c74ed3291d/application) |
-| Acushnet Holdings | Summer 2027 Business Planning and Strategic Initiatives MBA Internship \| Titleist | Fairhaven, Massachusetts, United States of America | \$40/hr | Dec 23 | [Apply](https://acushnetgolf.wd12.myworkdayjobs.com/ACU/job/Fairhaven-Massachusetts-United-States-of-America/Business-Planning-and-Strategic-Initiatives-MBA-Internship_Req102314-1) |
 | Takeda | Business Excellence Intern | Round Lake, IL |  | Dec 21 | [Apply](https://go.vansh.nyc/27u) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 Summer College Intern - Business | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-BUSINESS-Miss/1430057000/) |
 | [Commonwealth Fusion Systems](https://internscout.org/internships/at/commonwealth-fusion-systems/) | Intern - Business Strategy - Summer 2027 | Devens, MA | Paid | Dec 9 | [Apply](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c/apply) |

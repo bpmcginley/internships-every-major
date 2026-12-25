@@ -1,11 +1,11 @@
 # Math: Summer 2027 Internships
 
-11 open Summer 2027 math roles, newest first (all 11). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 18 math internships on InternScout](https://internscout.org/internships/math/)
+11 open Summer 2027 math roles, newest first (all 11). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 18 math internships on InternScout](https://internscout.org/internships/math/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | Alexion | Statistical Programming Intern | Boston, MA |  | Dec 16 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761) |
-| [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Biostatistics Intern | Redwood City, California, United States +1 | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6288667004) |
+| [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Biostatistics Intern | Redwood City, CA |  | Dec 15 | [Apply](https://go.vansh.nyc/22v) |
 | [The State Bar of California](https://internscout.org/internships/at/the-state-bar-of-california/) | Summer Internship in the Office of Research & Statistics | San Francisco, CA +1 |  | Dec 14 | [Apply](https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21159) |
 | [WTW](https://internscout.org/internships/at/wtw/) | Early Careers: Intern, Actuarial Consulting, Retirement (Summer or Fall 2027) – Montreal | Montreal, QC, Canada |  | Dec 10 | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607828) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Statistical Programming Intern - Statistical Programming | Boston, MA |  | Dec 7 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1) |

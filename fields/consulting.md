@@ -1,6 +1,6 @@
 # Consulting: Summer 2027 Internships
 
-60 open Summer 2027 consulting roles, newest first (all 60). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 102 consulting internships on InternScout](https://internscout.org/internships/consulting/)
+58 open Summer 2027 consulting roles, newest first (all 58). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 98 consulting internships on InternScout](https://internscout.org/internships/consulting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -62,8 +62,6 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Backend Software Engineer Intern - LIVE Foundation Governance Engineering | San Jose, CA |  | Aug 4 | [Apply](https://lifeattiktok.com/search/7667935150530840837) |
 | Akuna Capital University | Quantitative Development & Strategy Intern | Chicago, IL |  | Jul 13 | [Apply](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481) |
 | Akunacapital | Quantitative Development & Strategy Intern, Summer 2027 | Chicago, IL | \$150,000 | Jul 13 | [Apply](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481) |
-| Amazon.com Services LLC | Business Analyst Intern – Summer 2027 | Bellevue, WA |  | Dec 23 | [Apply](https://amazon.jobs/en-gb/jobs/10575250/business-analyst-intern-summer-2027?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| GDIT | Summer 2027 Project Management/Business Analyst Internship | Falls Church, VA | \$22.95–\$31.05 hour | Dec 23 | [Apply](https://newgrad.ai/jobs/summer-2027-project-management-business-analyst-internship-de3184e3?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

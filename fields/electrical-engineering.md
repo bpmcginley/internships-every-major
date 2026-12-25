@@ -1,6 +1,6 @@
 # Electrical Engineering: Summer 2027 Internships
 
-134 open Summer 2027 electrical engineering roles, newest first (all 134). **Updated December 24, 2026.** [Back to every major](../README.md) · [See all 286 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
+134 open Summer 2027 electrical engineering roles, newest first (all 134). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 284 electrical engineering internships on InternScout](https://internscout.org/internships/electrical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -22,6 +22,7 @@
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Electrical Engineer | Warrendale, PA | \$25.40 to \$29.00 per hour | Dec 17 | [Apply](https://careers.westinghousenuclear.com/job/Warrendale-Summer-Intern-Electrical-Engineer-PA-15086/1451729000/) |
 | Twenty-Six Defense | Electrical Engineer Intern | Roanoke, VA |  | Dec 15 | [Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753) |
 | Vantage MedTech | Medical Device Electrical Engineer Intern (Summer 2027) - KS | Olathe, KS | \$25 per hour | Dec 15 | [Apply](https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS) |
+| [Atoms](https://internscout.org/internships/at/atoms/) | Electrical Engineer Intern | SF |  | Dec 11 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980583002) |
 | [Johns Hopkins Applied Physics Laboratory](https://internscout.org/internships/at/johns-hopkins-applied-physics-laboratory/) | Electrical & Computer Engineer Intern, Miniature Device Technologies | United States |  | Dec 11 | [Apply](https://go.vansh.nyc/1YK) |
 | [Hyundai Motor Company](https://internscout.org/internships/at/hyundai-motor-company/) | Network/Electrical Validation Engineer Intern | Superior Township, MI |  | Dec 10 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-NetworkElectrical-Validation-Engineering-Intern-%28Internship-Summer-2027%29-MI-48198/1457637500/?ats=successfactors) |
 | [Schneider Electric](https://internscout.org/internships/at/schneider-electric/) | Electrical Engineer Intern | Cedar Rapids, IA |  | Dec 9 | [Apply](https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us) |
@@ -134,7 +135,6 @@
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Electrical Engineer Intern | Atlanta, Georgia, United States +17 | Paid | Jun 11 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148101007?gh_jid=5148101007) |
 | [Heron Power](https://internscout.org/internships/at/heron-power/) | Intern, Power Electronics Engineer, Power Magnetics, Summer 2027 | Scotts Valley, CA +1 |  | Feb 24 | [Apply](https://jobs.ashbyhq.com/heron-power/3960bba4-6f5b-438a-bb84-10e6e370d0b1/application) |
 | Battelle | Electrical Engineering Graduate Student Intern (Summer 2027) | Columbus, OH | \$30-\$40 per hour | Dec 24 | [Apply](https://jobs.battelle.org/us/en/job/76593/Electrical-Engineering-Graduate-Student-Intern-Summer-2027?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| [Charter Manufacturing](https://internscout.org/internships/at/charter-manufacturing/) | Electrical Maintenance Engineer Intern (Summer 2027) | Charter Aarrowcast - Shawano, WI |  | Dec 23 | [Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Aarrowcast---Shawano-WI/Electrical-Maintenance-Engineer-Intern--Summer-2027-_R08189) |
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Electrical Engineering Intern | Seattle, Washington | \$26 /hr | Dec 5 | [Apply](https://jobs.jobvite.com/mckinstry/job/odo5Afw0/apply) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Electrical Engineering Intern \| Idaho Falls, ID | Idaho Falls, ID | Paid | Nov 19 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Idaho-Falls-ID/Electrical-Engineering-Intern---Idaho-Falls--ID_R-17029) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Electrical Design Engineer Intern | Kirkland, WA |  | Oct 20 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Electrical-Design-Engineer-Intern-WA-98033/1449527533/) |
