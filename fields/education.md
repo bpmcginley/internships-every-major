@@ -1,6 +1,6 @@
 # Education: Summer 2027 Internships
 
-19 open Summer 2027 education roles, newest first (all 19). **Updated December 26, 2026.** [Back to every major](../README.md) · [See all 89 education internships on InternScout](https://internscout.org/internships/education/)
+18 open Summer 2027 education roles, newest first (all 18). **Updated December 26, 2026.** [Back to every major](../README.md) · [See all 110 education internships on InternScout](https://internscout.org/internships/education/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -22,7 +22,6 @@
 | [Draper](https://internscout.org/internships/at/draper/) | Acoustic and Vibration Technologies Intern - Summer 2027 | Cambridge, MA |  | Oct 13 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1) |
 | [Johns Hopkins Applied Physics Laboratory](https://internscout.org/internships/at/johns-hopkins-applied-physics-laboratory/) | 2027 Internship - Weapon Control | Laurel, MD |  | Sep 1 | [Apply](https://careers.jhuapl.edu/jobs/59901?icims=1) |
 | [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | Enabling Edge Intelligence (E2I) Intern - Summer 2027 | Pittsburgh, PA |  | Dec 25 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Edge-Intelligence--E2I--Intern---Summer-2027_2025308-1) |
-| [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | Enabling Mission Capability at Scale Intern - Summer 2027 | Pittsburgh, PA |  | Oct 30 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300-1) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

@@ -1,6 +1,6 @@
 # Hospitality: Summer 2027 Internships
 
-16 open Summer 2027 hospitality roles, newest first (all 16). **Updated December 26, 2026.** [Back to every major](../README.md) · [See all 38 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
+16 open Summer 2027 hospitality roles, newest first (all 16). **Updated December 26, 2026.** [Back to every major](../README.md) · [See all 50 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
