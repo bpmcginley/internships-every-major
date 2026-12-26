@@ -1,9 +1,11 @@
 # Retail: Summer 2027 Internships
 
-101 open Summer 2027 retail roles, newest first (all 101). **Updated December 26, 2026.** [Back to every major](../README.md) · [See all 159 retail internships on InternScout](https://internscout.org/internships/retail/)
+102 open Summer 2027 retail roles, newest first (all 102). **Updated December 26, 2026.** [Back to every major](../README.md) · [See all 160 retail internships on InternScout](https://internscout.org/internships/retail/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Sephora](https://internscout.org/internships/at/sephora/) | AI Analyst Intern - Merchandising | SF +1 |  | Dec 26 | [Apply](https://jobs.sephora.com/USA/job/San-Francisco-Intern-AI-Analyst,-Merchandising-CA-USA_522762/1374302355/?ats=successfactors) |
+| [Sephora](https://internscout.org/internships/at/sephora/) | Ecommerce Engineer Intern | SF |  | Dec 26 | [Apply](https://jobs.sephora.com/USA/job/San-Francisco-Intern,-eCommerce-Engineering-CA-USA_520580/1374302455/?ats=successfactors) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Merchandising | Baltimore, MD |  | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Merchandising-MD-21230/1434378900/) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Design (Apparel and Footwear) | Baltimore, MD |  | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Design-%28Apparel-and-Footwear%29-MD-21230/1434389000/) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Visual Merchandising Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/333BA6D5C2/apply) |
@@ -24,7 +26,6 @@
 | [Ace Hardware](https://internscout.org/internships/at/ace-hardware/) | Merchandising Internship – Summer 2027, Full Time/Paid/12 Weeks | IL - Oak Brook | \$22.00 per hour | Dec 17 | [Apply](https://acehardware.wd1.myworkdayjobs.com/External/job/IL---Oak-Brook/Merchandising-Internship---Summer-2027--Full-Time-Paid-12-Weeks_REQ-35458) |
 | Avis Budget Group | Ecommerce Intern | Parsippany-Troy Hills, NJ |  | Dec 15 | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) |
 | Foot Locker | Technology Intern - Merchandising | NYC +1 |  | Dec 14 | [Apply](https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us) |
-| [Sephora](https://internscout.org/internships/at/sephora/) | AI Analyst Intern, Merchandising | San Francisco, CA |  | Dec 14 | [Apply](https://go.vansh.nyc/22u) |
 | [Sephora](https://internscout.org/internships/at/sephora/) | eCommerce Engineering Intern | San Francisco, CA |  | Dec 14 | [Apply](https://go.vansh.nyc/21k) |
 | [Tiffany & Co.](https://internscout.org/internships/at/tiffany-co/) | Global Retail Client Experience Intern | NYC |  | Dec 14 | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174) |
 | Global Partners | IT Retail Level 2 Support Intern | Newton, MA |  | Dec 14 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1) |

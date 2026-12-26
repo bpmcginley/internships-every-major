@@ -1,13 +1,17 @@
 # Urban Planning: Summer 2027 Internships
 
-39 open Summer 2027 urban planning roles, newest first (all 39). **Updated December 26, 2026.** [Back to every major](../README.md) · [See all 58 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
+44 open Summer 2027 urban planning roles, newest first (all 44). **Updated December 26, 2026.** [Back to every major](../README.md) · [See all 73 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Interfor | GIS Intern | Castlegar, BC, Canada +1 |  | Dec 26 | [Apply](https://interfor.csod.com/ux/ats/careersite/5/requisition/10758/application?c=interfor) |
+| Aecon Group | GIS Analyst Co-op | Toronto, ON, Canada |  | Dec 26 | [Apply](https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors) |
 | Municipality of Chatham-Kent | Student Geographic Information Systems Intern - GIS | Chatham-Kent, ON, Canada |  | Dec 25 | [Apply](https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d) |
 | Township of Springwater | Student – Information Technology/GIS Intern | Minesing, ON, Canada |  | Dec 25 | [Apply](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad) |
+| City of Huntsville | GIS Technical Assistant Intern | Huntsville, AL |  | Dec 23 | [Apply](https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0) |
 | [Ace Hardware](https://internscout.org/internships/at/ace-hardware/) | Supply Chain Replenishment Planning Internship – Summer 2027, Full Time/Paid/12 Weeks | IL - Oak Brook | \$22.00 per hour | Dec 23 | [Apply](https://acehardware.wd1.myworkdayjobs.com/External/job/IL---Oak-Brook/Inventory-Internship---Summer-2027--Full-Time-Paid-12-Weeks_REQ-34900) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Transportation Planning Intern/Co-op - Infrastructure (Summer 2027) | Boston, MA |  | Dec 22 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009441) |
+| City of Mountain View | Information Technology Intern - GIS | Mountain View, CA |  | Dec 21 | [Apply](https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0) |
 | [Chicago Transit Authority](https://internscout.org/internships/at/chicago-transit-authority/) | Transportation Planning Analytics Intern | Chicago, IL |  | Dec 19 | [Apply](https://go.vansh.nyc/26r) |
 | VELCO | Intern - GIS | Rutland, VT | \$15.00 - \$18.50 | Dec 17 | [Apply](https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77) |
 | CoServ | GIS Real Estate Intern | Corinth, TX |  | Dec 16 | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd) |
@@ -22,6 +26,7 @@
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | GIS Intern Co-op - GIS | Denver, CO |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | GIS Intern Co-op - GIS | Philadelphia, PA |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | GIS Intern Co-op - GIS | Charlotte, NC |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009) |
+| City of Saint Paul | GIS Engineering Intern | St Paul, MN |  | Dec 2 | [Apply](https://www.governmentjobs.com/careers/stpaul/jobs/5563764-0) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Community Development (Summer 2027) | Honolulu, HI |  | Dec 2 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009068) |
 | ITC Holdings | Intern - GIS | Novi, MI |  | Nov 30 | [Apply](https://edqo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/501223) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | Materials Planning Intern | Everett, WA |  | Nov 30 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11036) |
