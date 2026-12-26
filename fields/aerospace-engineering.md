@@ -1,11 +1,11 @@
 # Aerospace Engineering: Summer 2027 Internships
 
-21 open Summer 2027 aerospace engineering roles, newest first (all 21). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 33 aerospace engineering internships on InternScout](https://internscout.org/internships/aerospace-engineering/)
+23 open Summer 2027 aerospace engineering roles, newest first (all 23). **Updated December 26, 2026.** [Back to every major](../README.md) · [See all 35 aerospace engineering internships on InternScout](https://internscout.org/internships/aerospace-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Business Development (Aerospace & Defense) Intern | Washington, District of Columbia, United States | Paid | Dec 21 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5510181008) |
-| [Echodyne](https://internscout.org/internships/at/echodyne/) | Summer Intern – Radar Verification & Flight Test | Kirkland, WA | \$38.00 per hour | Dec 7 | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) |
+| [Echodyne](https://internscout.org/internships/at/echodyne/) | Radar Verification & Flight Test Intern | Kirkland, WA |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | 2027 Summer Intern - X-BAT Engineering Avionics - 5923 | Dallas, TX, US +2 |  | Nov 25 | [Apply](https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application) |
 | [Koch Industries](https://internscout.org/internships/at/koch-industries/) | Product Management Intern - Aerospace & Defense Solutions | Georgetown, TX |  | Nov 13 | [Apply](https://koch.avature.net/en_US/careers/JobDetail/197821) |
 | [Reliable Robotics](https://internscout.org/internships/at/reliable-robotics/) | Flight Test Integration Engineer Intern (Summer 2027) | Mountain View, CA +1 |  | Nov 13 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/1d020651-71bb-4e47-baa6-2286dc780d96/application) |
@@ -13,10 +13,12 @@
 | [Pivotal Software](https://internscout.org/internships/at/pivotal-software/) | Internship, Flight Test Engineer (Summer 2027) | Palo Alto, CA |  | Nov 9 | [Apply](https://jobs.lever.co/pivotal/67927cb0-cf1a-4775-93be-61db3efe684b/apply) |
 | [Astro Mechanica](https://internscout.org/internships/at/astro-mechanica/) | Propulsion Engineering Intern | San Francisco +1 | Paid | Nov 2 | [Apply](https://jobs.ashbyhq.com/Astro-Mechanica/8406a0b9-d8d6-40ff-b3e1-081a3e68968f/application) |
 | [Astro Mechanica](https://internscout.org/internships/at/astro-mechanica/) | Electrical/Avionics Engineering Intern | San Francisco +1 | Paid | Nov 2 | [Apply](https://jobs.ashbyhq.com/Astro-Mechanica/0916ad59-846f-4635-a68a-276da216a906/application) |
-| Inversion Space | Avionics Embedded Software Engineer Intern | Playa Vista, LA +1 |  | Oct 16 | [Apply](https://job-boards.greenhouse.io/inversionspace/jobs/4744391005) |
+| [Inversion Space](https://internscout.org/internships/at/inversion-space/) | Avionics Embedded Software Engineer - Summer Internship 2027 | Playa Vista, California, United States +2 | Paid | Oct 15 | [Apply](https://job-boards.greenhouse.io/inversionspace/jobs/4744391005) |
+| [Inversion Space](https://internscout.org/internships/at/inversion-space/) | Avionics Mechanical Engineer - Summer Internship 2027 | Playa Vista, California, United States | Paid | Oct 15 | [Apply](https://job-boards.greenhouse.io/inversionspace/jobs/4744390005) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Flight Test Engineer Intern | Costa Mesa, California, United States | Paid | Oct 14 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5257709007?gh_jid=5257709007) |
 | Skyband Systems | Avionics Hardware & Test Engineer Intern | Kirkland, WA |  | Oct 7 | [Apply](https://jobs.ashbyhq.com/skyband%20systems/74d42f88-5265-4879-9c6d-61f532e89b20/application?embed=true) |
 | Varda Space | Avionics Engineering Intern | El Segundo, CA |  | Oct 1 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010158003) |
+| [Mach Industries](https://internscout.org/internships/at/mach-industries/) | Summer 2027 Engineering Internship, Aerospace | Huntington Beach, California, United States +1 | Paid | Sep 25 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4420631009) |
 | [Hermeus](https://internscout.org/internships/at/hermeus/) | Propulsion Test Engineering Intern - Summer/Fall 2027 | Jacksonville, FL |  | Sep 23 | [Apply](https://jobs.lever.co/hermeus/d2651ecb-9aab-4d84-8e69-cbcf7cece28d/apply) |
 | [Astranis](https://internscout.org/internships/at/astranis/) | Propulsion Manufacturing Intern (Summer 2027) | San Francisco |  | Sep 18 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4705648006) |
 | [Apex Technology, Inc.](https://internscout.org/internships/at/apex-technology-inc/) | Avionics Test Engineering Internship (Summer 2027) | Los Angeles +1 | \$100k | Sep 9 | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/aea24b77-7673-4478-83af-4f16f5337673/application) |

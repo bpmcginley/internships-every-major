@@ -1,6 +1,6 @@
 # Hospitality: Summer 2027 Internships
 
-15 open Summer 2027 hospitality roles, newest first (all 15). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 34 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
+16 open Summer 2027 hospitality roles, newest first (all 16). **Updated December 26, 2026.** [Back to every major](../README.md) · [See all 38 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -9,6 +9,7 @@
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Product Line Management | Baltimore, MD | \$23 per hour | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Product-Line-Management-MD-21230/1434387800/) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Events Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/61C5D920A4/apply) |
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, Food & Beverage Product Development | Seattle, WA | Paid | Dec 15 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14323) |
+| [Hearst](https://internscout.org/internships/at/hearst/) | Food & Events Intern - Summer 2027 | Dallas, TX, United States |  | Oct 26 | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4466385009) |
 | [Hearst](https://internscout.org/internships/at/hearst/) | Food & Events Intern - Summer 2027 | Dallas, TX |  | Sep 23 | [Apply](https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2027546) |
 | [Marriott International](https://internscout.org/internships/at/marriott-international/) | Front Desk University Intern-US Summer 2027 | Park City, UT |  | Sep 9 | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26115549) |
 | [Marriott International](https://internscout.org/internships/at/marriott-international/) | Butler University Intern-US Summer 2027 | Park City, UT |  | Sep 9 | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26115552) |

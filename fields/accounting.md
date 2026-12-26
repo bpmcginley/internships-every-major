@@ -1,6 +1,6 @@
 # Accounting: Summer 2027 Internships
 
-52 open Summer 2027 accounting roles, newest first (all 52). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 135 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+54 open Summer 2027 accounting roles, newest first (all 54). **Updated December 26, 2026.** [Back to every major](../README.md) · [See all 141 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -25,7 +25,9 @@
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Accounting AI Solution Engineer Intern | Canada +2 |  | Nov 25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1) |
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Intern - Accounting & Finance Automation Intern | Los Angeles, CA, United States | Paid | Nov 20 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4515586009) |
 | [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Finance (Internal Audit) Intern - NYC | New York | \$55/hr | Nov 19 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266826004) |
+| [Legend Biotech](https://internscout.org/internships/at/legend-biotech/) | Accounting Intern | Bridgewater, New Jersey, United States |  | Nov 18 | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4755557005) |
 | Burns Engineering | Accounting & Finance Intern - Summer 2027 | Philadelphia, PA |  | Nov 17 | [Apply](https://www.burns-group.com/careers/current-openings/?gh_jid=4510491009) |
+| [ICONIQ Capital](https://internscout.org/internships/at/iconiq-capital/) | 2027 Tax Intern | New York, New York | \$45 per hour | Nov 15 | [Apply](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391969) |
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Accounting & Controllership Intern | New York, NY, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507797009) |
 | Federal Home Loan Bank of Dallas | Accounting Tech Solutions Intern | Irving, TX |  | Oct 26 | [Apply](https://fhlb.wd1.myworkdayjobs.com/FHLB_Careers/job/Irving-TX/Accounting-Tech-Solutions-Intern_REQ-444) |
 | [Intercontinental Exchange](https://internscout.org/internships/at/intercontinental-exchange/) | Audit Analytics Intern | Atlanta, GA |  | Oct 23 | [Apply](https://ice.jibeapply.com/jobs/14069?icims=1) |

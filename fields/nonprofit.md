@@ -1,11 +1,12 @@
 # Nonprofit: Summer 2027 Internships
 
-9 open Summer 2027 nonprofit roles, newest first (all 9). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 35 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
+10 open Summer 2027 nonprofit roles, newest first (all 10). **Updated December 26, 2026.** [Back to every major](../README.md) · [See all 38 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Community Impact | Baltimore, MD |  | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Community-Impact-MD-21230/1434384000/) |
 | [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Innovation, Sustainability, and Social Impact | Los Angeles CA +2 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5/application) |
+| [Ace Hardware](https://internscout.org/internships/at/ace-hardware/) | Employee & Community Engagement Intern – Summer 2027, Full Time/Paid/12 Weeks | IL - Oak Brook | \$22.00 per hour | Dec 11 | [Apply](https://acehardware.wd1.myworkdayjobs.com/External/job/IL---Oak-Brook/Employee---Community-Engagement-Intern---Summer-2027--Full-Time-Paid-12-Weeks_REQ-35269) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Philanthropy: Bookstore & Book Access | Palo Alto, CA +1 | Paid | Dec 2 | [Apply](https://jobs.lever.co/emersoncollective/1159c957-99bb-4c63-8c29-2d8e9f3c8725/apply) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Sycamore & Oak: Community Engagement | Washington, D.C. | Paid | Nov 24 | [Apply](https://jobs.lever.co/emersoncollective/73162d3f-5cfa-4b56-970f-13089f6ebad7/apply) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Philanthropy: Social Innovation | Palo Alto, CA +1 | Paid | Nov 24 | [Apply](https://jobs.lever.co/emersoncollective/6220d8eb-2b44-4d95-849e-08fd92a273c1/apply) |

@@ -1,9 +1,10 @@
 # Education: Summer 2027 Internships
 
-18 open Summer 2027 education roles, newest first (all 18). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 89 education internships on InternScout](https://internscout.org/internships/education/)
+19 open Summer 2027 education roles, newest first (all 19). **Updated December 26, 2026.** [Back to every major](../README.md) · [See all 89 education internships on InternScout](https://internscout.org/internships/education/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Ace Hardware](https://internscout.org/internships/at/ace-hardware/) | Retail Training Curriculum Development Internship - Summer 2027, Full Time (Paid/12 Weeks) | IL - Oak Brook | \$22.00 per hour | Dec 17 | [Apply](https://acehardware.wd1.myworkdayjobs.com/External/job/IL---Oak-Brook/Retail-Training-Curriculum-Development-Internship---Summer-2027--Full-Time--Paid-12-Weeks-_REQ-35336) |
 | [Draper](https://internscout.org/internships/at/draper/) | Systems Integration & Test Intern | Cambridge, MA |  | Dec 7 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156) |
 | [University Corporation for Atmospheric Research](https://internscout.org/internships/at/university-corporation-for-atmospheric-research/) | Student Intern | Remote +1 |  | Dec 4 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, XQ Institute: Education Programming | Oakland, CA | Paid | Dec 2 | [Apply](https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e/apply) |
@@ -21,7 +22,7 @@
 | [Draper](https://internscout.org/internships/at/draper/) | Acoustic and Vibration Technologies Intern - Summer 2027 | Cambridge, MA |  | Oct 13 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1) |
 | [Johns Hopkins Applied Physics Laboratory](https://internscout.org/internships/at/johns-hopkins-applied-physics-laboratory/) | 2027 Internship - Weapon Control | Laurel, MD |  | Sep 1 | [Apply](https://careers.jhuapl.edu/jobs/59901?icims=1) |
 | [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | Enabling Edge Intelligence (E2I) Intern - Summer 2027 | Pittsburgh, PA |  | Dec 25 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Edge-Intelligence--E2I--Intern---Summer-2027_2025308-1) |
-| [Whitney Museum of American Art](https://internscout.org/internships/at/whitney-museum-of-american-art/) | Education - Family Programs Internship | New York, NY | \$6,500 | Dec 24 | [Apply](https://interninsider.me/internships/whitney-museum-of-american-art/education-family-programs-internship-d49cb3fb-80be-4c05-bcf2-03e8c72f21fb?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | Enabling Mission Capability at Scale Intern - Summer 2027 | Pittsburgh, PA |  | Oct 30 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300-1) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

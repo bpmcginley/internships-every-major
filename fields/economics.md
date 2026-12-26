@@ -1,6 +1,6 @@
 # Economics: Summer 2027 Internships
 
-9 open Summer 2027 economics roles, newest first (all 9). **Updated December 25, 2026.** [Back to every major](../README.md) · [See all 15 economics internships on InternScout](https://internscout.org/internships/economics/)
+9 open Summer 2027 economics roles, newest first (all 9). **Updated December 26, 2026.** [Back to every major](../README.md) · [See all 15 economics internships on InternScout](https://internscout.org/internships/economics/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
