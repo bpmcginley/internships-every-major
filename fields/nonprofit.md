@@ -1,10 +1,9 @@
 # Nonprofit: Summer 2027 Internships
 
-17 open Summer 2027 nonprofit roles, newest first (all 17). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 47 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
+16 open Summer 2027 nonprofit roles, newest first (all 16). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 46 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Community Impact | Baltimore, MD |  | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Community-Impact-MD-21230/1434384000/) |
 | [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Innovation, Sustainability, and Social Impact | Los Angeles CA +2 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5/application) |
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, State Community Organizer, Georgia State Office (Summer 2027) | Atlanta, GA | \$18.40 per hour | Dec 18 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8994266002) |
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, Development - Digital Fundraising (Summer 2027) | Atlanta, GA +5 | \$18.40 per hour | Dec 18 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993380002) |

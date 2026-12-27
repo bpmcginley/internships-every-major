@@ -1,6 +1,6 @@
 # Marketing: Summer 2027 Internships
 
-148 open Summer 2027 marketing roles, newest first (all 148). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 391 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+148 open Summer 2027 marketing roles, newest first (all 148). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 392 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -26,7 +26,7 @@
 | Learfield Amplify | Marketing Data & Analyst Intern | Irvine, CA |  | Dec 18 | [Apply](https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1) |
 | [Corsair](https://internscout.org/internships/at/corsair/) | AI Marketing Technology Intern | Milpitas, CA |  | Dec 18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) |
 | Whisker | Consumer Insights Intern | Auburn Hills, MI |  | Dec 17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) |
-| Prophet | Software Engineer Intern — AI Foundry & Digital Growth | New York +2 | \$1610/week | Dec 17 | [Apply](https://job-boards.greenhouse.io/prophet/jobs/4765482005) |
+| Prophet | Software Engineer Intern, AI Foundry & Digital Growth | New York, NY |  | Dec 17 | [Apply](https://go.vansh.nyc/244) |
 | [Arcesium](https://internscout.org/internships/at/arcesium/) | Corporate Marketing Intern | New York | \$5,500 | Dec 17 | [Apply](https://job-boards.greenhouse.io/arcesiumllc/jobs/5326014007) |
 | [Planet](https://internscout.org/internships/at/planet/) | Intern, Talent Management & Career Growth | San Francisco, CA | Paid | Dec 17 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460869) |
 | CSAA Insurance Group | Marketing & Customer Experience Intern | Illinois - Home Teleworkers | \$29.00 | Dec 17 | [Apply](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Illinois---Home-Teleworkers/Marketing---Customer-Experience-Intern_R7990) |
@@ -48,9 +48,9 @@
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern - Communications | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-COMMUNICATIONS-Miss/1430056000/) |
 | [Planet](https://internscout.org/internships/at/planet/) | Intern, Content Marketing (Customer Storytelling) | San Francisco, CA | Paid | Dec 10 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460727) |
 | [Zebra Technologies](https://internscout.org/internships/at/zebra-technologies/) | 2027 Summer Internship (US) - Channel Communications | Lincolnshire, Illinois | \$25.50-\$32.00/hour | Dec 10 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Channel-Communications_JR103614) |
-| [Lansing Board of Water & Light](https://internscout.org/internships/at/lansing-board-of-water-light/) | Intern, Public Relations & Mktg. | Lansing, MI | \$23.00 - \$23.00 | Dec 10 | [Apply](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--Photographer_JR100494) |
 | [Lunar Outpost](https://internscout.org/internships/at/lunar-outpost/) | Marketing Intern - Summer 2027 | Golden, Colorado |  | Dec 10 | [Apply](https://lunaroutpost.bamboohr.com/careers/421) |
 | [Firefly Aerospace](https://internscout.org/internships/at/firefly-aerospace/) | Internship - Marketing - Summer 2027 | Cedar Park, TX |  | Dec 9 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Marketing---Summer-2027_JR100534) |
+| [Lansing Board of Water & Light](https://internscout.org/internships/at/lansing-board-of-water-light/) | Intern, Public Relations & Mktg. | Lansing, MI | \$23.00 - \$23.00 | Dec 9 | [Apply](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--Photographer_JR100494) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Product & Market Intelligence Intern | Renton, WA |  | Dec 8 | [Apply](https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Product Marketing Intern | Minneapolis, Minnesota | \$24/hr | Dec 8 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4539604009) |
 | [Investment Company Institute](https://internscout.org/internships/at/investment-company-institute/) | Strategic Communications Intern Summer 2027 | Washington, DC |  | Dec 8 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&ccId=19000101_000001&jobId=560677&lang=en_US) |

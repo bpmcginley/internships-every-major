@@ -1,6 +1,6 @@
 # Design: Summer 2027 Internships
 
-56 open Summer 2027 design roles, newest first (all 56). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 129 design internships on InternScout](https://internscout.org/internships/design/)
+55 open Summer 2027 design roles, newest first (all 55). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 128 design internships on InternScout](https://internscout.org/internships/design/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@
 | CYLNDR Studios | CYLNDR Studios Internship - Jr. Designer | Durham, NC +1 |  | Dec 22 | [Apply](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510099) |
 | [Ace Hardware](https://internscout.org/internships/at/ace-hardware/) | Consumer Marketing – Graphic Designer Internship - Summer 2027 (Full Time/Paid/12 Weeks) | IL - Oak Brook | \$22.00 per hour | Dec 22 | [Apply](https://acehardware.wd1.myworkdayjobs.com/External/job/IL---Oak-Brook/Consumer-Marketing---Graphic-Designer-Internship---Summer-2027--Full-Time-Paid-12-Weeks-_REQ-35455) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Software Engineer Intern - Vehicle UI Development | Palo Alto, CA |  | Dec 18 | [Apply](https://www.tesla.com/careers/search/job/283995) |
-| Forward Networks | UI Engineer Intern | Santa Clara +1 | Paid | Dec 18 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) |
+| Forward Networks | UI Engineer Intern | Santa Clara, CA |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) |
 | [Verkada](https://internscout.org/internships/at/verkada/) | Product Design Mechanical Engineer (Summer Co-op) | San Mateo, CA United States |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5326620007) |
 | [Adobe](https://internscout.org/internships/at/adobe/) | 2027 Intern - Design Research | San Jose +1 | \$45.00 - \$55.00 hour | Dec 17 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Design-Research_R173610) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | Industrial Design Intern | Everett, WA |  | Dec 15 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11496) |
@@ -20,8 +20,8 @@
 | Smartsheet Job Ads | Product Designer Internship - UX Team | Bellevue, WA, USA | \$45.00 | Dec 11 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477474) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Industrial Design Intern (Summer 2027) | Somerville, MA | \$1,350 | Dec 11 | [Apply](https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744) |
 | [Zoox](https://internscout.org/internships/at/zoox/) | UX Researcher Intern, Rider Experience \[Summer 2027\] | Foster City, CA |  | Dec 8 | [Apply](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d/apply) |
-| [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | 2027 Summer Intern, Computational Designer, 3D Specialist | 201 Spear Street, San Francisco, CA, USA +2 | Paid | Dec 8 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002) |
-| [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | 2027 Summer Intern, Computational Designer | 201 Spear Street, San Francisco, CA, USA +2 | Paid | Dec 8 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002) |
+| [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | Computational Designer Intern - 3D Specialist | SF +1 |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002) |
+| [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | Computational Designer Intern | SF +1 |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002) |
 | [Hyundai Motor Company](https://internscout.org/internships/at/hyundai-motor-company/) | UX Prototype Intern | Irvine, CA |  | Dec 2 | [Apply](https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-%28Internship-Summer-2027%29-CA-92618/1455403700/?ats=successfactors) |
 | [Microsoft](https://internscout.org/internships/at/microsoft/) | UX Engineer Intern | Redmond, WA |  | Dec 1 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557078228) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Product Design Intern (Summer 2027) | New York, NY | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) |
@@ -47,9 +47,8 @@
 | Nex | Summer 2027 \| UI Motion Artist Intern | San Jose, California |  | Oct 22 | [Apply](https://job-boards.greenhouse.io/nex/jobs/5461373008) |
 | [Texas Instruments](https://internscout.org/internships/at/texas-instruments/) | Graphic Design Intern - Summer 2027 | Urbandale, IA | \$23.00 per hour | Oct 22 | [Apply](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253721) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Product Designer Intern | Costa Mesa, California, United States | Paid | Oct 13 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5265097007?gh_jid=5265097007) |
-| [Pinterest](https://internscout.org/internships/at/pinterest/) | UX Quantitative Research Intern (USA) | Remote +4 | \$11,000 month | Oct 1 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140217) |
 | [Lyft](https://internscout.org/internships/at/lyft/) | Content Design Intern (Summer 2027) | Toronto, Canada | \$46 per hour | Sep 24 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002) |
-| [Mill](https://internscout.org/internships/at/mill/) | Product Design Engineering Intern, Summer 2027 | San Bruno, California | \$35 to \$45, | Sep 24 | [Apply](https://job-boards.greenhouse.io/mill/jobs/4737767005) |
+| [Mill](https://internscout.org/internships/at/mill/) | Product Design Engineering Intern, Summer 2027 | San Bruno, California |  | Sep 24 | [Apply](https://job-boards.greenhouse.io/mill/jobs/4737767005) |
 | Udig | Design Intern | Nashville, TN +1 | Paid | Sep 22 | [Apply](https://udig.com/careers/job-listing/?gh_jid=7999446003) |
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Product Design Engineering Intern Summer Opportunities (May-Aug 2027) | Needham, MA, United States | Paid | Sep 17 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713810006) |
 | [Google](https://internscout.org/internships/at/google/) | User Experience Engineer Intern - PhD - Summer 2027 | Palo Alto, CA +24 |  | Sep 14 | [Apply](https://www.google.com/about/careers/applications/jobs/results/117572151191446214) |
