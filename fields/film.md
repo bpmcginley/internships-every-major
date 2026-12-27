@@ -1,6 +1,6 @@
 # Film: Summer 2027 Internships
 
-11 open Summer 2027 film roles, newest first (all 11). **Updated December 26, 2026.** [Back to every major](../README.md) · [See all 28 film internships on InternScout](https://internscout.org/internships/film/)
+11 open Summer 2027 film roles, newest first (all 11). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 28 film internships on InternScout](https://internscout.org/internships/film/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@
 | [Sony Music](https://internscout.org/internships/at/sony-music/) | Summer 2027 Design and Production Internship, New York - Onsite | United States, New York, New York | Paid | Dec 1 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966034002) |
 | Blizzard Entertainment | Animation & Cinematic Tools Engineering Intern | Irvine, CA |  | Nov 13 | [Apply](https://go.vansh.nyc/1zQ) |
 | [Jomboy Media](https://internscout.org/internships/at/jomboy-media/) | Content Production Internship - Summer 2027 | New York, New York, United States |  | Nov 3 | [Apply](https://job-boards.greenhouse.io/jomboymedia/jobs/4478128009) |
-| [Beta Technologies](https://internscout.org/internships/at/beta-technologies/) | Manufacturing & Production Internships - Summer 2027 | South Burlington, Vermont, United States | Paid | Sep 30 | [Apply](https://job-boards.greenhouse.io/summer2027/jobs/4399956009) |
+| [Beta Technologies](https://internscout.org/internships/at/beta-technologies/) | Manufacturing & Production Internships - Summer 2027 | South Burlington, Vermont, United States |  | Sep 30 | [Apply](https://job-boards.greenhouse.io/summer2027/jobs/4399956009) |
 | [National Life](https://internscout.org/internships/at/national-life/) | Web Production Intern – Summer 2027 | Addison, TX +1 |  | Sep 14 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403671009) |
 | [Obsidian Entertainment](https://internscout.org/internships/at/obsidian-entertainment/) | Character Animator - 2027 Summer Internship | Irvine, CA | \$22.00 - 30.00 per hour | Dec 8 | [Apply](https://obsidian.applytojob.com/apply/ORpi233XSd/Character-Animator-2027-Summer-Internship) |
 

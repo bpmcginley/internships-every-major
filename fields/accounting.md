@@ -1,6 +1,6 @@
 # Accounting: Summer 2027 Internships
 
-63 open Summer 2027 accounting roles, newest first (all 63). **Updated December 26, 2026.** [Back to every major](../README.md) · [See all 155 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+64 open Summer 2027 accounting roles, newest first (all 64). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 169 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -25,7 +25,7 @@
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, Revenue Accounting (PCL) | Fort Lauderdale, FL | Paid | Dec 3 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14464) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Accounting Intern | Minneapolis, Minnesota | \$24/hr | Dec 2 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4528752009) |
 | [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | Data Engineering Intern, State and Local Tax (SALT) | Rosemont, IL +5 |  | Dec 1 | [Apply](https://go.vansh.nyc/1NH) |
-| [Robinhood](https://internscout.org/internships/at/robinhood/) | Internal Audit Intern (Summer 2027) | Chicago, IL +1 |  | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547) |
+| [Robinhood](https://internscout.org/internships/at/robinhood/) | Internal Audit Intern (Summer 2027) | Chicago, IL +1 | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547) |
 | [Airbnb](https://internscout.org/internships/at/airbnb/) | Legal Intern, Tax | United States | \$48.00 per hour | Dec 1 | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Data Science Analyst Co-op Intern - Audit AI & Analytics | Toronto, ON, Canada +1 |  | Nov 30 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932) |
 | [OpenSesame](https://internscout.org/internships/at/opensesame/) | Accounting & Finance Internship - Summer 2027 | Remote | Paid | Nov 25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418223?gh_jid=8418223) |
@@ -51,6 +51,7 @@
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Artificial Intelligence Intern - Tax - Tax Technology and Transformation | Dallas, TX +1 |  | Sep 4 | [Apply](https://eyglobal.yello.co/jobs/LGUG7W08QqkVXWnuqFB0TA?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Tax Technology and Transformation Products Intern - Tax | Dallas, TX +1 |  | Sep 4 | [Apply](https://eyglobal.yello.co/jobs/j21FS2VcGwQq6MZcPdNRoQ?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Product Manager Intern - Tax - Other Tax | NYC |  | Sep 4 | [Apply](https://eyglobal.yello.co/jobs/ScWvvhAQZFvHMXityc1Mgw?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
+| Strategic Education | Intern - Accounting (Summer 2027) | Gordonsville, VA | \$19.50 - \$29.75 | Dec 27 | [Apply](https://www.monster.com/job-openings/intern-accounting-summer-2027-va--f66f252b-b950-4010-8e84-f3132d4b008c?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Air Products](https://internscout.org/internships/at/air-products/) | Summer Intern- IT & Cyber Audit (2027) | Allentown, Pennsylvania |  | Dec 26 | [Apply](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/Summer-Intern--IT---Cyber-Audit--2027-_JR-2026-21954) |
 | [Tepa](https://internscout.org/internships/at/tepa/) | Accounting & Finance Intern - Summer 2027 | Denver, CO | \$21.00- \$25.00/HR | Dec 25 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Accounting---Finance-Intern---Summer-2027_R-00269) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Tax Department | Boston, MA | \$23.00 – 27.00 | Dec 23 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Tax-Department_REQ-31400) |
