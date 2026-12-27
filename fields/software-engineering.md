@@ -1,11 +1,12 @@
 # Software Engineering: Summer 2027 Internships
 
-1,775 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,775). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 2,841 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
+1,784 open Summer 2027 software engineering roles, newest first (the 200 newest of 1,784). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 2,850 software engineering internships on InternScout](https://internscout.org/internships/software-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | ACS Technologies | Software Engineer Intern | Florence, SC +1 |  | Dec 26 | [Apply](https://go.vansh.nyc/2b1) |
 | MonoSol | Application Development Intern | Chicago, IL |  | Dec 26 | [Apply](https://go.vansh.nyc/2aP) |
+| [MiTek](https://internscout.org/internships/at/mitek/) | Software Engineering Intern, Structure | Greenwood Village, CO |  | Dec 26 | [Apply](https://go.vansh.nyc/2bi) |
 | [STMicroelectronics](https://internscout.org/internships/at/stmicroelectronics/) | Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer | Santa Clara, CA |  | Dec 26 | [Apply](https://go.vansh.nyc/2aL) |
 | [STMicroelectronics](https://internscout.org/internships/at/stmicroelectronics/) | Embedded Software Sensor Algorithm Intern, Algorithm Developer Engineer | Santa Clara, CA |  | Dec 26 | [Apply](https://go.vansh.nyc/2aH) |
 | Americo Financial Life and Annuity | Software Development Intern | Kansas City, MO |  | Dec 26 | [Apply](https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply) |
@@ -182,7 +183,6 @@
 | [AbbVie](https://internscout.org/internships/at/abbvie/) | Undergraduate Business Technology Solutions Intern, Data & Software Engineering | North Chicago, IL |  | Dec 20 | [Apply](https://go.vansh.nyc/26u) |
 | [SPX Technologies](https://internscout.org/internships/at/spx-technologies/) | IT Intern | Brentwood, MO |  | Dec 19 | [Apply](https://go.vansh.nyc/26t) |
 | SetPoint Medical | Software/Firmware Engineer Intern/Co-op | Valencia, Santa Clarita, CA |  | Dec 19 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318) |
-| Disney | Site Reliability Engineering Intern | Orlando, FL |  | Dec 19 | [Apply](https://go.vansh.nyc/25T) |
 | Setpoint Medical Corporation | Software/Firmware Engineering Co-op | Valencia, CA |  | Dec 19 | [Apply](https://go.vansh.nyc/26b) |
 | [Amazon](https://internscout.org/internships/at/amazon/) | Junior Software Development Engineer Intern | Tempe, AZ +2 |  | Dec 18 | [Apply](https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program) |
 | [Amazon](https://internscout.org/internships/at/amazon/) | Junior Software Development Engineer Intern - Jr. Developer Program | NYC +5 |  | Dec 18 | [Apply](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program) |
@@ -193,17 +193,17 @@
 | [Tesla](https://internscout.org/internships/at/tesla/) | Software Integration Engineer Intern | Palo Alto, CA |  | Dec 18 | [Apply](https://www.tesla.com/careers/search/job/292366) |
 | [Evolve Technology](https://internscout.org/internships/at/evolve-technology/) | Front-End Software Engineer Intern | Waltham, MA |  | Dec 18 | [Apply](https://apply.workable.com/evolv-technology/j/164E81E772/apply) |
 | [Apex Technology, Inc.](https://internscout.org/internships/at/apex-technology-inc/) | Software Engineering (FPGA) Internship (Summer 2027) | Los Angeles +3 | \$100k | Dec 18 | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064/application) |
-| [Ambiq](https://internscout.org/internships/at/ambiq/) | MCU Software Security Intern | Austin, TX |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) |
 | [Corning](https://internscout.org/internships/at/corning/) | Software Engineer Intern | Fairport, NY |  | Dec 18 | [Apply](https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors) |
 | Rubrik | Software Engineer Intern - Summer 2027 | Palo Alto, CA |  | Dec 18 | [Apply](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) |
 | [Eaton](https://internscout.org/internships/at/eaton/) | Software Engineering Intern, Research and Development Engineering | Burlington, Canada |  | Dec 18 | [Apply](https://go.vansh.nyc/257) |
 | [Corning](https://internscout.org/internships/at/corning/) | Software Engineering Intern | Fairport, NY |  | Dec 18 | [Apply](https://go.vansh.nyc/24Z) |
 | [Eaton](https://internscout.org/internships/at/eaton/) | Intern, Software Engineering (12-month) - Burlington, ON | Burlington, ON, Canada |  | Dec 18 | [Apply](https://eaton.eightfold.ai/careers/job/687240420337) |
-| Disney | AI Software Engineering Intern | Orlando, FL |  | Dec 18 | [Apply](https://go.vansh.nyc/24Y) |
 | Medical Associates Clinic & Health Plans | IT AI Development Intern | Dubuque, IA |  | Dec 18 | [Apply](https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false) |
+| [Ambiq](https://internscout.org/internships/at/ambiq/) | MCU Software Security Summer Intern | Austin, Texas, United States +1 |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) |
 | [GoFundMe](https://internscout.org/internships/at/gofundme/) | Infrastructure Security Intern | San Francisco, CA |  | Dec 18 | [Apply](https://go.vansh.nyc/24W) |
 | Teleflex | Software Engineering Intern | Morrisville, NC |  | Dec 18 | [Apply](https://go.vansh.nyc/25V) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Mobile Applications Intern - Automated Diagnostics | Palo Alto, CA |  | Dec 18 | [Apply](https://www.tesla.com/careers/search/job/292512) |
+| [Tesla](https://internscout.org/internships/at/tesla/) | Software Engineer Intern - Cell Data Engineering | Palo Alto, CA |  | Dec 18 | [Apply](https://www.tesla.com/careers/search/job/293227) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

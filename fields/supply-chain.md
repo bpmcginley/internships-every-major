@@ -1,6 +1,6 @@
 # Supply Chain: Summer 2027 Internships
 
-84 open Summer 2027 supply chain roles, newest first (all 84). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 184 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
+84 open Summer 2027 supply chain roles, newest first (all 84). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 185 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -27,7 +27,7 @@
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Supply Chain - Summer 2027 | Southfield, MI |  | Dec 8 | [Apply](https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007) |
 | [Planet](https://internscout.org/internships/at/planet/) | Intern, Inventory and Procurement Operations | San Francisco, CA | Paid | Dec 8 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458233) |
 | [WTW](https://internscout.org/internships/at/wtw/) | Early Careers: Pension Outsourcing Internship-Summer -2027 | Denver, CO +2 |  | Dec 8 | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605636) |
-| [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Supply Chain Internship - Summer 2027 | El Segundo, California, United States | \$33.00 | Dec 7 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8222826003?gh_jid=8222826003) |
+| [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Supply Chain Internship - Summer 2027 | El Segundo, California, United States |  | Dec 7 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8222826003?gh_jid=8222826003) |
 | [Firefly Aerospace](https://internscout.org/internships/at/firefly-aerospace/) | Internship - Supply Chain - Summer 2027 | Cedar Park, TX |  | Dec 7 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Supply-Chain---Summer-2027_JR100505) |
 | [Staples](https://internscout.org/internships/at/staples/) | Supply Chain and Operations Intern, Denver CO - June 2027 | Denver, CO |  | Dec 2 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78284) |
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Site Reliability Engineering Intern, Supply Chain Technology | Atlanta, GA |  | Dec 1 | [Apply](https://go.vansh.nyc/1O1) |

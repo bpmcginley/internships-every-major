@@ -1,6 +1,6 @@
 # Urban Planning: Summer 2027 Internships
 
-44 open Summer 2027 urban planning roles, newest first (all 44). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 75 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
+44 open Summer 2027 urban planning roles, newest first (all 44). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 76 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -23,9 +23,9 @@
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Advancing GIS-Based Natural Resource Management for NC State Parks Intern | North Carolina |  | Dec 10 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Advancing-GIS-Based-Natural-Resource-Management-for-NC-State-Parks_JR-130374-1) |
 | Eversource Energy | GIS Intern | Springfield, MA |  | Dec 8 | [Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/East-Springfield-MA/XMLNAME-2027-Summer--GIS-Intern--Western-MA-_R-032636) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Environmental Planning Intern - Summer 2027 | Honolulu, HI |  | Dec 8 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100726) |
-| [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - GIS (Summer 2027) | Denver, Colorado, United States +1 |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009) |
-| [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - GIS (Summer 2027) | Philadelphia, PA |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) |
-| [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - GIS (Summer 2027) | Charlotte, NC |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009) |
+| [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | GIS Intern Co-op - GIS | Denver, CO |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009) |
+| [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | GIS Intern Co-op - GIS | Philadelphia, PA |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) |
+| [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | GIS Intern Co-op - GIS | Charlotte, NC |  | Dec 2 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009) |
 | City of Saint Paul | GIS Engineering Intern | St Paul, MN |  | Dec 2 | [Apply](https://www.governmentjobs.com/careers/stpaul/jobs/5563764-0) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Community Development (Summer 2027) | Honolulu, HI |  | Dec 2 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009068) |
 | ITC Holdings | Intern - GIS | Novi, MI |  | Nov 30 | [Apply](https://edqo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/501223) |

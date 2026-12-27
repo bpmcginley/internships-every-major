@@ -1,6 +1,6 @@
 # Civil Engineering: Summer 2027 Internships
 
-227 open Summer 2027 civil engineering roles, newest first (the 200 newest of 227). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 361 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
+227 open Summer 2027 civil engineering roles, newest first (the 200 newest of 227). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 364 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -60,14 +60,14 @@
 | [WSP](https://internscout.org/internships/at/wsp/) | Structural Engineering Intern - Summer 2027 | Arlington, VA |  | Dec 2 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99759) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Community Development (Summer 2027) | Honolulu, HI |  | Dec 2 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009068) |
 | City of Charlotte | Construction Inspection Internship | Charlotte-Mecklenburg Government Center, NC | \$21.50 - \$23.10 | Dec 1 | [Apply](https://charlottenc.wd12.myworkdayjobs.com/citgov/job/Charlotte-Mecklenburg-Government-Center/Construction-Inspection-Internship_JR104982) |
-| [Woolpert](https://internscout.org/internships/at/woolpert/) | Survey Internship (Summer 2027) | Boston, MA |  | Nov 30 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4426161009) |
+| [Woolpert](https://internscout.org/internships/at/woolpert/) | Survey Internship (Summer 2027) | Boston, MA | Paid | Nov 30 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4426161009) |
 | [Verdantas](https://internscout.org/internships/at/verdantas/) | Civil Engineer Intern | Wilmington DE | \$20.00 - \$22.00 | Nov 30 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Civil-Engineer-Intern_R-101317-1) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Water (Summer 2027) | Phoenix, AZ |  | Nov 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008990) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Bridge Inspection Intern- Summer 2027 | Baltimore, MD |  | Nov 25 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99738) |
 | [M/I Homes](https://internscout.org/internships/at/m-i-homes/) | Construction Internship - Columbus Summer 2027 | Columbus, Ohio |  | Nov 24 | [Apply](https://apply.workable.com/j/D2155C8742/apply) |
-| [Woolpert](https://internscout.org/internships/at/woolpert/) | Survey Internship (Summer 2027) | Boston, MA +1 |  | Nov 20 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4426156009) |
+| [Woolpert](https://internscout.org/internships/at/woolpert/) | Survey Internship (Summer 2027) | Boston, MA +1 | Paid | Nov 20 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4426156009) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Infrastructure (Summer 2027) | Charleston, SC |  | Nov 19 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008995) |
-| [Woolpert](https://internscout.org/internships/at/woolpert/) | Transportation Design Intern - Texas (Summer 2027) | Dallas, TX |  | Nov 16 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4505485009) |
+| [Woolpert](https://internscout.org/internships/at/woolpert/) | Transportation Design Intern - Texas (Summer 2027) | Dallas, TX | Paid | Nov 16 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4505485009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Geotechnical Engineering (Summer 2027) | Phoenix, Arizona, United States |  | Nov 12 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4485319009) |
 | [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Construction Intern-Afton, Texas | Afton, Texas |  | Nov 12 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6256113004) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Construction Intern, Summer 2027 | Harrisburg, PA |  | Nov 11 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310191) |

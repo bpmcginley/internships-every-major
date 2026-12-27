@@ -1,6 +1,6 @@
 # Data Science and Analytics: Summer 2027 Internships
 
-785 open Summer 2027 data science and analytics roles, newest first (the 200 newest of 785). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 1,217 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
+786 open Summer 2027 data science and analytics roles, newest first (the 200 newest of 786). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 1,218 data science and analytics internships on InternScout](https://internscout.org/internships/data-science/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -86,7 +86,7 @@
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Micromagnetic Modeler Intern - Advanced Data Storage, PhD | United States |  | Dec 22 | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-Advanced-Data-Storage-Micromagnetic-Modeler-%28PhD%29-MN/1460321900/?ats=successfactors) |
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Ferroelectric Data Storage Modeling Intern | Minnesota |  | Dec 22 | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-Ferroelectric-Data-Storage-Modeling-%28PhD%29-MN/1460317900/?ats=successfactors) |
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | AFM Software and Data Analytics Development Intern | United States |  | Dec 22 | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors) |
-| [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: Deviation Data Analysis and Continuous Improvement Intern | Brooklyn Park, MN |  | Dec 22 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743) |
+| [Takeda](https://internscout.org/internships/at/takeda/) | Deviation Data Analysis and Continuous Improvement Intern | Brooklyn Park, MN |  | Dec 22 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Data Analyst Co-op - AI Analytics, Automation | Toronto, ON, Canada |  | Dec 22 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931) |
 | Rio Tinto | Data Engineer Intern | Montreal, QC, Canada +2 |  | Dec 22 | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056) |
 | [Chubb](https://internscout.org/internships/at/chubb/) | Summer Intern, Analytics | Markham, ON, Canada | \$26 to \$27 per hour | Dec 22 | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) |
@@ -99,9 +99,9 @@
 | Corbion | Data Lab Intern | Lenexa, KS |  | Dec 21 | [Apply](https://jobs.corbion.com/job/Lenexa-Data-Lab-Intern-KS/1467447633/?ats=successfactors) |
 | SportsMed Physical Therapy | Data & Reporting Analyst Intern | Glen Rock, NJ |  | Dec 21 | [Apply](https://go.vansh.nyc/26Q) |
 | The Wonderful Company | CSR Intern - Health and Wellness Data and Analytics | Shafter, CA +2 |  | Dec 21 | [Apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968) |
-| [Airbnb](https://internscout.org/internships/at/airbnb/) | Data Science Intern - Guest & Host | SF |  | Dec 21 | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
 | Applied Research Associates | Data Science Intern | Alexandria, VA |  | Dec 21 | [Apply](https://go.vansh.nyc/26D) |
 | [Motional](https://internscout.org/internships/at/motional/) | Engineer Intern - Infrastructure, Data Foundry | Pittsburgh, PA |  | Dec 21 | [Apply](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) |
+| [Airbnb](https://internscout.org/internships/at/airbnb/) | Data Science Intern, Guest & Host (PhD) | San Francisco, CA +1 | \$4500 | Dec 21 | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
 | Nsight | Marketing Analytics Intern | Green Bay, WI |  | Dec 21 | [Apply](https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1720) |
 | [Entergy](https://internscout.org/internships/at/entergy/) | Summer 2027, Student Intern (Data Scientist/Engineering) | New Orleans, Louisiana +1 |  | Dec 21 | [Apply](https://jobs.entergy.com/job/New-Orleans-Summer-2027%2C-Student-Intern-%28Data-ScientistEngineering%29-Loui/1460543600/) |
 | Insulet | Product Analytics Intern | Texas +3 |  | Dec 21 | [Apply](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171) |
@@ -149,7 +149,7 @@
 | [Marmon Holdings](https://internscout.org/internships/at/marmon-holdings/) | Data Science and Business Analytics Intern | Manchester, NH |  | Dec 17 | [Apply](https://go.vansh.nyc/24g) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Cybersecurity Data Engineering & AI/Analytics Intern | Charlotte, NC |  | Dec 17 | [Apply](https://go.vansh.nyc/23Z) |
 | WPS Health Solutions | Data & AI Governance Analyst Intern | Madison, WI |  | Dec 17 | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) |
-| Selective Insurance | IT Data Engineering Intern | Charlotte, NC |  | Dec 17 | [Apply](https://selective.wd504.myworkdayjobs.com/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029) |
+| Selective Insurance | IT Data Engineering Summer Internship – Charlotte, NC (Hybrid) | Charlotte, NC | \$25.00 | Dec 17 | [Apply](https://selective.wd504.myworkdayjobs.com/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029) |
 | Global Partners | Data Engineer Intern | Newton, MA |  | Dec 17 | [Apply](https://go.vansh.nyc/24A) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | AI & Data Scientist Intern | Toronto, ON, Canada |  | Dec 17 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) |
 | Lozier | Enterprise Analytics Intern | Omaha, NE |  | Dec 17 | [Apply](https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420) |
@@ -163,14 +163,13 @@
 | Koch | Data Engineering Intern | United States |  | Dec 16 | [Apply](https://go.vansh.nyc/242) |
 | [Takeda](https://internscout.org/internships/at/takeda/) | Quality Systems & Data Analytics Intern | Hayden, MA |  | Dec 16 | [Apply](https://go.vansh.nyc/241) |
 | WPS Health Solutions | Data Analyst Intern | Madison, WI |  | Dec 16 | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8) |
-| [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: Quality Systems & Data Analytics Intern | Hayden - 45, MA +1 |  | Dec 16 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Hayden---45-55/XMLNAME-2027-Summer-Internship-Program--Quality-Systems---Data-Analytics-Intern_R0193710) |
 | UTA | Data Reporting and Analytics Intern | Salt Lake City, UT |  | Dec 16 | [Apply](https://go.vansh.nyc/22S) |
 | RLI | Data Scientist Intern - Peoria, IL (Summer 2027) | Peoria, IL | \$20/hour | Dec 16 | [Apply](https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Data Analyst Intern | Toronto, ON, Canada |  | Dec 16 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027--PH-N--Summer-Data-Analyst--8-months-_R-0000195115) |
 | The Church of Jesus Christ of Latter-day Saints | Data Scientist Intern | Salt Lake City, UT |  | Dec 16 | [Apply](https://go.vansh.nyc/22N) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Summer Markets Data Analyst Intern | Toronto, ON, Canada |  | Dec 16 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326) |
-| [Marmon Holdings](https://internscout.org/internships/at/marmon-holdings/) | ERP Data Reporting Intern | Chicago, IL | Paid | Dec 16 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462) |
-| [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: Process Data Engineer Intern | Lexington, MA |  | Dec 16 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752) |
+| [Marmon Holdings](https://internscout.org/internships/at/marmon-holdings/) | ERP Data Reporting Intern | Chicago, IL | Paid | Dec 16 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1) |
+| [Takeda](https://internscout.org/internships/at/takeda/) | Process Data Engineer Intern | Lexington, MA |  | Dec 16 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Data Analytics Internship (Remote) – Summer 2027 (Undergraduate) | United States |  | Dec 16 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040160) |
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Data Science & Engineering Intern - Market Planning & Operations | Redwood City, CA |  | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) |
 | ATSG | Enterprise Data Analytics Intern, ATG | Wilmington, OH |  | Dec 15 | [Apply](https://go.vansh.nyc/21s) |
@@ -204,6 +203,7 @@
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Reference Data Analyst Intern | Bedford, NS, Canada |  | Dec 14 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994) |
 | [Bloom Energy](https://internscout.org/internships/at/bloom-energy/) | Procurement Data Analyst Intern | San Jose, CA |  | Dec 14 | [Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Technology & Operations Intern - Data Specialists | Toronto, ON, Canada +1 |  | Dec 14 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764-3) |
+| [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Data Specialist Intern | Toronto, ON, Canada +1 |  | Dec 14 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764-2) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

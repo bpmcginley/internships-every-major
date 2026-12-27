@@ -1,6 +1,6 @@
 # Design: Summer 2027 Internships
 
-55 open Summer 2027 design roles, newest first (all 55). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 128 design internships on InternScout](https://internscout.org/internships/design/)
+54 open Summer 2027 design roles, newest first (all 54). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 128 design internships on InternScout](https://internscout.org/internships/design/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -13,7 +13,6 @@
 | [Ace Hardware](https://internscout.org/internships/at/ace-hardware/) | Consumer Marketing – Graphic Designer Internship - Summer 2027 (Full Time/Paid/12 Weeks) | IL - Oak Brook | \$22.00 per hour | Dec 22 | [Apply](https://acehardware.wd1.myworkdayjobs.com/External/job/IL---Oak-Brook/Consumer-Marketing---Graphic-Designer-Internship---Summer-2027--Full-Time-Paid-12-Weeks-_REQ-35455) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Software Engineer Intern - Vehicle UI Development | Palo Alto, CA |  | Dec 18 | [Apply](https://www.tesla.com/careers/search/job/283995) |
 | Forward Networks | UI Engineer Intern | Santa Clara, CA |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) |
-| [Verkada](https://internscout.org/internships/at/verkada/) | Product Design Mechanical Engineer (Summer Co-op) | San Mateo, CA United States |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5326620007) |
 | [Adobe](https://internscout.org/internships/at/adobe/) | 2027 Intern - Design Research | San Jose +1 | \$45.00 - \$55.00 hour | Dec 17 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Design-Research_R173610) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | Industrial Design Intern | Everett, WA |  | Dec 15 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11496) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | Canadian Banking - UX/Product Design Internship/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 14 | [Apply](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-UXProduct-Design-InternshipCo-op-Summer-2027-ON/608959217/) |

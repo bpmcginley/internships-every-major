@@ -1,6 +1,6 @@
 # Environmental Science and Engineering: Summer 2027 Internships
 
-90 open Summer 2027 environmental science and engineering roles, newest first (all 90). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 181 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+90 open Summer 2027 environmental science and engineering roles, newest first (all 90). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 182 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -28,9 +28,9 @@
 | [WSP](https://internscout.org/internships/at/wsp/) | Environmental Planning Intern - Summer 2027 | Honolulu, HI |  | Dec 8 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100726) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Geographic Information System Intern | North Carolina |  | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Geographic-Information-System-GIS-Intern_JR-129706) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Geographic Information System Technician Intern | North Carolina |  | Dec 7 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786) |
-| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Environmental, Health & Safety (Summer 2027) | Neenah, WI | \$20 - \$24/hr | Dec 3 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Environmental--Health---Safety--Summer-2027-_R044184) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Environmental Intern (Summer 2027) | Farmington Hills, MI |  | Dec 3 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009181) |
 | [Olsson](https://internscout.org/internships/at/olsson/) | Student Internship - Environmental Sciences | Denver, CO | \$22.75 | Dec 2 | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5499141008) |
+| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Environmental, Health & Safety (Summer 2027) | Neenah, WI | \$20 - \$24/hr | Dec 2 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Environmental--Health---Safety--Summer-2027-_R044184) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | EHS Specialist Intern | Keene, NH |  | Dec 1 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11174) |
 | [Corning](https://internscout.org/internships/at/corning/) | Environmental Health & Safety Intern - Summer 2027 | Wilmington, NC +2 | \$1,635.00 - \$3,185.00 | Dec 1 | [Apply](https://corningjobs.corning.com/job/Wilmington-Environmental-Health-&-Safety-Intern-Summer-2027-NC-28405/1454886600/) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | NSMEM 2027 Summer Environmental Engineer Intern | Memphis, TN |  | Nov 30 | [Apply](https://jobs.nucor.com/job/Memphis-NSMEM-2027-Summer-Environmental-Engineer-Intern-TN-38109/1454609300/) |

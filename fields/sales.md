@@ -1,6 +1,6 @@
 # Sales: Summer 2027 Internships
 
-120 open Summer 2027 sales roles, newest first (all 120). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 233 sales internships on InternScout](https://internscout.org/internships/sales/)
+119 open Summer 2027 sales roles, newest first (all 119). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 233 sales internships on InternScout](https://internscout.org/internships/sales/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -47,7 +47,6 @@
 | [Celestica](https://internscout.org/internships/at/celestica/) | AI Agent Developer and Sales Enablement Intern | Remote +1 |  | Nov 25 | [Apply](https://go.vansh.nyc/1QW) |
 | [OpenSesame](https://internscout.org/internships/at/opensesame/) | Sales Operations Internship - Summer 2027 | Remote | Paid | Nov 25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8417908?gh_jid=8417908) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | Channel Sales Intern | Everett, WA |  | Nov 24 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10799) |
-| [Capital Technology Group](https://internscout.org/internships/at/capital-technology-group/) | Summer Internship - Business Development | Hybrid (Silver Spring, MD) | \$800.00 to \$900.00 per week | Nov 23 | [Apply](https://boards.greenhouse.io/capitaltg/jobs/5307090007?gh_jid=5307090007) |
 | [Cell Signaling Technology](https://internscout.org/internships/at/cell-signaling-technology/) | Business Development Internship | DANVERS, MA |  | Nov 22 | [Apply](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731461006) |
 | [Calamos Investments](https://internscout.org/internships/at/calamos-investments/) | IT Architecture & Sales Systems Intern | Naperville, IL |  | Nov 20 | [Apply](https://go.vansh.nyc/1Fs) |
 | [FieldPulse](https://internscout.org/internships/at/fieldpulse/) | Customer Success Internship | Dallas, TX |  | Nov 20 | [Apply](https://ats.rippling.com/fieldpulse/jobs/d8f74abd-be99-4d57-8bd4-b5aa4f25303a) |
@@ -82,7 +81,6 @@
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | Management and Sales Summer Internship 2027 (Portland) | Portland, OR +8 |  | Oct 1 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2619096) |
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Sales & Business Development Internship - Summer 2027 | San Diego, CA |  | Sep 30 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721346084) |
 | [UL Solutions](https://internscout.org/internships/at/ul-solutions/) | 2027 Summer Intern: Sales Intern | Northbrook, IL +1 | \$25.00 | Sep 28 | [Apply](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10626) |
-| K1 | Intern, Business Development (Summer 2027) | Manhattan Beach, CA | \$30/hour | Sep 28 | [Apply](https://k1im.applytojob.com/apply/F0mWtqiiQC/Intern-Business-Development-Summer-2027) |
 | [Lunar Outpost](https://internscout.org/internships/at/lunar-outpost/) | Business Development Engineering Intern - Summer 2027 | Golden, Colorado |  | Sep 21 | [Apply](https://lunaroutpost.bamboohr.com/careers/397) |
 | Newell Brands | Sales AI & Analytics Developer Intern | Huntersville, NC |  | Sep 17 | [Apply](https://jobs.newellbrands.com/job/Huntersville-2027-Newell-Brands-Intern-Sales-AI-&-Analytics-Developer-Intern-Nort/1431281200/?ats=successfactors) |
 | [Rocket Lab](https://internscout.org/internships/at/rocket-lab/) | Business Development Intern Summer 2027 | Toronto, CAN | \$52,000 | Sep 17 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7993738003) |
@@ -97,8 +95,8 @@
 | [Tradeweb](https://internscout.org/internships/at/tradeweb/) | Summer 2027 Brokerage Sales Internship | Jersey City, NJ |  | Sep 9 | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301916) |
 | [Coinbase](https://internscout.org/internships/at/coinbase/) | Sales Intern | Hybrid - New York, NY | Paid | Sep 8 | [Apply](https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551) |
 | [RF-SMART](https://internscout.org/internships/at/rf-smart/) | SaaS Sales Internship - Summer 2027 | Jacksonville, Florida, United States | \$20 per Hour | Sep 8 | [Apply](https://job-boards.greenhouse.io/rfsmart/jobs/5409028008) |
-| [National Life](https://internscout.org/internships/at/national-life/) | Distribution Sales Intern – Summer 2027 | Montpelier, VT |  | Sep 8 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009) |
-| [National Life](https://internscout.org/internships/at/national-life/) | Distribution Sales Intern – Summer 2027 | Addison, TX |  | Sep 8 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394380009) |
+| [National Life](https://internscout.org/internships/at/national-life/) | Distribution Sales Intern – Summer 2027 | Montpelier, VT | Paid | Sep 8 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009) |
+| [National Life](https://internscout.org/internships/at/national-life/) | Distribution Sales Intern – Summer 2027 | Addison, TX | Paid | Sep 8 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394380009) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 Management & Sales Summer Intern - Dallas Fort Worth | Irving, TX +12 |  | Sep 8 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2622784) |
 | [Texas Instruments](https://internscout.org/internships/at/texas-instruments/) | Pella Direct Sales Network (PDSN) Account Team Intern – Summer 2027 | Pella, IA | \$23.00 per hour | Sep 8 | [Apply](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253437) |
 | The MJ Companies | Consultative Sales Intern | Carmel, Indiana |  | Sep 3 | [Apply](https://job-boards.greenhouse.io/themjcos/jobs/5415703008) |
@@ -124,6 +122,7 @@
 | TP-ICAP | Liquidnet Equities Sales & Trading Summer Internship | New York | \$34.00 / hour | Dec 15 | [Apply](https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/New-York/Liquidnet-Equities-Sales---Trading-Summer-Internship_R6052) |
 | FedEx Freight | Sales Internship: Summer 2027 | FCC-US/USA/44286-9077/FCC Highlander Pkwy |  | Dec 5 | [Apply](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FCC-USUSA44286-9077FCC-Highlander-Pkwy/Sales-Internship--Summer-2027_RC6199) |
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Sales Excellence Intern | Seattle, Washington | \$26/hr | Dec 5 | [Apply](https://jobs.jobvite.com/mckinstry/job/orn3Afwb/apply) |
+| K1 | Intern, Business Development (Summer 2027) | Manhattan Beach, CA | \$30/hour | Sep 28 | [Apply](https://k1im.applytojob.com/apply/F0mWtqiiQC/Intern-Business-Development-Summer-2027) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

@@ -1,6 +1,6 @@
 # Accounting: Summer 2027 Internships
 
-63 open Summer 2027 accounting roles, newest first (all 63). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 167 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+63 open Summer 2027 accounting roles, newest first (all 63). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 169 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
