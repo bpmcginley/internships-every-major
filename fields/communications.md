@@ -1,12 +1,13 @@
 # Communications: Summer 2027 Internships
 
-24 open Summer 2027 communications roles, newest first (all 24). **Updated December 28, 2026.** [Back to every major](../README.md) · [See all 75 communications internships on InternScout](https://internscout.org/internships/communications/)
+25 open Summer 2027 communications roles, newest first (all 25). **Updated December 28, 2026.** [Back to every major](../README.md) · [See all 76 communications internships on InternScout](https://internscout.org/internships/communications/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Marketing and Communications | Baltimore, MD |  | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Marketing-and-Communications-MD-21230/1434386400/) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 PR Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/D77532DBED/apply) |
 | [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Communications, Brennan en Español Undergraduate Internship | New York, NY | \$18.40 per hour | Dec 23 | [Apply](https://brennancenter.applytojob.com/apply/mUp0SyZQKi/Summer-2027-Communications-Brennan-En-Espaol-Undergraduate-Internship) |
+| [DwyerOmega](https://internscout.org/internships/at/dwyeromega/) | Corporate Communications Intern | Remote | Paid | Dec 20 | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Corporate-Communications-Intern_JR_1068) |
 | Antares Nuclear | Communications Intern - Summer 2027 | DC |  | Dec 18 | [Apply](https://jobs.ashbyhq.com/Antares/7f0f42b2-22f7-40aa-83ed-98a3a50216da/application) |
 | [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Marketing and Communications | Los Angeles CA +1 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/57190e57-9c97-42bc-8787-08e872fb95dd/application) |
 | [Planet](https://internscout.org/internships/at/planet/) | Intern, Communications | San Francisco, CA | Paid | Dec 16 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458370) |
@@ -14,7 +15,7 @@
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | Canadian Banking - Marketing & Communications Internship/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 14 | [Apply](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Marketing-&-Communications-InternshipCo-op-Summer-2027-ON/608956217/) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern - Communications | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-COMMUNICATIONS-Miss/1430056000/) |
 | [Zebra Technologies](https://internscout.org/internships/at/zebra-technologies/) | 2027 Summer Internship (US) - Channel Communications | Lincolnshire, Illinois | \$25.50-\$32.00/hour | Dec 10 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Channel-Communications_JR103614) |
-| [Lansing Board of Water & Light](https://internscout.org/internships/at/lansing-board-of-water-light/) | Intern, Public Relations & Mktg. | Lansing, MI | \$23.00 - \$23.00 | Dec 10 | [Apply](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--Photographer_JR100494) |
+| [Lansing Board of Water & Light](https://internscout.org/internships/at/lansing-board-of-water-light/) | Intern, Public Relations & Mktg. | Lansing, MI | \$23.00 - \$23.00 | Dec 9 | [Apply](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--Photographer_JR100494) |
 | [Investment Company Institute](https://internscout.org/internships/at/investment-company-institute/) | Strategic Communications Intern Summer 2027 | Washington, DC |  | Dec 8 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&ccId=19000101_000001&jobId=560677&lang=en_US) |
 | Smartsheet Job Ads | Communications Internship | Bellevue, WA, USA | \$30.00 | Dec 7 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457744) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Internal Communications Intern (Summer 2027) | New York, NY | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429) |

@@ -1,9 +1,10 @@
 # Government and Public Policy: Summer 2027 Internships
 
-58 open Summer 2027 government and public policy roles, newest first (all 58). **Updated December 28, 2026.** [Back to every major](../README.md) · [See all 199 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+59 open Summer 2027 government and public policy roles, newest first (all 59). **Updated December 28, 2026.** [Back to every major](../README.md) · [See all 200 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Government Accountability Office | Student Trainee (Information Technology) | District of Columbia, District of Columbia | \$27.66 - \$33.84 Per Hour | Dec 28 | [Apply](https://www.usajobs.gov:443/job/897953400) |
 | [IBM](https://internscout.org/internships/at/ibm/) | Federal Software Engineer Intern - Software Engineering | Ottawa, ON, Canada |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558) |
 | [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Development Undergraduate Internship | New York, NY | \$18.40 per hour | Dec 23 | [Apply](https://brennancenter.applytojob.com/apply/mNpO4wqHaF/Summer-2027-Development-Undergraduate-Internship) |
 | [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Programs Undergraduate Internships | New York, NY | \$18.40 per hour | Dec 23 | [Apply](https://brennancenter.applytojob.com/apply/XsShg1WfWS/Summer-2027-Programs-Undergraduate-Internships) |
@@ -23,8 +24,8 @@
 | Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys | Non-Law Student Volunteer | Alexandria, Virginia |  | Dec 16 | [Apply](https://www.usajobs.gov:443/job/897384700) |
 | Federal Energy Regulatory Commission | Student Trainee (Legal) | Washington, District of Columbia | \$70623 - \$91815 Per Year | Dec 16 | [Apply](https://www.usajobs.gov:443/job/896723900) |
 | Offices, Boards and Divisions | Law Student Volunteer | San Francisco, California +3 |  | Dec 15 | [Apply](https://www.usajobs.gov:443/job/896316800) |
-| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - DevOps Engineer - Security & Government | California - San Francisco +1 | \$43 - \$52 per hour | Dec 11 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
 | [Salesforce](https://internscout.org/internships/at/salesforce/) | DevOps Engineer Intern, Security & Government | San Francisco, CA +1 |  | Dec 10 | [Apply](https://go.vansh.nyc/1X0) |
+| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - DevOps Engineer - Security & Government | California - San Francisco +1 | \$43 - \$52 per hour | Dec 10 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
 | Dept Of Citywide Admin Svcs | Citywide Recruitment College Aide | New York, NY | \$17.5 - \$18 Hour | Dec 10 | [Apply](https://cityjobs.nyc.gov/job/814209) |
 | Department of Housing and Urban Development Headquarters | Student Volunteer (Intern) | Anchorage, Alaska +63 |  | Dec 8 | [Apply](https://www.usajobs.gov:443/job/895539200) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Physical Science) | Cedar Rapids, Iowa +5 | \$36464 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895497600) |
