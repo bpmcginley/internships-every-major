@@ -1,6 +1,6 @@
 # Media: Summer 2027 Internships
 
-49 open Summer 2027 media roles, newest first (all 49). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 121 media internships on InternScout](https://internscout.org/internships/media/)
+54 open Summer 2027 media roles, newest first (all 54). **Updated December 28, 2026.** [Back to every major](../README.md) · [See all 132 media internships on InternScout](https://internscout.org/internships/media/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -10,9 +10,11 @@
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Creative - Visual Merchandising Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/9D309C60E3/apply) |
 | CYLNDR Studios | CYLNDR Studios Internship - Jr. Content Creator | Durham, NC +1 |  | Dec 22 | [Apply](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510183) |
 | [Phoenix Contact](https://internscout.org/internships/at/phoenix-contact/) | Creative Media Intern - Summer 2027 | Middletown, Pennsylvania |  | Dec 22 | [Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241714003) |
-| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Health Network (Creative Roles), Summer 2027 | New York - Midtown +1 | \$18 – \$22 | Dec 21 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Midtown/Summer-Internship-Program--Health-Network--Creative-Roles---Summer-2027_JR0102200) |
-| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (General Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 21 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--General-Roles---Summer-2027_JR0102202) |
-| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (Creative Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 21 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--Creative-Roles---Summer-2027_JR0102201-1) |
+| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Health Network (Creative Roles), Summer 2027 | New York - Midtown +1 | \$18 – \$22 | Dec 22 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Midtown/Summer-Internship-Program--Health-Network--Creative-Roles---Summer-2027_JR0102200) |
+| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (General Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 22 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--General-Roles---Summer-2027_JR0102202) |
+| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (Creative Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 22 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--Creative-Roles---Summer-2027_JR0102201-1) |
+| [Milwaukee Bucks](https://internscout.org/internships/at/milwaukee-bucks/) | Video Intern | Milwaukee, WI |  | Dec 19 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&ccId=19000101_000001&jobId=575733&lang=en_US) |
+| [Milwaukee Bucks](https://internscout.org/internships/at/milwaukee-bucks/) | Photography and Content Intern | Milwaukee, WI |  | Dec 19 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&ccId=19000101_000001&jobId=575731&lang=en_US) |
 | [Netflix](https://internscout.org/internships/at/netflix/) | Video Algorithms & Media Systems Intern | LA +1 |  | Dec 18 | [Apply](https://explore.jobs.netflix.net/careers/job/790320138886) |
 | [Hearst](https://internscout.org/internships/at/hearst/) | Audience Team Intern - Summer 2027 | Dallas, TX, United States |  | Dec 17 | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4555944009) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Video-on-Demand Algorithm | San Jose, CA |  | Dec 16 | [Apply](https://lifeattiktok.com/search/7670281449669790005) |
@@ -35,7 +37,7 @@
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Creative & Illustration Intern | Seattle, WA, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507814009) |
 | [IPConfigure](https://internscout.org/internships/at/ipconfigure/) | Software Development Intern, Video Surveillance Software | Norfolk, VA |  | Nov 13 | [Apply](https://go.vansh.nyc/1yE) |
 | [Bask Health](https://internscout.org/internships/at/bask-health/) | Creative Engineering Intern | Remote +1 |  | Nov 12 | [Apply](https://go.vansh.nyc/1w8) |
-| Deeplocal | Creative Technology Intern | Pittsburgh, PA |  | Nov 6 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8360330) |
+| Deeplocal | Creative Technology Intern- Summer 2027 | Pittsburgh +1 | Paid | Nov 6 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8360330) |
 | [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | Generative AI based Imaging and Video R&D Intern | Plano, TX |  | Nov 3 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927216002) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Research Scientist Intern - Video and Edge - Multimedia Lab | San Jose, CA |  | Oct 30 | [Apply](https://jobs.bytedance.com/en/position/7702155940239264005/detail) |
 | [Hearst](https://internscout.org/internships/at/hearst/) | Houston Chronicle Visuals Internship - Summer 2027 | Houston, TX, United States | Paid | Oct 26 | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4466410009) |
@@ -52,6 +54,9 @@
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Video/Image AI/ML Software Engineer Intern - Multimedia | San Diego, CA |  | Aug 6 | [Apply](https://jobs.bytedance.com/en/position/7670354329765464373/detail) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Creative Intelligence and Brand Innovation | San Jose, CA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7668642761473902901) |
 | The New York Times | Local Investigations Fellowship Expression of Interest | Remote |  | Jan 1 | [Apply](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4637331005) |
+| Her Campus Media | Remote Food & Culture Editorial Intern — Stipend | Remote |  | Dec 28 | [Apply](https://www.jobleads.com/us/job/remote-food-culture-editorial-intern-stipend--boston--e4ba555d663fd2cd4bf3b27b6873bbd4e?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| The Christian Science Monitor | Editorial Intern | Boston, MA | Paid | Dec 28 | [Apply](https://app.joinhandshake.com/public/jobs/12275781?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| NBCUniversal Media LLC | NBC 4 New York Production & Editorial Internships - Summer 2027 | New York, NY | \$19.00 | Dec 28 | [Apply](https://earnbetter.com/app/job/01M87G8C7TSJ6X0JVP2TEEVF59/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Creative Marketing Intern | Campbell, California | \$25.00 - \$36.00 per hour | Dec 17 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ovh7Afwd/apply) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

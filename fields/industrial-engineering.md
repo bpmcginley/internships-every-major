@@ -1,6 +1,6 @@
 # Industrial Engineering: Summer 2027 Internships
 
-145 open Summer 2027 industrial engineering roles, newest first (all 145). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 328 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
+145 open Summer 2027 industrial engineering roles, newest first (all 145). **Updated December 28, 2026.** [Back to every major](../README.md) · [See all 331 industrial engineering internships on InternScout](https://internscout.org/internships/industrial-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -19,15 +19,15 @@
 | Applied Visions & Software Design Solutions | Embedded Systems Engineering Intern | Pittsburgh, PA |  | Dec 18 | [Apply](https://go.vansh.nyc/25U) |
 | Antares Nuclear | Systems Engineering Intern - Summer 2027 | Los Angeles +1 |  | Dec 17 | [Apply](https://jobs.ashbyhq.com/Antares/08f923d7-9989-4e4e-8e45-81dbfb95e483/application) |
 | [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: Operational Excellence Champion | Los Angeles, CA |  | Dec 16 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---CA---Los-Angeles/XMLNAME-2027-Summer-Internship-Program--Operational-Excellence-Champion_R0195366) |
+| Republic Airways | Supply Chain Intern - Summer 2027 | Carmel Headquarters, IN |  | Dec 16 | [Apply](https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Carmel-Headquarters/Supply-Chain-Intern---Summer-2027_JR-007633) |
 | [Skydio](https://internscout.org/internships/at/skydio/) | Camera Systems Engineering Intern - Summer 2027 | San Mateo, California, United States +3 | \$47/hr | Dec 15 | [Apply](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Industrial Automation and Simulation Intern - Omniverse Product Management | Canada +2 |  | Dec 15 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) |
-| Republic Airways | Supply Chain Intern - Summer 2027 | Carmel Headquarters, IN |  | Dec 15 | [Apply](https://rjet.wd108.myworkdayjobs.com/External_Career_Site/job/Carmel-Headquarters/Supply-Chain-Intern---Summer-2027_JR-007633) |
 | [Epiroc](https://internscout.org/internships/at/epiroc/) | Intern - Manufacturing Engineer (Summer 2027) | Dexter, MI | \$20.00 | Dec 15 | [Apply](https://www.careerprofile.epiroc.com/job/Dexter-Intern-Manufacturing-Engineer-%28Summer-2027%29-MI-48103/1466532233/) |
 | [Xcimer Energy](https://internscout.org/internships/at/xcimer-energy/) | Summer 2027 Internship - Systems Engineering | Denver, CO |  | Dec 14 | [Apply](https://jobs.lever.co/xcimer/90cbe0ea-243b-452a-b132-5806fdcf0e84/apply) |
+| [Menasha Corporation](https://internscout.org/internships/at/menasha-corporation/) | Continuous Improvement Intern | Lakeville, Minnesota |  | Dec 11 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Lakeville-Minnesota/Continuous-Improvement-Intern_R16576) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 Summer College Intern - Supply Chain Management | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-SUPPLY-CHAIN-MANAGEMENT-Miss/1430057300/) |
 | Lexington Medical | Manufacturing Engineering Intern | Bedford, MA | Paid | Dec 10 | [Apply](https://job-boards.greenhouse.io/lexingtonmedical/jobs/5507864008) |
 | [Ace Hardware](https://internscout.org/internships/at/ace-hardware/) | Supply Chain Process Intern (Summer 2027) | CA - Visalia | \$18.00 - \$24 per hour | Dec 10 | [Apply](https://acehardware.wd1.myworkdayjobs.com/External/job/CA---Visalia/Supply-Chain-Process-Intern--Summer-2027-_REQ-35205) |
-| [Menasha Corporation](https://internscout.org/internships/at/menasha-corporation/) | Continuous Improvement Intern | Lakeville, Minnesota |  | Dec 10 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Lakeville-Minnesota/Continuous-Improvement-Intern_R16576) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Supply Chain - Summer 2027 | Phoenix, AZ |  | Dec 9 | [Apply](https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Supply Chain - Summer 2027 | Newark, CA |  | Dec 9 | [Apply](https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007) |
 | Imerys | Industrial Engineering Intern - Process Data Intelligence | Marble Hill, GA |  | Dec 9 | [Apply](https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Marble-Hill-Georgia-USA/Industrial-Engineering-Intern_REQ-12361) |
@@ -81,11 +81,11 @@
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | Summer 2027 - Advanced Manufacturing Engineering Intern | Dallas, TX, US +3 |  | Oct 27 | [Apply](https://jobs.ashbyhq.com/shield/043c739e-ff80-4faa-b2be-5d1e96768dfa/application) |
 | [Highmark Health](https://internscout.org/internships/at/highmark-health/) | Enterprise Data Warehouse Systems Engineering Intern | Pittsburgh, PA |  | Oct 26 | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Warehouse-Systems-enGen-Undergraduate-Intern_J289826) |
 | [Stratolaunch](https://internscout.org/internships/at/stratolaunch/) | Supply Chain Intern- Summer 2027 | Mojave, California, United States |  | Oct 23 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5462923008) |
-| [DoorDash](https://internscout.org/internships/at/doordash/) | Operations Research Intern | Sunnyvale, CA |  | Oct 23 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8273965) |
 | Type One Energy | Summer Internship - Supply Chain | Knoxville, TN | \$25-\$30/hour | Oct 22 | [Apply](https://ats.rippling.com/type-one-energy-group/jobs/26fd8b34-9ad2-4f47-a03b-ebc6f315cbff) |
 | Astronics | Supply Chain Internship - Summer 2027 | Redmond, Washington, United States | \$30 per hour | Oct 19 | [Apply](https://job-boards.greenhouse.io/astronicscorporation/jobs/4458283009) |
 | Generac | Micro-Grid Systems Engineering Intern | Fort Collins, CO |  | Oct 19 | [Apply](https://go.vansh.nyc/bj) |
 | [Rocket Lab](https://internscout.org/internships/at/rocket-lab/) | Ground Systems Engineering Intern Summer 2027 | Stennis Space Center, MS |  | Oct 19 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8007202003) |
+| [DoorDash](https://internscout.org/internships/at/doordash/) | Operations Research Intern (PhD), Summer 2027 | Sunnyvale, CA | Paid | Oct 19 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8273965) |
 | [Rocket Lab](https://internscout.org/internships/at/rocket-lab/) | Supply Chain Intern Summer 2027 | Silver Spring, MD |  | Oct 16 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7999237003) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM / Agent | Seattle, WA |  | Oct 14 | [Apply](https://lifeattiktok.com/search/7694365861943953717) |
 | [Inversion Space](https://internscout.org/internships/at/inversion-space/) | Manufacturing Engineer - Summer Internship 2027 | Playa Vista, California, United States | Paid | Oct 14 | [Apply](https://job-boards.greenhouse.io/inversionspace/jobs/4743748005) |

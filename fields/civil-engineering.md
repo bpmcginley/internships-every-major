@@ -1,6 +1,6 @@
 # Civil Engineering: Summer 2027 Internships
 
-227 open Summer 2027 civil engineering roles, newest first (the 200 newest of 227). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 364 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
+228 open Summer 2027 civil engineering roles, newest first (the 200 newest of 228). **Updated December 28, 2026.** [Back to every major](../README.md) · [See all 365 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -54,14 +54,14 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Geotechnical Engineering Co-op Student / Intern (Summer 2027) 4-18 Month Term | Calgary, AB, Canada +3 |  | Dec 7 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008405) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Geotechnical Engineering Intern- Summer 2027 | Baltimore, MD |  | Dec 7 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100708) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Construction Engineering Intern - Summer 2027 | West Palm Beach, FL |  | Dec 4 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100599) |
+| [Tepa](https://internscout.org/internships/at/tepa/) | Construction Intern - Summer 2027 | Sacramento, CA +3 | \$21.00- \$25.00/HR | Dec 3 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Sacramento-CA/Construction-Intern---Summer-2027_R-00284) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Technologies or Construction Management Interns - Summer 2027 | Saskatoon, SK, Canada +1 |  | Dec 3 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009110) |
-| [Tepa](https://internscout.org/internships/at/tepa/) | Construction Intern - Summer 2027 | Sacramento, CA +3 | \$21.00- \$25.00/HR | Dec 2 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Sacramento-CA/Construction-Intern---Summer-2027_R-00284) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern/Co-op - Transportation (Summer 2027) | Mechanicsburg, PA |  | Dec 2 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009156) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Structural Engineering Intern - Summer 2027 | Arlington, VA |  | Dec 2 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99759) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Community Development (Summer 2027) | Honolulu, HI |  | Dec 2 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009068) |
 | City of Charlotte | Construction Inspection Internship | Charlotte-Mecklenburg Government Center, NC | \$21.50 - \$23.10 | Dec 1 | [Apply](https://charlottenc.wd12.myworkdayjobs.com/citgov/job/Charlotte-Mecklenburg-Government-Center/Construction-Inspection-Internship_JR104982) |
+| [Verdantas](https://internscout.org/internships/at/verdantas/) | Civil Engineer Intern | Wilmington DE | \$20.00 - \$22.00 | Dec 1 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Civil-Engineer-Intern_R-101317-1) |
 | [Woolpert](https://internscout.org/internships/at/woolpert/) | Survey Internship (Summer 2027) | Boston, MA | Paid | Nov 30 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4426161009) |
-| [Verdantas](https://internscout.org/internships/at/verdantas/) | Civil Engineer Intern | Wilmington DE | \$20.00 - \$22.00 | Nov 30 | [Apply](https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/Wilmington-DE/Civil-Engineer-Intern_R-101317-1) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Water (Summer 2027) | Phoenix, AZ |  | Nov 30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008990) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Bridge Inspection Intern- Summer 2027 | Baltimore, MD |  | Nov 25 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99738) |
 | [M/I Homes](https://internscout.org/internships/at/m-i-homes/) | Construction Internship - Columbus Summer 2027 | Columbus, Ohio |  | Nov 24 | [Apply](https://apply.workable.com/j/D2155C8742/apply) |
@@ -184,6 +184,7 @@
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - Site/Civil Engineering (Summer 2027) | San Antonio, TX |  | Aug 7 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4355825009) |
 | [Kairos Power](https://internscout.org/internships/at/kairos-power/) | Civil Engineering Internship - Summer 2027 | Alameda, CA +2 | Paid | Jul 23 | [Apply](https://job-boards.greenhouse.io/kairospower/jobs/6123620004) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Geotechnical Engineering (Summer 2027) | New York, NY |  | Jul 22 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4328830009) |
+| WSP Global Inc. | Co-op Student, Structural Engineering - Summer | Ottawa, ON |  | Dec 28 | [Apply](https://www.learn4good.com/jobs/ottawa/canada/engineering/5742118899/e/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | Stonefield Engineering & Design | Civil Engineering Student Intern – Summer 2027 | Tampa, FL | \$20.00 - \$30.00 / hour | Dec 27 | [Apply](https://www.indeed.com/viewjob?jk=5a7836d387ca29ca&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Thornton Tomasetti](https://internscout.org/internships/at/thornton-tomasetti/) | Structural Engineer Intern | Dallas, TX, USA +2 |  | Dec 26 | [Apply](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Dallas-TX-USA/Structural-Engineer-Intern_R7374) |
 | [Thornton Tomasetti](https://internscout.org/internships/at/thornton-tomasetti/) | Structural Engineer Intern | Chicago, IL, USA | \$25 - \$35 hour | Dec 24 | [Apply](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Chicago-IL-USA/Structural-Engineer-Intern_R7297) |
@@ -203,7 +204,6 @@
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Construction Project Engineer Intern | Dallas, Texas | \$26/hr | Dec 18 | [Apply](https://jobs.jobvite.com/mckinstry/job/oawYAfwY/apply) |
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Construction Project Engineer Intern | Portland, Oregon | \$26/hr | Dec 18 | [Apply](https://jobs.jobvite.com/mckinstry/job/o1wYAfwP/apply) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Summer Internship 2027- Structural and Dynamics CAE Engineer | Mount Vernon, WA |  | Dec 9 | [Apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Structural-and-Dynamics-CAE-Engineer-WA-98273-9671/1464398533/) |
-| [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Civil Engineering | New York, New York | \$18.07 to \$30.31 | Dec 9 | [Apply](https://jobs.jobvite.com/panynj/job/oZrbBfwW/apply) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

@@ -1,6 +1,6 @@
 # Lab Research: Summer 2027 Internships
 
-34 open Summer 2027 lab research roles, newest first (all 34). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 102 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
+35 open Summer 2027 lab research roles, newest first (all 35). **Updated December 28, 2026.** [Back to every major](../README.md) · [See all 102 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -27,6 +27,7 @@
 | [Pennsylvania State University](https://internscout.org/internships/at/pennsylvania-state-university/) | Undergraduate Research Assistant Intern | State College, PA |  | Dec 15 | [Apply](https://go.vansh.nyc/220) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Lab Chemist Intern - Summer 2027 | Ryley, AB, Canada | Paid | Nov 30 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/169194) |
 | [Genentech](https://internscout.org/internships/at/genentech/) | Software Engineer Intern, Robotics Lab Automation | South San Francisco, CA |  | Nov 24 | [Apply](https://go.vansh.nyc/1KV) |
+| [Cell Signaling Technology](https://internscout.org/internships/at/cell-signaling-technology/) | Lab Internship | DANVERS, MA |  | Nov 22 | [Apply](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4730880006) |
 | [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | AI Engineer Intern, Mission Innovation Lab | Pittsburgh, PA |  | Nov 16 | [Apply](https://go.vansh.nyc/1Az) |
 | [Hewlett Packard Enterprise](https://internscout.org/internships/at/hewlett-packard-enterprise/) | Research Associate Intern, Systems Architecture Lab | Milpitas, CA |  | Nov 12 | [Apply](https://go.vansh.nyc/1w1) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Research Scientist Intern - Video and Edge - Multimedia Lab | San Jose, CA |  | Oct 30 | [Apply](https://jobs.bytedance.com/en/position/7702155940239264005/detail) |
@@ -37,7 +38,7 @@
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Lab Chemist Intern - Summer 2027 | Sawyer, ND | Paid | Oct 6 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166917) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Lab Chemist Intern - Summer 2027 | Buttonwillow, CA |  | Oct 1 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166506) |
 | [Ginkgo Bioworks](https://internscout.org/internships/at/ginkgo-bioworks/) | Software Intern, Autonomous Lab | Emeryville, CA |  | Apr 1 | [Apply](https://go.vansh.nyc/Qz) |
-| [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | AI Engineer Intern - Mission Innovation Lab (Summer 2027) | Pittsburgh, PA |  | Nov 16 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1) |
+| [MIT Lincoln Laboratory](https://internscout.org/internships/at/mit-lincoln-laboratory/) | Summer Research Program Undergraduate Intern 2027, Integrated Missile Defense Technology ( Gr 03-36) | Massachusetts | \$25.00/hour | Dec 28 | [Apply](https://www.indeed.com/viewjob?jk=efac7c73c88d7686&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

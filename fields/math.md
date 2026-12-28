@@ -1,14 +1,14 @@
 # Math: Summer 2027 Internships
 
-14 open Summer 2027 math roles, newest first (all 14). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 25 math internships on InternScout](https://internscout.org/internships/math/)
+14 open Summer 2027 math roles, newest first (all 14). **Updated December 28, 2026.** [Back to every major](../README.md) · [See all 25 math internships on InternScout](https://internscout.org/internships/math/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | StataCorp | Statistics Intern | College Station, TX |  | Dec 26 | [Apply](https://stata.clearcompany.com/careers/jobs/9cf06e6c-aac1-5416-38fc-fce92ae5cee0/apply) |
 | [Ayar Labs](https://internscout.org/internships/at/ayar-labs/) | Optical Packaging Intern - Optical Validation & Statistical Analysis | San Jose, CA |  | Dec 26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a78859fa1ccddd201a1d5f1ce793685) |
-| [Willis Re](https://internscout.org/internships/at/willis-re/) | Intern - Actuarial | New York, US | \$25 per hour | Dec 21 | [Apply](https://willisre.wd107.myworkdayjobs.com/careers/job/New-York-US/Intern---Actuarial_JR311) |
+| [Willis Re](https://internscout.org/internships/at/willis-re/) | Intern - Actuarial | New York, US | \$25 per hour | Dec 22 | [Apply](https://willisre.wd107.myworkdayjobs.com/careers/job/New-York-US/Intern---Actuarial_JR311) |
 | Alexion | Statistical Programming Intern | Boston, MA |  | Dec 16 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761) |
-| [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Biostatistics Intern | Redwood City, CA |  | Dec 15 | [Apply](https://go.vansh.nyc/22v) |
+| [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Biostatistics Intern | Redwood City, California, United States +1 | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6288667004) |
 | [The State Bar of California](https://internscout.org/internships/at/the-state-bar-of-california/) | Summer Internship in the Office of Research & Statistics | San Francisco, CA +1 |  | Dec 14 | [Apply](https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21159) |
 | [WTW](https://internscout.org/internships/at/wtw/) | Early Careers: Intern, Actuarial Consulting, Retirement (Summer or Fall 2027) – Montreal | Montreal, QC, Canada |  | Dec 10 | [Apply](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607828) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Statistical Programming Intern - Statistical Programming | Boston, MA |  | Dec 7 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1) |

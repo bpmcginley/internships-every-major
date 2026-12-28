@@ -1,6 +1,6 @@
 # Film: Summer 2027 Internships
 
-11 open Summer 2027 film roles, newest first (all 11). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 29 film internships on InternScout](https://internscout.org/internships/film/)
+11 open Summer 2027 film roles, newest first (all 11). **Updated December 28, 2026.** [Back to every major](../README.md) · [See all 29 film internships on InternScout](https://internscout.org/internships/film/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

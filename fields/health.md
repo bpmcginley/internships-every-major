@@ -1,6 +1,6 @@
 # Health: Summer 2027 Internships
 
-34 open Summer 2027 health roles, newest first (all 34). **Updated December 27, 2026.** [Back to every major](../README.md) · [See all 101 health internships on InternScout](https://internscout.org/internships/health/)
+32 open Summer 2027 health roles, newest first (all 32). **Updated December 28, 2026.** [Back to every major](../README.md) · [See all 99 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -27,7 +27,6 @@
 | [Regeneron Pharmaceuticals](https://internscout.org/internships/at/regeneron-pharmaceuticals/) | Data Science & Digital Innovation Co-op - Preclinical Manufacturing & Research IT | Tarrytown, NY |  | Oct 2 | [Apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Co-op-Data-Science---Digital-Innovation--Preclinical-Manufacturing---Research-IT-_R51031) |
 | Moderna | Biometrics Intern | Cambridge, MA |  | Sep 29 | [Apply](https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/Intern--Biometrics_R19865) |
 | [Medpace](https://internscout.org/internships/at/medpace/) | Clinical Informatics Intern | Cincinnati, OH |  | Sep 8 | [Apply](https://careers.medpace.com/jobs/12988?icims=1) |
-| Ferring Pharmaceuticals SA | Healthcare Policy & Patient Access Intern | New Jersey |  | Dec 26 | [Apply](https://www.jobleads.com/us/job/healthcare-policy-patient-access-intern--new-jersey--e4688bbe2259b5a95ccda6ee07fc94d75?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Trial Strategy & Delivery (Remote) | Boston, MA |  | Dec 23 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Trial-Strategy---Delivery--Remote-_REQ-31430) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Patient and Site Engagement | Boston, MA |  | Dec 23 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Patient-and-Site-Engagement_REQ-31415) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Monitoring | Boston, MA | \$23.00 – 27.00 | Dec 23 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Monitoring_REQ-31414) |
@@ -35,7 +34,6 @@
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Pharmacology/Pharmacometrics | Boston, MA |  | Dec 23 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Pharmacology-Pharmacometrics_REQ-31404) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Biometrics & Real World Evidence | Boston, MA |  | Dec 23 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Biometrics---Real-World-Evidence_REQ-31412-2) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Clinical Data Management | Boston, MA |  | Dec 23 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417) |
-| Versiti | Summer 2027 Student Internship - Healthcare Operations | Ohio | Paid | Dec 23 | [Apply](https://www.internships.com/posting/summer-2027-student-internship-healthcare-operations-versiti-1189861492?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [State of Nebraska](https://internscout.org/internships/at/state-of-nebraska/) | Public Health Internship (Summer 2027) | Lincoln, NE | \$15.000 | Dec 21 | [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Public-Health-Internship--Summer-2027-_JR2026-00029911) |
 | [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Clinical Science | Remote | \$24/hr | Dec 11 | [Apply](https://jobs.jobvite.com/biomarin/job/odicBfw2/apply) |
 
