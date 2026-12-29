@@ -1,13 +1,15 @@
 # Government and Public Policy: Summer 2027 Internships
 
-62 open Summer 2027 government and public policy roles, newest first (all 62). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 201 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+63 open Summer 2027 government and public policy roles, newest first (all 63). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 209 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Port Authority NY NJ](https://internscout.org/internships/at/port-authority-ny-nj/) | Revenue & Recovery Intern | NYC |  | Dec 28 | [Apply](https://jobs.jobvite.com/panynj/job/ohOeBfwE?nl=1&nl=1&fr=false) |
+| [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Machine Learning / AI Engineer Intern, Government Technologies | Boulder, CO +1 |  | Dec 29 | [Apply](https://go.vansh.nyc/2cC) |
+| [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence (ML/AI)Internship – Summer 2027 (San… | San Diego, CA +1 |  | Dec 29 | [Apply](https://qualcomm.eightfold.ai/careers/job/446723037891) |
 | [Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys](https://internscout.org/internships/at/executive-office-for-u-s-attorneys-and-the-office-of-the-u-s-attorneys/) | Summer Public Affairs Intern (Student Volunteer) | Dallas, Texas |  | Dec 28 | [Apply](https://www.usajobs.gov:443/job/898030100) |
 | Government Accountability Office | Student Trainee (Information Technology) | District of Columbia, District of Columbia | \$27.66 - \$33.84 Per Hour | Dec 28 | [Apply](https://www.usajobs.gov:443/job/897953400) |
 | [IBM](https://internscout.org/internships/at/ibm/) | Federal Software Engineer Intern - Software Engineering | Ottawa, ON, Canada |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558) |
+| [Department Of Finance](https://internscout.org/internships/at/department-of-finance/) | Desktop Support Intern | New York, NY | \$17 - \$19.5 Hour | Dec 24 | [Apply](https://cityjobs.nyc.gov/job/816672) |
 | [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Development Undergraduate Internship | New York, NY | \$18.40 per hour | Dec 23 | [Apply](https://brennancenter.applytojob.com/apply/mNpO4wqHaF/Summer-2027-Development-Undergraduate-Internship) |
 | [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Programs Undergraduate Internships | New York, NY | \$18.40 per hour | Dec 23 | [Apply](https://brennancenter.applytojob.com/apply/XsShg1WfWS/Summer-2027-Programs-Undergraduate-Internships) |
 | [Port Authority NY NJ](https://internscout.org/internships/at/port-authority-ny-nj/) | Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery | NYC |  | Dec 22 | [Apply](https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false) |
@@ -27,7 +29,6 @@
 | Federal Energy Regulatory Commission | Student Trainee (Legal) | Washington, District of Columbia | \$70623 - \$91815 Per Year | Dec 16 | [Apply](https://www.usajobs.gov:443/job/896723900) |
 | Offices, Boards and Divisions | Law Student Volunteer | San Francisco, California +3 |  | Dec 15 | [Apply](https://www.usajobs.gov:443/job/896316800) |
 | [Salesforce](https://internscout.org/internships/at/salesforce/) | DevOps Engineer Intern, Security & Government | San Francisco, CA +1 |  | Dec 10 | [Apply](https://go.vansh.nyc/1X0) |
-| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - DevOps Engineer - Security & Government | California - San Francisco +1 | \$43 - \$52 per hour | Dec 10 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
 | Dept Of Citywide Admin Svcs | Citywide Recruitment College Aide | New York, NY | \$17.5 - \$18 Hour | Dec 10 | [Apply](https://cityjobs.nyc.gov/job/814209) |
 | Department of Housing and Urban Development Headquarters | Student Volunteer (Intern) | Anchorage, Alaska +63 |  | Dec 8 | [Apply](https://www.usajobs.gov:443/job/895539200) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Physical Science) | Cedar Rapids, Iowa +5 | \$36464 - \$73333 Per Year | Dec 7 | [Apply](https://www.usajobs.gov:443/job/895497600) |
@@ -46,7 +47,7 @@
 | Securities and Exchange Commission | Summer 2027 SEC Scholars Legal Program- RO (1L, 2L, 3L, or LL.M.) (Volunteer) | Los Angeles, California +9 |  | Nov 9 | [Apply](https://www.usajobs.gov:443/job/891904500) |
 | Securities and Exchange Commission | Summer 2027 SEC Scholars Legal Program- HQ (1L, 2L, 3L, or LL.M.) (Volunteer) | Washington, District of Columbia |  | Nov 9 | [Apply](https://www.usajobs.gov:443/job/891903400) |
 | Securities and Exchange Commission | Summer 2027 SEC Scholars Business Program- HQ (Volunteer) | Washington, District of Columbia |  | Nov 9 | [Apply](https://www.usajobs.gov:443/job/891901100) |
-| Dept Of Design & Construction | College Aide (Graduate) | New York, NY | \$17.5 - \$21.9 Hour | Nov 4 | [Apply](https://cityjobs.nyc.gov/job/786359) |
+| Dept Of Design & Construction | College Aide (Graduate) | New York, NY | \$17.5 - \$21.9 Hour | Nov 4 | [Apply](https://cityjobs.nyc.gov/job/786351) |
 | National Institute of Standards and Technology | Summer High-school Intern Program (SHIP) -Gaithersburg, MD (Volunteer; STEM Fields) | Gaithersburg, Maryland |  | Oct 31 | [Apply](https://www.usajobs.gov:443/job/891154500) |
 | National Institute of Standards and Technology | Summer High-school Intern Program (SHIP) - Boulder, CO (Volunteer; STEM Fields) | Boulder, Colorado |  | Oct 31 | [Apply](https://www.usajobs.gov:443/job/891154800) |
 | [Tevora](https://internscout.org/internships/at/tevora/) | Cybersecurity Intern, Federal | Fairfax, VA +1 |  | Oct 31 | [Apply](https://go.vansh.nyc/12b) |

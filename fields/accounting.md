@@ -1,10 +1,11 @@
 # Accounting: Summer 2027 Internships
 
-63 open Summer 2027 accounting roles, newest first (all 63). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 168 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+65 open Summer 2027 accounting roles, newest first (all 65). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 169 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | Archer Daniels Midland | Audit Data Analytics Intern | Decatur, IL |  | Dec 29 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907) |
+| [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Data Science Analyst Co-op Intern - Audit AI & Analytics | Toronto, ON, Canada |  | Dec 29 | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-1) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Finance and Accounting | Baltimore, MD |  | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Finance-and-Accounting-MD-21230/1434330100/) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Accounting Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/FEE0E64EE9/apply) |
 | [Lam Research](https://internscout.org/internships/at/lam-research/) | Summer 2027 - Internal Audit Data Analytics Intern - MS/MBA | Tualatin, OR |  | Dec 22 | [Apply](https://lamresearch.eightfold.ai/careers/job/1099557279812) |
@@ -30,6 +31,7 @@
 | [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | Data Engineering Intern, State and Local Tax (SALT) | Rosemont, IL +5 |  | Dec 1 | [Apply](https://go.vansh.nyc/1NH) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Internal Audit Intern (Summer 2027) | Chicago, IL +1 |  | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547) |
 | [Airbnb](https://internscout.org/internships/at/airbnb/) | Legal Intern, Tax | United States | \$48.00 per hour | Dec 1 | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
+| [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Data Science Analyst Co-op, Audit AI & Analytics | Toronto, Canada |  | Nov 30 | [Apply](https://go.vansh.nyc/1N4) |
 | [OpenSesame](https://internscout.org/internships/at/opensesame/) | Accounting & Finance Internship - Summer 2027 | Remote | Paid | Nov 25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418223?gh_jid=8418223) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Accounting AI Solution Engineer Intern | Canada +2 |  | Nov 25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1) |
 | [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Intern - Accounting & Finance Automation Intern | Los Angeles, CA, United States | Paid | Nov 20 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4515586009) |

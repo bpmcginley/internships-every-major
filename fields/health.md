@@ -1,6 +1,6 @@
 # Health: Summer 2027 Internships
 
-35 open Summer 2027 health roles, newest first (all 35). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 107 health internships on InternScout](https://internscout.org/internships/health/)
+34 open Summer 2027 health roles, newest first (all 34). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 107 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -10,7 +10,6 @@
 | [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: Global Clinical Supply Intern | Lexington, MA |  | Dec 23 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Global-Clinical-Supply-Intern_R0195245) |
 | Neurocrine Biosciences | Clinical Solutions Data Engineering Intern | San Diego, CA |  | Dec 23 | [Apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597) |
 | [Piper Sandler](https://internscout.org/internships/at/piper-sandler/) | Campus Recruiting - 2027 Investment Banking Summer Associate - Healthcare Services & IT | Chicago, IL +3 | \$175,000 per year | Dec 18 | [Apply](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Chicago-IL/Campus-Recruiting---2027-Investment-Banking-Summer-Associate---Healthcare-Services---IT_R-100809) |
-| CareSource | AI Healthcare Operations Intern | Remote |  | Dec 16 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
 | [AbbVie](https://internscout.org/internships/at/abbvie/) | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL |  | Dec 15 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017463056) |
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Operations Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6292418004) |
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Trial Safety Operations Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290456004) |

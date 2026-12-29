@@ -1,6 +1,6 @@
 # Sales: Summer 2027 Internships
 
-124 open Summer 2027 sales roles, newest first (all 124). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 239 sales internships on InternScout](https://internscout.org/internships/sales/)
+123 open Summer 2027 sales roles, newest first (all 123). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 237 sales internships on InternScout](https://internscout.org/internships/sales/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -13,7 +13,6 @@
 | [Chubb](https://internscout.org/internships/at/chubb/) | Summer Intern, Sales Distribution | Markham, ON, Canada | \$26 to \$27 per hour | Dec 22 | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39735) |
 | [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Business Development (Aerospace & Defense) Intern | Washington, District of Columbia, United States | Paid | Dec 21 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5510181008) |
 | [Element Biosciences](https://internscout.org/internships/at/element-biosciences/) | Sales Operations Intern | San Diego - Headquarters, CA | \$25 - 40/hr | Dec 21 | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293636004) |
-| [Paccar](https://internscout.org/internships/at/paccar/) | Pricing & Sales Analytics Intern | Bellevue, WA |  | Dec 21 | [Apply](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 Management and Sales Summer Internship (Hawaii) | Honolulu, HI |  | Dec 21 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631865) |
 | [Milwaukee Bucks](https://internscout.org/internships/at/milwaukee-bucks/) | Business Development Intern | Milwaukee, WI |  | Dec 19 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&ccId=19000101_000001&jobId=575736&lang=en_US) |
 | Galderma | Sales Capabilities Data Analyst Intern | Boston, MA |  | Dec 18 | [Apply](https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1) |
@@ -106,7 +105,6 @@
 | The MJ Companies | Consultative Sales Intern | Carmel, Indiana |  | Sep 3 | [Apply](https://job-boards.greenhouse.io/themjcos/jobs/5415703008) |
 | [Mapei](https://internscout.org/internships/at/mapei/) | Concrete Admix Technical Sales Specialist, Intern (Summer 2027) TX | Garland, TX |  | Sep 1 | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4947) |
 | [Mapei](https://internscout.org/internships/at/mapei/) | Concrete Admix Technical Sales Specialist, Intern (Summer 2027) MN | Eagan, MN |  | Sep 1 | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4948) |
-| [Vertiv](https://internscout.org/internships/at/vertiv/) | Technical Sales Engineering Intern - IT Channel (Summer 2027) | Westerville, OH |  | Aug 31 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279030) |
 | Compeer Financial | Intern Sales | MN-Mankato | Paid | Aug 26 | [Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5399883008) |
 | [Keurig Dr Pepper](https://internscout.org/internships/at/keurig-dr-pepper/) | Summer 2027 Intern - Field Sales Management (Irving, TX) | Irving, TX |  | Aug 20 | [Apply](https://kdrp.eightfold.ai/careers/job/1305714042011) |
 | [Keurig Dr Pepper](https://internscout.org/internships/at/keurig-dr-pepper/) | Summer 2027 Intern - Field Sales Management (Houston, TX) | Houston, TX |  | Aug 20 | [Apply](https://kdrp.eightfold.ai/careers/job/1305714039095) |
@@ -119,6 +117,7 @@
 | [StepStone Group](https://internscout.org/internships/at/stepstone-group/) | 2027 Venture Capital Business Development Summer Associate | Baltimore | \$105,000 / year | Aug 3 | [Apply](https://www.stepstonegroup.com/current-opportunities/?gh_jid=8095092) |
 | Lucid | Sales Engineer Intern - Summer 2027 | Salt Lake City, UT |  | Jan 7 | [Apply](https://job-boards.greenhouse.io/lucidsoftware/jobs/5751217004) |
 | Octaura | Intern, Sales GTM | New York |  | Apr 2, 2025 | [Apply](https://job-boards.greenhouse.io/octaura/jobs/4687402007) |
+| [Paccar](https://internscout.org/internships/at/paccar/) | Pricing & Sales Analytics Intern - Summer 2027 | Bellevue, WA |  | Dec 21 | [Apply](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Sales Renewals Intern | Campbell, California | \$25.00 - \$31.00 per hour | Dec 18 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ojq8Afwb/apply) |
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Sales Excellence Intern | Dallas, Texas | \$26/hr | Dec 18 | [Apply](https://jobs.jobvite.com/mckinstry/job/ow82Afw0/apply) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Sales Enablement Intern | Alpharetta, Georgia |  | Dec 17 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/obt8Afw6/apply) |

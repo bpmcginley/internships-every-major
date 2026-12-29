@@ -1,9 +1,12 @@
 # Finance: Summer 2027 Internships
 
-246 open Summer 2027 finance roles, newest first (the 200 newest of 246). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 411 finance internships on InternScout](https://internscout.org/internships/finance/)
+249 open Summer 2027 finance roles, newest first (the 200 newest of 249). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 414 finance internships on InternScout](https://internscout.org/internships/finance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [OMERS](https://internscout.org/internships/at/omers/) | Data Analyst Intern - Capital Market Finance | Toronto, ON, Canada |  | Dec 29 | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648) |
+| [OMERS](https://internscout.org/internships/at/omers/) | Investment Data Operations Analyst Intern | Toronto, ON, Canada |  | Dec 29 | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649) |
+| Grant Thornton | Valuation & Modeling Intern - Summer 2027 | Houston, TX |  | Dec 29 | [Apply](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115706) |
 | [Cologix](https://internscout.org/internships/at/cologix/) | Summer Internship - Billing Financial Systems | Denver, CO +3 |  | Dec 28 | [Apply](https://jobs.lever.co/cologix/696d61e4-09d0-4d9b-9c95-61728d477b50/apply) |
 | Blackstone | Investment Data Science Analyst Intern | New York, NY |  | Dec 28 | [Apply](https://go.vansh.nyc/2bq) |
 | Henkel | Pricing and Analytics Intern | Rocky Hill, CT |  | Dec 26 | [Apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel) |
@@ -21,7 +24,6 @@
 | [Chubb](https://internscout.org/internships/at/chubb/) | Summer Intern, Distribution Learning | Markham, ON, Canada | \$26 to \$27 per hour | Dec 22 | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39750) |
 | [Chubb](https://internscout.org/internships/at/chubb/) | Summer Intern, Risk and Finance | Markham, ON, Canada | \$26 to \$27 per hour | Dec 22 | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39751) |
 | Cowboy Space | Finance Manager Intern | Kent, Washington | \$1,800 week | Dec 21 | [Apply](https://jobs.ashbyhq.com/cowboyspace/06f14785-8e1d-48fe-b4ca-4885801bb90b/application) |
-| [Paccar](https://internscout.org/internships/at/paccar/) | Pricing & Sales Analytics Intern | Bellevue, WA |  | Dec 21 | [Apply](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA +1 |  | Dec 21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
 | [Royal Bank of Canada](https://internscout.org/internships/at/royal-bank-of-canada/) | Credit Modeling & Methodology Intern | Toronto, ON, Canada |  | Dec 21 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Finance Intern - Summer 2027 | LaPorte, IN |  | Dec 21 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121280) |
@@ -79,7 +81,7 @@
 | [Planet](https://internscout.org/internships/at/planet/) | Intern, Finance & Accounting | San Francisco, CA | Paid | Dec 11 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458238) |
 | [Planet](https://internscout.org/internships/at/planet/) | Intern, Financial Planning & Analysis | San Francisco, CA | Paid | Dec 10 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460730) |
 | [Mackenzie Investments](https://internscout.org/internships/at/mackenzie-investments/) | Quantitative Developer Intern - Investment Management - Fixed Income Platform Engineering | Ontario, Canada +1 |  | Dec 10 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6754/job?mobile=true&needsRedirect=false) |
-| [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Post-Investments Technology Intern | NYC +1 |  | Dec 9 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002) |
+| [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Post-Investments Technology - Summer 2027 Intern | New York, New York, United States +2 |  | Dec 9 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002) |
 | Seaman Corporation | Product Management & Pricing Intern | Wooster, OH |  | Dec 9 | [Apply](https://jobs.dayforcehcm.com/en-US/seamancorp/CANDIDATEPORTAL/jobs/4207) |
 | [Baird](https://internscout.org/internships/at/baird/) | Finance Data & Analytics Intern | Milwaukee, WI |  | Dec 9 | [Apply](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2) |
 | Sallie Mae | College Intern - Product Management - Student Lending | Newark, DE |  | Dec 9 | [Apply](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743) |
@@ -94,7 +96,7 @@
 | [Starfish Space](https://internscout.org/internships/at/starfish-space/) | Finance Intern | Tukwila, Washington +1 | Paid | Dec 5 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/d717d2d4-a0a4-4e11-922d-e81bfe7eaf19/application) |
 | [Illinois Housing Development Authority](https://internscout.org/internships/at/illinois-housing-development-authority/) | Asset Management Intern | Chicago, IL | \$18.00–\$20.00 per hour | Dec 4 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&ccId=19000101_000001&jobId=526649&lang=en_US) |
 | First Citizens BancShares | Model Risk/Validation Intern - Model Risk Management/Validation | Raleigh, NC |  | Dec 3 | [Apply](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us) |
-| [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Pre-Investments Technology Intern | NYC +1 |  | Dec 3 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002) |
+| [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Pre-Investments Technology - Summer 2027 Intern | New York, New York, United States +2 |  | Dec 3 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002) |
 | [Staples](https://internscout.org/internships/at/staples/) | Software Engineer Intern - Enterprise Product & Pricing Platforms | Framingham, MA |  | Dec 2 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Finance | San Francisco, CA +1 | Paid | Dec 2 | [Apply](https://jobs.lever.co/emersoncollective/36b6fde7-959c-42d4-8040-255923060a39/apply) |
 | [American Electric Power](https://internscout.org/internships/at/american-electric-power/) | Finance & Structuring Intern- Summer 2027 | Columbus, OH | Paid | Dec 2 | [Apply](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/Finance---Structuring-Intern--Summer-2027_R21528) |
@@ -138,7 +140,7 @@
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Summer 2027: Commercial Finance Internship, Americas (May through August) | Needham, MA, United States |  | Nov 10 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727554006) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Intern - Treasury | Pittsburgh, PA | \$20- \$22 per hour | Nov 6 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120300) |
 | [BNY](https://internscout.org/internships/at/bny/) | 2027 BNY Summer Internship Program – BNY Investments (Pittsburgh, PA) | Pittsburgh, PA |  | Nov 5 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83662) |
-| [IMC Trading](https://internscout.org/internships/at/imc-trading/) | Research Analyst Intern | Chicago, IL |  | Nov 4 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4823946101) |
+| [IMC Trading](https://internscout.org/internships/at/imc-trading/) | Research Analyst Intern - Summer 2027 | Chicago, United States +1 | \$165,000 | Nov 4 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4823946101) |
 | Trilogy Health Services | Value Based Care Finance Intern | Louisville, KY |  | Nov 2 | [Apply](https://jobs.trilogyhs.com/jobs/213634?icims=1&lang=en-us) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Finance Intern IGT Summer 2027 | Hampton, VA |  | Nov 2 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120204) |
 | [Tevora](https://internscout.org/internships/at/tevora/) | Cybersecurity Internship Summer 2027 - Enterprise Risk Management | Irvine, CA +1 |  | Oct 31 | [Apply](https://jobs.lever.co/tevora/fb3b174b-07ac-410d-9c44-53c70793635c/apply) |
@@ -150,12 +152,11 @@
 | [Federal Home Loan Bank of Indianapolis](https://internscout.org/internships/at/federal-home-loan-bank-of-indianapolis/) | Model Risk Intern | Indianapolis, IN |  | Oct 26 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Model-Risk-Intern_R636) |
 | Citi | Technology Summer Analyst Intern - Application Development | Irving, TX |  | Oct 23 | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Technology--Application-Development--Summer-Analyst--Irving---USA--2027_261003288) |
 | [Constellation Energy](https://internscout.org/internships/at/constellation-energy/) | Structuring & Portfolio Management Intern | San Diego, CA |  | Oct 22 | [Apply](https://jobs.constellationenergy.com/jobs/140355?icims=1&lang=en-us) |
-| [M/I Homes](https://internscout.org/internships/at/m-i-homes/) | Mortgage Intern - Summer 2027 | Columbus, Ohio |  | Oct 19 | [Apply](https://apply.workable.com/j/4DA238CC85/apply) |
+| [M/I Homes](https://internscout.org/internships/at/m-i-homes/) | Mortgage Intern - Summer 2027 | Columbus, Ohio | \$18.00 - \$22.00 per hour | Oct 19 | [Apply](https://apply.workable.com/j/4DA238CC85/apply) |
 | Neighbor | FP&A Intern (Summer 2027) | Lehi, UT | Paid | Oct 15 | [Apply](https://jobs.lever.co/neighbor/7ed377a8-69c3-4882-8b91-10ff6c891c50/apply) |
 | [Point72](https://internscout.org/internships/at/point72/) | 2027 Summer Internship - Sector Analyst, Proprietary Research | New York, NY | \$100,000 | Oct 14 | [Apply](https://boards.greenhouse.io/point72/jobs/8885715002?gh_jid=8885715002) |
-| [Point72](https://internscout.org/internships/at/point72/) | 2027 Summer Internship - Fundamental Researcher, Canvas | New York, NY | \$90,000 | Oct 14 | [Apply](https://boards.greenhouse.io/point72/jobs/8885693002?gh_jid=8885693002) |
 | Marsh | Finance Innovation & Technology Intern - Master's Finance Innovation & Technology | NYC |  | Oct 14 | [Apply](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/New-York---1166/Summer-Intern--Master-s-Finance-Innovation---Technology--FIT---New-York--2027_R_369586) |
-| Acadian Asset Management | Quantitative Investment Intern | Boston, MA |  | Oct 13 | [Apply](https://www.acadian-asset.com/careers/open-positions?gh_jid=4720681006) |
+| Acadian Asset Management | Quantitative Investment Internship Program - Summer 2027 | Boston, Massachusetts, United States +1 | \$50.00 per hour | Oct 13 | [Apply](https://www.acadian-asset.com/careers/open-positions?gh_jid=4720681006) |
 | KKR | Human Capital – 2027 Summer Analyst | Boston | Paid | Oct 12 | [Apply](https://www.kkr.com/careers/student-careers/student-career-opportunities/post?gh_jid=6149022004) |
 | FNBO | Banking Automation Engineer Intern | Omaha, NE |  | Oct 9 | [Apply](https://go.vansh.nyc/Gl) |
 | [JPMorgan Chase](https://internscout.org/internships/at/jpmorgan-chase/) | 2027 Consumer & Community Banking - Risk Modeling Associate Program - Summer Internship | Wilmington, DE +4 |  | Oct 6 | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796061) |
@@ -203,7 +204,6 @@
 | [StepStone Group](https://internscout.org/internships/at/stepstone-group/) | 2027 Venture Capital Summer Analyst | Baltimore | \$70,000 / year | Aug 3 | [Apply](https://www.stepstonegroup.com/current-opportunities/?gh_jid=8094340) |
 | [StepStone Group](https://internscout.org/internships/at/stepstone-group/) | 2027 Venture Capital Business Development Summer Associate | Baltimore | \$105,000 / year | Aug 3 | [Apply](https://www.stepstonegroup.com/current-opportunities/?gh_jid=8095092) |
 | [StepStone Group](https://internscout.org/internships/at/stepstone-group/) | 2027 Private Equity Summer Analyst | La Jolla, MD | \$35/hour | Aug 3 | [Apply](https://www.stepstonegroup.com/current-opportunities/?gh_jid=8097559) |
-| [StepStone Group](https://internscout.org/internships/at/stepstone-group/) | 2027 Real Estate Private Equity Advisory Summer Analyst | Cleveland, MD | \$65,000 annually | Aug 3 | [Apply](https://www.stepstonegroup.com/current-opportunities/?gh_jid=8097993) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

@@ -1,6 +1,6 @@
 # Law and Legal: Summer 2027 Internships
 
-96 open Summer 2027 law and legal roles, newest first (all 96). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 155 law and legal internships on InternScout](https://internscout.org/internships/law/)
+96 open Summer 2027 law and legal roles, newest first (all 96). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 154 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

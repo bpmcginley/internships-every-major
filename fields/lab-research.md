@@ -1,6 +1,6 @@
 # Lab Research: Summer 2027 Internships
 
-39 open Summer 2027 lab research roles, newest first (all 39). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 105 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
+38 open Summer 2027 lab research roles, newest first (all 38). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 105 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -42,7 +42,6 @@
 | Versiti | Summer 2027 Student Internship - Lab Operations | Milwaukee, WI +1 | Paid | Dec 29 | [Apply](https://talents.vaia.com/companies/versiti/milwaukee/summer-2027-student-internship-lab-operations-285672569/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | Versiti, Inc. | Summer Research Lab Operations & Data Internship | Elm Grove, WI |  | Dec 29 | [Apply](https://www.jobleads.com/us/job/summer-research-lab-operations-data-internship--elm-grove--e4f04ea7b4846a595988e7ef14edd513f?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [MIT Lincoln Laboratory](https://internscout.org/internships/at/mit-lincoln-laboratory/) | Summer Research Program Undergraduate Intern 2027, Integrated Missile Defense Technology ( Gr 03-36) | Massachusetts | \$25.00/hour | Dec 28 | [Apply](https://www.indeed.com/viewjob?jk=efac7c73c88d7686&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | AI Engineer Intern - Mission Innovation Lab (Summer 2027) | Pittsburgh, PA |  | Nov 16 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 
