@@ -1,9 +1,10 @@
 # Environmental Science and Engineering: Summer 2027 Internships
 
-95 open Summer 2027 environmental science and engineering roles, newest first (all 95). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 188 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+95 open Summer 2027 environmental science and engineering roles, newest first (all 95). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 189 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Nucor](https://internscout.org/internships/at/nucor/) | NSMEM 2027 Summer Environmental Engineer Intern | Memphis, TN |  | Dec 29 | [Apply](https://jobs.nucor.com/job/Memphis-NSMEM-2027-Summer-Environmental-Engineer-Intern-TN-38109/1454609300/) |
 | Gallo | Geospatial Data Science Intern | Modesto, CA |  | Dec 28 | [Apply](https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors) |
 | Ball | Sustainability Engineer Intern | Westminster, CO |  | Dec 28 | [Apply](https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Geology Intern - Summer 2027 | Morristown, NJ | \$23.47 - \$30.53 | Dec 28 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101865) |
@@ -38,7 +39,6 @@
 | [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Environmental, Health & Safety (Summer 2027) | Neenah, WI |  | Dec 2 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Environmental--Health---Safety--Summer-2027-_R044184) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | EHS Specialist Intern | Keene, NH |  | Dec 1 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11174) |
 | [Corning](https://internscout.org/internships/at/corning/) | Environmental Health & Safety Intern - Summer 2027 | Wilmington, NC +2 | \$1,635.00 - \$3,185.00 | Dec 1 | [Apply](https://corningjobs.corning.com/job/Wilmington-Environmental-Health-&-Safety-Intern-Summer-2027-NC-28405/1454886600/) |
-| [Nucor](https://internscout.org/internships/at/nucor/) | NSMEM 2027 Summer Environmental Engineer Intern | Memphis, TN |  | Nov 30 | [Apply](https://jobs.nucor.com/job/Memphis-NSMEM-2027-Summer-Environmental-Engineer-Intern-TN-38109/1454609300/) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | EHS Intern | Everett, WA |  | Nov 25 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10894) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Geographic Information Systems Science Intern - Summer 2027 | Denver, CO |  | Nov 24 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99829) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Hydrogeology Intern – Energy & Resources (Summer 2027) | Salt Lake City, UT |  | Nov 23 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008923) |

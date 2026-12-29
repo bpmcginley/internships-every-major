@@ -1,13 +1,13 @@
 # Business: Summer 2027 Internships
 
-31 open Summer 2027 business roles, newest first (all 31). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 72 business internships on InternScout](https://internscout.org/internships/business/)
+31 open Summer 2027 business roles, newest first (all 31). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 71 business internships on InternScout](https://internscout.org/internships/business/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | ICM | Commercial Analyst Intern | Colwich, KS |  | Dec 28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5588a3f1-8a58-42f6-bca4-c9f5830f9517&jobId=9201166790729_106&requisitionId=9201166790729_106) |
-| Acushnet Holdings | Summer 2027 Business Planning and Strategic Initiatives MBA Internship \| Titleist | Fairhaven, Massachusetts, United States of America | \$40/hr | Dec 24 | [Apply](https://acushnetgolf.wd12.myworkdayjobs.com/ACU/job/Fairhaven-Massachusetts-United-States-of-America/Business-Planning-and-Strategic-Initiatives-MBA-Internship_Req102314-1) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | Business Systems Intern | Rock Hill, SC |  | Dec 24 | [Apply](https://jobs.nucor.com/job/Rock-Hill-Business-Systems-Intern-SC-29730/1453767400/) |
 | [Overview Energy](https://internscout.org/internships/at/overview-energy/) | MBA Summer Associate | Ashburn HQ, VA +2 | \$30-\$50/hr | Dec 23 | [Apply](https://jobs.ashbyhq.com/overviewenergy/f7a6f0da-9fe9-4026-8cd8-25c74ed3291d/application) |
+| Acushnet Holdings | Summer 2027 Business Planning and Strategic Initiatives MBA Internship \| Titleist | Fairhaven, Massachusetts, United States of America | \$40/hr | Dec 23 | [Apply](https://acushnetgolf.wd12.myworkdayjobs.com/ACU/job/Fairhaven-Massachusetts-United-States-of-America/Business-Planning-and-Strategic-Initiatives-MBA-Internship_Req102314-1) |
 | [Tapestry](https://internscout.org/internships/at/tapestry/) | 2027 MBA Intern, Strategic Partnerships & Commercial Launch | Mountain View, CA (HQ) | \$75,000 - \$119,000 | Dec 21 | [Apply](https://job-boards.greenhouse.io/tapestryenergy/jobs/8995732002) |
 | [Takeda](https://internscout.org/internships/at/takeda/) | Business Excellence Intern | Round Lake, IL |  | Dec 21 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake-Innovation-Park/XMLNAME-2027-Summer-Internship-Program--Business-Excellence-Intern_R0193739) |
 | [Planet](https://internscout.org/internships/at/planet/) | Intern, GTM Business Systems & Automation | San Francisco, CA | Paid | Dec 17 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448331) |
@@ -22,9 +22,9 @@
 | [Cell Signaling Technology](https://internscout.org/internships/at/cell-signaling-technology/) | Commercial Internship | DANVERS, MA |  | Nov 22 | [Apply](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731457006) |
 | [GlobalFoundries](https://internscout.org/internships/at/globalfoundries/) | Tapeout Engineering Business Products & Engineering Intern | Austin, TX |  | Nov 17 | [Apply](https://go.vansh.nyc/1Bc) |
 | [Duetti](https://internscout.org/internships/at/duetti/) | 2027 Summer Internship (MBA) - Product | New York, NY +1 | Paid | Nov 16 | [Apply](https://jobs.lever.co/duetti/cbc1ad6f-ec3d-42d8-8a53-9cd2712787b2/apply) |
-| [Formlabs](https://internscout.org/internships/at/formlabs/) | Go-to-Market MBA Intern (Summer 2027) | Somerville, MA |  | Nov 16 | [Apply](https://careers.formlabs.com/job/8385574/apply/?gh_jid=8385574) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Go-to-Market MBA Intern (Summer 2027) | Somerville, MA | \$2,750 | Nov 16 | [Apply](https://careers.formlabs.com/job/8385574/apply/?gh_jid=8385574) |
 | [GlobalFoundries](https://internscout.org/internships/at/globalfoundries/) | Tapeout Engineering Business Products & Engineer Intern | Austin, TX |  | Nov 16 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926) |
-| [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 MBA Internship - Partnerships & Licensing Intern | Los Angeles, CA, United States |  | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507489009) |
+| [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 MBA Internship - Partnerships & Licensing Intern | Los Angeles, CA, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507489009) |
 | [Duetti](https://internscout.org/internships/at/duetti/) | 2027 Summer Internship (MBA) - Catalog Management | New York, NY | Paid | Nov 12 | [Apply](https://jobs.lever.co/duetti/f1d90507-8448-4fc7-9e8c-feca03d6c35e/apply) |
 | Securities and Exchange Commission | Summer 2027 SEC Scholars Business Program- RO (Volunteer) | Los Angeles, California +9 |  | Nov 9 | [Apply](https://www.usajobs.gov:443/job/891900000) |
 | Securities and Exchange Commission | Summer 2027 SEC Scholars Business Program- HQ (Volunteer) | Washington, District of Columbia |  | Nov 9 | [Apply](https://www.usajobs.gov:443/job/891901100) |

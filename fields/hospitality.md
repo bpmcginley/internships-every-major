@@ -1,6 +1,6 @@
 # Hospitality: Summer 2027 Internships
 
-18 open Summer 2027 hospitality roles, newest first (all 18). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 53 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
+17 open Summer 2027 hospitality roles, newest first (all 17). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 53 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -9,7 +9,6 @@
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Product Line Management | Baltimore, MD | \$23 per hour | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Product-Line-Management-MD-21230/1434387800/) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Events Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/61C5D920A4/apply) |
 | [Milwaukee Bucks](https://internscout.org/internships/at/milwaukee-bucks/) | Ticket Operations Intern | Milwaukee, WI |  | Dec 19 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&ccId=19000101_000001&jobId=575738&lang=en_US) |
-| [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, Food & Beverage Product Development | Seattle, WA | Paid | Dec 15 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14323) |
 | [Sphere Entertainment Co.](https://internscout.org/internships/at/sphere-entertainment-co/) | Guest Services - Summer 2027 Student Associate | Las Vegas, NV | \$22.50 | Dec 1 | [Apply](https://www.sphereentertainmentco.com/job/5312270007?gh_jid=5312270007) |
 | [Hearst](https://internscout.org/internships/at/hearst/) | Food & Events Intern - Summer 2027 | Dallas, TX, United States |  | Oct 26 | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4466385009) |
 | [Hearst](https://internscout.org/internships/at/hearst/) | Food & Events Intern - Summer 2027 | Dallas, TX |  | Sep 23 | [Apply](https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2027546) |

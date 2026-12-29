@@ -1,6 +1,6 @@
 # Chemical Engineering: Summer 2027 Internships
 
-29 open Summer 2027 chemical engineering roles, newest first (all 29). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 72 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
+29 open Summer 2027 chemical engineering roles, newest first (all 29). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 73 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -10,9 +10,9 @@
 | [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: Process Engineering Intern | Social Circle - Hwy 278, GA |  | Dec 21 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---GA---Social-Circle---Hwy-278/XMLNAME-2027-Summer-Internship-Program--Process-Engineering-Intern_R0193899) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Process Engineering Intern - Buildings (Summer 2027) | Denver, CO |  | Dec 21 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009460) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Process Engineering Intern - Buildings (Summer 2027) | Boise, ID |  | Dec 21 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009463) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Chemical Engineering Intern \| Ann Arbor, MI | Ann Arbor, MI | Paid | Dec 17 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Ann-Arbor-MI/Chemical-Engineering-Intern---Ann-Arbor--MI_R-16668) |
 | [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: Downstream Process Development Intern | Lexington, MA |  | Dec 16 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Downstream-Process-Development-Intern_R0193833) |
 | [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: Analytical Development Intern | Lexington, MA |  | Dec 16 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program---Analytical-Development-Intern_R0193546) |
+| [IMEG](https://internscout.org/internships/at/imeg/) | Chemical Engineering Intern \| Ann Arbor, MI | Ann Arbor, MI | Paid | Dec 16 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Ann-Arbor-MI/Chemical-Engineering-Intern---Ann-Arbor--MI_R-16668) |
 | [Corning](https://internscout.org/internships/at/corning/) | Chemical Engineering Intern - Summer 2027 | Kennebunk, ME | \$1,635.00 - \$3,185.00 | Dec 15 | [Apply](https://corningjobs.corning.com/job/Kennebunk-Chemical-Engineering-Intern-Summer-2027-ME-04043/1458651700/) |
 | AstraZeneca | Process Development AI & Data Science Engineer Intern | Santa Monica, CA |  | Dec 10 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Process Engineering Intern | Del Rio, TX |  | Dec 3 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120893) |

@@ -1,6 +1,6 @@
 # Health: Summer 2027 Internships
 
-35 open Summer 2027 health roles, newest first (all 35). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 108 health internships on InternScout](https://internscout.org/internships/health/)
+35 open Summer 2027 health roles, newest first (all 35). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 107 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -16,8 +16,8 @@
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Trial Safety Operations Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290456004) |
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Development (Neurology) Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290510004) |
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Development (Oncology) Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290524004) |
-| [Lilly USA](https://internscout.org/internships/at/lilly-usa/) | AI PhD Foundation Model for Clinical Imaging Internship | US, Indianapolis IN +1 |  | Dec 5 | [Apply](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/AI-PhD-Foundation-Model-for-Clinical-Imaging-Internship_R-110849) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Patient Services Intern | Minneapolis, Minnesota | \$24/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4535008009) |
+| [Lilly USA](https://internscout.org/internships/at/lilly-usa/) | AI PhD Foundation Model for Clinical Imaging Intern | Indianapolis, IN |  | Dec 4 | [Apply](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/AI-PhD-Foundation-Model-for-Clinical-Imaging-Internship_R-110849) |
 | Emergent Holdings | Patient Experience Intern | Detroit, MI |  | Nov 30 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065) |
 | Elevance Health | Undergraduate Clinical Analytics Intern | Chicago, IL |  | Nov 24 | [Apply](https://go.vansh.nyc/1K7) |
 | [Medpace](https://internscout.org/internships/at/medpace/) | Clinical Intelligence Intern | Cincinnati, OH |  | Nov 24 | [Apply](https://careers.medpace.com/jobs/13558?icims=1&lang=en-us) |
