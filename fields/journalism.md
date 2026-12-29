@@ -1,6 +1,6 @@
 # Journalism: Summer 2027 Internships
 
-9 open Summer 2027 journalism roles, newest first (all 9). **Updated December 28, 2026.** [Back to every major](../README.md) · [See all 52 journalism internships on InternScout](https://internscout.org/internships/journalism/)
+9 open Summer 2027 journalism roles, newest first (all 9). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 52 journalism internships on InternScout](https://internscout.org/internships/journalism/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

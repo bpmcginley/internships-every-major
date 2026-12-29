@@ -1,6 +1,6 @@
 # Hospitality: Summer 2027 Internships
 
-19 open Summer 2027 hospitality roles, newest first (all 19). **Updated December 28, 2026.** [Back to every major](../README.md) · [See all 53 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
+18 open Summer 2027 hospitality roles, newest first (all 18). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 53 hospitality internships on InternScout](https://internscout.org/internships/hospitality/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -18,7 +18,6 @@
 | [Marriott International](https://internscout.org/internships/at/marriott-international/) | Butler University Intern-US Summer 2027 | Park City, UT |  | Sep 9 | [Apply](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26115552) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Concessions | New York, New York | \$18.07 to \$30.31 | Dec 17 | [Apply](https://jobs.jobvite.com/panynj/job/othdBfwi/apply) |
 | [Hyatt](https://internscout.org/internships/at/hyatt/) | Turf Internship – The Club at Spruce Peak – Summer 2027 | Stowe, Vermont | \$25 per hour | Dec 4 | [Apply](https://hyatt.taleo.net/careersection/10780/jobdetail.ftl?job=STO000948) |
-| [Western Alliance](https://internscout.org/internships/at/western-alliance/) | Summer 2027 Internship - Phoenix, AZ - Hotel Franchise Finance | Phoenix, AZ | Paid | Sep 28 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---Hotel-Franchise-Finance_R13954) |
 | [Hyatt](https://internscout.org/internships/at/hyatt/) | Summer 2027 - Food and Beverage Corporate Internship Program | United States | \$17.00 to \$21.00 per hour | Sep 18 | [Apply](https://hyatt.taleo.net/careersection/10780/jobdetail.ftl?job=UNI002289) |
 | [Hyatt](https://internscout.org/internships/at/hyatt/) | Summer 2027 - Events Corporate Internship Program | United States | \$17.00 to \$21.00 per hour | Sep 18 | [Apply](https://hyatt.taleo.net/careersection/10780/jobdetail.ftl?job=UNI002286) |
 | [Hyatt](https://internscout.org/internships/at/hyatt/) | Summer 2027 - Rooms Corporate Internship Program | United States | \$17.00 to \$21.00 per hour | Sep 18 | [Apply](https://hyatt.taleo.net/careersection/10780/jobdetail.ftl?job=UNI002291) |

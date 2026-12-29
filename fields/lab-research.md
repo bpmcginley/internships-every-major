@@ -1,6 +1,6 @@
 # Lab Research: Summer 2027 Internships
 
-36 open Summer 2027 lab research roles, newest first (all 36). **Updated December 28, 2026.** [Back to every major](../README.md) · [See all 102 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
+38 open Summer 2027 lab research roles, newest first (all 38). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 105 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -33,13 +33,15 @@
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Research Scientist Intern - Video and Edge - Multimedia Lab | San Jose, CA |  | Oct 30 | [Apply](https://jobs.bytedance.com/en/position/7702155940239264005/detail) |
 | [National Interstate Insurance](https://internscout.org/internships/at/national-interstate-insurance/) | Claims Lab Developer Intern | Cincinnati, OH |  | Oct 27 | [Apply](https://go.vansh.nyc/Wm) |
 | Sony | Research Engineer Intern, Ethical Creative and Protective AI Lab | Remote |  | Oct 20 | [Apply](https://go.vansh.nyc/cP) |
-| [National Institute of Standards and Technology](https://internscout.org/internships/at/national-institute-of-standards-and-technology/) | Summer Undergraduate Research Fellowship (SURF) Program - Boulder, CO (STEM Fields) | Boulder, Colorado | \$6390 - \$7810 | Oct 16 | [Apply](https://www.usajobs.gov:443/job/889006800) |
-| [National Institute of Standards and Technology](https://internscout.org/internships/at/national-institute-of-standards-and-technology/) | Summer Undergraduate Research Fellowship (SURF) Program - Gaithersburg, MD (STEM and Related Fields) | Gaithersburg, Maryland | \$6390 - \$7810 | Oct 16 | [Apply](https://www.usajobs.gov:443/job/889003500) |
+| National Institute of Standards and Technology | Summer Undergraduate Research Fellowship (SURF) Program - Boulder, CO (STEM Fields) | Boulder, Colorado | \$6390 - \$7810 | Oct 16 | [Apply](https://www.usajobs.gov:443/job/889006800) |
+| National Institute of Standards and Technology | Summer Undergraduate Research Fellowship (SURF) Program - Gaithersburg, MD (STEM and Related Fields) | Gaithersburg, Maryland | \$6390 - \$7810 | Oct 16 | [Apply](https://www.usajobs.gov:443/job/889003500) |
+| [Keurig Dr Pepper](https://internscout.org/internships/at/keurig-dr-pepper/) | Summer 2027 Intern – R&D Laboratory Operations & Training | Frisco, TX |  | Oct 9 | [Apply](https://kdrp.eightfold.ai/careers/job/1305714951842) |
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Lab Chemist Intern - Summer 2027 | Sawyer, ND | Paid | Oct 6 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166917) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Lab Chemist Intern - Summer 2027 | Buttonwillow, CA |  | Oct 1 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166506) |
 | [Ginkgo Bioworks](https://internscout.org/internships/at/ginkgo-bioworks/) | Software Intern, Autonomous Lab | Emeryville, CA |  | Apr 1 | [Apply](https://go.vansh.nyc/Qz) |
+| Versiti | Summer 2027 Student Internship - Lab Operations | Milwaukee, WI +1 | Paid | Dec 29 | [Apply](https://talents.vaia.com/companies/versiti/milwaukee/summer-2027-student-internship-lab-operations-285672569/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| Versiti, Inc. | Summer Research Lab Operations & Data Internship | Elm Grove, WI |  | Dec 29 | [Apply](https://www.jobleads.com/us/job/summer-research-lab-operations-data-internship--elm-grove--e4f04ea7b4846a595988e7ef14edd513f?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [MIT Lincoln Laboratory](https://internscout.org/internships/at/mit-lincoln-laboratory/) | Summer Research Program Undergraduate Intern 2027, Integrated Missile Defense Technology ( Gr 03-36) | Massachusetts | \$25.00/hour | Dec 28 | [Apply](https://www.indeed.com/viewjob?jk=efac7c73c88d7686&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | AI Engineer Intern - Mission Innovation Lab (Summer 2027) | Pittsburgh, PA |  | Nov 16 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

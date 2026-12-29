@@ -1,6 +1,6 @@
 # Architecture: Summer 2027 Internships
 
-64 open Summer 2027 architecture roles, newest first (all 64). **Updated December 28, 2026.** [Back to every major](../README.md) · [See all 119 architecture internships on InternScout](https://internscout.org/internships/architecture/)
+57 open Summer 2027 architecture roles, newest first (all 57). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 103 architecture internships on InternScout](https://internscout.org/internships/architecture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -32,7 +32,7 @@
 | [The American Housing Corporation](https://internscout.org/internships/at/the-american-housing-corporation/) | Architecture Internship (Summer 2027) | Austin +1 |  | Nov 17 | [Apply](https://jobs.ashbyhq.com/american-housing/951b27c0-38ce-42aa-8cd1-ca7c1db4c0c4/application) |
 | [Micron Technology](https://internscout.org/internships/at/micron-technology/) | Enterprise SSD Architecture Intern | Boise, ID |  | Nov 13 | [Apply](https://go.vansh.nyc/1yL) |
 | [Hewlett Packard Enterprise](https://internscout.org/internships/at/hewlett-packard-enterprise/) | Research Associate Intern, Systems Architecture Lab | Milpitas, CA |  | Nov 12 | [Apply](https://go.vansh.nyc/1w1) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Chip Architecture Intern – Summer 2027 | Boston, MA +1 | Paid | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5468924008?gh_jid=5468924008) |
+| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Chip Architecture Intern | Boston, MA +1 |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5468924008) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Recommendation Architecture AI/ML Infrastructure Engineer Intern, Data-Arch-TikTok Live | San Jose, CA |  | Nov 1 | [Apply](https://go.vansh.nyc/18h) |
 | [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Learning Architecture and Design Intern | Torrance, California, United States | Paid | Oct 29 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393542008) |
 | [Highmark Health](https://internscout.org/internships/at/highmark-health/) | Enterprise Architecture Software Engineer & Architect Intern | Pittsburgh, PA |  | Oct 26 | [Apply](https://go.vansh.nyc/SS) |
@@ -59,13 +59,6 @@
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Deep Learning Computer Architecture Intern | Santa Clara, CA |  | Aug 19 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning-Computer-Architecture_JR2023491) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Software Engineer Intern - Global Traffic Architecture | San Jose, CA |  | Aug 15 | [Apply](https://jobs.bytedance.com/en/position/7672557061679483189/detail) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Data Architecture - E-commerce | Seattle, WA |  | Aug 3 | [Apply](https://lifeattiktok.com/search/7668582146236631349) |
-| Sasaki | Internship - Architecture | Boston, MA | \$26 per hour | Dec 27 | [Apply](https://interninsider.me/internships/sasaki/internship-architecture-2c744a1f-ba6e-47be-b94f-0a061b1ccbdd?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| BSA | Summer 2027 Architecture Design Internship — Denver | Denver, CO |  | Dec 27 | [Apply](https://www.jobleads.com/us/job/summer-2027-architecture-design-internship-denver--denver--e9b2ee1cdad2cb503ff78e9ab0342e629?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| Berners Schober | 2027 Summer Architectural Internship | United States |  | Dec 27 | [Apply](https://www.msoecareerconnections.com/jobs/berners-schober-2027-summer-architectural-internship/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| AtkinsRéalis | Architectural Intern - Summer 2027 at AtkinsRéalis Denver, CO | Denver, CO | \$25 - \$31 hour | Dec 27 | [Apply](https://blackinpost.com/wp-job/job/architectural-intern-summer-2027-at-atkinsr-alis-denver-co-cVhWVzJOb0M2TG5EaVdOV2xVOVRuV0tr?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| Corgan | Student Architectural Internship \| Summer 2027 | Orlando, FL |  | Dec 27 | [Apply](https://www.tealhq.com/job/student-architectural-internship_7ea1a8f5e1bcea3ec66a3a855b3dc2c2a15e0?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| BSA Design | Architecture Design Internship — Healing & Learning Spaces | Denver, CO |  | Dec 27 | [Apply](https://www.jobleads.com/us/job/architecture-design-internship-healing-learning-spaces--denver--ebddd1881221da20d986f7e92a0233f5b?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| The High Companies | Architectural Design Intern - Precast Concrete Studio | Denver, CO |  | Dec 27 | [Apply](https://www.jobleads.com/us/job/architectural-design-intern-precast-concrete-studio--denver--e981ce3ec207aa85b4186fb3f99fa4b78?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Thornton Tomasetti](https://internscout.org/internships/at/thornton-tomasetti/) | Architectural Intern | New York, NY, USA | \$30 - \$35 hour | Dec 24 | [Apply](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/Architectural-Intern_R7273) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Architecture | New York, New York | \$18.07 to \$30.31 | Dec 18 | [Apply](https://jobs.jobvite.com/panynj/job/o9FcBfwl/apply) |
 

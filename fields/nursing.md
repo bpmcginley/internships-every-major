@@ -1,6 +1,6 @@
 # Nursing: Summer 2027 Internships
 
-7 open Summer 2027 nursing roles, newest first (all 7). **Updated December 28, 2026.** [Back to every major](../README.md) · [See all 42 nursing internships on InternScout](https://internscout.org/internships/nursing/)
+7 open Summer 2027 nursing roles, newest first (all 7). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 42 nursing internships on InternScout](https://internscout.org/internships/nursing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
