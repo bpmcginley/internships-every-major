@@ -1,6 +1,6 @@
 # Media: Summer 2027 Internships
 
-52 open Summer 2027 media roles, newest first (all 52). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 123 media internships on InternScout](https://internscout.org/internships/media/)
+52 open Summer 2027 media roles, newest first (all 52). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 124 media internships on InternScout](https://internscout.org/internships/media/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -11,9 +11,9 @@
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Creative - Visual Merchandising Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/9D309C60E3/apply) |
 | CYLNDR Studios | CYLNDR Studios Internship - Jr. Content Creator | Durham, NC +1 | \$18.00/hour | Dec 22 | [Apply](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510183) |
 | [Phoenix Contact](https://internscout.org/internships/at/phoenix-contact/) | Creative Media Intern - Summer 2027 | Middletown, Pennsylvania |  | Dec 22 | [Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241714003) |
-| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Health Network (Creative Roles), Summer 2027 | New York - Midtown +1 | \$18 – \$22 | Dec 22 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Midtown/Summer-Internship-Program--Health-Network--Creative-Roles---Summer-2027_JR0102200) |
-| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (General Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 22 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--General-Roles---Summer-2027_JR0102202) |
-| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (Creative Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 22 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--Creative-Roles---Summer-2027_JR0102201-1) |
+| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Health Network (Creative Roles), Summer 2027 | New York - Midtown +1 | \$18 – \$22 | Dec 21 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Midtown/Summer-Internship-Program--Health-Network--Creative-Roles---Summer-2027_JR0102200) |
+| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (General Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 21 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--General-Roles---Summer-2027_JR0102202) |
+| [Havas](https://internscout.org/internships/at/havas/) | Summer Internship Program, Creative Network (Creative Roles), Summer 2027 | New York - Tribeca +3 | \$18 – \$22 | Dec 21 | [Apply](https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/New-York---Tribeca/Summer-Internship-Program--Creative-Network--Creative-Roles---Summer-2027_JR0102201-1) |
 | [Milwaukee Bucks](https://internscout.org/internships/at/milwaukee-bucks/) | Video Intern | Milwaukee, WI |  | Dec 19 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&ccId=19000101_000001&jobId=575733&lang=en_US) |
 | [Milwaukee Bucks](https://internscout.org/internships/at/milwaukee-bucks/) | Photography and Content Intern | Milwaukee, WI |  | Dec 19 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&ccId=19000101_000001&jobId=575731&lang=en_US) |
 | [Netflix](https://internscout.org/internships/at/netflix/) | Video Algorithms & Media Systems Intern | LA +1 |  | Dec 18 | [Apply](https://explore.jobs.netflix.net/careers/job/790320138886) |
@@ -35,10 +35,10 @@
 | Ogilvy | 2027 The Ogilvy Group General Summer Internship | Chicago, United States | Paid | Nov 21 | [Apply](https://www.ogilvy.com/careers/4757341005?gh_jid=4757341005) |
 | Ogilvy | 2027 The Ogilvy Group General Summer Internship | New York, New York | Paid | Nov 21 | [Apply](https://www.ogilvy.com/careers/4757274005?gh_jid=4757274005) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Video Content Creator Intern (Summer 2027) | Somerville, MA |  | Nov 18 | [Apply](https://careers.formlabs.com/job/8395549/apply/?gh_jid=8395549) |
-| [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Creative & Illustration Intern | Seattle, WA, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507814009) |
+| [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Creative & Illustration Intern | Seattle, WA, United States |  | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507814009) |
 | [IPConfigure](https://internscout.org/internships/at/ipconfigure/) | Software Development Intern, Video Surveillance Software | Norfolk, VA |  | Nov 13 | [Apply](https://go.vansh.nyc/1yE) |
 | [Bask Health](https://internscout.org/internships/at/bask-health/) | Creative Engineering Intern | Remote +1 |  | Nov 12 | [Apply](https://go.vansh.nyc/1w8) |
-| Deeplocal | Creative Technology Intern | Pittsburgh, PA |  | Nov 6 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8360330) |
+| Deeplocal | Creative Technology Intern- Summer 2027 | Pittsburgh +1 | Paid | Nov 6 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8360330) |
 | [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | Generative AI based Imaging and Video R&D Intern | Plano, TX |  | Nov 3 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927216002) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Research Scientist Intern - Video and Edge - Multimedia Lab | San Jose, CA |  | Oct 30 | [Apply](https://jobs.bytedance.com/en/position/7702155940239264005/detail) |
 | [Hearst](https://internscout.org/internships/at/hearst/) | Houston Chronicle Visuals Internship - Summer 2027 | Houston, TX, United States | Paid | Oct 26 | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4466410009) |

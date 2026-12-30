@@ -1,12 +1,13 @@
 # Sales: Summer 2027 Internships
 
-123 open Summer 2027 sales roles, newest first (all 123). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 237 sales internships on InternScout](https://internscout.org/internships/sales/)
+124 open Summer 2027 sales roles, newest first (all 124). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 238 sales internships on InternScout](https://internscout.org/internships/sales/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Nucor](https://internscout.org/internships/at/nucor/) | Sales & Business Development Intern (Summer 2027) | Kansas City, KS | Paid | Dec 30 | [Apply](https://jobs.nucor.com/job/Kansas-City-Sales-&-Business-Development-Intern-%28Summer-2027%29-KS-64118/1454926400/) |
 | [Hershey](https://internscout.org/internships/at/hershey/) | Intern Sales Strategy & Planning (Summer 2027) | Hershey, PA |  | Dec 29 | [Apply](https://careers.thehersheycompany.com/job/Hershey-Intern-Sales-Strategy-&-Planning-%28Summer-2027%29-PA-17033/1454494400/) |
-| [Symbotic](https://internscout.org/internships/at/symbotic/) | Intern- Customer Success | USA Wilmington, MA - HQ +1 |  | Dec 29 | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234) |
 | Codal | Sales Intern - Summer 2027 Internship | Chicago, IL | Paid | Dec 28 | [Apply](http://codal.jobs?gh_jid=5520835008) |
+| [Symbotic](https://internscout.org/internships/at/symbotic/) | Intern- Customer Success | USA Wilmington, MA - HQ +1 | \$25.00 - \$32.45 | Dec 28 | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234) |
 | [Beech-Nut Nutrition Company](https://internscout.org/internships/at/beech-nut-nutrition-company/) | Category and Business Analytics Intern - Sales | New Jersey +1 |  | Dec 27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1) |
 | ASICS | Sales AI and Analytics Intern | Irvine, CA |  | Dec 24 | [Apply](https://go.vansh.nyc/29A) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Team Sports/Sales | Baltimore, MD |  | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Team-SportsSales-MD-21230/1434355500/) |
@@ -32,6 +33,7 @@
 | [Nucor](https://internscout.org/internships/at/nucor/) | Sales Development Intern (Summer 2027) | Cincinnati, OH |  | Dec 11 | [Apply](https://jobs.nucor.com/job/Cincinnati-Sales-Development-Intern-%28Summer-2027%29-OH-45202/1420213000/) |
 | [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Business Analytics Intern - Commercial Sales | Phoenix, AZ |  | Dec 8 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=0b98575b-143b-4a47-b337-ee3c7a330e07) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 Management and Sales Intern - Indianapolis | Indianapolis, IN +5 |  | Dec 8 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2619769) |
+| [Lanteris Space Systems](https://internscout.org/internships/at/lanteris-space-systems/) | Intern, Business Development and Advanced Engineering | Palo Alto, CA |  | Dec 7 | [Apply](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Business-Development-and-Advanced-Engineering_R24541-1) |
 | Graybar | Summer 2027 Intern - Sales | Manchester, NH | \$20.00 per hour | Dec 7 | [Apply](https://graybar.wd1.myworkdayjobs.com/Careers/job/Manchester-NH/Summer-2027-Intern---Sales_R264613) |
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, Sales Strategy | Seattle, WA | Paid | Dec 7 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14510) |
 | Iridium Communications | Product Management (Sales & Marketing) Intern | McLean, VA |  | Dec 7 | [Apply](https://go.vansh.nyc/1Uh) |
@@ -39,7 +41,6 @@
 | Graybar | Summer 2027 Intern - Sales | Albany, NY | \$20.00 per hour | Dec 4 | [Apply](https://graybar.wd1.myworkdayjobs.com/Careers/job/Albany-NY/Summer-2027-Intern---Sales_R264755) |
 | [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Sales Analytics Intern | Phoenix, AZ |  | Dec 1 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=e5a6d7aa-444c-42e3-bfa9-402bbce503bf) |
 | [Sphere Entertainment Co.](https://internscout.org/internships/at/sphere-entertainment-co/) | Sphere Sales - Summer 2027 Student Associate | Las Vegas, NV | \$22.50 | Dec 1 | [Apply](https://www.sphereentertainmentco.com/job/5308475007?gh_jid=5308475007) |
-| [Nucor](https://internscout.org/internships/at/nucor/) | Sales & Business Development Intern (Summer 2027) | Kansas City, KS | Paid | Dec 1 | [Apply](https://jobs.nucor.com/job/Kansas-City-Sales-&-Business-Development-Intern-%28Summer-2027%29-KS-64118/1454926400/) |
 | iHeartMedia | Sales Research Insights Intern | NYC |  | Dec 1 | [Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3) |
 | Snowflake | Sales Development Representative Intern (Summer 2027, Toronto) | Toronto, Ontario |  | Nov 30 | [Apply](https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221/application) |
 | Snowflake | Sales Development Representative Intern (Summer 2027, Atlanta) | Atlanta, GA +1 |  | Nov 30 | [Apply](https://jobs.ashbyhq.com/snowflake/5aabf6e6-22e2-43c3-89f7-b3202e2d655b/application) |
@@ -105,7 +106,7 @@
 | The MJ Companies | Consultative Sales Intern | Carmel, Indiana |  | Sep 3 | [Apply](https://job-boards.greenhouse.io/themjcos/jobs/5415703008) |
 | [Mapei](https://internscout.org/internships/at/mapei/) | Concrete Admix Technical Sales Specialist, Intern (Summer 2027) TX | Garland, TX |  | Sep 1 | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4947) |
 | [Mapei](https://internscout.org/internships/at/mapei/) | Concrete Admix Technical Sales Specialist, Intern (Summer 2027) MN | Eagan, MN |  | Sep 1 | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4948) |
-| Compeer Financial | Intern Sales | MN-Mankato | Paid | Aug 26 | [Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5399883008) |
+| [Compeer Financial](https://internscout.org/internships/at/compeer-financial/) | Intern Sales | MN-Mankato | Paid | Aug 26 | [Apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5399883008) |
 | [Keurig Dr Pepper](https://internscout.org/internships/at/keurig-dr-pepper/) | Summer 2027 Intern - Field Sales Management (Irving, TX) | Irving, TX |  | Aug 20 | [Apply](https://kdrp.eightfold.ai/careers/job/1305714042011) |
 | [Keurig Dr Pepper](https://internscout.org/internships/at/keurig-dr-pepper/) | Summer 2027 Intern - Field Sales Management (Houston, TX) | Houston, TX |  | Aug 20 | [Apply](https://kdrp.eightfold.ai/careers/job/1305714039095) |
 | [Keurig Dr Pepper](https://internscout.org/internships/at/keurig-dr-pepper/) | Summer 2027 Intern - Field Sales Management (Indianapolis, IN) | Indianapolis, IN |  | Aug 20 | [Apply](https://kdrp.eightfold.ai/careers/job/1305714037536) |

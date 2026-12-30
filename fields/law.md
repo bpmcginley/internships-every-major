@@ -1,6 +1,6 @@
 # Law and Legal: Summer 2027 Internships
 
-97 open Summer 2027 law and legal roles, newest first (all 97). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 153 law and legal internships on InternScout](https://internscout.org/internships/law/)
+97 open Summer 2027 law and legal roles, newest first (all 97). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 155 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -33,11 +33,11 @@
 | American Civil Liberties Union | Summer 2027 Legal Intern - First Year Law Student | Pittsburgh, PA | Paid | Dec 9 | [Apply](https://aclupahr.applytojob.com/apply/KuB6rGMhOI/Summer-2027-Legal-Intern-First-Year-Law-Student) |
 | [Marvell](https://internscout.org/internships/at/marvell/) | Legal AI Enablement Intern | Santa Clara, CA |  | Dec 9 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582) |
 | [Kroll Bond Rating Agency](https://internscout.org/internships/at/kroll-bond-rating-agency/) | 2027 Summer Intern - Legal (NY) | New York, New York | \$37.50/hour | Dec 8 | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8972251002) |
-| [OATEY](https://internscout.org/internships/at/oatey/) | Compliance Intern (Quality & EHSS) | Omaha, NE (Manufacturing) |  | Dec 8 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Compliance--Intern--Quality---EHSS-_R7305) |
 | [Crusoe](https://internscout.org/internships/at/crusoe/) | Legal Intern | Denver, CO - US +1 | \$45/hour | Dec 7 | [Apply](https://jobs.ashbyhq.com/Crusoe/ffe60cf3-0ddc-4227-9f51-72794e36f4e6/application) |
 | Bronx District Attorney | Law School Summer (1L) Intern 2027 | New York, NY | \$25 - \$25 Hour | Dec 7 | [Apply](https://cityjobs.nyc.gov/job/814543) |
+| [OATEY](https://internscout.org/internships/at/oatey/) | Compliance Intern (Quality & EHSS) | Omaha, NE (Manufacturing) |  | Dec 7 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Omaha-NE-Manufacturing/Compliance--Intern--Quality---EHSS-_R7305) |
 | [Investment Company Institute](https://internscout.org/internships/at/investment-company-institute/) | Summer Law Intern 2027 | Washington, DC |  | Dec 5 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&ccId=19000101_000001&jobId=560605&lang=en_US) |
-| [The Clearing House](https://internscout.org/internships/at/the-clearing-house/) | Legal Intern | North Carolina - Winston-Salem Office | Paid | Dec 5 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Legal-Intern_JR100243) |
+| [The Clearing House](https://internscout.org/internships/at/the-clearing-house/) | Legal Intern | North Carolina - Winston-Salem Office | Paid | Dec 4 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Legal-Intern_JR100243) |
 | [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Office of the General Counsel Legal Internship | Washington D.C. +1 | \$8,360 | Dec 3 | [Apply](https://brennancenter.applytojob.com/apply/i55jwcNz72/Summer-2027-Office-Of-The-General-Counsel-Legal-Internship) |
 | Wikimedia Foundation | Legal Fellow (Summer 2027) | Remote | \$36.29 | Dec 2 | [Apply](https://job-boards.greenhouse.io/wikimedia/jobs/8430554) |
 | [Airbnb](https://internscout.org/internships/at/airbnb/) | Legal Intern, Privacy | United States | Paid | Dec 1 | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
@@ -55,7 +55,7 @@
 | [GoFundMe](https://internscout.org/internships/at/gofundme/) | Legal Associate Intern, Summer 2027 | San Francisco, CA | \$50/hour | Nov 25 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380000) |
 | [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Legal Intern | Torrance, California, United States | \$34.73 | Nov 24 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5376576008) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Compliance Specialist Intern - Summer 2027 | La Porte, TX | Paid | Nov 24 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166661) |
-| [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Legal Intern | New York, NY, United States | Paid | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507830009) |
+| [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Legal Intern | New York, NY, United States |  | Nov 15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507830009) |
 | [Duetti](https://internscout.org/internships/at/duetti/) | 2027 Summer Internship - Legal | New York, NY | Paid | Nov 13 | [Apply](https://jobs.lever.co/duetti/473392d1-a6ea-4b4a-a72a-65d6f36f2e26/apply) |
 | [Reliable Robotics](https://internscout.org/internships/at/reliable-robotics/) | Flight Control Law Intern (Summer 2027) | Mountain View, CA +1 |  | Nov 13 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/5f247482-543f-4b65-8b22-7b4f3a31776c/application) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Compliance Specialist Intern - Summer 2027 | Norwell, MA | Paid | Nov 10 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/168263) |
