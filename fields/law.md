@@ -1,6 +1,6 @@
 # Law and Legal: Summer 2027 Internships
 
-97 open Summer 2027 law and legal roles, newest first (all 97). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 155 law and legal internships on InternScout](https://internscout.org/internships/law/)
+97 open Summer 2027 law and legal roles, newest first (all 97). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 156 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -9,13 +9,13 @@
 | Chiesi | Compliance Analyst Intern | Cary, NC |  | Dec 26 | [Apply](https://careers.chiesi.com/job/Cary,-NC-Intern,-Compliance-Analyst-Summer-2027-NC/1379851857/?ats=successfactors) |
 | [Deloitte](https://internscout.org/internships/at/deloitte/) | Analyst Intern - Regulatory & Compliance Data & Technology Enablement | Toronto, ON, Canada |  | Dec 25 | [Apply](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors) |
 | [Cummins Stránka pro zahájení kariéry](https://internscout.org/internships/at/cummins-str-nka-pro-zah-jen-kari-ry/) | Legal / Law Summer Internship Positions | Columbus, IN |  | Dec 24 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2444408) |
-| [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: Global Regulatory Project Management & Strategic Planning (RPM&SP) Intern | Cambridge, MA |  | Dec 23 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Cambridge-MA/XMLNAME-2027-Summer-Internship-Program--Global-Regulatory-Project-Management---Strategic-Planning--RPM-SP--Intern_R0193745) |
 | [KIPP DC](https://internscout.org/internships/at/kipp-dc/) | S3 Enrollment Compliance Intern (Summer 2027) | Washington, DC | \$18.00 | Dec 23 | [Apply](https://kippdc.applytojob.com/apply/yMFcbrH9pP/S3-Enrollment-Compliance-Intern-Summer-2027) |
 | [KIPP DC](https://internscout.org/internships/at/kipp-dc/) | S3 Health & Compliance Intern (Summer 2027) | Washington, DC | \$18.00 | Dec 23 | [Apply](https://kippdc.applytojob.com/apply/VwCysDAGah/S3-Health-Compliance-Intern-Summer-2027) |
 | [KIPP DC](https://internscout.org/internships/at/kipp-dc/) | Legal Intern (Summer 2027) | Washington, DC | \$18.00 | Dec 23 | [Apply](https://kippdc.applytojob.com/apply/mZaZscf2mB/Legal-Intern-Summer-2027) |
 | [Brennan Center for Justice](https://internscout.org/internships/at/brennan-center-for-justice/) | Summer 2027 Office of the General Counsel Undergraduate Internship | Washington D.C. +1 | \$18.40 per hour | Dec 23 | [Apply](https://brennancenter.applytojob.com/apply/2f0qVEQ11y/Summer-2027-Office-Of-The-General-Counsel-Undergraduate-Internship) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Compliance Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/6B5A5FD04A/apply) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Regulatory Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/F512EDDF8E/apply) |
+| [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: Global Regulatory Project Management & Strategic Planning (RPM&SP) Intern | Cambridge, MA |  | Dec 22 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Cambridge-MA/XMLNAME-2027-Summer-Internship-Program--Global-Regulatory-Project-Management---Strategic-Planning--RPM-SP--Intern_R0193745) |
 | [Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys](https://internscout.org/internships/at/executive-office-for-u-s-attorneys-and-the-office-of-the-u-s-attorneys/) | Summer College Interns (Student Non-Law Volunteer) | Abilene, Texas +3 |  | Dec 22 | [Apply](https://www.usajobs.gov:443/job/897646200) |
 | [Airbnb](https://internscout.org/internships/at/airbnb/) | Legal Intern, Policy | United States | Paid | Dec 21 | [Apply](https://careers.airbnb.com/positions/8501658?gh_jid=8501658) |
 | [Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys](https://internscout.org/internships/at/executive-office-for-u-s-attorneys-and-the-office-of-the-u-s-attorneys/) | Summer Law Interns (Student Volunteer) | Dallas, Texas +2 |  | Dec 18 | [Apply](https://www.usajobs.gov:443/job/897258000) |

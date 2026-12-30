@@ -1,6 +1,6 @@
 # Hardware Engineering: Summer 2027 Internships
 
-339 open Summer 2027 hardware engineering roles, newest first (the 200 newest of 339). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 715 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
+338 open Summer 2027 hardware engineering roles, newest first (the 200 newest of 338). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 709 hardware engineering internships on InternScout](https://internscout.org/internships/hardware-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -30,9 +30,10 @@
 | [IBM](https://internscout.org/internships/at/ibm/) | Hardware Developer Intern | Austin, TX +1 |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094) |
 | Brady | Embedded Firmware Engineer Intern | Lexington, KY |  | Dec 25 | [Apply](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806) |
 | [Overview Energy](https://internscout.org/internships/at/overview-energy/) | Embedded Systems Intern | Ashburn HQ, VA +2 | Paid | Dec 23 | [Apply](https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849/application) |
-| [Booz Allen Hamilton](https://internscout.org/internships/at/booz-allen-hamilton/) | Hardware Test Engineer Intern | Rome, NY | \$55,200.00 to \$126,000.00 | Dec 23 | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869) |
+| [Booz Allen Hamilton](https://internscout.org/internships/at/booz-allen-hamilton/) | Hardware Test Engineer Intern | Rome, NY |  | Dec 23 | [Apply](https://go.vansh.nyc/29C) |
+| [Element Biosciences](https://internscout.org/internships/at/element-biosciences/) | Embedded System Intern | San Diego, CA |  | Dec 22 | [Apply](https://go.vansh.nyc/27N) |
+| [Element Biosciences](https://internscout.org/internships/at/element-biosciences/) | Embedded Systems Intern | San Diego, CA |  | Dec 22 | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004) |
 | [CoBot](https://internscout.org/internships/at/cobot/) | Robotics Integration Engineering Intern | Santa Clara +2 | \$35-\$40/hr | Dec 22 | [Apply](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application) |
-| [Element Biosciences](https://internscout.org/internships/at/element-biosciences/) | Embedded System Intern | San Diego - Headquarters, CA +1 | \$25 - 40/hr | Dec 22 | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004) |
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Hardware Engineering Design Intern | Shakopee, MN |  | Dec 22 | [Apply](https://seagatecareers.com/job/Shakopee-Hardware-Engineering-Design-Summer-Internship-MN/1447935400/?ats=successfactors) |
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Embedded Software Engineer Intern | Shakopee, MN +1 |  | Dec 22 | [Apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-%28Bachelor's-Level,-Summer-2027-Intern%29-CO-80501/1440885900/?ats=successfactors) |
 | [Seagate Technology](https://internscout.org/internships/at/seagate-technology/) | Semiconductor Equipment Engineering Intern | United States |  | Dec 22 | [Apply](https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors) |
@@ -41,7 +42,7 @@
 | [Verkada](https://internscout.org/internships/at/verkada/) | Hardware Engineer Co-op | San Mateo, CA |  | Dec 21 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5331186007) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Embedded Software Engineer Intern | Palo Alto, CA |  | Dec 21 | [Apply](https://www.tesla.com/careers/search/job/293546) |
 | Twenty-Six Defense | Embedded Software Engineer Intern | Roanoke, VA |  | Dec 21 | [Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780) |
-| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Analog Engineer (Summer 2027) | Neenah, WI |  | Dec 21 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Analog-Engineer--Summer-2027-_R040980) |
+| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Analog Engineer (Summer 2027) | Neenah, WI | \$23 - \$27/hr | Dec 21 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Analog-Engineer--Summer-2027-_R040980) |
 | [Baxter International](https://internscout.org/internships/at/baxter-international/) | Research and Development Intern - Embedded Software | Round Lake, IL |  | Dec 21 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1) |
 | [Baxter International](https://internscout.org/internships/at/baxter-international/) | Embedded Software Intern - R&D | Raleigh, NC |  | Dec 21 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1) |
 | SetPoint Medical | Software/Firmware Engineer Intern/Co-op | Valencia, Santa Clarita, CA |  | Dec 19 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318) |
@@ -157,7 +158,7 @@
 | [Zoox](https://internscout.org/internships/at/zoox/) | Firmware Engineer Intern, FW Core System Services | Foster City, CA +2 |  | Nov 11 | [Apply](https://go.vansh.nyc/1QB) |
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Analog Engineering Intern - Summer 2027 | Mountain View, CA |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473774008) |
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Analog Engineering Intern | Mountain View, CA |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473749008) |
-| [Astranis](https://internscout.org/internships/at/astranis/) | Embedded Software Developer – Network/Payload Intern | SF +1 |  | Nov 11 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704569006) |
+| [Astranis](https://internscout.org/internships/at/astranis/) | Embedded Software Developer, Network/Payload Intern (Summer 2027) | San Francisco +2 | \$29.00 per hour | Nov 10 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704569006) |
 | [Western Digital](https://internscout.org/internships/at/western-digital/) | Hardware Engineering Intern | San Jose, CA |  | Nov 10 | [Apply](https://go.vansh.nyc/1sa) |
 | [Western Digital](https://internscout.org/internships/at/western-digital/) | Hardware Engineering Intern | Fremont, CA +5 |  | Nov 10 | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000160975864) |
 | Ixana | Embedded Hardware Engineer Intern, FPGA Design | West Lafayette, IN |  | Nov 10 | [Apply](https://go.vansh.nyc/1qS) |
@@ -203,7 +204,6 @@
 | stealth-startup-community | Embedded Firmware and Controls Engineer Intern | Austin, TX |  | Oct 27 | [Apply](https://go.vansh.nyc/X4) |
 | [Toyota Research Institute](https://internscout.org/internships/at/toyota-research-institute/) | Robotics Intern, Trustworthy Learning under Uncertainty | Los Altos, CA |  | Oct 26 | [Apply](https://jobs.lever.co/tri/6f60ff79-c902-466a-912c-7ab849ce6424/apply) |
 | [Toyota Research Institute](https://internscout.org/internships/at/toyota-research-institute/) | Robotics Intern, World Foundation Models | Los Altos, CA |  | Oct 26 | [Apply](https://jobs.lever.co/tri/016bbb58-857a-4367-b1aa-0cdc9f818478/apply) |
-| Cadence | CST Application Engineer Intern, Silicon | San Jose, CA |  | Oct 26 | [Apply](https://go.vansh.nyc/Sz) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

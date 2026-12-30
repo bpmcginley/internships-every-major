@@ -4,7 +4,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: AI/ML for Drug Discovery Intern | Cambridge, MA |  | Dec 30 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Cambridge-MA/XMLNAME-2027-Summer-Internship-Program--AI-ML-for-Drug-Discovery-Intern_R0193718) |
+| [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: AI/ML for Drug Discovery Intern | Cambridge, MA |  | Dec 29 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Cambridge-MA/XMLNAME-2027-Summer-Internship-Program--AI-ML-for-Drug-Discovery-Intern_R0193718) |
 | [Takeda](https://internscout.org/internships/at/takeda/) | AI/ML for Drug Discovery Intern | Cambridge, MA |  | Dec 29 | [Apply](https://go.vansh.nyc/2cT) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Field Biologist and GIS Mapping Intern | Wake County, NC | Paid | Dec 29 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Field-Biologist-and-GIS-Mapping-Intern_JR-129879) |
 | Genentech | Summer Intern: AI for Biology and Translation | SF |  | Dec 18 | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770) |

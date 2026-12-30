@@ -1,6 +1,6 @@
 # Business: Summer 2027 Internships
 
-34 open Summer 2027 business roles, newest first (all 34). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 73 business internships on InternScout](https://internscout.org/internships/business/)
+33 open Summer 2027 business roles, newest first (all 33). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 72 business internships on InternScout](https://internscout.org/internships/business/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -14,7 +14,7 @@
 | [Baker Hughes](https://internscout.org/internships/at/baker-hughes/) | Business Intern - Summer 2027 Opportunities | Houston, TX | Paid | Dec 17 | [Apply](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-TX-HOUSTON---6760-Concord-Park/Business-Intern---Summer-2027-Opportunities_R168892) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 Summer College Intern - Business | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-BUSINESS-Miss/1430057000/) |
 | [Commonwealth Fusion Systems](https://internscout.org/internships/at/commonwealth-fusion-systems/) | Intern - Business Strategy - Summer 2027 | Devens, MA | Paid | Dec 9 | [Apply](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c/apply) |
-| [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Business Solutions Intern | NYC |  | Dec 9 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002) |
+| [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Business Solutions - Summer 2027 Intern | New York, New York, United States +1 | \$43.50 per hour | Dec 9 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002) |
 | Kentucky Farm Bureau | Business Research Assistant Intern | Louisville, KY |  | Dec 8 | [Apply](https://careers-kyfb.icims.com/jobs/2485/job?mobile=true&needsRedirect=false) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Business Process Analyst Intern | Minneapolis, Minnesota | \$24/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4532425009) |
 | [Illinois Housing Development Authority](https://internscout.org/internships/at/illinois-housing-development-authority/) | Business System Analyst Intern | Chicago, IL | \$18.00–\$20.00 per hour | Dec 4 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&ccId=19000101_000001&jobId=526647&lang=en_US) |
@@ -34,7 +34,6 @@
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Business Management – Summer 2027 Intern | United States |  | Aug 27 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155593) |
 | Weatherford | USA - Weatherford Summer Business Internship | Houston, TX |  | Aug 12 | [Apply](https://fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/107149) |
 | [Baker Hughes](https://internscout.org/internships/at/baker-hughes/) | Business Intern- Summer 2027 Opportunities | Anchorage-795 East 94Th Avenue, AK | Paid | Dec 30 | [Apply](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-AK-ANCHORAGE-795-EAST-94TH-AVENUE/Business-Intern--Summer-2027-Opportunities_R168907) |
-| [Walmart](https://internscout.org/internships/at/walmart/) | Summer 2027 MBA Internship: Walmart Energy MBA Intern | Bentonville, AR | \$26.00 - \$51.00 | Dec 29 | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-MBA-Internship--Walmart-Energy-MBA-Intern_R-2694348) |
 | Abbott | 2027 Abbott MBA Internship | United States - Illinois - Abbott Park +2 | \$86,700.00 – \$173,300.00 | Dec 26 | [Apply](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Illinois---Abbott-Park/XMLNAME-2027-Abbott-MBA-Internship_31160732) |
 | Chatham Financial | 2027 Business Intern- Centennial, CO | Denver | \$30 hour | Dec 25 | [Apply](https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Denver/XMLNAME-2027-Business-Intern--Centennial--CO_R-100345) |
 | [AAR](https://internscout.org/internships/at/aar/) | Product Line Intern - Business & General Aviation | Chicago, Illinois | \$22/hr | Nov 16 | [Apply](https://aarcorp.taleo.net/careersection/aar_mobile/jobdetail.ftl?job=18992) |

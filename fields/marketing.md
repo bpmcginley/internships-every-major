@@ -1,9 +1,11 @@
 # Marketing: Summer 2027 Internships
 
-157 open Summer 2027 marketing roles, newest first (all 157). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 410 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+159 open Summer 2027 marketing roles, newest first (all 159). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 416 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Cologix](https://internscout.org/internships/at/cologix/) | Summer Internship: Partner Event Marketing | Columbus, OH +2 |  | Dec 30 | [Apply](https://jobs.lever.co/cologix/7517b398-b299-4c89-83c8-6525f885db31/apply) |
+| [Cologix](https://internscout.org/internships/at/cologix/) | Summer Internship - Marketing | Columbus, OH +2 |  | Dec 30 | [Apply](https://jobs.lever.co/cologix/8d2050b3-a146-4e9d-af81-a048537abd81/apply) |
 | MaRS Discovery District | Content Intern | Toronto, ON, Canada |  | Dec 28 | [Apply](https://marsdd.bamboohr.com/careers/141/) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Social Media Producer Intern (Summer 2027) | Somerville, MA | \$1,125–\$1,450 | Dec 28 | [Apply](https://careers.formlabs.com/job/8517789/apply/?gh_jid=8517789) |
 | Dropbox | Global Marketing Campaigns Intern (Summer 2027) | Remote | \$5,000 | Dec 28 | [Apply](https://jobs.dropbox.com/listing/8509807?gh_jid=8509807) |
@@ -25,7 +27,6 @@
 | [Ace Hardware](https://internscout.org/internships/at/ace-hardware/) | Consumer Marketing – Graphic Designer Internship - Summer 2027 (Full Time/Paid/12 Weeks) | IL - Oak Brook | \$22.00 per hour | Dec 22 | [Apply](https://acehardware.wd1.myworkdayjobs.com/External/job/IL---Oak-Brook/Consumer-Marketing---Graphic-Designer-Internship---Summer-2027--Full-Time-Paid-12-Weeks-_REQ-35455) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Technical Marketing Engineer Intern - Physical AI | Santa Clara, CA |  | Dec 22 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Talent Brand Intern (Summer 2027) | Somerville, MA | \$1,225 | Dec 21 | [Apply](https://careers.formlabs.com/job/8488495/apply/?gh_jid=8488495) |
-| [Paccar](https://internscout.org/internships/at/paccar/) | Pricing & Sales Analytics Intern | Bellevue, WA |  | Dec 21 | [Apply](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
 | Nsight | Marketing Analytics Intern | Green Bay, WI |  | Dec 21 | [Apply](https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1720) |
 | ATC | Intern-Marketing, Customer and Corporate Affairs Summer 2027 | Pewaukee, WI |  | Dec 21 | [Apply](https://atcllc.wd5.myworkdayjobs.com/atcllc/job/Pewaukee-WI/Intern-Marketing--Customer-and-Corporate-Affairs-Summer-2027_R0003300-1) |
 | [DwyerOmega](https://internscout.org/internships/at/dwyeromega/) | Brand Marketing Intern | Remote | Paid | Dec 20 | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Brand-Marketing-Intern_JR_1063) |
@@ -98,6 +99,7 @@
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Brand and Communications - Summer 2027 Intern | New York, New York, United States | \$43.50 per hour | Nov 19 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8949799002) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Social Media Intern (Summer 2027) | Somerville, MA | \$1,050 | Nov 18 | [Apply](https://careers.formlabs.com/job/8400491/apply/?gh_jid=8400491) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Wisconsin Health Plan) – Summer 2027 (Undergraduate) | WI |  | Nov 17 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040147) |
+| [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Product Marketing Intern | Costa Mesa, California, United States | Paid | Nov 16 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5261735007?gh_jid=5261735007) |
 | [W.W. Grainger](https://internscout.org/internships/at/w-w-grainger/) | Customer Experience Intern | Thornhill, Vaughan, ON, Canada |  | Nov 13 | [Apply](https://jobs.grainger.com/Canada/job/THORNHILL-GCAN-Customer-Experience-Intern-ON-L3T-7W8/1450621700/?ats=successfactors) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Brand Marketing Intern | Costa Mesa, California, United States | Paid | Nov 13 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5261731007?gh_jid=5261731007) |
 | [Veeam Software](https://internscout.org/internships/at/veeam-software/) | Customer Experience Intern - Summer 2027 | Remote, Georgia, USA |  | Nov 12 | [Apply](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5035360101) |

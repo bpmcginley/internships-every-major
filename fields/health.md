@@ -1,13 +1,13 @@
 # Health: Summer 2027 Internships
 
-34 open Summer 2027 health roles, newest first (all 34). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 87 health internships on InternScout](https://internscout.org/internships/health/)
+34 open Summer 2027 health roles, newest first (all 34). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 90 health internships on InternScout](https://internscout.org/internships/health/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Boston Children's Hospital](https://internscout.org/internships/at/boston-children-s-hospital/) | Clinical Informatics Intern | Boston, MA |  | Dec 28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767860) |
 | [Boston Children's Hospital](https://internscout.org/internships/at/boston-children-s-hospital/) | AI + Healthcare Intern - COACH College Program | Boston, MA |  | Dec 28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854) |
-| [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: Global Clinical Supply Intern | Lexington, MA |  | Dec 24 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Global-Clinical-Supply-Intern_R0195245) |
 | [Sargent & Lundy](https://internscout.org/internships/at/sargent-lundy/) | Radiological/Nuclear Engineering Intern - Nuclear (Summer 2027) | Chicago, IL |  | Dec 23 | [Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Radiological-Nuclear-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-26707) |
+| [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: Global Clinical Supply Intern | Lexington, MA |  | Dec 23 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Global-Clinical-Supply-Intern_R0195245) |
 | Neurocrine Biosciences | Clinical Solutions Data Engineering Intern | San Diego, CA |  | Dec 23 | [Apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597) |
 | [Piper Sandler](https://internscout.org/internships/at/piper-sandler/) | Campus Recruiting - 2027 Investment Banking Summer Associate - Healthcare Services & IT | Chicago, IL +3 | \$175,000 per year | Dec 18 | [Apply](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Chicago-IL/Campus-Recruiting---2027-Investment-Banking-Summer-Associate---Healthcare-Services---IT_R-100809) |
 | [AbbVie](https://internscout.org/internships/at/abbvie/) | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL |  | Dec 15 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017463056) |
@@ -16,7 +16,7 @@
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Development (Neurology) Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290510004) |
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Clinical Development (Oncology) Intern | Redwood City, California, United States | \$27/hr | Dec 15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290524004) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Patient Services Intern | Minneapolis, Minnesota | \$24/hr | Dec 4 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4535008009) |
-| [Lilly USA](https://internscout.org/internships/at/lilly-usa/) | AI PhD Foundation Model for Clinical Imaging Intern | Indianapolis, IN |  | Dec 4 | [Apply](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/AI-PhD-Foundation-Model-for-Clinical-Imaging-Internship_R-110849) |
+| [Lilly USA](https://internscout.org/internships/at/lilly-usa/) | AI PhD Foundation Model for Clinical Imaging Internship | US, Indianapolis IN +1 | \$136,000 | Dec 4 | [Apply](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/AI-PhD-Foundation-Model-for-Clinical-Imaging-Internship_R-110849) |
 | Emergent Holdings | Patient Experience Intern | Detroit, MI |  | Nov 30 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065) |
 | Elevance Health | Undergraduate Clinical Analytics Intern | Chicago, IL |  | Nov 24 | [Apply](https://go.vansh.nyc/1K7) |
 | [Medpace](https://internscout.org/internships/at/medpace/) | Clinical Intelligence Intern | Cincinnati, OH |  | Nov 24 | [Apply](https://careers.medpace.com/jobs/13558?icims=1&lang=en-us) |

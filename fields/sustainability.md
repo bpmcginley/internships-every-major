@@ -1,6 +1,6 @@
 # Sustainability: Summer 2027 Internships
 
-39 open Summer 2027 sustainability roles, newest first (all 39). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 75 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
+38 open Summer 2027 sustainability roles, newest first (all 38). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 73 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -40,7 +40,6 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Transportation Roadway Intern (Summer 2027) | Minneapolis, MN |  | Sep 8 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007528) |
 | [Mapei](https://internscout.org/internships/at/mapei/) | Sustainability Specialist, Intern (Summer 2027) FL | Deerfield Beach, FL |  | Sep 1 | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4939) |
 | Tarrant Regional Water District | Energy Intern | Fort Worth, TX |  | Sep 1 | [Apply](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Energy-Intern--T047-_JR100217) |
-| [Walmart](https://internscout.org/internships/at/walmart/) | Summer 2027 Corporate Intern: Walmart Energy Internship | Bentonville, AR | \$21.00 - \$40.00 | Dec 29 | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--Walmart-Energy-Internship_R-2694378) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Climate Resilience & Sustainable Design | New York, New York | \$18.07 to \$30.31 | Dec 11 | [Apply](https://jobs.jobvite.com/panynj/job/oWUcBfwn/apply) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Sustainability & Energy Engineering Intern | St. Louis, MO +3 | \$22.00–\$24.00 per hour | Sep 18 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/St-Louis-MO/Sustainability---Energy-Engineering-Intern_R-16761) |
 

@@ -1,6 +1,6 @@
 # Real Estate: Summer 2027 Internships
 
-8 open Summer 2027 real estate roles, newest first (all 8). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 19 real estate internships on InternScout](https://internscout.org/internships/real-estate/)
+8 open Summer 2027 real estate roles, newest first (all 8). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 20 real estate internships on InternScout](https://internscout.org/internships/real-estate/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

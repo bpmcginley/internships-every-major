@@ -1,9 +1,12 @@
 # Urban Planning: Summer 2027 Internships
 
-45 open Summer 2027 urban planning roles, newest first (all 45). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 77 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
+48 open Summer 2027 urban planning roles, newest first (all 48). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 80 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [DC Water](https://internscout.org/internships/at/dc-water/) | Engineering and Technical Services Planning Intern | Washington, DC |  | Dec 30 | [Apply](https://go.vansh.nyc/2cZ) |
+| [OATEY](https://internscout.org/internships/at/oatey/) | Supply Chain, Demand Planning Intern | Cleveland, OH (Headquarters) | \$20.00 | Dec 30 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Cleveland-OH-Headquarters/Supply-Chain-Intern_R7188) |
+| [DC Water](https://internscout.org/internships/at/dc-water/) | 805000-089:Summer Intern, GIS | Washington, DC |  | Dec 30 | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Internship - Community Development (Summer 2027) | Minneapolis, MN +1 |  | Dec 29 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008526) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Field Biologist and GIS Mapping Intern | Wake County, NC | Paid | Dec 29 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Field-Biologist-and-GIS-Mapping-Intern_JR-129879) |
 | WEC Energy Group | GIS and Survey Mapping Intern | Green Bay, WI |  | Dec 28 | [Apply](https://careers.wecenergygroup.com/job/Green-Bay-Intern-GIS-and-Survey-Mapping-WI-54307-9001/1461432500/?ats=successfactors) |
