@@ -1,6 +1,6 @@
 # Design: Summer 2027 Internships
 
-57 open Summer 2027 design roles, newest first (all 57). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 123 design internships on InternScout](https://internscout.org/internships/design/)
+56 open Summer 2027 design roles, newest first (all 56). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 122 design internships on InternScout](https://internscout.org/internships/design/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -15,7 +15,6 @@
 | [Milwaukee Bucks](https://internscout.org/internships/at/milwaukee-bucks/) | Graphic Design Intern | Milwaukee, WI |  | Dec 19 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&ccId=19000101_000001&jobId=575732&lang=en_US) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Software Engineer Intern - Vehicle UI Development | Palo Alto, CA |  | Dec 18 | [Apply](https://www.tesla.com/careers/search/job/283995) |
 | Forward Networks | UI Engineer Intern | Santa Clara, CA |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) |
-| [Verkada](https://internscout.org/internships/at/verkada/) | Product Design Mechanical Engineer (Summer Co-op) | San Mateo, CA United States |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5326620007) |
 | [Adobe](https://internscout.org/internships/at/adobe/) | 2027 Intern - Design Research | San Jose +1 | \$45.00 - \$55.00 hour | Dec 17 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Design-Research_R173610) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | Industrial Design Intern | Everett, WA |  | Dec 15 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11496) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | Canadian Banking - UX/Product Design Internship/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 14 | [Apply](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-UXProduct-Design-InternshipCo-op-Summer-2027-ON/608959217/) |
@@ -31,7 +30,7 @@
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, UX Design | Fort Lauderdale, FL | Paid | Nov 30 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14447) |
 | Blizzard Entertainment | Tech Art Intern | Irvine, CA |  | Nov 24 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Tech-Art_R028383) |
 | [Illumio](https://internscout.org/internships/at/illumio/) | Product Design Intern | Sunnyvale, California - HQ +1 |  | Nov 23 | [Apply](https://jobs.ashbyhq.com/illumio/a047eb49-ac58-46f7-9043-b226f74a5605/application) |
-| [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Automotive Interior Design, Summer 2027 | Newark, CA |  | Nov 23 | [Apply](https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007) |
+| [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Automotive Interior Design, Summer 2027 | Newark, CA | \$35 to \$51 | Nov 23 | [Apply](https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007) |
 | AFL | Web Design/Development Intern | Duncan, SC |  | Nov 20 | [Apply](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=f8bbce67-bdc3-4356-8e17-d3b6b4e71a80) |
 | [Sigma Computing](https://internscout.org/internships/at/sigma-computing/) | Product Design Graduate Intern (Summer 2027) | San Francisco, CA | \$50.00 per hour | Nov 18 | [Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/8208914003) |
 | [Zoox](https://internscout.org/internships/at/zoox/) | UX Designer Intern \[Summer 2027\] | Foster City, CA |  | Nov 17 | [Apply](https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93/apply) |
@@ -51,14 +50,14 @@
 | [Skydio](https://internscout.org/internships/at/skydio/) | Product Design Engineer Intern | San Mateo, CA |  | Oct 25 | [Apply](https://go.vansh.nyc/BB) |
 | Nex | Summer 2027 \| UI Motion Artist Intern | San Jose, California |  | Oct 22 | [Apply](https://job-boards.greenhouse.io/nex/jobs/5461373008) |
 | [Texas Instruments](https://internscout.org/internships/at/texas-instruments/) | Graphic Design Intern - Summer 2027 | Urbandale, IA | \$23.00 per hour | Oct 22 | [Apply](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253721) |
-| [Lyft](https://internscout.org/internships/at/lyft/) | Content Design Intern (Summer 2027) | Toronto, Canada |  | Sep 24 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002) |
+| [Lyft](https://internscout.org/internships/at/lyft/) | Content Design Intern (Summer 2027) | Toronto, Canada | \$46 per hour | Sep 24 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002) |
 | [Mill](https://internscout.org/internships/at/mill/) | Product Design Engineering Intern, Summer 2027 | San Bruno, California | \$35 to \$45, | Sep 24 | [Apply](https://job-boards.greenhouse.io/mill/jobs/4737767005) |
 | Udig | Design Intern | Nashville, TN +1 | Paid | Sep 22 | [Apply](https://udig.com/careers/job-listing/?gh_jid=7999446003) |
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Product Design Engineering Intern Summer Opportunities (May-Aug 2027) | Needham, MA, United States | Paid | Sep 17 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713810006) |
 | [Google](https://internscout.org/internships/at/google/) | User Experience Engineer Intern - PhD - Summer 2027 | Palo Alto, CA +24 |  | Sep 14 | [Apply](https://www.google.com/about/careers/applications/jobs/results/117572151191446214) |
 | Workshop | Product Design Intern (Summer 2027) | Omaha, Nebraska, United States |  | Sep 14 | [Apply](https://job-boards.greenhouse.io/workshop/jobs/5237950007) |
 | [Figma](https://internscout.org/internships/at/figma/) | Product Design Intern (2027) | San Francisco, CA • New York, NY |  | Sep 14 | [Apply](https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004) |
-| [Lyft](https://internscout.org/internships/at/lyft/) | UX Research Intern (Summer 2027) | Toronto, Canada |  | Sep 11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) |
+| [Lyft](https://internscout.org/internships/at/lyft/) | UX Research Intern (Summer 2027) | Toronto, Canada | \$48 per hour | Sep 11 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) |
 | Force Factor | Summer 2027 Digital Graphic Design Intern | Boston, MA +1 |  | Sep 9 | [Apply](https://forcefactor.com/pages/job-openings?gh_jid=6165087004) |
 | [DoorDash](https://internscout.org/internships/at/doordash/) | Product Design, Intern (Summer 2027) | New York City, NY +1 | Paid | Sep 3 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8176863) |
 

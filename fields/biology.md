@@ -1,10 +1,12 @@
 # Biology: Summer 2027 Internships
 
-15 open Summer 2027 biology roles, newest first (all 15). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 405 biology internships on InternScout](https://internscout.org/internships/biology/)
+17 open Summer 2027 biology roles, newest first (all 17). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 407 biology internships on InternScout](https://internscout.org/internships/biology/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Field Biologist and GIS Mapping Intern | Wake County, NC | Paid | Dec 29 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Field-Biologist-and-GIS-Mapping-Intern_JR-129879) |
+| [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: AI/ML for Drug Discovery Intern | Cambridge, MA |  | Dec 30 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Cambridge-MA/XMLNAME-2027-Summer-Internship-Program--AI-ML-for-Drug-Discovery-Intern_R0193718) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Field Biologist and GIS Mapping Intern | Wake County, NC | Paid | Dec 30 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Field-Biologist-and-GIS-Mapping-Intern_JR-129879) |
+| [Takeda](https://internscout.org/internships/at/takeda/) | AI/ML for Drug Discovery Intern | Cambridge, MA |  | Dec 29 | [Apply](https://go.vansh.nyc/2cT) |
 | Genentech | Summer Intern: AI for Biology and Translation | SF |  | Dec 18 | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770) |
 | Basecamp Research | AI for Biology Fellowship Program | Boston +1 | \$4500 - \$10000 | Dec 10 | [Apply](https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f/application) |
 | Bristol Myers Squibb | Deep Learning & Foundation Models for Drug Discovery Intern | Cambridge, MA |  | Dec 7 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297) |

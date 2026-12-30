@@ -1,10 +1,11 @@
 # Government and Public Policy: Summer 2027 Internships
 
-63 open Summer 2027 government and public policy roles, newest first (all 63). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 209 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+62 open Summer 2027 government and public policy roles, newest first (all 62). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 209 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Machine Learning / AI Engineer Intern, Government Technologies | Boulder, CO +1 |  | Dec 29 | [Apply](https://go.vansh.nyc/2cC) |
+| [Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys](https://internscout.org/internships/at/executive-office-for-u-s-attorneys-and-the-office-of-the-u-s-attorneys/) | Summer College Interns - Civil Division (Student Non-Law Volunteer) | Dallas, Texas |  | Dec 29 | [Apply](https://www.usajobs.gov:443/job/898171600) |
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence (ML/AI)Internship – Summer 2027 (San… | San Diego, CA +1 |  | Dec 29 | [Apply](https://qualcomm.eightfold.ai/careers/job/446723037891) |
 | [Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys](https://internscout.org/internships/at/executive-office-for-u-s-attorneys-and-the-office-of-the-u-s-attorneys/) | Summer Public Affairs Intern (Student Volunteer) | Dallas, Texas |  | Dec 28 | [Apply](https://www.usajobs.gov:443/job/898030100) |
 | Government Accountability Office | Student Trainee (Information Technology) | District of Columbia, District of Columbia | \$27.66 - \$33.84 Per Hour | Dec 28 | [Apply](https://www.usajobs.gov:443/job/897953400) |
@@ -63,8 +64,6 @@
 | [Air Force Civilian Career Training](https://internscout.org/internships/at/air-force-civilian-career-training/) | Student Trainee | Clear AFB, Alaska +83 | \$36409 - \$52957 Per Year | Sep 1 | [Apply](https://www.usajobs.gov:443/job/882786200) |
 | Marsh | Government Health Consulting Informatics Intern - College Program | Phoenix, AZ +1 |  | Aug 21 | [Apply](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Phoenix---E-Camelback/Government-Health-Consulting-Informatics-Summer-Intern---College-Program-2027_R_362073) |
 | Ferring Pharmaceuticals SA | Undergraduate Intern- Government Affairs | New Jersey | \$25 per hour | Dec 29 | [Apply](https://www.jobleads.com/us/job/undergraduate-intern-government-affairs--new-jersey--e56d99e4b45542686058ce7b8235ad5f0?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| AIPAC | Political Advocacy & Policy Internship — Summer 2027 | Boston, MA |  | Dec 28 | [Apply](https://www.jobleads.com/us/job/political-advocacy-policy-internship-summer-2027--boston--e8116733613be6f19eeaaed780a306645?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| Federal Reserve Bank of Richmond | Federal Reserve Summer 2027 Research Business Survey Interns | Richmond, VA | \$23.50/hour | Dec 28 | [Apply](https://edgecareerconnector.rmc.edu/jobs/federal-reserve-bank-of-richmond-federal-reserve-summer-2027-research-business-survey-interns/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Port Authority of New York and New Jersey](https://internscout.org/internships/at/port-authority-of-new-york-and-new-jersey/) | Summer Intern, Airport Parking | New York, New York | \$18.07 to \$30.31 | Dec 16 | [Apply](https://jobs.jobvite.com/panynj/job/opjdBfwg/apply) |
 | [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Software Engineer (Security/Government) | California - San Francisco +4 | \$43 - \$52 per hour | Oct 25 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911) |
 

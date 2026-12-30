@@ -1,6 +1,6 @@
 # Accounting: Summer 2027 Internships
 
-65 open Summer 2027 accounting roles, newest first (all 65). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 169 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+64 open Summer 2027 accounting roles, newest first (all 64). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 168 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -68,7 +68,6 @@
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Finance and Accounting Intern | Seattle, Washington | \$24/hr | Dec 5 | [Apply](https://jobs.jobvite.com/mckinstry/job/oMt5AfwE/apply) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Purchasing Accounting Internship - Summer 2027 1 | Bellevue, WA |  | Dec 5 | [Apply](https://jobs.paccar.com/job/Bellevue-Purchasing-Accounting-Internship-Summer-2027-1-WA-98004/1463635433/) |
 | [AAR](https://internscout.org/internships/at/aar/) | Accounting Intern | Chicago, Illinois | \$22/hr | Nov 12 | [Apply](https://aarcorp.taleo.net/careersection/aar_mobile/jobdetail.ftl?job=18991) |
-| [Paccar](https://internscout.org/internships/at/paccar/) | Summer 2027 - Accounting Intern | Kirkland, WA |  | Oct 20 | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Accounting-Intern-WA-98033/1449175533/) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

@@ -1,9 +1,10 @@
 # Nonprofit: Summer 2027 Internships
 
-18 open Summer 2027 nonprofit roles, newest first (all 18). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 51 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
+18 open Summer 2027 nonprofit roles, newest first (all 18). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 51 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Community Impact | Baltimore, MD |  | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Community-Impact-MD-21230/1434384000/) |
 | [Milwaukee Bucks](https://internscout.org/internships/at/milwaukee-bucks/) | Community Engagement Intern | Milwaukee, WI |  | Dec 19 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&ccId=19000101_000001&jobId=575723&lang=en_US) |
 | [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Innovation, Sustainability, and Social Impact | Los Angeles CA +2 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5/application) |
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, State Community Organizer, Georgia State Office (Summer 2027) | Atlanta, GA | \$18.40 per hour | Dec 18 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8994266002) |
@@ -20,7 +21,6 @@
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Philanthropy: Global Health & Opportunity | Palo Alto, CA +1 | Paid | Nov 24 | [Apply](https://jobs.lever.co/emersoncollective/d2f7f2b4-6d41-4da0-802a-b823c2f32c1c/apply) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Wisconsin Health Plan) – Summer 2027 (Undergraduate) | WI |  | Nov 17 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040147) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Nebraska Health Plan) – Summer 2027 (Undergraduate) | NE |  | Nov 4 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040148) |
-| AIPAC | Political Advocacy & Policy Internship — Summer 2027 | Boston, MA |  | Dec 28 | [Apply](https://www.jobleads.com/us/job/political-advocacy-policy-internship-summer-2027--boston--e8116733613be6f19eeaaed780a306645?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | Equitable Holdings | 2027 Summer Intern - Equitable Foundation, Social Impact Team | Charlotte, NC | \$23/hour | Dec 18 | [Apply](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000FD) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

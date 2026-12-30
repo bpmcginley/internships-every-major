@@ -1,6 +1,6 @@
 # Environmental Science and Engineering: Summer 2027 Internships
 
-93 open Summer 2027 environmental science and engineering roles, newest first (all 93). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 185 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+93 open Summer 2027 environmental science and engineering roles, newest first (all 93). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 185 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -13,8 +13,8 @@
 | [MIT Lincoln Laboratory](https://internscout.org/internships/at/mit-lincoln-laboratory/) | Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards | Lexington, MA |  | Dec 26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-%2804-47%29-MA-02420/1442894100/?ats=successfactors) |
 | Municipality of Chatham-Kent | Student Geographic Information Systems Intern - GIS | Chatham-Kent, ON, Canada |  | Dec 25 | [Apply](https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d) |
 | INTERA | Environmental Science Intern - Data Management & Technology | Richland, WA |  | Dec 23 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187) |
+| [Takeda](https://internscout.org/internships/at/takeda/) | 2027 U.S Summer Internship Program: Environmental Health Safety (EHS) Intern | Thousand Oaks - Manufacturing, CA |  | Dec 22 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---CA---Thousand-Oaks---Manufacturing/XMLNAME-2027-US-Summer-Internship-Program---Environmental-Health-Safety--EHS--Intern_R0193934) |
 | [Eaton](https://internscout.org/internships/at/eaton/) | EHS Summer 2027 Intern | Asheville, NC |  | Dec 21 | [Apply](https://eaton.eightfold.ai/careers/job/687240739496) |
-| [Takeda](https://internscout.org/internships/at/takeda/) | 2027 U.S Summer Internship Program: Environmental Health Safety (EHS) Intern | Thousand Oaks - Manufacturing, CA |  | Dec 21 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---CA---Thousand-Oaks---Manufacturing/XMLNAME-2027-US-Summer-Internship-Program---Environmental-Health-Safety--EHS--Intern_R0193934) |
 | [DwyerOmega](https://internscout.org/internships/at/dwyeromega/) | Health Safety & Environment Intern | Michigan City, IN | Paid | Dec 20 | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Michigan-City-IN/Health-Safety---Environment-Intern_JR_1113) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Environmental Engineering Co-op Student - Summer 2027 | AB, Canada |  | Dec 20 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100111) |
 | [Corning](https://internscout.org/internships/at/corning/) | Environment, Health, and Safety Intern - Summer 2027 | Hickory, NC | \$1,635.00 - \$3,185.00 | Dec 19 | [Apply](https://corningjobs.corning.com/job/Hickory-Environment%2C-Health%2C-and-Safety-Intern-Summer-2027-NC-28601/1452784500/) |
@@ -42,7 +42,7 @@
 | [WSP](https://internscout.org/internships/at/wsp/) | Geographic Information Systems Science Intern - Summer 2027 | Denver, CO |  | Nov 24 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99829) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Hydrogeology Intern – Energy & Resources (Summer 2027) | Salt Lake City, UT |  | Nov 23 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008923) |
 | [Cell Signaling Technology](https://internscout.org/internships/at/cell-signaling-technology/) | Environmental & Social Responsibility / Sustainability Internship | Danvers, MA |  | Nov 22 | [Apply](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731463006) |
-| The Allen Institute for AI | Research Internship, Climate Modeling | Seattle, WA | \$94,320 | Nov 20 | [Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052) |
+| The Allen Institute for AI | Research Intern - Climate Modeling | Seattle, WA |  | Nov 20 | [Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Policy & Government Affairs: Climate and Energy | Washington, D.C. | Paid | Nov 19 | [Apply](https://jobs.lever.co/emersoncollective/8d604cbf-9a73-42b8-ad5c-d5558809d260/apply) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil/Environmental Engineering Co-op/Intern – Water (Summer 2027) | Richmond, VA +2 |  | Nov 17 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008928) |
 | [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Environmental Health & Safety Engineer Intern-Afton Texas | Afton, Texas |  | Nov 16 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6262681004) |

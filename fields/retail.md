@@ -1,6 +1,6 @@
 # Retail: Summer 2027 Internships
 
-102 open Summer 2027 retail roles, newest first (all 102). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 170 retail internships on InternScout](https://internscout.org/internships/retail/)
+102 open Summer 2027 retail roles, newest first (all 102). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 169 retail internships on InternScout](https://internscout.org/internships/retail/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

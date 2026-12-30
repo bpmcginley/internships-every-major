@@ -1,10 +1,10 @@
 # Education: Summer 2027 Internships
 
-21 open Summer 2027 education roles, newest first (all 21). **Updated December 29, 2026.** [Back to every major](../README.md) · [See all 118 education internships on InternScout](https://internscout.org/internships/education/)
+21 open Summer 2027 education roles, newest first (all 21). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 119 education internships on InternScout](https://internscout.org/internships/education/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Education Intern | Dare County, NC | Paid | Dec 29 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Dare-County-NC/Education-Intern_JR-129598) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Education Intern | Dare County, NC | Paid | Dec 30 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Dare-County-NC/Education-Intern_JR-129598) |
 | [Ace Hardware](https://internscout.org/internships/at/ace-hardware/) | Retail Training Curriculum Development Internship - Summer 2027, Full Time (Paid/12 Weeks) | IL - Oak Brook | \$22.00 per hour | Dec 17 | [Apply](https://acehardware.wd1.myworkdayjobs.com/External/job/IL---Oak-Brook/Retail-Training-Curriculum-Development-Internship---Summer-2027--Full-Time--Paid-12-Weeks-_REQ-35336) |
 | [Town of Tillsonburg](https://internscout.org/internships/at/town-of-tillsonburg/) | Summer Student - Assistant Lifeguard Instructor | Tillsonburg, ON, Canada | \$17.95/hour | Dec 10 | [Apply](https://townoftillsonburg.applytojob.com/apply/0LWdaN4RgR/Summer-Student-Assistant-Lifeguard-Instructor) |
 | [Town of Tillsonburg](https://internscout.org/internships/at/town-of-tillsonburg/) | Summer Student - Lifeguard & Instructor | Tillsonburg, ON, Canada | \$19.50 - 20.28/hour | Dec 10 | [Apply](https://townoftillsonburg.applytojob.com/apply/jdYNKrAVby/Summer-Student-Lifeguard-Instructor) |
