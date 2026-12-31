@@ -1,6 +1,6 @@
 # Consulting: Summer 2027 Internships
 
-75 open Summer 2027 consulting roles, newest first (all 75). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 137 consulting internships on InternScout](https://internscout.org/internships/consulting/)
+75 open Summer 2027 consulting roles, newest first (all 75). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 135 consulting internships on InternScout](https://internscout.org/internships/consulting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@
 | [RaceTrac](https://internscout.org/internships/at/racetrac/) | Data Governance Intern | Atlanta, GA |  | Dec 4 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042) |
 | Klick | Associate Data Solutions Consultant Intern | Toronto, ON, Canada +1 |  | Dec 2 | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164669430) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Finance and Strategy Intern (Summer 2027) | Menlo Park, CA +1 | Paid | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) |
-| [PatientPoint](https://internscout.org/internships/at/patientpoint/) | Data Governance Engineer Intern | Cincinnati, OH |  | Nov 30 | [Apply](https://go.vansh.nyc/1N5) |
+| PatientPoint | Data Governance Engineer Intern | Cincinnati, OH |  | Nov 30 | [Apply](https://go.vansh.nyc/1N5) |
 | [Amazon](https://internscout.org/internships/at/amazon/) | Associate Delivery Consultant Intern, AIML, AWS Professional Services | Toronto, Canada +1 |  | Nov 28 | [Apply](https://go.vansh.nyc/1M0) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | Commercial Strategy Intern | Everett, WA |  | Nov 25 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11082) |
 | HighTower Advisors | Enterprise Data Governance and Operations Intern | Chicago, IL |  | Nov 24 | [Apply](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329) |

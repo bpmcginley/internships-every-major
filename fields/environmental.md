@@ -4,8 +4,8 @@
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [Tepa](https://internscout.org/internships/at/tepa/) | Environmental GIS Intern - Summer 2027 | Denver, CO | \$21.00- \$25.00/HR | Dec 31 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-GIS-Intern---Summer-2027_R-00277) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Global Environmental Health and Safety Audit | Cranberry Township, PA | \$23.00 to \$26.30 per hour | Dec 30 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Global-Environmental-Health-and-Safety-Audit-PA-16066/1461875300/) |
+| [Tepa](https://internscout.org/internships/at/tepa/) | Environmental GIS Intern - Summer 2027 | Denver, CO | \$21.00- \$25.00/HR | Dec 30 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-GIS-Intern---Summer-2027_R-00277) |
 | [Corning](https://internscout.org/internships/at/corning/) | Environmental Health & Safety Intern - Summer 2027 | Wilmington, NC +2 | \$1,635.00 - \$3,185.00 | Dec 30 | [Apply](https://corningjobs.corning.com/job/Wilmington-Environmental-Health-&-Safety-Intern-Summer-2027-NC-28405/1454886600/) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | NSMEM 2027 Summer Environmental Engineer Intern | Memphis, TN |  | Dec 29 | [Apply](https://jobs.nucor.com/job/Memphis-NSMEM-2027-Summer-Environmental-Engineer-Intern-TN-38109/1454609300/) |
 | Gallo | Geospatial Data Science Intern | Modesto, CA |  | Dec 28 | [Apply](https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors) |
@@ -44,7 +44,7 @@
 | [WSP](https://internscout.org/internships/at/wsp/) | Geographic Information Systems Science Intern - Summer 2027 | Denver, CO |  | Nov 24 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99829) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Hydrogeology Intern – Energy & Resources (Summer 2027) | Salt Lake City, UT |  | Nov 23 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008923) |
 | [Cell Signaling Technology](https://internscout.org/internships/at/cell-signaling-technology/) | Environmental & Social Responsibility / Sustainability Internship | Danvers, MA |  | Nov 22 | [Apply](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731463006) |
-| The Allen Institute for AI | Research Internship, Climate Modeling | Seattle, WA | \$94,320 | Nov 20 | [Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052) |
+| The Allen Institute for AI | Research Intern - Climate Modeling | Seattle, WA |  | Nov 20 | [Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Policy & Government Affairs: Climate and Energy | Washington, D.C. | Paid | Nov 19 | [Apply](https://jobs.lever.co/emersoncollective/8d604cbf-9a73-42b8-ad5c-d5558809d260/apply) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil/Environmental Engineering Co-op/Intern – Water (Summer 2027) | Richmond, VA +2 |  | Nov 17 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008928) |
 | [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Environmental Health & Safety Engineer Intern-Afton Texas | Afton, Texas |  | Nov 16 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6262681004) |

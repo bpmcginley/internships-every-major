@@ -1,6 +1,6 @@
 # Design: Summer 2027 Internships
 
-59 open Summer 2027 design roles, newest first (all 59). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 123 design internships on InternScout](https://internscout.org/internships/design/)
+56 open Summer 2027 design roles, newest first (all 56). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 123 design internships on InternScout](https://internscout.org/internships/design/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -26,7 +26,6 @@
 | [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | Computational Designer Intern - 3D Specialist | SF +1 |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002) |
 | [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | Computational Designer Intern | SF +1 |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002) |
 | [Hyundai Motor Company](https://internscout.org/internships/at/hyundai-motor-company/) | UX Prototype Intern | Irvine, CA |  | Dec 2 | [Apply](https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-%28Internship-Summer-2027%29-CA-92618/1455403700/?ats=successfactors) |
-| [Esri](https://internscout.org/internships/at/esri/) | Product Design Internship | Redlands, CA | Paid | Dec 2 | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5313525007) |
 | [Microsoft](https://internscout.org/internships/at/microsoft/) | UX Engineer Intern | Redmond, WA |  | Dec 1 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557078228) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Product Design Intern (Summer 2027) | New York, NY |  | Dec 1 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) |
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, UX Design | Fort Lauderdale, FL | Paid | Nov 30 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14447) |
@@ -46,8 +45,6 @@
 | [Notion](https://internscout.org/internships/at/notion/) | Product Design Intern (Summer 2027) | New York, New York +1 | \$57/hr | Nov 10 | [Apply](https://jobs.ashbyhq.com/notion/ea6f01b1-dda2-4b0f-b351-d3e7c5e9c9e9/application) |
 | [Addepar](https://internscout.org/internships/at/addepar/) | Product Design Intern - Summer 2027 | New York, NY | \$39 per hour | Nov 10 | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8927595002) |
 | [Tinder](https://internscout.org/internships/at/tinder/) | User Experience Research Intern | Los Angeles, California |  | Nov 6 | [Apply](https://jobs.lever.co/matchgroup/e2747122-5e35-4230-9d54-8d274dd0a713/apply) |
-| [Esri](https://internscout.org/internships/at/esri/) | UX Design Internship | Redlands, CA | Paid | Nov 5 | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5286385007) |
-| [Esri](https://internscout.org/internships/at/esri/) | UX Researcher Internship | Redlands, CA | Paid | Nov 5 | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5286365007) |
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Summer 2027: Industrial Design Intern (May through August) | Needham, MA, United States |  | Nov 4 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720355006) |
 | [Skydio](https://internscout.org/internships/at/skydio/) | Product Design Engineer Intern | San Mateo, CA |  | Oct 25 | [Apply](https://go.vansh.nyc/BB) |
 | Nex | Summer 2027 \| UI Motion Artist Intern | San Jose, California |  | Oct 22 | [Apply](https://job-boards.greenhouse.io/nex/jobs/5461373008) |

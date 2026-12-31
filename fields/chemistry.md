@@ -1,6 +1,6 @@
 # Chemistry: Summer 2027 Internships
 
-23 open Summer 2027 chemistry roles, newest first (all 23). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 34 chemistry internships on InternScout](https://internscout.org/internships/chemistry/)
+23 open Summer 2027 chemistry roles, newest first (all 23). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 30 chemistry internships on InternScout](https://internscout.org/internships/chemistry/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -22,10 +22,10 @@
 | [Mapei](https://internscout.org/internships/at/mapei/) | Chemist R&D, Intern (Summer 2027) FL | Deerfield Beach, FL |  | Sep 1 | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4935) |
 | [Mapei](https://internscout.org/internships/at/mapei/) | Chemist R&D, Intern (Summer 2027) TX | Garland, TX |  | Sep 1 | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4937) |
 | [Mapei](https://internscout.org/internships/at/mapei/) | Chemist R&D, Intern (Summer 2027) NJ | Swedesboro, NJ |  | Sep 1 | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4936) |
-| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Process Chemistry - San Diego | San Diego, CA |  | Dec 28 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/San-Diego-CA/Summer-Intern-2027--Process-Chemistry---San-Diego_REQ-31307-1) |
-| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Medicinal Chemistry | San Diego, CA |  | Dec 28 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/San-Diego-CA/Summer-Intern-2027--Medicinal-Chemistry_REQ-32000-1) |
-| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Process Chemistry, MSAT - PhD | Boston, MA |  | Dec 28 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--Process-Chemistry--MSAT---PhD_REQ-31313-1) |
-| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Chemistry/Chemical Biology | San Diego, CA |  | Dec 28 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/San-Diego-CA/Summer-Intern-2027--Chemistry-Chemical-Biology_REQ-32001-1) |
+| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Process Chemistry, MSAT - PhD | Boston, MA | \$30.00 – 50.00 | Dec 23 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--Process-Chemistry--MSAT---PhD_REQ-31313-1) |
+| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Chemistry/Chemical Biology | San Diego, CA | \$30.00 – \$50.00 | Dec 23 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/San-Diego-CA/Summer-Intern-2027--Chemistry-Chemical-Biology_REQ-32001-1) |
+| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Process Chemistry - San Diego | San Diego, CA |  | Dec 23 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/San-Diego-CA/Summer-Intern-2027--Process-Chemistry---San-Diego_REQ-31307-1) |
+| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Medicinal Chemistry | San Diego, CA | \$23.00 – 50.00 | Dec 23 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/San-Diego-CA/Summer-Intern-2027--Medicinal-Chemistry_REQ-32000-1) |
 | [BioMarin](https://internscout.org/internships/at/biomarin/) | Intern, Bioanalytical Sciences | San Rafael, California | \$24/hr | Dec 11 | [Apply](https://jobs.jobvite.com/biomarin/job/o8g8AfwQ/apply) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.

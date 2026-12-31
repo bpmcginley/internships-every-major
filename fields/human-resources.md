@@ -1,6 +1,6 @@
 # Human Resources: Summer 2027 Internships
 
-64 open Summer 2027 human resources roles, newest first (all 64). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 149 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
+63 open Summer 2027 human resources roles, newest first (all 63). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 152 human resources internships on InternScout](https://internscout.org/internships/human-resources/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -13,14 +13,13 @@
 | [Nucor](https://internscout.org/internships/at/nucor/) | Talent & HR Intern | Rock Hill, SC |  | Dec 22 | [Apply](https://jobs.nucor.com/job/Rock-Hill-Talent-&-HR-Intern-SC-29730/1453146400/) |
 | [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: Enterprise Learning and Training Intern | Hayden - 45, MA |  | Dec 21 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Hayden---45-55/XMLNAME-2027-Summer-Internship-Program--Enterprise-Learning-and-Training-Intern_R0193708) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Human Resources Internship - Summer 2027 | LaPorte, IN |  | Dec 21 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121289) |
-| [Menasha Corporation](https://internscout.org/internships/at/menasha-corporation/) | Talent Acquisition Intern | Neenah, Wisconsin |  | Dec 19 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Talent-Acquisition-Intern_R17314) |
 | [Sphere Entertainment Co.](https://internscout.org/internships/at/sphere-entertainment-co/) | Human Resources - Summer 2027 Student Associate | Las Vegas, NV | \$22.50 | Dec 18 | [Apply](https://www.sphereentertainmentco.com/job/5312275007?gh_jid=5312275007) |
 | [Piper Sandler](https://internscout.org/internships/at/piper-sandler/) | Campus Recruiting - 2027 Investment Banking Summer Associate - Healthcare Services & IT | Chicago, IL +3 | \$175,000 per year | Dec 18 | [Apply](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Chicago-IL/Campus-Recruiting---2027-Investment-Banking-Summer-Associate---Healthcare-Services---IT_R-100809) |
+| [Menasha Corporation](https://internscout.org/internships/at/menasha-corporation/) | Talent Acquisition Intern | Neenah, Wisconsin |  | Dec 18 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Talent-Acquisition-Intern_R17314) |
 | [Corsair](https://internscout.org/internships/at/corsair/) | HR Analytics Intern | Milpitas, CA |  | Dec 18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) |
 | [Planet](https://internscout.org/internships/at/planet/) | Intern, Total Rewards | San Francisco, CA | Paid | Dec 17 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460944) |
 | [Planet](https://internscout.org/internships/at/planet/) | Intern, Human Resources & Tech Enablement | San Francisco, CA | Paid | Dec 17 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460762) |
 | [Planet](https://internscout.org/internships/at/planet/) | Intern, Talent Management & Career Growth | San Francisco, CA | Paid | Dec 17 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460869) |
-| Federal Energy Regulatory Commission | Student Trainee (Human Resources Administration) | District of Columbia, District of Columbia | \$46610 - \$60593 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897037700) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Associate HR Systems Functional Analyst, Summer 2027 | Newark, CA | \$41 to \$57 | Dec 16 | [Apply](https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Human Resources | Hopkins, SC | \$23.00 to \$26.30 per hour | Dec 15 | [Apply](https://careers.westinghousenuclear.com/job/Hopkins-Summer-Intern-Human-Resources-SC-29061/1458754000/) |
 | CarMax | Software Engineering Intern, HR Platform | Richmond, VA |  | Dec 15 | [Apply](https://go.vansh.nyc/21b) |

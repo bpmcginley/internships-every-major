@@ -1,6 +1,6 @@
 # Lab Research: Summer 2027 Internships
 
-38 open Summer 2027 lab research roles, newest first (all 38). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 108 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
+39 open Summer 2027 lab research roles, newest first (all 39). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 106 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -42,6 +42,7 @@
 | [MIT Lincoln Laboratory](https://internscout.org/internships/at/mit-lincoln-laboratory/) | Summer Research Program Intern 2027, Quantum-Enabled Computation Jobs | Hanscom AFB, MA | \$25.00/hour | Dec 31 | [Apply](https://www.jobleads.com/us/job/summer-research-program-intern-2027-quantum-enabled-computation-jobs--lexington--ed0e7de09ddea02b757d9ed4c1fe06ce0?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [MIT Lincoln Laboratory](https://internscout.org/internships/at/mit-lincoln-laboratory/) | Summer Research Program Undergraduate Intern 2027, Integrated Missile Defense Technology ( Gr 03-36) | Massachusetts | \$25.00/hour | Dec 31 | [Apply](https://www.indeed.com/viewjob?jk=efac7c73c88d7686&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | Lincoln Laboratory | Summer Research Program Undergraduate Intern 2027, Integrated Missile Defense Technology ( Gr 03-36) | Lexington, MA | \$25.00/hour | Dec 31 | [Apply](https://www.monster.com/job-openings/summer-research-program-undergraduate-intern-2027-integrated-missile-defense-technology-gr-03-36-lexington-ma--01a0f18e-fcb1-48ce-ab8f-cc3e7c3202c1?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| [Carnegie Mellon University](https://internscout.org/internships/at/carnegie-mellon-university/) | AI Engineer Intern - Mission Innovation Lab (Summer 2027) | Pittsburgh, PA |  | Nov 16 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

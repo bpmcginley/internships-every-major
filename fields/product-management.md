@@ -1,13 +1,13 @@
 # Product Management: Summer 2027 Internships
 
-193 open Summer 2027 product management roles, newest first (all 193). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 303 product management internships on InternScout](https://internscout.org/internships/product-management/)
+192 open Summer 2027 product management roles, newest first (all 192). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 303 product management internships on InternScout](https://internscout.org/internships/product-management/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | TE Connectivity | Product Manager Intern | Middletown, PA |  | Dec 30 | [Apply](https://careers.te.com/job/MIDDLETOWN-Product-Manager-Intern-PA-_/1461925800/?ats=successfactors) |
-| [Muon Space](https://internscout.org/internships/at/muon-space/) | Product Management Intern - Information Systems | San Jose, CA |  | Dec 30 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) |
-| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Product Management, Enterprise Security | California - San Francisco +5 | \$43 - \$52 per hour | Dec 30 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) |
+| [Muon Space](https://internscout.org/internships/at/muon-space/) | Product Management Intern-Information Systems (Summer 2027) | San Jose, CA | \$40/hour | Dec 30 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) |
 | [Salesforce](https://internscout.org/internships/at/salesforce/) | Product Management Intern, Enterprise Security | Seattle, WA +2 |  | Dec 29 | [Apply](https://go.vansh.nyc/2cL) |
+| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Product Management, Enterprise Security | California - San Francisco +5 | \$43 - \$52 per hour | Dec 29 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) |
 | Apex Tool Group | Product Management Intern | Hunt Valley, Cockeysville, MD |  | Dec 28 | [Apply](https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Product Management MBA Intern - Gaming, Content Creation, And PC AI | United States |  | Dec 28 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420) |
 | [AriensCo](https://internscout.org/internships/at/ariensco/) | Product Management Intern | Brillion, WI |  | Dec 28 | [Apply](https://arienscompany.wd5.myworkdayjobs.com/external/job/WI---Brillion/Product-Management-Intern_R-04353) |
@@ -22,16 +22,16 @@
 | [IBM](https://internscout.org/internships/at/ibm/) | Product Manager Intern | Austin, TX +3 |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509) |
 | [iA](https://internscout.org/internships/at/ia/) | Product Management Intern | Binghamton, NY |  | Dec 25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1) |
 | Consumers Credit Union | Product Management Intern | Lake Forest, IL |  | Dec 24 | [Apply](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) |
-| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Product Development Intern | NYC |  | Dec 23 | [Apply](https://apply.workable.com/tarte-inc/j/5A398C1AC3/apply) |
 | INNIO | Product Management Intern | Waukesha, WI |  | Dec 23 | [Apply](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) |
 | [Pegasystems](https://internscout.org/internships/at/pegasystems/) | Product Management Intern | Waltham, MA |  | Dec 23 | [Apply](https://go.vansh.nyc/293) |
 | [Adobe](https://internscout.org/internships/at/adobe/) | GTM AI Product Management Intern | San Jose, CA |  | Dec 23 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) |
-| [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Summer 2027: Product Development Intern, Ninja (May to August) | Needham, MA, United States +1 |  | Dec 21 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) |
+| [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Product Development Internship | New York, New York +1 | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/5A398C1AC3/apply) |
+| [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Product Development Intern | Needham, MA |  | Dec 21 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) |
 | Santander | Digital Product Management Intern | Boston, MA |  | Dec 21 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) |
-| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Product & Program Management | California - San Francisco +3 | \$57 - \$57 per hour | Dec 19 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808) |
 | Rubrik | Product Management Intern - Identity Resilience | Palo Alto, CA |  | Dec 18 | [Apply](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) |
 | Rubrik | Product Management Intern - MBA | Palo Alto, CA |  | Dec 18 | [Apply](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) |
 | Roblox | Analytics Data Product Intern | San Mateo, CA |  | Dec 18 | [Apply](https://go.vansh.nyc/247) |
+| [Salesforce](https://internscout.org/internships/at/salesforce/) | Summer 2027 Intern - Product & Program Management | California - San Francisco +3 | \$57 - \$57 per hour | Dec 18 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808) |
 | WEG | Product Management Intern | Duluth, GA |  | Dec 17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) |
 | [Trimble](https://internscout.org/internships/at/trimble/) | Product Management Intern | Westminster, CO |  | Dec 17 | [Apply](https://go.vansh.nyc/24C) |
 | 3M | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN |  | Dec 17 | [Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) |
@@ -50,9 +50,8 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | AI Product Manager Intern | San Jose, CA |  | Dec 11 | [Apply](https://lifeattiktok.com/search/7717548092419442949) |
 | Vontier | Product Owner Intern | Raleigh, NC |  | Dec 11 | [Apply](https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987) |
 | WGU | Software Product Intern | Salt Lake City, UT |  | Dec 11 | [Apply](https://go.vansh.nyc/1YP) |
-| Elevance Health | Commercial Product Development Intern | Atlanta, GA |  | Dec 11 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994) |
 | UMB | Data Product Management Intern | Kansas City, MO |  | Dec 10 | [Apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) |
-| Smartsheet | Product Management Internship - vsActual Team | Bellevue +1 | \$40.00 | Dec 9 | [Apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) |
+| Smartsheet | Product Management Intern - Vsactual Team | Bellevue, WA |  | Dec 9 | [Apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) |
 | Seaman Corporation | Product Management & Pricing Intern | Wooster, OH |  | Dec 9 | [Apply](https://jobs.dayforcehcm.com/en-US/seamancorp/CANDIDATEPORTAL/jobs/4207) |
 | Sallie Mae | College Intern - Product Management - Student Lending | Newark, DE |  | Dec 9 | [Apply](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743) |
 | [Planet](https://internscout.org/internships/at/planet/) | Intern, Engineering Program Management | San Francisco, CA | Paid | Dec 8 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) |
@@ -62,7 +61,7 @@
 | Iridium Communications | Product Management (Sales & Marketing) Intern | McLean, VA |  | Dec 7 | [Apply](https://go.vansh.nyc/1Uh) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Product Management MBA Intern | Canada +2 |  | Dec 7 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) |
 | CoStar Group | Product Intern | Richmond, VA |  | Dec 7 | [Apply](https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900-1) |
-| Tanium | Product Management Intern – Summer 2027 | Addison, TX (Hybrid) +7 | \$45-\$60 per hour | Dec 4 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8181019) |
+| Tanium | Product Management Intern | Durham, NC +3 |  | Dec 4 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8181019) |
 | [Live Nation Entertainment](https://internscout.org/internships/at/live-nation-entertainment/) | Product Management Intern - Festiverse - College Associate | NYC |  | Dec 4 | [Apply](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Product-Management---Festiverse--College-Associate_JR-94753) |
 | iHeartMedia | Digital Product Management Intern | NYC |  | Dec 4 | [Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Product Management Intern | Richardson, TX |  | Dec 3 | [Apply](https://go.vansh.nyc/1RS) |
@@ -76,7 +75,7 @@
 | [QuEra Computing](https://internscout.org/internships/at/quera-computing/) | Technical Product Management Intern | Boston, MA |  | Nov 25 | [Apply](https://go.vansh.nyc/1JY) |
 | Total Quality Logistics | Product Management Intern | Cincinnati, OH |  | Nov 25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19765) |
 | Total Quality Logistics | AI Product Intern | Cincinnati, OH |  | Nov 25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19757) |
-| [OpenSesame](https://internscout.org/internships/at/opensesame/) | Product Internship - Summer 2027 | Remote +1 | Paid | Nov 25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418204?gh_jid=8418204) |
+| [OpenSesame](https://internscout.org/internships/at/opensesame/) | Product Intern | Remote |  | Nov 25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418204) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Product Management MBA Intern - GenAI Data Strategy | Canada +2 |  | Nov 25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639) |
 | Snowflake | Product Management Intern (Summer 2027) | Menlo Park, CA +1 |  | Nov 24 | [Apply](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf/application) |
 | Intuitive Surgical | Product Management MBA Intern | Sunnyvale, CA |  | Nov 24 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000163546809) |
@@ -90,7 +89,6 @@
 | [iCapital Network](https://internscout.org/internships/at/icapital-network/) | Product Management Intern | NYC |  | Nov 20 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944694002) |
 | [CAS](https://internscout.org/internships/at/cas/) | Product Management Intern | Columbus, OH |  | Nov 20 | [Apply](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=446d0048-3a4f-48d6-afd7-7cc59e589336) |
 | CSAA Insurance Group | Product Strategy & Development Intern | Arizona |  | Nov 20 | [Apply](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Arizona---Home-Teleworkers/PS-D-Innovation-Intern_R8004) |
-| [State Street](https://internscout.org/internships/at/state-street/) | Data Engineering & Product Intern | Quincy, MA |  | Nov 18 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276) |
 | [Uber](https://internscout.org/internships/at/uber/) | Product Management Intern | SF |  | Nov 17 | [Apply](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304983) |
 | Lumentum | SW Developer Support Intern, Program Management Office | San Jose, CA |  | Nov 17 | [Apply](https://go.vansh.nyc/1BA) |
 | [Great American Insurance Group](https://internscout.org/internships/at/great-american-insurance-company/) | Technical Product Management Intern | Cincinnati, OH |  | Nov 17 | [Apply](https://go.vansh.nyc/1RH) |
@@ -114,7 +112,7 @@
 | [TikTok](https://internscout.org/internships/at/tiktok/) | POI Content Product Manager Intern | San Jose, CA |  | Nov 6 | [Apply](https://lifeattiktok.com/search/7696000179569854725) |
 | [DwyerOmega](https://internscout.org/internships/at/dwyeromega/) | Product Management Intern - Pressure & Force | Michigan City, IN +1 |  | Nov 6 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4645741) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Product Management Intern (MBA) | Atlanta, GA |  | Nov 6 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159658) |
-| ParetoHealth | Product Manager Summer Intern | Philadelphia, Pennsylvania, United States +1 |  | Nov 2 | [Apply](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006) |
+| ParetoHealth | Product Manager Intern | Philadelphia, PA |  | Nov 2 | [Apply](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006) |
 | [Applied Materials](https://internscout.org/internships/at/applied-materials/) | Data Intelligence/Technical Program Manager Intern | Santa Clara, CA |  | Nov 2 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Intelligence-Technical-Program-Management-Intern--Master-s--Santa-Clara--CA-_R2627705) |
 | Cloudflare | Product Manager Intern | Austin, TX |  | Oct 29 | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8274790) |
 | Hive Financial Systems | Product & Program Management Intern | Atlanta, GA |  | Oct 26 | [Apply](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274970007) |
@@ -123,6 +121,7 @@
 | [Amazon](https://internscout.org/internships/at/amazon/) | Product Manager Intern - ALA | Seattle, WA |  | Oct 23 | [Apply](https://amazon.jobs/en/jobs/10491935/2027-amazon-leadership-accelerator-ala-product-manager-internship) |
 | [SOTI](https://internscout.org/internships/at/soti/) | Associate Product Manager Intern | Mississauga, Canada |  | Oct 23 | [Apply](https://go.vansh.nyc/hh) |
 | [SOTI](https://internscout.org/internships/at/soti/) | Associate Product Manager Intern | Mississauga, ON, Canada |  | Oct 23 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--SOTI-XSight---May-2027---12-Months-_R10614) |
+| OneEthos | Product Management Intern | Remote |  | Oct 21 | [Apply](https://job-boards.greenhouse.io/oneethos/jobs/4459298009) |
 | [Aptiv](https://internscout.org/internships/at/aptiv/) | AI Product Analyst Intern | San Diego, CA |  | Oct 21 | [Apply](https://go.vansh.nyc/dC) |
 | [GoFundMe](https://internscout.org/internships/at/gofundme/) | MBA Product Management Intern | SF |  | Oct 21 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8304644) |
 | Zurn Elkay Water Solutions | Product Management Intern | Downers Grove, IL |  | Oct 19 | [Apply](https://elkay.wd1.myworkdayjobs.com/Elkay_External/job/Downers-Grove-IL/Product-Management-Intern---Summer-2027_REQ-020065) |

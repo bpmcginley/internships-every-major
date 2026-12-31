@@ -1,6 +1,6 @@
 # Government and Public Policy: Summer 2027 Internships
 
-57 open Summer 2027 government and public policy roles, newest first (all 57). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 203 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+55 open Summer 2027 government and public policy roles, newest first (all 55). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 202 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -24,10 +24,8 @@
 | Department of Energy Headquarters | Law Clerk | Washington, District of Columbia | \$85447 - \$111087 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897161800) |
 | [U.S. Army Corps of Engineers](https://internscout.org/internships/at/u-s-army-corps-of-engineers/) | Student Trainee (Engineering and Architecture) | Cedar Rapids, Iowa +6 | \$36464 - \$73333 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897153900) |
 | InterSystems | Government Affairs Intern | Boston, MA |  | Dec 17 | [Apply](https://job-boards.greenhouse.io/intersystems/jobs/8237331003) |
-| Federal Energy Regulatory Commission | Student Trainee (Human Resources Administration) | District of Columbia, District of Columbia | \$46610 - \$60593 Per Year | Dec 17 | [Apply](https://www.usajobs.gov:443/job/897037700) |
 | [Port Authority NY NJ](https://internscout.org/internships/at/port-authority-ny-nj/) | Summer Intern - Strategic Analysis & Forecasting | NYC +1 |  | Dec 16 | [Apply](https://jobs.jobvite.com/panynj/job/o5gdBfwT?nl=1&nl=1&fr=false) |
 | [Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys](https://internscout.org/internships/at/executive-office-for-u-s-attorneys-and-the-office-of-the-u-s-attorneys/) | Non-Law Student Volunteer | Alexandria, Virginia |  | Dec 16 | [Apply](https://www.usajobs.gov:443/job/897384700) |
-| Federal Energy Regulatory Commission | Student Trainee (Legal) | Washington, District of Columbia | \$70623 - \$91815 Per Year | Dec 16 | [Apply](https://www.usajobs.gov:443/job/896723900) |
 | Offices, Boards and Divisions | Law Student Volunteer | San Francisco, California +3 |  | Dec 15 | [Apply](https://www.usajobs.gov:443/job/896316800) |
 | [Salesforce](https://internscout.org/internships/at/salesforce/) | DevOps Engineer Intern, Security & Government | San Francisco, CA +1 |  | Dec 10 | [Apply](https://go.vansh.nyc/1X0) |
 | Dept Of Citywide Admin Svcs | Citywide Recruitment College Aide | New York, NY | \$17.5 - \$18 Hour | Dec 10 | [Apply](https://cityjobs.nyc.gov/job/814209) |

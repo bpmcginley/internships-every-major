@@ -1,10 +1,10 @@
 # Architecture: Summer 2027 Internships
 
-57 open Summer 2027 architecture roles, newest first (all 57). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 105 architecture internships on InternScout](https://internscout.org/internships/architecture/)
+58 open Summer 2027 architecture roles, newest first (all 58). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 105 architecture internships on InternScout](https://internscout.org/internships/architecture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Thomas Day Architecture Story Map Intern | Caswell County, NC | Paid | Dec 30 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Caswell-County-NC/Thomas-Day-Architecture-Story-Map-Intern_JR-129866) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Thomas Day Architecture Story Map Intern | Caswell County, NC | Paid | Dec 29 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Caswell-County-NC/Thomas-Day-Architecture-Story-Map-Intern_JR-129866) |
 | [MIT Lincoln Laboratory](https://internscout.org/internships/at/mit-lincoln-laboratory/) | Summer Research Program Intern - Systems & Architectures, Group | Lexington, MA |  | Dec 26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Systems-&-Architectures-%28Group-03-31%29-MA-02420/1434252800/?ats=successfactors) |
 | [IBM](https://internscout.org/internships/at/ibm/) | Microarchitecture / Software Intern - AI Accelerators Research | Yorktown Heights, NY |  | Dec 25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416) |
 | Connor, Clark & Lunn Financial Group | Investment Data Architecture Intern | Vancouver, BC, Canada |  | Dec 23 | [Apply](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) |
@@ -21,6 +21,7 @@
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Landscape Architecture + Planning (Summer 2027) | Arlington, VA |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532289009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Landscape Architecture + Planning (Summer 2027) | Doylestown, PA |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532273009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op - Landscape Architecture + Planning (Summer 2027) | Philadelphia, PA |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532000009) |
+| [Barry-Wehmiller](https://internscout.org/internships/at/barry-wehmiller/) | Architecture, Engineering & Construction Engineering Internship/Co-Op (Summer 2027 or 6-Month) | Fort Worth, TX USA |  | Dec 8 | [Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Fort-Worth-TX-USA/Architecture--Engineering---Construction-Engineering-Internship-Co-Op--Summer-2027-or-6-Month-_R022717-1) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Software Architecture Intern | Beaverton, OR |  | Dec 1 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150) |
 | [Centene Corporation](https://internscout.org/internships/at/centene-corporation/) | Undergraduate AI Security & Security Architecture Intern | Remote +1 |  | Dec 1 | [Apply](https://go.vansh.nyc/1O8) |
 | AutoNation | Security Architecture, Engineering and Operations Intern | United States |  | Dec 1 | [Apply](https://go.vansh.nyc/1Nm) |
@@ -33,7 +34,7 @@
 | [The American Housing Corporation](https://internscout.org/internships/at/the-american-housing-corporation/) | Architecture Internship (Summer 2027) | Austin +1 |  | Nov 17 | [Apply](https://jobs.ashbyhq.com/american-housing/951b27c0-38ce-42aa-8cd1-ca7c1db4c0c4/application) |
 | [Micron Technology](https://internscout.org/internships/at/micron-technology/) | Enterprise SSD Architecture Intern | Boise, ID |  | Nov 13 | [Apply](https://go.vansh.nyc/1yL) |
 | [Hewlett Packard Enterprise](https://internscout.org/internships/at/hewlett-packard-enterprise/) | Research Associate Intern, Systems Architecture Lab | Milpitas, CA |  | Nov 12 | [Apply](https://go.vansh.nyc/1w1) |
-| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Chip Architecture Intern – Summer 2027 | Boston, MA +1 | Paid | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5468924008?gh_jid=5468924008) |
+| [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Chip Architecture Intern | Boston, MA +1 |  | Nov 11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5468924008) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Recommendation Architecture AI/ML Infrastructure Engineer Intern, Data-Arch-TikTok Live | San Jose, CA |  | Nov 1 | [Apply](https://go.vansh.nyc/18h) |
 | [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Learning Architecture and Design Intern | Torrance, California, United States | Paid | Oct 29 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393542008) |
 | [Qualcomm](https://internscout.org/internships/at/qualcomm/) | Edge AI and Display Hardware Architecture Intern | Markham, ON, Canada |  | Oct 21 | [Apply](https://go.vansh.nyc/dY) |
