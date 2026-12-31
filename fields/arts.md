@@ -1,10 +1,11 @@
 # Arts: Summer 2027 Internships
 
-10 open Summer 2027 arts roles, newest first (all 10). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 27 arts internships on InternScout](https://internscout.org/internships/arts/)
+11 open Summer 2027 arts roles, newest first (all 11). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 26 arts internships on InternScout](https://internscout.org/internships/arts/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Town of Tillsonburg](https://internscout.org/internships/at/town-of-tillsonburg/) | Summer Student - Museum Summer Event & Camp Leader | Tillsonburg, ON, Canada | \$17.95/hour | Dec 10 | [Apply](https://townoftillsonburg.applytojob.com/apply/nUhErLMAEf/Summer-Student-Museum-Summer-Event-Camp-Leader) |
+| [Sourcebooks](https://internscout.org/internships/at/sourcebooks/) | Summer Intern – Children’s Editorial, Illustration & Art Services (Naperville, IL) | Naperville, IL | \$17/hour | Dec 4 | [Apply](https://sourcebooks.applytojob.com/apply/zhlHhLhkEc/Summer-Intern-Childrens-Editorial-Illustration-Art-Services-Naperville-IL) |
 | [Hook Music](https://internscout.org/internships/at/hook-music/) | AI Music Research Intern | Remote +1 |  | Dec 2 | [Apply](https://go.vansh.nyc/1OQ) |
 | [Sony Music](https://internscout.org/internships/at/sony-music/) | Summer 2027 Sony Music Nashville Media Internship, Nashville, TN - Onsite | United States, Tennessee, Nashville | Paid | Dec 1 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966028002) |
 | [Sony Music](https://internscout.org/internships/at/sony-music/) | Summer 2027 Sony Music Nashville Marketing & Digital Internship, Nashville, TN - Onsite | United States, Tennessee, Nashville | Paid | Dec 1 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966020002) |

@@ -1,6 +1,6 @@
 # Lab Research: Summer 2027 Internships
 
-37 open Summer 2027 lab research roles, newest first (all 37). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 104 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
+38 open Summer 2027 lab research roles, newest first (all 38). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 108 lab research internships on InternScout](https://internscout.org/internships/lab-research/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -39,8 +39,9 @@
 | [Clean Harbors](https://internscout.org/internships/at/clean-harbors/) | Lab Chemist Intern - Summer 2027 | Sawyer, ND | Paid | Oct 6 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/166917) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Lab Chemist Intern - Summer 2027 | Buttonwillow, CA |  | Oct 1 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166506) |
 | [Ginkgo Bioworks](https://internscout.org/internships/at/ginkgo-bioworks/) | Software Intern, Autonomous Lab | Emeryville, CA |  | Apr 1 | [Apply](https://go.vansh.nyc/Qz) |
-| Versiti | Summer 2027 Student Internship - Lab Operations | Milwaukee, WI +1 | Paid | Dec 29 | [Apply](https://talents.vaia.com/companies/versiti/milwaukee/summer-2027-student-internship-lab-operations-285672569/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| Versiti, Inc. | Summer Research Lab Operations & Data Internship | Elm Grove, WI |  | Dec 29 | [Apply](https://www.jobleads.com/us/job/summer-research-lab-operations-data-internship--elm-grove--e4f04ea7b4846a595988e7ef14edd513f?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| [MIT Lincoln Laboratory](https://internscout.org/internships/at/mit-lincoln-laboratory/) | Summer Research Program Intern 2027, Quantum-Enabled Computation Jobs | Hanscom AFB, MA | \$25.00/hour | Dec 31 | [Apply](https://www.jobleads.com/us/job/summer-research-program-intern-2027-quantum-enabled-computation-jobs--lexington--ed0e7de09ddea02b757d9ed4c1fe06ce0?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| [MIT Lincoln Laboratory](https://internscout.org/internships/at/mit-lincoln-laboratory/) | Summer Research Program Undergraduate Intern 2027, Integrated Missile Defense Technology ( Gr 03-36) | Massachusetts | \$25.00/hour | Dec 31 | [Apply](https://www.indeed.com/viewjob?jk=efac7c73c88d7686&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
+| Lincoln Laboratory | Summer Research Program Undergraduate Intern 2027, Integrated Missile Defense Technology ( Gr 03-36) | Lexington, MA | \$25.00/hour | Dec 31 | [Apply](https://www.monster.com/job-openings/summer-research-program-undergraduate-intern-2027-integrated-missile-defense-technology-gr-03-36-lexington-ma--01a0f18e-fcb1-48ce-ab8f-cc3e7c3202c1?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

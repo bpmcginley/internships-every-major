@@ -1,10 +1,12 @@
 # Accounting: Summer 2027 Internships
 
-66 open Summer 2027 accounting roles, newest first (all 66). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 171 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+68 open Summer 2027 accounting roles, newest first (all 68). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 173 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [BetaNXT](https://internscout.org/internships/at/betanxt/) | Intern, Finance & Accounting | New York, NY | \$25/hour | Dec 31 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&ccId=19000101_000001&jobId=627729&lang=en_US) |
+| [Dalio Family Office](https://internscout.org/internships/at/dalio-family-office/) | Tax Operations Intern - Summer 2027 | Westport, CT | \$20/hr | Dec 30 | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6308069004) |
+| [Dalio Family Office](https://internscout.org/internships/at/dalio-family-office/) | Finance & Accounting Operations Intern | Westport, CT | \$20/hr | Dec 30 | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307862004) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Global Environmental Health and Safety Audit | Cranberry Township, PA | \$23.00 to \$26.30 per hour | Dec 30 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Global-Environmental-Health-and-Safety-Audit-PA-16066/1461875300/) |
 | Archer Daniels Midland | Audit Data Analytics Intern | Decatur, IL |  | Dec 29 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Data Science Analyst Co-op Intern - Audit AI & Analytics | Toronto, ON, Canada |  | Dec 29 | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-1) |

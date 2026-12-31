@@ -1,6 +1,6 @@
 # Design: Summer 2027 Internships
 
-57 open Summer 2027 design roles, newest first (all 57). **Updated December 30, 2026.** [Back to every major](../README.md) · [See all 121 design internships on InternScout](https://internscout.org/internships/design/)
+59 open Summer 2027 design roles, newest first (all 59). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 123 design internships on InternScout](https://internscout.org/internships/design/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -15,11 +15,13 @@
 | [Milwaukee Bucks](https://internscout.org/internships/at/milwaukee-bucks/) | Graphic Design Intern | Milwaukee, WI |  | Dec 19 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&ccId=19000101_000001&jobId=575732&lang=en_US) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Software Engineer Intern - Vehicle UI Development | Palo Alto, CA |  | Dec 18 | [Apply](https://www.tesla.com/careers/search/job/283995) |
 | Forward Networks | UI Engineer Intern | Santa Clara, CA |  | Dec 18 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) |
+| [Activision-Blizzard](https://internscout.org/internships/at/activision-blizzard/) | UI Programming Intern | Québec City, QC, Canada |  | Dec 18 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Stage-Beenox-t-2027---Stagiaire-en-programmation-UI_R028423) |
 | [Adobe](https://internscout.org/internships/at/adobe/) | 2027 Intern - Design Research | San Jose +1 | \$45.00 - \$55.00 hour | Dec 17 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Design-Research_R173610) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | Industrial Design Intern | Everett, WA |  | Dec 15 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11496) |
 | [Scotiabank](https://internscout.org/internships/at/scotiabank/) | Canadian Banking - UX/Product Design Internship/Co-op - Summer 2027 | Toronto, ON, Canada |  | Dec 14 | [Apply](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-UXProduct-Design-InternshipCo-op-Summer-2027-ON/608959217/) |
 | Smartsheet Job Ads | Product Designer Internship - UX Team | Bellevue, WA, USA | \$45.00 | Dec 11 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477474) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Industrial Design Intern (Summer 2027) | Somerville, MA | \$1,350 | Dec 11 | [Apply](https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744) |
+| [Activision-Blizzard](https://internscout.org/internships/at/activision-blizzard/) | Summer Intern UI/UX Tech Design - UI/UX Tech Design | Middleton, WI |  | Dec 11 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072) |
 | [Zoox](https://internscout.org/internships/at/zoox/) | UX Researcher Intern, Rider Experience \[Summer 2027\] | Foster City, CA |  | Dec 8 | [Apply](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d/apply) |
 | [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | Computational Designer Intern - 3D Specialist | SF +1 |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002) |
 | [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | Computational Designer Intern | SF +1 |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002) |
