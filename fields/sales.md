@@ -1,16 +1,16 @@
 # Sales: Summer 2027 Internships
 
-122 open Summer 2027 sales roles, newest first (all 122). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 238 sales internships on InternScout](https://internscout.org/internships/sales/)
+120 open Summer 2027 sales roles, newest first (all 120). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 238 sales internships on InternScout](https://internscout.org/internships/sales/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Evolve Technology](https://internscout.org/internships/at/evolve-technology/) | Business Development Intern (Summer 27) | Waltham, Massachusetts | \$20–\$27/hr | Dec 31 | [Apply](https://apply.workable.com/j/70DFB93111/apply) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | Sales & Business Development Intern (Summer 2027) | Kansas City, KS | Paid | Dec 30 | [Apply](https://jobs.nucor.com/job/Kansas-City-Sales-&-Business-Development-Intern-%28Summer-2027%29-KS-64118/1454926400/) |
 | [Hershey](https://internscout.org/internships/at/hershey/) | Intern Sales Strategy & Planning (Summer 2027) | Hershey, PA |  | Dec 29 | [Apply](https://careers.thehersheycompany.com/job/Hershey-Intern-Sales-Strategy-&-Planning-%28Summer-2027%29-PA-17033/1454494400/) |
 | Codal | Sales Intern - Summer 2027 Internship | Chicago, IL | Paid | Dec 28 | [Apply](http://codal.jobs?gh_jid=5520835008) |
 | [Symbotic](https://internscout.org/internships/at/symbotic/) | Intern- Customer Success | USA Wilmington, MA - HQ +1 | \$25.00 - \$32.45 | Dec 28 | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234) |
 | [Beech-Nut Nutrition Company](https://internscout.org/internships/at/beech-nut-nutrition-company/) | Category and Business Analytics Intern - Sales | New Jersey +1 |  | Dec 27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1) |
 | ASICS | Sales AI and Analytics Intern | Irvine, CA |  | Dec 24 | [Apply](https://go.vansh.nyc/29A) |
-| [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Team Sports/Sales | Baltimore, MD |  | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Team-SportsSales-MD-21230/1434355500/) |
 | Vallourec | Business Development Data & Analytics Intern | Houston, TX |  | Dec 23 | [Apply](https://go.vansh.nyc/28I) |
 | [Chubb](https://internscout.org/internships/at/chubb/) | Summer Intern, Sales Distribution | Markham, ON, Canada | \$26 to \$27 per hour | Dec 22 | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39735) |
 | [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Business Development (Aerospace & Defense) Intern | Washington, District of Columbia, United States | Paid | Dec 21 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5510181008) |
@@ -33,7 +33,6 @@
 | [Shamrock Foods Company](https://internscout.org/internships/at/shamrock-foods-company/) | Business Analytics Intern - Commercial Sales | Phoenix, AZ |  | Dec 8 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=0b98575b-143b-4a47-b337-ee3c7a330e07) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 Management and Sales Intern - Indianapolis | Indianapolis, IN +5 |  | Dec 8 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2619769) |
 | [Sourcebooks](https://internscout.org/internships/at/sourcebooks/) | Summer Intern - Sales (Naperville, IL) | Naperville, IL | \$17/hour | Dec 7 | [Apply](https://sourcebooks.applytojob.com/apply/RWs1O7M4op/Summer-Intern-Sales-Naperville-IL) |
-| [Lanteris Space Systems](https://internscout.org/internships/at/lanteris-space-systems/) | Intern, Business Development and Advanced Engineering | Palo Alto, CA |  | Dec 7 | [Apply](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Business-Development-and-Advanced-Engineering_R24541-1) |
 | Graybar | Summer 2027 Intern - Sales | Manchester, NH | \$20.00 per hour | Dec 7 | [Apply](https://graybar.wd1.myworkdayjobs.com/Careers/job/Manchester-NH/Summer-2027-Intern---Sales_R264613) |
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, Sales Strategy | Seattle, WA | Paid | Dec 7 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14510) |
 | Iridium Communications | Product Management (Sales & Marketing) Intern | McLean, VA |  | Dec 7 | [Apply](https://go.vansh.nyc/1Uh) |
@@ -58,7 +57,6 @@
 | [Datadog](https://internscout.org/internships/at/datadog/) | Sales Development Representative - Summer 2027 Graduates - LATAM Portuguese Speaking | Boston, Massachusetts, USA | \$50,000 | Nov 19 | [Apply](https://careers.datadoghq.com/detail/8386590/?gh_jid=8386590) |
 | [Datadog](https://internscout.org/internships/at/datadog/) | Sales Development Representative - Summer 2027 Graduates - LATAM Spanish Speaking | Boston, Massachusetts, USA | \$50,000 | Nov 19 | [Apply](https://careers.datadoghq.com/detail/8386199/?gh_jid=8386199) |
 | [Blue Cross Blue Shield of Michigan](https://internscout.org/internships/at/blue-cross-blue-shield-of-michigan/) | Summer 2027 Intern - Sales Grand Rapids | Grand Rapids, MI |  | Nov 19 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/15034) |
-| [Xometry](https://internscout.org/internships/at/xometry/) | Sales Intern | Lexington, KY | \$22.00 per hour | Nov 16 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5296559007) |
 | [Southern States, LLC](https://internscout.org/internships/at/southern-states-llc/) | Summer 2027 Sales Intern | Hampton, GA |  | Nov 15 | [Apply](https://southernstatesllc.applytojob.com/apply/gsPt2Ti7s0/Summer-2027-Sales-Intern) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 Management and Sales Intern (Chicago Metro - North Suburbs) | Schaumburg, IL +26 |  | Nov 13 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2621827) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Sales Intern - Summer 2027 | Nisku, AB, Canada +1 | \$20/hr | Nov 12 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/168601) |

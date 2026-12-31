@@ -1,6 +1,6 @@
 # Environmental Science and Engineering: Summer 2027 Internships
 
-94 open Summer 2027 environmental science and engineering roles, newest first (all 94). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 185 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+93 open Summer 2027 environmental science and engineering roles, newest first (all 93). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 184 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -28,7 +28,6 @@
 | Central Arizona Project | Data Science Intern - Water Resources | Phoenix, AZ |  | Dec 17 | [Apply](https://www.governmentjobs.com/careers/capaz/jobs/5582298-0) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Water Resources Engineering Intern- Summer 2027 | Las Vegas, NV |  | Dec 15 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100727) |
 | [City of Woodstock](https://internscout.org/internships/at/city-of-woodstock/) | Summer Student Labourer (Environmental Depot, Public Works) (1 Vacancy) | Woodstock, ON, Canada | \$19.71/hour | Dec 14 | [Apply](https://cityofwoodstock.applytojob.com/apply/Mgxv2NSGOR/Summer-Student-Labourer-Environmental-Depot-Public-Works-1-Vacancy) |
-| [Tiffany & Co.](https://internscout.org/internships/at/tiffany-co/) | Internship - Sustainability | New York, NY | \$25 per hour | Dec 14 | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64144) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Water Resources Engineering Intern- Summer 2027 | Baltimore, MD |  | Dec 11 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101065) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern - Infrastructure & Sustainability | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-INFRASTRUCTURE-&-SUSTAINABILITY-Miss/1430056400/) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Advancing GIS-Based Natural Resource Management for NC State Parks Intern | North Carolina |  | Dec 10 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Advancing-GIS-Based-Natural-Resource-Management-for-NC-State-Parks_JR-130374-1) |

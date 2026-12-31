@@ -1,6 +1,6 @@
 # Supply Chain: Summer 2027 Internships
 
-94 open Summer 2027 supply chain roles, newest first (all 94). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 209 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
+92 open Summer 2027 supply chain roles, newest first (all 92). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 206 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -39,7 +39,6 @@
 | [T-Mobile](https://internscout.org/internships/at/t-mobile/) | Site Reliability Engineering Intern, Supply Chain Technology | Atlanta, GA |  | Dec 1 | [Apply](https://go.vansh.nyc/1O1) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Supply Chain Commodity Intern (Summer 2027) | Beaverton, OR |  | Dec 1 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11314) |
 | [Walmart](https://internscout.org/internships/at/walmart/) | Summer 2027 Intern: Load Logistics Manager, Transportation Corporate Intern | Bentonville, AR | \$21.00 - \$40.00 | Nov 30 | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-AR-BENTONVILLE-09848-REG-OPERATIONS-CENTER/Summer-2027--Intern--Load-Logistics-Manager--Transportation-Corporate-Intern_R-2617827) |
-| [VITAL LYFE](https://internscout.org/internships/at/vital-lyfe/) | Supply Chain Engineer Internship - Summer 2027 | Los Angeles, California |  | Nov 26 | [Apply](https://jobs.ashbyhq.com/vital-lyfe/0a604bb1-8230-45fa-8f65-5101e5774a8c/application) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | Supply Chain Intern | Everett, WA |  | Nov 25 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10873) |
 | [Pacific Fusion](https://internscout.org/internships/at/pacific-fusion/) | Summer 2027 Inventory, Facility, and Logistics Internship | Los Lunas, NM | Paid | Nov 24 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4517332009) |
 | [Pivotal Software](https://internscout.org/internships/at/pivotal-software/) | Internship, Supply Chain Analyst (Summer 2027) | Palo Alto, CA |  | Nov 21 | [Apply](https://jobs.lever.co/pivotal/711d6c44-a1f9-4ab4-943f-b6e8d53194be/apply) |
@@ -55,8 +54,7 @@
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Procurement Intern IGT Summer 2027 | Hampton, VA |  | Nov 2 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120205) |
 | [Hunt Oil Company](https://internscout.org/internships/at/hunt-oil-company/) | Supply Chain Intern - Summer 2027 | Dallas, TX |  | Oct 30 | [Apply](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1102) |
 | [Nissan](https://internscout.org/internships/at/nissan/) | Purchasing Transformation Intern | Franklin, TN |  | Oct 30 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Purchasing-Transformation-Intern---Summer-2027---Franklin--TN_R00214282) |
-| [Highmark Health](https://internscout.org/internships/at/highmark-health/) | Enterprise Data Warehouse Systems enGen Undergraduate Intern | Pittsburgh, PA |  | Oct 26 | [Apply](https://go.vansh.nyc/1R2) |
-| [Highmark Health](https://internscout.org/internships/at/highmark-health/) | Enterprise Data Warehouse Systems Engineering Intern | Pittsburgh, PA |  | Oct 26 | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Enterprise-Data-Warehouse-Systems-enGen-Undergraduate-Intern_J289826) |
+| Highmark Health | Enterprise Data Warehouse Systems enGen Undergraduate Intern | Pittsburgh, PA |  | Oct 26 | [Apply](https://go.vansh.nyc/1R2) |
 | [Stratolaunch](https://internscout.org/internships/at/stratolaunch/) | Supply Chain Intern- Summer 2027 | Mojave, California, United States | \$20.00 Hour | Oct 23 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5462923008) |
 | Type One Energy | Summer Internship - Supply Chain | Knoxville, TN | \$25-\$30/hour | Oct 22 | [Apply](https://ats.rippling.com/type-one-energy-group/jobs/26fd8b34-9ad2-4f47-a03b-ebc6f315cbff) |
 | Astronics | Supply Chain Internship - Summer 2027 | Redmond, Washington, United States | \$30 per hour | Oct 19 | [Apply](https://job-boards.greenhouse.io/astronicscorporation/jobs/4458283009) |

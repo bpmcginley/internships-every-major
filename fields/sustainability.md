@@ -1,6 +1,6 @@
 # Sustainability: Summer 2027 Internships
 
-38 open Summer 2027 sustainability roles, newest first (all 38). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 72 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
+37 open Summer 2027 sustainability roles, newest first (all 37). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 71 sustainability internships on InternScout](https://internscout.org/internships/sustainability/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -13,7 +13,6 @@
 | [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Innovation, Sustainability, and Social Impact | Los Angeles CA +2 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5/application) |
 | Resources for the Future | Summer Research Intern - Building a Climate-Related Financial Risk Dashboard | Washington, DC |  | Dec 17 | [Apply](https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US) |
 | [Entergy](https://internscout.org/internships/at/entergy/) | Student Intern, Project Delivery, Summer 2027 | New Orleans, Louisiana |  | Dec 14 | [Apply](https://jobs.entergy.com/job/New-Orleans-Student-Intern%2C-Project-Delivery%2C-Summer-2027-Loui/1458527700/) |
-| [Tiffany & Co.](https://internscout.org/internships/at/tiffany-co/) | Internship - Sustainability | New York, NY | \$25 per hour | Dec 14 | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64144) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - Fluid Systems | Cranberry Township, PA | \$25.40 to \$29.00 per hour | Dec 13 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Fluid-Systems-PA-16066/1440911600/) |
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern - Infrastructure & Sustainability | Pascagoula, Mississippi |  | Dec 11 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-INFRASTRUCTURE-&-SUSTAINABILITY-Miss/1430056400/) |
 | [Westinghouse Electric Company](https://internscout.org/internships/at/westinghouse-electric-company/) | Summer Intern - I&C Field Services | New Stanton, PA | \$23.00 to \$26.30 per hour | Dec 10 | [Apply](https://careers.westinghousenuclear.com/job/New-Stanton-Summer-Intern-I&C-Field-Services-PA-15672/1457714900/) |

@@ -1,6 +1,6 @@
 # Retail: Summer 2027 Internships
 
-110 open Summer 2027 retail roles, newest first (all 110). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 179 retail internships on InternScout](https://internscout.org/internships/retail/)
+111 open Summer 2027 retail roles, newest first (all 111). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 180 retail internships on InternScout](https://internscout.org/internships/retail/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -15,6 +15,7 @@
 | [Walmart](https://internscout.org/internships/at/walmart/) | Summer 2027 Corporate Intern: Rewards, Loyalty and Engagement- Last Mile Delivery | (USA) Together Building AR Bentonville Home Office | Paid | Dec 30 | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Platform-Stability---Defect-Prevention---Last-Mile-Delivery_R-2706199) |
 | [Sephora](https://internscout.org/internships/at/sephora/) | AI Analyst Intern - Merchandising | SF +1 |  | Dec 26 | [Apply](https://jobs.sephora.com/USA/job/San-Francisco-Intern-AI-Analyst,-Merchandising-CA-USA_522762/1374302355/?ats=successfactors) |
 | [Sephora](https://internscout.org/internships/at/sephora/) | Ecommerce Engineer Intern | SF |  | Dec 26 | [Apply](https://jobs.sephora.com/USA/job/San-Francisco-Intern,-eCommerce-Engineering-CA-USA_520580/1374302455/?ats=successfactors) |
+| [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Merchandising | Baltimore, MD |  | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Merchandising-MD-21230/1434378900/) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Design (Apparel and Footwear) | Baltimore, MD |  | Dec 24 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Design-%28Apparel-and-Footwear%29-MD-21230/1434389000/) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Visual Merchandising Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/333BA6D5C2/apply) |
 | [tarte cosmetics](https://internscout.org/internships/at/tarte-cosmetics/) | Summer 2027 Retail Operations Internship | New York, New York | \$21/hr | Dec 23 | [Apply](https://apply.workable.com/j/3A1F0C68BB/apply) |

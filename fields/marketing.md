@@ -1,9 +1,10 @@
 # Marketing: Summer 2027 Internships
 
-167 open Summer 2027 marketing roles, newest first (all 167). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 429 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+168 open Summer 2027 marketing roles, newest first (all 168). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 426 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Hypertherm Associates | Product Marketing Summer/Fall Internship - Laser Business (6-month Co-Op) | Hanover, NH +1 |  | Dec 31 | [Apply](https://hypertherm.wd503.myworkdayjobs.com/hypertherm-careers/job/Hanover-NH/Product-Marketing-Summer-Fall-Internship---Laser-Business--6-month-Co-Op-_R4221) |
 | [Cologix](https://internscout.org/internships/at/cologix/) | Summer Internship: Partner Event Marketing | Columbus, OH +2 |  | Dec 30 | [Apply](https://jobs.lever.co/cologix/7517b398-b299-4c89-83c8-6525f885db31/apply) |
 | [Cologix](https://internscout.org/internships/at/cologix/) | Summer Internship - Marketing | Columbus, OH +2 |  | Dec 30 | [Apply](https://jobs.lever.co/cologix/8d2050b3-a146-4e9d-af81-a048537abd81/apply) |
 | [Dalio Family Office](https://internscout.org/internships/at/dalio-family-office/) | Communications Intern - Summer 2027 | New York, NY | \$20/Hour | Dec 30 | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307420004) |
@@ -38,7 +39,7 @@
 | [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Marketing and Communications | Los Angeles CA +1 | \$25.00 | Dec 18 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/57190e57-9c97-42bc-8787-08e872fb95dd/application) |
 | [Corsair](https://internscout.org/internships/at/corsair/) | AI Marketing Technology Intern | Milpitas, CA |  | Dec 18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) |
 | Whisker | Consumer Insights Intern | Auburn Hills, MI |  | Dec 17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) |
-| Prophet | Software Engineer Intern, AI Foundry & Digital Growth | New York, NY |  | Dec 17 | [Apply](https://go.vansh.nyc/244) |
+| Prophet | Software Engineer Intern — AI Foundry & Digital Growth | New York +2 | \$1610/week | Dec 17 | [Apply](https://job-boards.greenhouse.io/prophet/jobs/4765482005) |
 | [Arcesium](https://internscout.org/internships/at/arcesium/) | Corporate Marketing Intern | New York | \$5,500 | Dec 17 | [Apply](https://job-boards.greenhouse.io/arcesiumllc/jobs/5326014007) |
 | [Planet](https://internscout.org/internships/at/planet/) | Intern, Talent Management & Career Growth | San Francisco, CA | Paid | Dec 17 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460869) |
 | CSAA Insurance Group | Marketing & Customer Experience Intern | Illinois - Home Teleworkers | \$29.00 | Dec 17 | [Apply](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Illinois---Home-Teleworkers/Marketing---Customer-Experience-Intern_R7990) |
@@ -71,7 +72,7 @@
 | [Investment Company Institute](https://internscout.org/internships/at/investment-company-institute/) | Strategic Communications Intern Summer 2027 | Washington, DC |  | Dec 8 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&ccId=19000101_000001&jobId=560677&lang=en_US) |
 | Smartsheet Job Ads | Communications Internship | Bellevue, WA, USA | \$30.00 | Dec 7 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457744) |
 | Iridium Communications | Product Management (Sales & Marketing) Intern | McLean, VA |  | Dec 7 | [Apply](https://go.vansh.nyc/1Uh) |
-| [Xometry](https://internscout.org/internships/at/xometry/) | Marketing Analytics Intern | Lexington, KY +1 |  | Dec 4 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
+| [Xometry](https://internscout.org/internships/at/xometry/) | Marketing Analytics Intern | North Bethesda, MD +1 | \$22.00 per hour | Dec 4 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
 | [Sourcebooks](https://internscout.org/internships/at/sourcebooks/) | Summer Intern - Library Marketing (Naperville, IL) | Naperville, IL | \$17/hour | Dec 4 | [Apply](https://sourcebooks.applytojob.com/apply/SXTrhKwcOh/Summer-Intern-Library-Marketing-Naperville-IL) |
 | [Sourcebooks](https://internscout.org/internships/at/sourcebooks/) | Summer Intern - Digital & Audience Marketing (New York) | New York, NY | \$20/hour | Dec 4 | [Apply](https://sourcebooks.applytojob.com/apply/zxuP4CPxWz/Summer-Intern-Digital-Audience-Marketing-New-York) |
 | [Sourcebooks](https://internscout.org/internships/at/sourcebooks/) | Summer Intern – Adult Nonfiction Marketing & Publicity (Naperville, IL) | Naperville, IL | \$17/hour | Dec 4 | [Apply](https://sourcebooks.applytojob.com/apply/oe339ZWzdB/Summer-Intern-Adult-Nonfiction-Marketing-Publicity-Naperville-IL) |
@@ -139,8 +140,8 @@
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Product Development, Design & Consumer Insights Intern Summer Opportunities (May-Aug 2027) | Needham, MA, United States | Paid | Sep 17 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713878006) |
 | [SharkNinja](https://internscout.org/internships/at/sharkninja/) | Marketing, Creative & eCommerce Intern Summer Opportunities (May-Aug 2027) | Needham, MA, United States | Paid | Sep 17 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713883006) |
 | Watts Water | Product Marketing Data Analyst Intern | North Andover, MA |  | Sep 17 | [Apply](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/North-Andover-MA/Product-Data-Analyst--Marketing-Intern_10017538) |
+| [National Life](https://internscout.org/internships/at/national-life/) | Market Research Intern | Montpelier, VT +1 |  | Sep 14 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009) |
 | [National Life](https://internscout.org/internships/at/national-life/) | Digital Marketing Intern – Summer 2027 | Addison, TX +1 | Paid | Sep 14 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403684009) |
-| [National Life](https://internscout.org/internships/at/national-life/) | Market Research Intern – Summer 2027 | Addison, TX +1 | Paid | Sep 14 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009) |
 | [Veeam Software](https://internscout.org/internships/at/veeam-software/) | Launch Strategy Marketing Intern - Summer 2027 | Remote, Georgia, USA |  | Sep 11 | [Apply](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955350101) |
 | [Keurig Dr Pepper](https://internscout.org/internships/at/keurig-dr-pepper/) | Summer 2027 Intern - Associate Brand Manager - MBA (Emeryville, CA) | Emeryville, CA |  | Sep 11 | [Apply](https://kdrp.eightfold.ai/careers/job/1305714505445) |
 | [Beech-Nut Nutrition Company](https://internscout.org/internships/at/beech-nut-nutrition-company/) | Marketing Intern | Amsterdam, NY | \$16.50 per hour | Sep 8 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&ccId=19000101_000001&jobId=597885&lang=en_US) |

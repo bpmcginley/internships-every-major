@@ -1,6 +1,6 @@
 # Insurance: Summer 2027 Internships
 
-26 open Summer 2027 insurance roles, newest first (all 26). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 40 insurance internships on InternScout](https://internscout.org/internships/insurance/)
+26 open Summer 2027 insurance roles, newest first (all 26). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 39 insurance internships on InternScout](https://internscout.org/internships/insurance/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 # Architecture: Summer 2027 Internships
 
-58 open Summer 2027 architecture roles, newest first (all 58). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 105 architecture internships on InternScout](https://internscout.org/internships/architecture/)
+58 open Summer 2027 architecture roles, newest first (all 58). **Updated December 31, 2026.** [Back to every major](../README.md) · [See all 104 architecture internships on InternScout](https://internscout.org/internships/architecture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
