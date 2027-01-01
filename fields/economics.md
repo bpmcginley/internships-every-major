@@ -1,6 +1,6 @@
 # Economics: Summer 2027 Internships
 
-15 open Summer 2027 economics roles, newest first (all 15). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 31 economics internships on InternScout](https://internscout.org/internships/economics/)
+15 open Summer 2027 economics roles, newest first (all 15). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 33 economics internships on InternScout](https://internscout.org/internships/economics/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -12,11 +12,11 @@
 | [Amazon](https://internscout.org/internships/at/amazon/) | PhD Economics Intern - Finance, Macroeconomics, And Forecasting | Seattle, WA +3 |  | Oct 27, 2026 | [Apply](https://amazon.jobs/en/jobs/10590600/phd-economics-intern-finance-macroeconomics-and-forecasting-summer-2027) |
 | [Amazon](https://internscout.org/internships/at/amazon/) | Economics Intern - Structural IO | Seattle, WA +3 |  | Oct 23, 2026 | [Apply](https://amazon.jobs/en/jobs/10564110/phd-economics-intern-structural-io-summer-2027) |
 | [Amazon](https://internscout.org/internships/at/amazon/) | PhD Economics Intern - Reduced Form Causal Inference | Seattle, WA +3 |  | Oct 23, 2026 | [Apply](https://amazon.jobs/en/jobs/10564111/phd-economics-intern-reduced-form-causal-inference-summer-2027) |
-| [The Brattle Group](https://internscout.org/internships/at/the-brattle-group/) | Energy Analyst Intern (Economics) - Summer 2027 | Toronto, Ontario, Canada +1 | \$1,850.00 per week | Sep 18, 2026 | [Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4736066005) |
+| [The Brattle Group](https://internscout.org/internships/at/the-brattle-group/) | Energy Analyst Intern - Economics | Boston, MA |  | Sep 18, 2026 | [Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735999005) |
+| [The Brattle Group](https://internscout.org/internships/at/the-brattle-group/) | Energy Analyst Intern - Economics - Multiple Teams | Toronto, ON, Canada |  | Sep 18, 2026 | [Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4736066005) |
 | [The Brattle Group](https://internscout.org/internships/at/the-brattle-group/) | Research Analyst Intern (Economics) - Summer 2027 | Washington, District of Columbia, United States | \$1,850.00 per week | Sep 18, 2026 | [Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735674005) |
 | [The Brattle Group](https://internscout.org/internships/at/the-brattle-group/) | Research Analyst Intern (Economics & Finance) - Summer 2027 | Washington, District of Columbia, United States | \$1,850.00 per week | Sep 18, 2026 | [Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005) |
 | [The Brattle Group](https://internscout.org/internships/at/the-brattle-group/) | Research Analyst Intern (Economics & Finance) - Summer 2027 | New York, New York, United States | \$1,850.00 per week | Sep 18, 2026 | [Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005) |
-| [The Brattle Group](https://internscout.org/internships/at/the-brattle-group/) | Energy Analyst Intern (Economics) - Summer 2027 | Boston, Massachusetts, United States +1 | \$1,850.00 per week | Sep 18, 2026 | [Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735999005) |
 | [GM financial](https://internscout.org/internships/at/gm-financial/) | Intern - Economic Analysis | Fort Worth, TX |  | Sep 16, 2026 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260811) |
 | [Ernst & Young](https://internscout.org/internships/at/ernst-young/) | Summer Associate Intern - Corporate Finance - Quantitative Finance and Economics | SF +6 |  | Sep 7, 2026 | [Apply](https://eyglobal.yello.co/jobs/KBPFL_z8cg9IBGsgb2xYYA?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
 

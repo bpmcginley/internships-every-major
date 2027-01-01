@@ -1,6 +1,6 @@
 # Law and Legal: Summer 2027 Internships
 
-94 open Summer 2027 law and legal roles, newest first (all 94). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 152 law and legal internships on InternScout](https://internscout.org/internships/law/)
+95 open Summer 2027 law and legal roles, newest first (all 95). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 154 law and legal internships on InternScout](https://internscout.org/internships/law/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -29,6 +29,7 @@
 | [The State Bar of California](https://internscout.org/internships/at/the-state-bar-of-california/) | Summer Internship with License, Regulation & Compliance | San Francisco, CA +1 |  | Dec 14, 2026 | [Apply](https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21154) |
 | [Investment Company Institute](https://internscout.org/internships/at/investment-company-institute/) | Independent Directors Council (“IDC”) Legal Intern Summer 2027 | Washington, DC |  | Dec 12, 2026 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&ccId=19000101_000001&jobId=560808&lang=en_US) |
 | Richmond National | Legal Intern (Summer 2027) | Glen Allen, VA | \$20-25 hour | Dec 10, 2026 | [Apply](https://richmondnationalservices.applytojob.com/apply/1J2FvdThxU/Legal-Intern-Summer-2027) |
+| Louisiana Blue | CW Legal Intern - Summer 2027 | Corporate - Baton Rouge, LA |  | Dec 9, 2026 | [Apply](https://bcbsla.wd1.myworkdayjobs.com/Generation_Blue/job/Corporate---Baton-Rouge-LA/CW-Legal-Intern---Summer-2027_R12391) |
 | [Marvell](https://internscout.org/internships/at/marvell/) | Legal AI Enablement Intern | Santa Clara, CA |  | Dec 9, 2026 | [Apply](https://go.vansh.nyc/2dM) |
 | [Lanteris Space Systems](https://internscout.org/internships/at/lanteris-space-systems/) | Intern, Legal | Palo Alto, CA | \$25.00-\$36.00 hour | Dec 9, 2026 | [Apply](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Legal_R24547) |
 | American Civil Liberties Union | Summer 2027 Legal Intern - First Year Law Student | Pittsburgh, PA | Paid | Dec 9, 2026 | [Apply](https://aclupahr.applytojob.com/apply/KuB6rGMhOI/Summer-2027-Legal-Intern-First-Year-Law-Student) |
@@ -55,7 +56,7 @@
 | [GoFundMe](https://internscout.org/internships/at/gofundme/) | Legal Associate Intern, Summer 2027 | San Francisco, CA | \$50/hour | Nov 25, 2026 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380000) |
 | [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Legal Intern | Torrance, California, United States | \$34.73 | Nov 24, 2026 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5376576008) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Compliance Specialist Intern - Summer 2027 | La Porte, TX | Paid | Nov 24, 2026 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/166661) |
-| [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Legal Intern | New York, NY, United States |  | Nov 15, 2026 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507830009) |
+| [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Legal Intern | New York, NY, United States | Paid | Nov 15, 2026 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507830009) |
 | [Duetti](https://internscout.org/internships/at/duetti/) | 2027 Summer Internship - Legal | New York, NY | Paid | Nov 13, 2026 | [Apply](https://jobs.lever.co/duetti/473392d1-a6ea-4b4a-a72a-65d6f36f2e26/apply) |
 | [Reliable Robotics](https://internscout.org/internships/at/reliable-robotics/) | Flight Control Law Intern (Summer 2027) | Mountain View, CA +1 |  | Nov 13, 2026 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/5f247482-543f-4b65-8b22-7b4f3a31776c/application) |
 | [Clean Harbors CA](https://internscout.org/internships/at/clean-harbors-ca/) | Compliance Specialist Intern - Summer 2027 | Norwell, MA | Paid | Nov 10, 2026 | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CLH/job/168263) |
@@ -65,7 +66,7 @@
 | [Strada Education Foundation](https://internscout.org/internships/at/strada-education-foundation/) | Strada Education Foundation Internship: Policy Intern | Washington, DC | \$22.75/hour | Oct 28, 2026 | [Apply](https://jobs.lever.co/stradaeducation/a5d0b720-c67c-466d-829e-bd3cc72d1339/apply) |
 | [Strada Education Foundation](https://internscout.org/internships/at/strada-education-foundation/) | Strada Education Foundation Internship: Legal Intern | Indianapolis, Indiana +1 | \$22.75/hour | Oct 28, 2026 | [Apply](https://jobs.lever.co/stradaeducation/cf1023bd-5d9f-4caa-a6ed-270bd965eb25/apply) |
 | [New York Life Insurance Company](https://internscout.org/internships/at/new-york-life-insurance-company/) | New York Life Law Internship- Summer 2027 | White Plains, NY |  | Oct 28, 2026 | [Apply](https://newyorklife.eightfold.ai/careers/job/44722748) |
-| [Formlabs](https://internscout.org/internships/at/formlabs/) | Legal Intern (Summer 2027) | Somerville, MA | \$1,550 | Oct 27, 2026 | [Apply](https://careers.formlabs.com/job/8319490/apply/?gh_jid=8319490) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Legal Intern (Summer 2027) | Somerville, MA |  | Oct 27, 2026 | [Apply](https://careers.formlabs.com/job/8319490/apply/?gh_jid=8319490) |
 | Lawyers' Committee for Civil Rights Under Law | 2027 Summer Legal Intern | Washington, DC | \$7,500 | Oct 7, 2026 | [Apply](https://lawyerscommitteeforcivilrightsunderlaw.applytojob.com/apply/ulxzBuFrWs/2027-Summer-Legal-Intern) |
 | [Aramco Americas](https://internscout.org/internships/at/aramco-americas/) | Law Graduate Internship - Summer 2027 | 77002, TX |  | Oct 5, 2026 | [Apply](https://aramcoservices.applytojob.com/apply/Rpx0aiDVNd/Law-Graduate-Internship-Summer-2027) |
 | [Muon Space](https://internscout.org/internships/at/muon-space/) | Legal Intern (Summer 2027) | Remote | \$50/hour | Sep 30, 2026 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5253395007) |

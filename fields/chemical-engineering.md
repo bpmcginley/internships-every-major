@@ -1,6 +1,6 @@
 # Chemical Engineering: Summer 2027 Internships
 
-31 open Summer 2027 chemical engineering roles, newest first (all 31). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 76 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
+34 open Summer 2027 chemical engineering roles, newest first (all 34). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 79 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -22,13 +22,16 @@
 | [Lam Research](https://internscout.org/internships/at/lam-research/) | Summer 2027 - Process Engineering Intern - MS/PhD | Albany, NY |  | Nov 25, 2026 | [Apply](https://lamresearch.eightfold.ai/careers/job/1099557230250) |
 | [Boston Scientific](https://internscout.org/internships/at/boston-scientific/) | Process Development Co-op - Summer/Fall 2027 | Arden Hills, MN |  | Nov 3, 2026 | [Apply](https://bostonscientific.eightfold.ai/careers/job/563602813554206) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Metallurgy & Process Engineering Intern - Energy & Resources (Summer 2027) | Reno, NV |  | Oct 30, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008551) |
+| [Waymo](https://internscout.org/internships/at/waymo/) | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations | San Francisco, CA, USA +1 | Paid | Oct 23, 2026 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8304574) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Process Engineering Intern – Energy & Resources (Summer 2027) | Bakersfield, CA |  | Oct 20, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008254) |
 | [Skydio](https://internscout.org/internships/at/skydio/) | Process Engineering Intern - Summer 2027 | Hayward, California, United States +2 | \$47/hr | Oct 14, 2026 | [Apply](https://jobs.ashbyhq.com/skydio/6e76d5fa-981e-4986-955b-602aa6ddcb1b/application) |
+| [Waymo](https://internscout.org/internships/at/waymo/) | 2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations | Mountain View, CA, USA +1 | Paid | Oct 1, 2026 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8243556) |
 | [Mapei](https://internscout.org/internships/at/mapei/) | Chemical Engineer, Intern (Summer 2027) | Aurora, IL |  | Sep 1, 2026 | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4872) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Chemical Engineering - Summer 2027 Intern (US Person Required) | United States |  | Aug 25, 2026 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155526) |
 | [Honeywell](https://internscout.org/internships/at/honeywell/) | Chemical Engineering - Summer 2027 Intern | United States |  | Aug 25, 2026 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155524) |
 | [General Matter](https://internscout.org/internships/at/general-matter/) | Summer 2027 Internship - Chemical Engineering | Los Angeles, CA | \$30–\$40 per hour | Aug 20, 2026 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5376051008) |
 | [Freeform](https://internscout.org/internships/at/freeform/) | Process Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) | \$30/hour | Aug 19, 2026 | [Apply](https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895787003) |
+| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Formulation Development | Boston, MA | \$23.00 – \$32.00 | Jan 1 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-Intern-2027--Formulation-Development_REQ-31427-2) |
 | [Air Products](https://internscout.org/internships/at/air-products/) | SUMMER CO-OP/INTERN – Chemical Engineering (FY 2027) | Allentown, Pennsylvania | Paid | Dec 26, 2026 | [Apply](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/SUMMER-CO-OP-INTERN---Chemical-Engineering--FY-2027-_JR-2026-21955) |
 | [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Process Engineer (Summer 2027) | Nampa, ID |  | Dec 25, 2026 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Nampa-ID/Intern---Process-Engineer--Summer-2027-_R040433) |
 | [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer 2027 Intern, Analytical Development Drug Substance Control Strategy | Boston, MA |  | Dec 23, 2026 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Analytical-Development-Drug-Substance-Control-Strategy_REQ-32003-1) |

@@ -28,8 +28,8 @@
 | Jencap | 2027 Summer Insurance Internship - Red Bank, NJ | Red Bank, NJ |  | Jul 29, 2026 | [Apply](https://job-boards.greenhouse.io/jencapinc/jobs/5198365007) |
 | TD Bank | Actuarial Intern/Co-op (Summer 2027) | Montreal, Quebec | \$45,700 - \$74,400 | Dec 31, 2026 | [Apply](https://tdbank.jobs/montreal-qc/actuarial-internco-op-summer-2027/E7D17265BCBA4C6EA47880F6F5749E86/job/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Assurant](https://internscout.org/internships/at/assurant/) | Summer 2027 - Underwriter Intern | Florida Virtual | \$22/hour | Dec 28, 2026 | [Apply](https://assurant.wd1.myworkdayjobs.com/Assurant_Careers/job/Florida-Virtual/Summer-2027---Underwriter-Intern_R-115522) |
-| [Conning](https://internscout.org/internships/at/conning/) | Insurance Solutions Intern (Summer 2027) | Hartford, CT |  | Dec 25, 2026 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Solutions-Intern--Summer-2027-_JR1139) |
-| [Conning](https://internscout.org/internships/at/conning/) | Insurance Research Intern (Summer 2027) | Hartford, CT |  | Dec 25, 2026 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Research-Intern--Summer-2027-_JR1141) |
+| [Conning](https://internscout.org/internships/at/conning/) | Insurance Solutions Intern (Summer 2027) | Hartford, CT | \$25 per hour | Dec 25, 2026 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Solutions-Intern--Summer-2027-_JR1139) |
+| [Conning](https://internscout.org/internships/at/conning/) | Insurance Research Intern (Summer 2027) | Hartford, CT | \$25 per hour | Dec 25, 2026 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Insurance-Research-Intern--Summer-2027-_JR1141) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

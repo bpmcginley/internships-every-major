@@ -1,6 +1,6 @@
 # Environmental Science and Engineering: Summer 2027 Internships
 
-93 open Summer 2027 environmental science and engineering roles, newest first (all 93). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 185 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
+93 open Summer 2027 environmental science and engineering roles, newest first (all 93). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 184 environmental science and engineering internships on InternScout](https://internscout.org/internships/environmental/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -34,8 +34,8 @@
 | [WSP](https://internscout.org/internships/at/wsp/) | Environmental Planning Intern - Summer 2027 | Honolulu, HI |  | Dec 8, 2026 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100726) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Geographic Information System Intern | North Carolina |  | Dec 7, 2026 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Geographic-Information-System-GIS-Intern_JR-129706) |
 | [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Geographic Information System Technician Intern | North Carolina |  | Dec 7, 2026 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786) |
-| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Environmental, Health & Safety (Summer 2027) | Neenah, WI |  | Dec 3, 2026 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Environmental--Health---Safety--Summer-2027-_R044184) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Environmental Intern (Summer 2027) | Farmington Hills, MI |  | Dec 3, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009181) |
+| [Plexus](https://internscout.org/internships/at/plexus/) | Intern - Environmental, Health & Safety (Summer 2027) | Neenah, WI |  | Dec 2, 2026 | [Apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Environmental--Health---Safety--Summer-2027-_R044184) |
 | [Norfolk County](https://internscout.org/internships/at/norfolk-county/) | Stormwater Drainage and Waste - Environmental Services Summer Student (SS.27.25) | Simcoe, Ontario, Canada | \$19.75 per hour | Dec 1, 2026 | [Apply](https://apply.workable.com/j/ED2914F532/apply) |
 | [Norfolk County](https://internscout.org/internships/at/norfolk-county/) | Preventative Maintenance - Environmental Services Summer Student (SS.27.26) | Simcoe, Ontario, Canada | \$19.75 per hour | Dec 1, 2026 | [Apply](https://apply.workable.com/j/B3DA5878C7/apply) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | EHS Specialist Intern | Keene, NH |  | Dec 1, 2026 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11174) |
@@ -43,7 +43,7 @@
 | [WSP](https://internscout.org/internships/at/wsp/) | Geographic Information Systems Science Intern - Summer 2027 | Denver, CO |  | Nov 24, 2026 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99829) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Hydrogeology Intern – Energy & Resources (Summer 2027) | Salt Lake City, UT |  | Nov 23, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008923) |
 | [Cell Signaling Technology](https://internscout.org/internships/at/cell-signaling-technology/) | Environmental & Social Responsibility / Sustainability Internship | Danvers, MA |  | Nov 22, 2026 | [Apply](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731463006) |
-| The Allen Institute for AI | Research Internship, Climate Modeling | Seattle, WA | \$94,320 | Nov 20, 2026 | [Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052) |
+| The Allen Institute for AI | Research Intern - Climate Modeling | Seattle, WA |  | Nov 20, 2026 | [Apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Policy & Government Affairs: Climate and Energy | Washington, D.C. | Paid | Nov 19, 2026 | [Apply](https://jobs.lever.co/emersoncollective/8d604cbf-9a73-42b8-ad5c-d5558809d260/apply) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil/Environmental Engineering Co-op/Intern – Water (Summer 2027) | Richmond, VA +2 |  | Nov 17, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008928) |
 | [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Environmental Health & Safety Engineer Intern-Afton Texas | Afton, Texas |  | Nov 16, 2026 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6262681004) |

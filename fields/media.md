@@ -1,6 +1,6 @@
 # Media: Summer 2027 Internships
 
-56 open Summer 2027 media roles, newest first (all 56). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 132 media internships on InternScout](https://internscout.org/internships/media/)
+55 open Summer 2027 media roles, newest first (all 55). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 132 media internships on InternScout](https://internscout.org/internships/media/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -18,7 +18,6 @@
 | [Milwaukee Bucks](https://internscout.org/internships/at/milwaukee-bucks/) | Photography and Content Intern | Milwaukee, WI |  | Dec 19, 2026 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&ccId=19000101_000001&jobId=575731&lang=en_US) |
 | [Netflix](https://internscout.org/internships/at/netflix/) | Video Algorithms & Media Systems Intern | LA +1 |  | Dec 18, 2026 | [Apply](https://explore.jobs.netflix.net/careers/job/790320138886) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Software Engineer Intern - Video-on-Demand Algorithm | San Jose, CA |  | Dec 16, 2026 | [Apply](https://lifeattiktok.com/search/7670281449669790005) |
-| [Sphere Entertainment Co.](https://internscout.org/internships/at/sphere-entertainment-co/) | Creative & Design - Summer 2027 Student Associate | Burbank, CA | \$22.50 | Dec 9, 2026 | [Apply](https://www.sphereentertainmentco.com/job/5321509007?gh_jid=5321509007) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada +2 |  | Dec 8, 2026 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) |
 | [Sourcebooks](https://internscout.org/internships/at/sourcebooks/) | Summer Intern – Children's Editorial, Sourcebooks Kids (Naperville, IL) | Naperville, IL | \$17/hour | Dec 7, 2026 | [Apply](https://sourcebooks.applytojob.com/apply/roRZz7WCrj/Summer-Intern-Childrens-Editorial-Sourcebooks-Kids-Naperville-IL) |
 | [Sourcebooks](https://internscout.org/internships/at/sourcebooks/) | Summer Intern - Adult Editorial, Poisoned Pen Press (Naperville, IL) | Naperville, IL | \$17/hour | Dec 7, 2026 | [Apply](https://sourcebooks.applytojob.com/apply/t0N12NcW4E/Summer-Intern-Adult-Editorial-Poisoned-Pen-Press-Naperville-IL) |
@@ -38,10 +37,10 @@
 | Ogilvy | 2027 The Ogilvy Group General Summer Internship | Chicago, United States | Paid | Nov 21, 2026 | [Apply](https://www.ogilvy.com/careers/4757341005?gh_jid=4757341005) |
 | Ogilvy | 2027 The Ogilvy Group General Summer Internship | New York, New York | Paid | Nov 21, 2026 | [Apply](https://www.ogilvy.com/careers/4757274005?gh_jid=4757274005) |
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Video Content Creator Intern (Summer 2027) | Somerville, MA |  | Nov 18, 2026 | [Apply](https://careers.formlabs.com/job/8395549/apply/?gh_jid=8395549) |
-| [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Creative & Illustration Intern | Seattle, WA, United States |  | Nov 15, 2026 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507814009) |
+| [Fanatics](https://internscout.org/internships/at/fanatics/) | Summer 2027 Internship - Creative & Illustration Intern | Seattle, WA, United States | Paid | Nov 15, 2026 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507814009) |
 | [IPConfigure](https://internscout.org/internships/at/ipconfigure/) | Software Development Intern, Video Surveillance Software | Norfolk, VA |  | Nov 13, 2026 | [Apply](https://go.vansh.nyc/1yE) |
 | [Bask Health](https://internscout.org/internships/at/bask-health/) | Creative Engineering Intern | Remote +1 |  | Nov 12, 2026 | [Apply](https://go.vansh.nyc/1w8) |
-| Deeplocal | Creative Technology Intern | Pittsburgh, PA |  | Nov 6, 2026 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8360330) |
+| Deeplocal | Creative Technology Intern- Summer 2027 | Pittsburgh +1 | Paid | Nov 6, 2026 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8360330) |
 | [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | Generative AI based Imaging and Video R&D Intern | Plano, TX |  | Nov 3, 2026 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927216002) |
 | [ByteDance](https://internscout.org/internships/at/bytedance/) | Research Scientist Intern - Video and Edge - Multimedia Lab | San Jose, CA |  | Oct 30, 2026 | [Apply](https://jobs.bytedance.com/en/position/7702155940239264005/detail) |
 | [Hearst](https://internscout.org/internships/at/hearst/) | Houston Chronicle Visuals Internship - Summer 2027 | Houston, TX, United States | Paid | Oct 26, 2026 | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4466410009) |

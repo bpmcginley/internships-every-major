@@ -1,12 +1,12 @@
 # Aerospace Engineering: Summer 2027 Internships
 
-25 open Summer 2027 aerospace engineering roles, newest first (all 25). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 36 aerospace engineering internships on InternScout](https://internscout.org/internships/aerospace-engineering/)
+25 open Summer 2027 aerospace engineering roles, newest first (all 25). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 35 aerospace engineering internships on InternScout](https://internscout.org/internships/aerospace-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Divergent Technologies](https://internscout.org/internships/at/divergent-technologies/) | Summer 2027 Business Development (Aerospace & Defense) Intern | Washington, District of Columbia, United States | Paid | Dec 21, 2026 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5510181008) |
 | [Hermeus](https://internscout.org/internships/at/hermeus/) | Avionics Manufacturing Engineering Intern - Summer 2027 | Atlanta, GA |  | Dec 10, 2026 | [Apply](https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246/apply) |
-| [Echodyne](https://internscout.org/internships/at/echodyne/) | Radar Verification & Flight Test Intern | Kirkland, WA |  | Dec 8, 2026 | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) |
+| [Echodyne](https://internscout.org/internships/at/echodyne/) | Summer Intern – Radar Verification & Flight Test | Kirkland, WA | \$38.00 per hour | Dec 7, 2026 | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) |
 | [Firefly Aerospace](https://internscout.org/internships/at/firefly-aerospace/) | Internship - Propulsion Manufacturing - Summer 2027 | Briggs, TX |  | Dec 7, 2026 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Briggs-TX/Internship---Propulsion-Manufacturing---Summer-2027_JR100500) |
 | [Shield AI](https://internscout.org/internships/at/shield-ai/) | 2027 Summer Intern - X-BAT Engineering Avionics - 5923 | Dallas, TX, US +2 |  | Nov 25, 2026 | [Apply](https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application) |
 | [Koch Industries](https://internscout.org/internships/at/koch-industries/) | Product Management Intern - Aerospace & Defense Solutions | Georgetown, TX |  | Nov 13, 2026 | [Apply](https://koch.avature.net/en_US/careers/JobDetail/197821) |
@@ -19,7 +19,7 @@
 | [Inversion Space](https://internscout.org/internships/at/inversion-space/) | Avionics Mechanical Engineer - Summer Internship 2027 | Playa Vista, California, United States | Paid | Oct 15, 2026 | [Apply](https://job-boards.greenhouse.io/inversionspace/jobs/4744390005) |
 | [Anduril](https://internscout.org/internships/at/anduril/) | 2027 Flight Test Engineer Intern | Costa Mesa, California, United States | Paid | Oct 14, 2026 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5257709007?gh_jid=5257709007) |
 | Skyband Systems | Avionics Hardware & Test Engineer Intern | Kirkland, WA |  | Oct 7, 2026 | [Apply](https://jobs.ashbyhq.com/skyband%20systems/74d42f88-5265-4879-9c6d-61f532e89b20/application?embed=true) |
-| Varda Space | Avionics Engineering Intern | El Segundo, CA |  | Oct 1, 2026 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010158003) |
+| [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Avionics Engineering Internship - Summer 2027 | El Segundo, California, United States +1 | \$33.00 | Oct 1, 2026 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010158003?gh_jid=8010158003) |
 | [Beta Technologies](https://internscout.org/internships/at/beta-technologies/) | Electrical, Battery & Propulsion Systems Internships - Summer 2027 | South Burlington, Vermont, United States | Paid | Sep 30, 2026 | [Apply](https://job-boards.greenhouse.io/summer2027/jobs/4399919009) |
 | [Mach Industries](https://internscout.org/internships/at/mach-industries/) | Summer 2027 Engineering Internship, Aerospace | Huntington Beach, California, United States +1 | Paid | Sep 25, 2026 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4420631009) |
 | [Hermeus](https://internscout.org/internships/at/hermeus/) | Propulsion Test Engineering Intern - Summer/Fall 2027 | Jacksonville, FL |  | Sep 23, 2026 | [Apply](https://jobs.lever.co/hermeus/d2651ecb-9aab-4d84-8e69-cbcf7cece28d/apply) |

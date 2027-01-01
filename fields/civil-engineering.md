@@ -1,6 +1,6 @@
 # Civil Engineering: Summer 2027 Internships
 
-209 open Summer 2027 civil engineering roles, newest first (the 200 newest of 209). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 348 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
+208 open Summer 2027 civil engineering roles, newest first (the 200 newest of 208). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 347 civil engineering internships on InternScout](https://internscout.org/internships/civil-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -34,7 +34,6 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Structural Engineering Student - Summer 2027 | Fredericton, NB, Canada +2 |  | Dec 18, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009230) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Co-op Student, Structural Engineering (Mining) - Summer 2027 - 4 to 8 Months | Thunder Bay, ON, Canada |  | Dec 18, 2026 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100900) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Civil Engineering Student - Summer 2027 | Winnipeg, MB, Canada |  | Dec 18, 2026 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100535) |
-| [WSP](https://internscout.org/internships/at/wsp/) | Intern, Geotechnical Engineering - Summer 2027 - 4 Months | Ottawa, ON, Canada |  | Dec 17, 2026 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100587) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Co-op Student, Structural Engineering - Summer 2027 - 4 Months | Ottawa, ON, Canada |  | Dec 17, 2026 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100679) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Student, Civil Engineering - Summer 2027 - 4 to 8 Months | Fredericton, NB, Canada |  | Dec 17, 2026 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100516) |
 | [Olsson](https://internscout.org/internships/at/olsson/) | Quality Assurance/Commissioning Student Internship | Pampa, TX |  | Dec 16, 2026 | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5512567008) |
@@ -59,13 +58,13 @@
 | [WSP](https://internscout.org/internships/at/wsp/) | Construction Engineering Intern - Summer 2027 | West Palm Beach, FL |  | Dec 4, 2026 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100599) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Technologies or Construction Management Interns - Summer 2027 | Saskatoon, SK, Canada +1 |  | Dec 3, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009110) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Community Development (Summer 2027) | Honolulu, HI |  | Dec 2, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009068) |
-| [Woolpert](https://internscout.org/internships/at/woolpert/) | Survey Internship (Summer 2027) | Boston, MA |  | Nov 30, 2026 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4426161009) |
+| [Woolpert](https://internscout.org/internships/at/woolpert/) | Survey Internship (Summer 2027) | Boston, MA | Paid | Nov 30, 2026 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4426161009) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Water (Summer 2027) | Phoenix, AZ |  | Nov 30, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008990) |
 | [WSP](https://internscout.org/internships/at/wsp/) | Bridge Inspection Intern- Summer 2027 | Baltimore, MD |  | Nov 25, 2026 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99738) |
 | [M/I Homes](https://internscout.org/internships/at/m-i-homes/) | Construction Internship - Columbus Summer 2027 | Columbus, Ohio | \$18.00 - \$22.00 per hour | Nov 24, 2026 | [Apply](https://apply.workable.com/j/D2155C8742/apply) |
-| [Woolpert](https://internscout.org/internships/at/woolpert/) | Survey Internship (Summer 2027) | Boston, MA +1 |  | Nov 20, 2026 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4426156009) |
+| [Woolpert](https://internscout.org/internships/at/woolpert/) | Survey Internship (Summer 2027) | Boston, MA +1 | Paid | Nov 20, 2026 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4426156009) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Infrastructure (Summer 2027) | Charleston, SC |  | Nov 19, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008995) |
-| [Woolpert](https://internscout.org/internships/at/woolpert/) | Transportation Design Intern - Texas (Summer 2027) | Dallas, TX |  | Nov 16, 2026 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4505485009) |
+| [Woolpert](https://internscout.org/internships/at/woolpert/) | Transportation Design Intern - Texas (Summer 2027) | Dallas, TX | Paid | Nov 16, 2026 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4505485009) |
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | Intern/Co-op – Geotechnical Engineering (Summer 2027) | Phoenix, Arizona, United States |  | Nov 12, 2026 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4485319009) |
 | [Galaxy](https://internscout.org/internships/at/galaxy/) | 2027 Construction Intern-Afton, Texas | Afton, Texas |  | Nov 12, 2026 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6256113004) |
 | [Michael Baker International](https://internscout.org/internships/at/michael-baker-international/) | Construction Intern, Summer 2027 | Harrisburg, PA |  | Nov 11, 2026 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310191) |
@@ -179,7 +178,7 @@
 | [Thornton Tomasetti](https://internscout.org/internships/at/thornton-tomasetti/) | Structural Engineer Intern | Dallas, TX, USA +2 |  | Dec 26, 2026 | [Apply](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Dallas-TX-USA/Structural-Engineer-Intern_R7374) |
 | [Thornton Tomasetti](https://internscout.org/internships/at/thornton-tomasetti/) | Structural Engineer Intern | Chicago, IL, USA | \$25 - \$35 hour | Dec 24, 2026 | [Apply](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Chicago-IL-USA/Structural-Engineer-Intern_R7297) |
 | [Thornton Tomasetti](https://internscout.org/internships/at/thornton-tomasetti/) | Structural Engineer Intern | New York, NY, USA | Paid | Dec 24, 2026 | [Apply](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/Engineer-Intern---Construction-Engineering_R7287) |
-| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Structural and Physical Characterization | Boston, MA |  | Dec 23, 2026 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--Structural-and-Physical-Characterization_REQ-32002-2) |
+| [Vertex Pharmaceuticals](https://internscout.org/internships/at/vertex-pharmaceuticals/) | Summer Intern 2027, Structural and Physical Characterization | Boston, MA | \$30.00 – 50.00 | Dec 23, 2026 | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-Intern-2027--Structural-and-Physical-Characterization_REQ-32002-1) |
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Construction Project Engineer Intern | Tulsa, Oklahoma | \$26/hr | Dec 18, 2026 | [Apply](https://jobs.jobvite.com/mckinstry/job/omvYAfw9/apply) |
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Construction Project Engineer Intern | Spokane, Washington | \$26/hr | Dec 18, 2026 | [Apply](https://jobs.jobvite.com/mckinstry/job/oYJaBfwc/apply) |
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Construction Project Engineer Intern | Austin, Texas | \$26/hr | Dec 18, 2026 | [Apply](https://jobs.jobvite.com/mckinstry/job/o0wYAfwO/apply) |
@@ -204,6 +203,7 @@
 | [IMEG](https://internscout.org/internships/at/imeg/) | Structural Engineering Intern \| Pasadena, CA | Pasadena, CA | \$22.00 –\$24.00 per hour | Oct 24, 2026 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Pasadena-CA/Structural-Engineering-Intern---Pasadena--CA_R-16756) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Civil Engineering Intern \| Manassas, VA | Washington, DC | \$22.50-24.50 per hour | Oct 24, 2026 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Washington-DC/Intern---Civil-Engineering_R-16561) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Surveying Intern \| Palmetto Bay, FL | Palmetto Bay, FL | Paid | Oct 24, 2026 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Palmetto-Bay-FL/Surveying-Intern---Palmetto-Bay--FL_R-16922) |
+| [IMEG](https://internscout.org/internships/at/imeg/) | Transportation Engineering Intern \| Fort Lauderdale, FL | Fort Lauderdale, FL | Paid | Oct 24, 2026 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Fort-Lauderdale-FL/Transportation-Engineering-Intern---Fort-Lauderdale--FL_R-16506) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

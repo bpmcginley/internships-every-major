@@ -1,9 +1,10 @@
 # Supply Chain: Summer 2027 Internships
 
-91 open Summer 2027 supply chain roles, newest first (all 91). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 205 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
+92 open Summer 2027 supply chain roles, newest first (all 92). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 207 supply chain internships on InternScout](https://internscout.org/internships/supply-chain/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Dollar Tree | Supply Chain Intern - Engineering & Analytics | Chesapeake, VA |  | Jan 1 | [Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958) |
 | [Tesla](https://internscout.org/internships/at/tesla/) | Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain | Palo Alto, CA +1 |  | Dec 30, 2026 | [Apply](https://www.tesla.com/careers/search/job/292731) |
 | [DC Water](https://internscout.org/internships/at/dc-water/) | 806000-031:Summer Intern, LFDC Inventory Data | Washington, DC |  | Dec 30, 2026 | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384) |
 | [OATEY](https://internscout.org/internships/at/oatey/) | Supply Chain, Demand Planning Intern | Cleveland, OH (Headquarters) | \$20.00 | Dec 30, 2026 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Cleveland-OH-Headquarters/Supply-Chain-Intern_R7188) |
@@ -31,7 +32,6 @@
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Supply Chain - Summer 2027 | Phoenix, AZ |  | Dec 9, 2026 | [Apply](https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Supply Chain - Summer 2027 | Newark, CA |  | Dec 9, 2026 | [Apply](https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007) |
 | [Lucid Motors](https://internscout.org/internships/at/lucid-motors/) | Intern, Supply Chain - Summer 2027 | Southfield, MI |  | Dec 8, 2026 | [Apply](https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007) |
-| [Planet](https://internscout.org/internships/at/planet/) | Intern, Inventory and Procurement Operations | San Francisco, CA | Paid | Dec 8, 2026 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458233) |
 | [Varda Space Industries](https://internscout.org/internships/at/varda-space-industries/) | Supply Chain Internship - Summer 2027 | El Segundo, California, United States |  | Dec 7, 2026 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8222826003?gh_jid=8222826003) |
 | [Firefly Aerospace](https://internscout.org/internships/at/firefly-aerospace/) | Internship - Supply Chain - Summer 2027 | Cedar Park, TX |  | Dec 7, 2026 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Supply-Chain---Summer-2027_JR100505) |
 | [Staples](https://internscout.org/internships/at/staples/) | Supply Chain and Operations Intern, Denver CO - June 2027 | Denver, CO |  | Dec 2, 2026 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78284) |
@@ -43,7 +43,7 @@
 | [Pivotal Software](https://internscout.org/internships/at/pivotal-software/) | Internship, Supply Chain Analyst (Summer 2027) | Palo Alto, CA |  | Nov 21, 2026 | [Apply](https://jobs.lever.co/pivotal/711d6c44-a1f9-4ab4-943f-b6e8d53194be/apply) |
 | [Zoox](https://internscout.org/internships/at/zoox/) | Supply Chain AI Intern \[Summer 2027\] | Foster City, CA |  | Nov 20, 2026 | [Apply](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8/apply) |
 | AtriCure, Inc. | Sourcing Project Engineer Co-op (Summer 2027) | Mason, OH |  | Nov 20, 2026 | [Apply](https://job-boards.greenhouse.io/atricure/jobs/4517172009) |
-| [Formlabs](https://internscout.org/internships/at/formlabs/) | Marketing Events Logistics Intern (Summer 2027) | Somerville, MA | \$1,050 | Nov 20, 2026 | [Apply](https://careers.formlabs.com/job/8400561/apply/?gh_jid=8400561) |
+| [Formlabs](https://internscout.org/internships/at/formlabs/) | Marketing Events Logistics Intern (Summer 2027) | Somerville, MA |  | Nov 20, 2026 | [Apply](https://careers.formlabs.com/job/8400561/apply/?gh_jid=8400561) |
 | [Keurig Dr Pepper](https://internscout.org/internships/at/keurig-dr-pepper/) | Summer 2027 Intern - Logistics & Supply Chain | Spartanburg, SC |  | Nov 19, 2026 | [Apply](https://kdrp.eightfold.ai/careers/job/1305715683183) |
 | [The American Housing Corporation](https://internscout.org/internships/at/the-american-housing-corporation/) | Supply Chain Internship (Summer 2027) | Austin +1 |  | Nov 17, 2026 | [Apply](https://jobs.ashbyhq.com/american-housing/f621171f-158b-437e-afa8-2f9e61413bea/application) |
 | [Lightmatter](https://internscout.org/internships/at/lightmatter/) | Supply Chain Internship - Summer 2027 | Mountain View, CA | Paid | Nov 11, 2026 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5475089008?gh_jid=5475089008) |
@@ -54,7 +54,7 @@
 | [Hunt Oil Company](https://internscout.org/internships/at/hunt-oil-company/) | Supply Chain Intern - Summer 2027 | Dallas, TX |  | Oct 30, 2026 | [Apply](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1102) |
 | [Nissan](https://internscout.org/internships/at/nissan/) | Purchasing Transformation Intern | Franklin, TN |  | Oct 30, 2026 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Purchasing-Transformation-Intern---Summer-2027---Franklin--TN_R00214282) |
 | Highmark Health | Enterprise Data Warehouse Systems enGen Undergraduate Intern | Pittsburgh, PA |  | Oct 26, 2026 | [Apply](https://go.vansh.nyc/1R2) |
-| [Stratolaunch](https://internscout.org/internships/at/stratolaunch/) | Supply Chain Intern- Summer 2027 | Mojave, California, United States | \$20.00 Hour | Oct 23, 2026 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5462923008) |
+| [Stratolaunch](https://internscout.org/internships/at/stratolaunch/) | Supply Chain Intern- Summer 2027 | Mojave, California, United States |  | Oct 23, 2026 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5462923008) |
 | Type One Energy | Summer Internship - Supply Chain | Knoxville, TN | \$25-\$30/hour | Oct 22, 2026 | [Apply](https://ats.rippling.com/type-one-energy-group/jobs/26fd8b34-9ad2-4f47-a03b-ebc6f315cbff) |
 | Astronics | Supply Chain Internship - Summer 2027 | Redmond, Washington, United States | \$30 per hour | Oct 19, 2026 | [Apply](https://job-boards.greenhouse.io/astronicscorporation/jobs/4458283009) |
 | [Rocket Lab](https://internscout.org/internships/at/rocket-lab/) | Supply Chain Intern Summer 2027 | Silver Spring, MD |  | Oct 16, 2026 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7999237003) |
@@ -84,6 +84,7 @@
 | [Keurig Dr Pepper](https://internscout.org/internships/at/keurig-dr-pepper/) | Summer 2027 Intern - Warehouse Operations Management (Tempe, AZ) | Tempe, AZ |  | Aug 20, 2026 | [Apply](https://kdrp.eightfold.ai/careers/job/1305714055792) |
 | [Keurig Dr Pepper](https://internscout.org/internships/at/keurig-dr-pepper/) | Summer 2027 Intern - Warehouse Operations Management (Indianapolis, IN) | Indianapolis, IN |  | Aug 20, 2026 | [Apply](https://kdrp.eightfold.ai/careers/job/1305714051340) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - PhD | Seattle, WA |  | Aug 20, 2026 | [Apply](https://lifeattiktok.com/search/7675845333947812149) |
+| Burlington Stores | Distribution Center Industrial Engineer Intern - Summer 2027 | 99520 - DC Riverside |  | Jan 1 | [Apply](https://burlington.wd5.myworkdayjobs.com/BurlingtonCareers/job/99520---DC-Riverside/Distribution-Center-Industrial-Engineer-Intern---Summer-2027_R105275) |
 | [Walmart](https://internscout.org/internships/at/walmart/) | (USA) Summer 2027 Corporate Intern: Facilities Services Parts and Inventory Strategy Intern | (USA) Always AR Bentonville Home Office | \$21.00 - \$40.00 | Dec 29, 2026 | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/XMLNAME--USA--Summer-2027-Corporate-Intern---Facilities-Services-Parts-and-Inventory-Strategy-Intern_R-2690441-1) |
 | [Ace Hardware](https://internscout.org/internships/at/ace-hardware/) | Supply Chain Process Intern (Summer 2027) | AL - Loxley | \$21.00 per hour | Dec 26, 2026 | [Apply](https://acehardware.wd1.myworkdayjobs.com/External/job/AL---Loxley/Supply-Chain-Process-Intern--Summer-2027-_REQ-35187) |
 | [Ace Hardware](https://internscout.org/internships/at/ace-hardware/) | Supply Chain Process Intern (Summer 2027) | NY - Wilton (Gansevoort) | \$22 per hour | Dec 26, 2026 | [Apply](https://acehardware.wd1.myworkdayjobs.com/External/job/NY---Wilton-Gansevoort/Supply-Chain-Process-Intern--Summer-2027-_REQ-35186) |
