@@ -1,9 +1,10 @@
 # Publishing: Summer 2027 Internships
 
-7 open Summer 2027 publishing roles, newest first (all 7). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 18 publishing internships on InternScout](https://internscout.org/internships/publishing/)
+8 open Summer 2027 publishing roles, newest first (all 8). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 20 publishing internships on InternScout](https://internscout.org/internships/publishing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [ASTM International](https://internscout.org/internships/at/astm-international/) | Publishing Analyst Intern | West Conshohocken, PA +1 |  | Jan 1 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33) |
 | [Sourcebooks](https://internscout.org/internships/at/sourcebooks/) | Summer Intern – Children's Editorial, Sourcebooks Kids (Naperville, IL) | Naperville, IL | \$17/hour | Dec 7, 2026 | [Apply](https://sourcebooks.applytojob.com/apply/roRZz7WCrj/Summer-Intern-Childrens-Editorial-Sourcebooks-Kids-Naperville-IL) |
 | [Sourcebooks](https://internscout.org/internships/at/sourcebooks/) | Summer Intern - Adult Editorial, Poisoned Pen Press (Naperville, IL) | Naperville, IL | \$17/hour | Dec 7, 2026 | [Apply](https://sourcebooks.applytojob.com/apply/t0N12NcW4E/Summer-Intern-Adult-Editorial-Poisoned-Pen-Press-Naperville-IL) |
 | [Sourcebooks](https://internscout.org/internships/at/sourcebooks/) | Summer Intern – Children’s Editorial, Illustration & Art Services (Naperville, IL) | Naperville, IL | \$17/hour | Dec 4, 2026 | [Apply](https://sourcebooks.applytojob.com/apply/zhlHhLhkEc/Summer-Intern-Childrens-Editorial-Illustration-Art-Services-Naperville-IL) |

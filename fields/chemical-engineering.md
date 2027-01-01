@@ -1,6 +1,6 @@
 # Chemical Engineering: Summer 2027 Internships
 
-31 open Summer 2027 chemical engineering roles, newest first (all 31). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 75 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
+31 open Summer 2027 chemical engineering roles, newest first (all 31). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 76 chemical engineering internships on InternScout](https://internscout.org/internships/chemical-engineering/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -11,9 +11,9 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Process Engineering Intern - Buildings (Summer 2027) | Denver, CO |  | Dec 21, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009460) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Process Engineering Intern - Buildings (Summer 2027) | Boise, ID |  | Dec 21, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009463) |
 | [Walmart](https://internscout.org/internships/at/walmart/) | Summer 2027 Intern: Field Supply Chain - Process Engineer | (USA) Change Building AR Bentonville Home Office | \$21.00 - \$40.00 | Dec 17, 2026 | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Change-Building-AR-Bentonville-Home-Office/Summer-2027-Intern--Field-Supply-Chain---Process-Engineer_R-2617825) |
-| [IMEG](https://internscout.org/internships/at/imeg/) | Chemical Engineering Intern \| Ann Arbor, MI | Ann Arbor, MI | Paid | Dec 17, 2026 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Ann-Arbor-MI/Chemical-Engineering-Intern---Ann-Arbor--MI_R-16668) |
 | [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: Downstream Process Development Intern | Lexington, MA |  | Dec 16, 2026 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Downstream-Process-Development-Intern_R0193833) |
 | [Takeda](https://internscout.org/internships/at/takeda/) | 2027 Summer Internship Program: Analytical Development Intern | Lexington, MA |  | Dec 16, 2026 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program---Analytical-Development-Intern_R0193546) |
+| [IMEG](https://internscout.org/internships/at/imeg/) | Chemical Engineering Intern \| Ann Arbor, MI | Ann Arbor, MI | Paid | Dec 16, 2026 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Ann-Arbor-MI/Chemical-Engineering-Intern---Ann-Arbor--MI_R-16668) |
 | [Corning](https://internscout.org/internships/at/corning/) | Chemical Engineering Intern - Summer 2027 | Kennebunk, ME | \$1,635.00 - \$3,185.00 | Dec 15, 2026 | [Apply](https://corningjobs.corning.com/job/Kennebunk-Chemical-Engineering-Intern-Summer-2027-ME-04043/1458651700/) |
 | AstraZeneca | Process Development AI & Data Science Engineer Intern | Santa Monica, CA |  | Dec 10, 2026 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331) |
 | [Howmet Aerospace](https://internscout.org/internships/at/howmet-aerospace/) | Process Engineering Intern | Del Rio, TX |  | Dec 3, 2026 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120893) |

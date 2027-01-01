@@ -1,6 +1,6 @@
 # Nonprofit: Summer 2027 Internships
 
-18 open Summer 2027 nonprofit roles, newest first (all 18). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 51 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
+19 open Summer 2027 nonprofit roles, newest first (all 19). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 51 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -13,6 +13,7 @@
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, Intelligence Project (Summer 2027) | Atlanta, GA +5 | \$18.40 per hour | Dec 18, 2026 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993331002) |
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, Development - Major Gifts and Institutional Giving (Summer 2027) | Atlanta, GA +5 | \$18.40 per hour | Dec 18, 2026 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993279002) |
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, Intelligence Project - History, Advocacy and Extremist Research (Summer 2027) | Atlanta, GA +5 | \$18.40 per hour | Dec 18, 2026 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993166002) |
+| Unanet | Customer Advocacy Intern | Remote | \$20.00/hour | Dec 18, 2026 | [Apply](https://job-boards.greenhouse.io/unanet/jobs/8236004003) |
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, Justice, Equity, Diversity & Inclusion - JEDI (Summer 2027) | Atlanta, GA +5 | \$18.40 per hour | Dec 14, 2026 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8985982002) |
 | [Ace Hardware](https://internscout.org/internships/at/ace-hardware/) | Employee & Community Engagement Intern – Summer 2027, Full Time/Paid/12 Weeks | IL - Oak Brook | \$22.00 per hour | Dec 11, 2026 | [Apply](https://acehardware.wd1.myworkdayjobs.com/External/job/IL---Oak-Brook/Employee---Community-Engagement-Intern---Summer-2027--Full-Time-Paid-12-Weeks_REQ-35269) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Philanthropy: Bookstore & Book Access | Palo Alto, CA +1 | Paid | Dec 2, 2026 | [Apply](https://jobs.lever.co/emersoncollective/1159c957-99bb-4c63-8c29-2d8e9f3c8725/apply) |

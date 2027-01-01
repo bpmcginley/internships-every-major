@@ -1,6 +1,6 @@
 # Marketing: Summer 2027 Internships
 
-164 open Summer 2027 marketing roles, newest first (all 164). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 427 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+163 open Summer 2027 marketing roles, newest first (all 163). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 426 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -42,9 +42,9 @@
 | [Planet](https://internscout.org/internships/at/planet/) | Intern, Talent Management & Career Growth | San Francisco, CA | Paid | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460869) |
 | CSAA Insurance Group | Marketing & Customer Experience Intern | Illinois - Home Teleworkers | \$29.00 | Dec 17, 2026 | [Apply](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Illinois---Home-Teleworkers/Marketing---Customer-Experience-Intern_R7990) |
 | Forterra | 2027 Intern - Growth | Arlington, VA | \$8,000/month | Dec 17, 2026 | [Apply](https://ats.rippling.com/forterra/jobs/890061e7-3f20-4b67-9a7c-a795ca1bf3f4) |
+| Red Bull | Data Analytics & CRM Intern | Harrison, NJ |  | Dec 16, 2026 | [Apply](https://go.vansh.nyc/230) |
 | Red Bull | Data Analytics & CRM Intern - Data Analytics & CRM | Harrison, NJ |  | Dec 16, 2026 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167524309) |
 | [Planet](https://internscout.org/internships/at/planet/) | Intern, Communications | San Francisco, CA | Paid | Dec 16, 2026 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458370) |
-| [Minitab](https://internscout.org/internships/at/minitab/) | Social Media Intern | Chicago, Illinois, United States | \$18 per hour | Dec 16, 2026 | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8222264003) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Technical Marketing Engineer Intern | United States |  | Dec 16, 2026 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938) |
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Corporate Communications Intern | Redwood City, California, United States | \$27/hr | Dec 15, 2026 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290192004) |
 | [Celestica](https://internscout.org/internships/at/celestica/) | AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence | Ontario, Canada |  | Dec 15, 2026 | [Apply](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors) |
@@ -60,14 +60,13 @@
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern - Communications | Pascagoula, Mississippi |  | Dec 11, 2026 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-COMMUNICATIONS-Miss/1430056000/) |
 | [Planet](https://internscout.org/internships/at/planet/) | Intern, Content Marketing (Customer Storytelling) | San Francisco, CA | Paid | Dec 10, 2026 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460727) |
 | Zebra Technologies | 2027 Summer Internship (US) - Solutions Marketing, LATAM | Lincolnshire, Illinois | \$25.50/hour | Dec 10, 2026 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Solutions-Marketing--LATAM_JR103618) |
-| Lansing Board of Water & Light | Intern, Public Relations & Mktg. | Lansing, MI | \$23.00 - \$23.00 | Dec 10, 2026 | [Apply](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--Photographer_JR100494) |
 | [Lunar Outpost](https://internscout.org/internships/at/lunar-outpost/) | Marketing Intern - Summer 2027 | Golden, Colorado |  | Dec 10, 2026 | [Apply](https://lunaroutpost.bamboohr.com/careers/421) |
 | Zebra Technologies | 2027 Summer Internship (US) - Channel Communications | Lincolnshire, Illinois | \$25.50-\$32.00/hour | Dec 9, 2026 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Channel-Communications_JR103614) |
 | [Firefly Aerospace](https://internscout.org/internships/at/firefly-aerospace/) | Internship - Marketing - Summer 2027 | Cedar Park, TX |  | Dec 9, 2026 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Marketing---Summer-2027_JR100534) |
+| Lansing Board of Water & Light | Intern, Public Relations & Mktg. | Lansing, MI | \$23.00 - \$23.00 | Dec 9, 2026 | [Apply](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--Photographer_JR100494) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Product & Market Intelligence Intern | Renton, WA |  | Dec 8, 2026 | [Apply](https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Product Marketing Intern | Minneapolis, Minnesota | \$24/hr | Dec 8, 2026 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4539604009) |
 | [Investment Company Institute](https://internscout.org/internships/at/investment-company-institute/) | Strategic Communications Intern Summer 2027 | Washington, DC |  | Dec 8, 2026 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&ccId=19000101_000001&jobId=560677&lang=en_US) |
-| Smartsheet Job Ads | Communications Internship | Bellevue, WA, USA | \$30.00 | Dec 7, 2026 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457744) |
 | Iridium Communications | Product Management (Sales & Marketing) Intern | McLean, VA |  | Dec 7, 2026 | [Apply](https://go.vansh.nyc/1Uh) |
 | [Xometry](https://internscout.org/internships/at/xometry/) | Marketing Analytics Intern | Lexington, KY +1 |  | Dec 4, 2026 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
 | [Sourcebooks](https://internscout.org/internships/at/sourcebooks/) | Summer Intern - Library Marketing (Naperville, IL) | Naperville, IL | \$17/hour | Dec 4, 2026 | [Apply](https://sourcebooks.applytojob.com/apply/SXTrhKwcOh/Summer-Intern-Library-Marketing-Naperville-IL) |
@@ -88,6 +87,7 @@
 | [Sony Music](https://internscout.org/internships/at/sony-music/) | Summer 2027 Provident Entertainment Marketing Internship, Nashville, TN - Onsite | United States, Tennessee, Nashville | Paid | Dec 1, 2026 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966017002) |
 | [Sphere Entertainment Co.](https://internscout.org/internships/at/sphere-entertainment-co/) | Strategy & Consumer Insights - Summer 2027 Graduate Student Associate | New York City, NY | \$28.50 | Dec 1, 2026 | [Apply](https://www.sphereentertainmentco.com/job/5312195007?gh_jid=5312195007) |
 | [Robinhood](https://internscout.org/internships/at/robinhood/) | Internal Communications Intern (Summer 2027) | New York, NY |  | Dec 1, 2026 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429) |
+| [Norfolk County](https://internscout.org/internships/at/norfolk-county/) | Corporate Communications Summer Student (SS.27.04) | Simcoe, Ontario, Canada | \$19.75 per hour | Dec 1, 2026 | [Apply](https://apply.workable.com/j/7B7E042AA7/apply) |
 | [Ralliant](https://internscout.org/internships/at/ralliant/) | Marketing Analyst Intern (Summer 2027) | Beaverton, OR |  | Dec 1, 2026 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306) |
 | [Lennar](https://internscout.org/internships/at/lennar/) | Data Engineer Intern - Growth Specialist | Miami, FL |  | Nov 30, 2026 | [Apply](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Future-Builder---Growth-Specialist_R26_0000004516) |
 | Philips | Upstream Marketing MBA Intern | San Diego, CA |  | Nov 30, 2026 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Upstream-Marketing-MBA-Intern---San-Diego--CA---Summer-2027_592933) |
@@ -116,11 +116,10 @@
 | [Peraton](https://internscout.org/internships/at/peraton/) | Social Media & Marketing Analyst Intern | San Diego, CA |  | Nov 5, 2026 | [Apply](https://careers-peraton.icims.com/jobs/171546/job?mobile=true&needsRedirect=false) |
 | [Molina Healthcare](https://internscout.org/internships/at/molina-healthcare/) | Healthcare Growth & Community Engagement Internship (Nebraska Health Plan) – Summer 2027 (Undergraduate) | NE |  | Nov 4, 2026 | [Apply](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040148) |
 | Prologis | IT Customer Experience Technologies Intern | Denver, CO |  | Nov 4, 2026 | [Apply](https://go.vansh.nyc/1gs) |
-| Tria Federal | Growth Operations Intern | Arlington County, Arlington, VA |  | Nov 2, 2026 | [Apply](https://triafed.com/jobs/?gh_jid=5470246008) |
+| Tria Federal | Summer Internship Program - Growth Operations | Arlington, VA +1 |  | Nov 2, 2026 | [Apply](https://triafed.com/jobs/?gh_jid=5470246008) |
 | [NVIDIA](https://internscout.org/internships/at/nvidia/) | Enterprise Platform Technical Marketing Engineer Intern | Santa Clara, CA |  | Oct 31, 2026 | [Apply](https://go.vansh.nyc/12a) |
 | Tria Federal | Summer Internship Program - Marketing | Arlington, VA |  | Oct 30, 2026 | [Apply](https://triafed.com/jobs/?gh_jid=5468400008) |
 | OTTO Engineering | Embedded Software Intern, Communications | Carpentersville, IL |  | Oct 30, 2026 | [Apply](https://go.vansh.nyc/122) |
-| [Boston Scientific](https://internscout.org/internships/at/boston-scientific/) | MBA Marketing Internship Summer 2027 (Minnesota)) | Arden Hills, MN |  | Oct 24, 2026 | [Apply](https://bostonscientific.eightfold.ai/careers/job/563602813832514) |
 | [Legrand](https://internscout.org/internships/at/legrand/) | Product Marketing Intern (Summer 2027) | West Hartford, CT |  | Oct 23, 2026 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1640) |
 | [Ursa Major](https://internscout.org/internships/at/ursa-major/) | 2027 Summer Marketing & Communications Intern | Berthoud, Colorado | \$30.00/hour | Oct 19, 2026 | [Apply](https://ursamajor.com/careers/?gh_jid=4744833005) |
 | [TikTok](https://internscout.org/internships/at/tiktok/) | Machine Learning Engineer Intern - E-Commerce User Growth | Seattle, WA |  | Oct 14, 2026 | [Apply](https://lifeattiktok.com/search/7694357619162532149) |
