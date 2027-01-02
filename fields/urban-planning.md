@@ -1,16 +1,16 @@
 # Urban Planning: Summer 2027 Internships
 
-51 open Summer 2027 urban planning roles, newest first (all 51). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 83 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
+51 open Summer 2027 urban planning roles, newest first (all 51). **Updated January 2, 2027.** [Back to every major](../README.md) · [See all 82 urban planning internships on InternScout](https://internscout.org/internships/urban-planning/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [OATEY](https://internscout.org/internships/at/oatey/) | Supply Chain, Demand Planning Intern | Cleveland, OH (Headquarters) | \$20.00 | Dec 31, 2026 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Cleveland-OH-Headquarters/Supply-Chain-Intern_R7188) |
+| [Tepa](https://internscout.org/internships/at/tepa/) | Environmental GIS Intern - Summer 2027 | Denver, CO | \$21.00- \$25.00/HR | Dec 31, 2026 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-GIS-Intern---Summer-2027_R-00277) |
 | [Dalio Family Office](https://internscout.org/internships/at/dalio-family-office/) | Global Strategic Planning Intern - Summer 2027 | Westport, CT | \$20/hr | Dec 30, 2026 | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6308074004) |
 | [DC Water](https://internscout.org/internships/at/dc-water/) | Engineering and Technical Services Planning Intern | Washington, DC |  | Dec 30, 2026 | [Apply](https://go.vansh.nyc/2cZ) |
-| [OATEY](https://internscout.org/internships/at/oatey/) | Supply Chain, Demand Planning Intern | Cleveland, OH (Headquarters) | \$20.00 | Dec 30, 2026 | [Apply](https://wd5.myworkdaysite.com/recruiting/oatey/Oatey_External_/job/Cleveland-OH-Headquarters/Supply-Chain-Intern_R7188) |
 | [DC Water](https://internscout.org/internships/at/dc-water/) | 805000-089:Summer Intern, GIS | Washington, DC |  | Dec 30, 2026 | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394) |
-| [Tepa](https://internscout.org/internships/at/tepa/) | Environmental GIS Intern - Summer 2027 | Denver, CO | \$21.00- \$25.00/HR | Dec 30, 2026 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-GIS-Intern---Summer-2027_R-00277) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Field Biologist and GIS Mapping Intern | Wake County, NC | Paid | Dec 30, 2026 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Field-Biologist-and-GIS-Mapping-Intern_JR-129879) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Internship - Community Development (Summer 2027) | Minneapolis, MN +1 |  | Dec 29, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008526) |
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Field Biologist and GIS Mapping Intern | Wake County, NC | Paid | Dec 29, 2026 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Field-Biologist-and-GIS-Mapping-Intern_JR-129879) |
 | WEC Energy Group | GIS and Survey Mapping Intern | Green Bay, WI |  | Dec 28, 2026 | [Apply](https://careers.wecenergygroup.com/job/Green-Bay-Intern-GIS-and-Survey-Mapping-WI-54307-9001/1461432500/?ats=successfactors) |
 | Interfor | GIS Intern | Castlegar, BC, Canada +1 |  | Dec 26, 2026 | [Apply](https://interfor.csod.com/ux/ats/careersite/5/requisition/10758/application?c=interfor) |
 | Aecon Group | GIS Analyst Co-op | Toronto, ON, Canada |  | Dec 26, 2026 | [Apply](https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors) |
@@ -21,7 +21,7 @@
 | [Stantec](https://internscout.org/internships/at/stantec/) | Transportation Planning Intern/Co-op - Infrastructure (Summer 2027) | Boston, MA |  | Dec 22, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009441) |
 | City of Mountain View | Information Technology Intern - GIS | Mountain View, CA |  | Dec 21, 2026 | [Apply](https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0) |
 | [Chicago Transit Authority](https://internscout.org/internships/at/chicago-transit-authority/) | Transportation Planning Analytics Intern | Chicago, IL |  | Dec 19, 2026 | [Apply](https://go.vansh.nyc/26r) |
-| VELCO | Intern - GIS | Rutland, VT | \$15.00 - \$18.50 | Dec 17, 2026 | [Apply](https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77) |
+| VELCO | Intern - GIS | Rutland, VT | \$15.00 - \$18.50 | Dec 18, 2026 | [Apply](https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77) |
 | CoServ | GIS Real Estate Intern | Corinth, TX |  | Dec 16, 2026 | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd) |
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Pipeline & Portfolio Market Planning Intern | Redwood City, California, United States | \$27/hr | Dec 15, 2026 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290436004) |
 | [City of Woodstock](https://internscout.org/internships/at/city-of-woodstock/) | GIS Co-op Student (up to 2 vacancies) | Woodstock, ON, Canada | \$20.16/hour | Dec 14, 2026 | [Apply](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies) |
@@ -36,7 +36,6 @@
 | [Langan Engineering & Environmental Services](https://internscout.org/internships/at/langan-engineering-environmental-services/) | GIS Intern Co-op - GIS | Charlotte, NC |  | Dec 2, 2026 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009) |
 | City of Saint Paul | GIS Engineering Intern | St Paul, MN |  | Dec 2, 2026 | [Apply](https://www.governmentjobs.com/careers/stpaul/jobs/5563764-0) |
 | [Stantec](https://internscout.org/internships/at/stantec/) | Civil Engineering Intern - Community Development (Summer 2027) | Honolulu, HI |  | Dec 2, 2026 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009068) |
-| [Norfolk County](https://internscout.org/internships/at/norfolk-county/) | GIS / Engineering Drainage Summer Student (SS.27.27) | Simcoe, Ontario, Canada | \$19.75 per hour | Dec 1, 2026 | [Apply](https://apply.workable.com/j/23EA2FF50F/apply) |
 | [Norfolk County](https://internscout.org/internships/at/norfolk-county/) | GIS Summer Student (SS.27.08) | Simcoe, Ontario, Canada | \$19.75 per hour | Dec 1, 2026 | [Apply](https://apply.workable.com/j/7187AA1724/apply) |
 | [Fortive](https://internscout.org/internships/at/fortive/) | Materials Planning Intern | Everett, WA |  | Nov 30, 2026 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11036) |
 | TRC Companies | GIS Intern | Seattle, WA +5 |  | Nov 11, 2026 | [Apply](https://go.vansh.nyc/23h) |
@@ -52,7 +51,8 @@
 | HNTB | GIS Intern | Nashville, TN |  | Sep 11, 2026 | [Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Nashville-TN-City-Center/GIS-Intern---Summer-2027_R-31562) |
 | Southern Star Central Gas Pipeline | GIS Analyst Intern | Owensboro, KY |  | Sep 1, 2026 | [Apply](https://careers-sscgp.icims.com/jobs/3036/job?mobile=true&needsRedirect=false) |
 | [Elk Valley Resources](https://internscout.org/internships/at/elk-valley-resources/) | May 2027 Geographic Information Systems (GIS) Co-op | Calgary, AB +1 |  | Aug 26, 2026 | [Apply](https://jobs.lever.co/evr/5e458beb-48ae-4035-b9d2-684047241896/apply) |
-| [Esri](https://internscout.org/internships/at/esri/) | GIS Engineering Internship | Redlands, CA | Paid | Aug 25, 2026 | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217904007) |
+| [Esri](https://internscout.org/internships/at/esri/) | GIS Engineer Intern | Redlands, CA |  | Aug 25, 2026 | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217904007) |
+| [Norfolk County](https://internscout.org/internships/at/norfolk-county/) | GIS / Engineering Drainage Summer Student (SS.27.27) | Simcoe, ON | \$19.75 per hour | Jan 1 | [Apply](https://apply.workable.com/norfolk-county/j/23EA2FF50F/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Construction Financial Planning Intern | Portland, Oregon | \$26/hr | Dec 5, 2026 | [Apply](https://jobs.jobvite.com/mckinstry/job/o8JaBfwm/apply) |
 | [IMEG](https://internscout.org/internships/at/imeg/) | Planning Intern \| Fort Lauderdale, FL | Fort Lauderdale, FL | Paid | Sep 18, 2026 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Fort-Lauderdale-FL/Planning-Intern---Fort-Lauderdale--FL_R-16509) |
 

@@ -1,10 +1,10 @@
 # Architecture: Summer 2027 Internships
 
-58 open Summer 2027 architecture roles, newest first (all 58). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 105 architecture internships on InternScout](https://internscout.org/internships/architecture/)
+58 open Summer 2027 architecture roles, newest first (all 58). **Updated January 2, 2027.** [Back to every major](../README.md) · [See all 102 architecture internships on InternScout](https://internscout.org/internships/architecture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Thomas Day Architecture Story Map Intern | Caswell County, NC | Paid | Dec 29, 2026 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Caswell-County-NC/Thomas-Day-Architecture-Story-Map-Intern_JR-129866) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Thomas Day Architecture Story Map Intern | Caswell County, NC | Paid | Dec 30, 2026 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Caswell-County-NC/Thomas-Day-Architecture-Story-Map-Intern_JR-129866) |
 | [MIT Lincoln Laboratory](https://internscout.org/internships/at/mit-lincoln-laboratory/) | Summer Research Program Intern - Systems & Architectures, Group | Lexington, MA |  | Dec 26, 2026 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Systems-&-Architectures-%28Group-03-31%29-MA-02420/1434252800/?ats=successfactors) |
 | [IBM](https://internscout.org/internships/at/ibm/) | Microarchitecture / Software Intern - AI Accelerators Research | Yorktown Heights, NY |  | Dec 25, 2026 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416) |
 | Connor, Clark & Lunn Financial Group | Investment Data Architecture Intern | Vancouver, BC, Canada |  | Dec 23, 2026 | [Apply](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) |

@@ -1,6 +1,6 @@
 # Publishing: Summer 2027 Internships
 
-8 open Summer 2027 publishing roles, newest first (all 8). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 20 publishing internships on InternScout](https://internscout.org/internships/publishing/)
+7 open Summer 2027 publishing roles, newest first (all 7). **Updated January 2, 2027.** [Back to every major](../README.md) · [See all 13 publishing internships on InternScout](https://internscout.org/internships/publishing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -11,7 +11,6 @@
 | [Sourcebooks](https://internscout.org/internships/at/sourcebooks/) | Summer Intern – Stonefruit/Kwame Alexander Editorial | New York, NY | \$20/hour | Dec 4, 2026 | [Apply](https://sourcebooks.applytojob.com/apply/4wgm93JAy7/Summer-Intern-StonefruitKwame-Alexander-Editorial) |
 | [Emerson Collective](https://internscout.org/internships/at/emerson-collective/) | Summer Intern, Philanthropy: Bookstore & Book Access | Palo Alto, CA +1 | Paid | Dec 2, 2026 | [Apply](https://jobs.lever.co/emersoncollective/1159c957-99bb-4c63-8c29-2d8e9f3c8725/apply) |
 | [Sony Music](https://internscout.org/internships/at/sony-music/) | Summer 2027 Essential Worship/Music Publishing (Creative or Publishing Admin) Internship, Nashville, TN - Onsite | United States, Tennessee, Nashville | Paid | Dec 1, 2026 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966008002) |
-| [Sourcebooks](https://internscout.org/internships/at/sourcebooks/) | Summer Editorial Intern – Discover & Shape New Books | New York, NY |  | Dec 31, 2026 | [Apply](https://www.jobleads.com/us/job/summer-editorial-intern-discover-shape-new-books--new-york--eb24c4b6ca24ead45c4f74abc54eef474?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

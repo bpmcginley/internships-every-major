@@ -1,10 +1,10 @@
 # Agriculture: Summer 2027 Internships
 
-7 open Summer 2027 agriculture roles, newest first (all 7). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 32 agriculture internships on InternScout](https://internscout.org/internships/agriculture/)
+7 open Summer 2027 agriculture roles, newest first (all 7). **Updated January 2, 2027.** [Back to every major](../README.md) · [See all 29 agriculture internships on InternScout](https://internscout.org/internships/agriculture/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Archaeological Conservation Intern | Pitt County, NC | Paid | Dec 29, 2026 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Pitt-County-NC/Archaeological-Conservation-Intern_JR-129873) |
+| [State of North Carolina](https://internscout.org/internships/at/state-of-north-carolina/) | Archaeological Conservation Intern | Pitt County, NC | Paid | Dec 30, 2026 | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Pitt-County-NC/Archaeological-Conservation-Intern_JR-129873) |
 | Province of Nova Scotia | Summer Students, Forestry | TRURO, NS, Canada | \$19.41 - \$26.03 Hour | Dec 18, 2026 | [Apply](https://jobs.novascotia.ca/job/TRURO-Summer-Students%2C-Forestry-NS-B2N-0G9/609132117/) |
 | [Norfolk County](https://internscout.org/internships/at/norfolk-county/) | Forestry Crew Leader Summer Student (SS.27.12) | Simcoe, Ontario, Canada | \$19.75 per hour | Dec 1, 2026 | [Apply](https://apply.workable.com/j/0D86DFB57E/apply) |
 | [Norfolk County](https://internscout.org/internships/at/norfolk-county/) | Forestry Crew Member Summer Student (SS.27.13) | Simcoe, Ontario, Canada | \$18.85 per hour | Dec 1, 2026 | [Apply](https://apply.workable.com/j/CBDC0A04A2/apply) |

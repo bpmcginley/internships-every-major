@@ -1,6 +1,6 @@
 # Journalism: Summer 2027 Internships
 
-11 open Summer 2027 journalism roles, newest first (all 11). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 53 journalism internships on InternScout](https://internscout.org/internships/journalism/)
+10 open Summer 2027 journalism roles, newest first (all 10). **Updated January 2, 2027.** [Back to every major](../README.md) · [See all 46 journalism internships on InternScout](https://internscout.org/internships/journalism/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -14,7 +14,6 @@
 | [Hearst](https://internscout.org/internships/at/hearst/) | Local News Intern - Summer 2027 | Dallas, TX, United States |  | Oct 26, 2026 | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4466388009) |
 | [Hearst](https://internscout.org/internships/at/hearst/) | Breaking News Intern | Houston, TX |  | Sep 23, 2026 | [Apply](https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2027540) |
 | [Hearst](https://internscout.org/internships/at/hearst/) | Local News Intern - Summer 2027 | Dallas, TX |  | Sep 23, 2026 | [Apply](https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2027548) |
-| [Sourcebooks](https://internscout.org/internships/at/sourcebooks/) | Summer Editorial Intern – Discover & Shape New Books | New York, NY |  | Dec 31, 2026 | [Apply](https://www.jobleads.com/us/job/summer-editorial-intern-discover-shape-new-books--new-york--eb24c4b6ca24ead45c4f74abc54eef474?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 
 Every Apply link goes to the employer's own posting; always check it there before applying. [Report a bad listing](https://github.com/bpmcginley/internships-every-major/issues/new). Not affiliated with UMass Amherst, or with any employer listed.
 

@@ -1,6 +1,6 @@
 # Accounting: Summer 2027 Internships
 
-66 open Summer 2027 accounting roles, newest first (all 66). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 189 accounting internships on InternScout](https://internscout.org/internships/accounting/)
+67 open Summer 2027 accounting roles, newest first (all 67). **Updated January 2, 2027.** [Back to every major](../README.md) · [See all 187 accounting internships on InternScout](https://internscout.org/internships/accounting/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -26,11 +26,12 @@
 | [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | San Francisco - Tax JD - Intern - Summer 2027 | CA-San Francisco |  | Dec 7, 2026 | [Apply](https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/CA-San-Francisco/San-Francisco---Tax-JD---Intern---Summer-2027_6122616EIB-1) |
 | [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | Sacramento - Tax JD - Intern - Summer 2027 | CA-Sacramento |  | Dec 7, 2026 | [Apply](https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/CA-Sacramento/Sacramento---Tax-JD---Intern---Summer-2027_6122615EIB-1) |
 | [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | Los Angeles - Tax JD - Intern - Summer 2027 | CA-Los Angeles |  | Dec 7, 2026 | [Apply](https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/CA-Los-Angeles/Los-Angeles---Tax-JD---Intern---Summer-2027_6122610EIB-1) |
+| [Marmon Holdings](https://internscout.org/internships/at/marmon-holdings/) | Finance and Accounting Intern | Hartselle, AL | \$20-\$24/hr | Dec 5, 2026 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Hartselle-AL/Finance-and-Accounting-Intern_JR0000047391) |
+| [Xometry](https://internscout.org/internships/at/xometry/) | SEC Reporting & Technical Accounting Intern | North Bethesda, MD | \$22.00 per hour | Dec 4, 2026 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317427007) |
 | [Illinois Housing Development Authority](https://internscout.org/internships/at/illinois-housing-development-authority/) | Internal Audit Intern | Chicago, IL | \$18.00–\$20.00 per hour | Dec 4, 2026 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&ccId=19000101_000001&jobId=526653&lang=en_US) |
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, Revenue Accounting (PCL) | Fort Lauderdale, FL | Paid | Dec 3, 2026 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14464) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Accounting Intern | Minneapolis, Minnesota | \$24/hr | Dec 2, 2026 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4528752009) |
 | [PricewaterhouseCoopers (PwC)](https://internscout.org/internships/at/pricewaterhousecoopers-pwc/) | Data Engineering Intern, State and Local Tax (SALT) | Rosemont, IL +5 |  | Dec 1, 2026 | [Apply](https://go.vansh.nyc/1NH) |
-| [Robinhood](https://internscout.org/internships/at/robinhood/) | Internal Audit Intern (Summer 2027) | Chicago, IL +1 |  | Dec 1, 2026 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547) |
 | [Airbnb](https://internscout.org/internships/at/airbnb/) | Legal Intern, Tax | United States | \$48.00 per hour | Dec 1, 2026 | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
 | [Bank of Montreal](https://internscout.org/internships/at/bank-of-montreal/) | Data Science Analyst Co-op, Audit AI & Analytics | Toronto, Canada |  | Nov 30, 2026 | [Apply](https://go.vansh.nyc/1N4) |
 | [OpenSesame](https://internscout.org/internships/at/opensesame/) | Accounting & Finance Internship - Summer 2027 | Remote | Paid | Nov 25, 2026 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418223?gh_jid=8418223) |

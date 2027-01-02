@@ -1,6 +1,6 @@
 # Government and Public Policy: Summer 2027 Internships
 
-56 open Summer 2027 government and public policy roles, newest first (all 56). **Updated January 1, 2027.** [Back to every major](../README.md) · [See all 203 government and public policy internships on InternScout](https://internscout.org/internships/government/)
+55 open Summer 2027 government and public policy roles, newest first (all 55). **Updated January 2, 2027.** [Back to every major](../README.md) · [See all 202 government and public policy internships on InternScout](https://internscout.org/internships/government/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -35,7 +35,6 @@
 | Bronx District Attorney | Law School Summer (1L) Intern 2027 | New York, NY | \$25 - \$25 Hour | Dec 7, 2026 | [Apply](https://cityjobs.nyc.gov/job/814543) |
 | [Illinois Housing Development Authority](https://internscout.org/internships/at/illinois-housing-development-authority/) | The Bill Pluta Policy & Research Internship | Chicago, IL | \$20.00 per hour | Dec 4, 2026 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&ccId=19000101_000001&jobId=526654&lang=en_US) |
 | Palantir | Forward Deployed Software Engineer Intern, US Government | Washington, DC |  | Dec 3, 2026 | [Apply](https://go.vansh.nyc/1PQ) |
-| [Robinhood](https://internscout.org/internships/at/robinhood/) | Government Affairs Intern (Summer 2027) | Washington, DC |  | Dec 1, 2026 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762) |
 | [Norfolk County](https://internscout.org/internships/at/norfolk-county/) | Legislative Services Summer Student (SS.27.06) (2) | Simcoe, Ontario, Canada | \$19.75 per hour | Dec 1, 2026 | [Apply](https://apply.workable.com/j/40D1B37186/apply) |
 | Arkbluecross | Federal Employee Program Developer Intern | Little Rock, AR |  | Nov 30, 2026 | [Apply](https://go.vansh.nyc/1Mx) |
 | Dept Of Design & Construction | College Aide | New York, NY | \$17.5 - \$20.3 Hour | Nov 27, 2026 | [Apply](https://cityjobs.nyc.gov/job/811650) |
