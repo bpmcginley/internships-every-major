@@ -6,7 +6,7 @@
 |---|---|---|---|---|---|
 | StataCorp | Statistics Intern | College Station, TX |  | Dec 26, 2026 | [Apply](https://stata.clearcompany.com/careers/jobs/9cf06e6c-aac1-5416-38fc-fce92ae5cee0/apply) |
 | [Ayar Labs](https://internscout.org/internships/at/ayar-labs/) | Optical Packaging Intern - Optical Validation & Statistical Analysis | San Jose, CA |  | Dec 26, 2026 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a78859fa1ccddd201a1d5f1ce793685) |
-| [Willis Re](https://internscout.org/internships/at/willis-re/) | Intern - Actuarial | New York, US | \$25 per hour | Dec 22, 2026 | [Apply](https://willisre.wd107.myworkdayjobs.com/careers/job/New-York-US/Intern---Actuarial_JR311) |
+| [Willis Re](https://internscout.org/internships/at/willis-re/) | Intern - Actuarial | New York, US | \$25 per hour | Dec 21, 2026 | [Apply](https://willisre.wd107.myworkdayjobs.com/careers/job/New-York-US/Intern---Actuarial_JR311) |
 | Alexion | Statistical Programming Intern | Boston, MA |  | Dec 16, 2026 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761) |
 | [Corcept Therapeutics](https://internscout.org/internships/at/corcept-therapeutics/) | Biostatistics Intern | Redwood City, CA |  | Dec 15, 2026 | [Apply](https://go.vansh.nyc/22v) |
 | [The State Bar of California](https://internscout.org/internships/at/the-state-bar-of-california/) | Summer Internship in the Office of Research & Statistics | San Francisco, CA +1 |  | Dec 14, 2026 | [Apply](https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21159) |

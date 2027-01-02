@@ -1,11 +1,10 @@
 # Nonprofit: Summer 2027 Internships
 
-19 open Summer 2027 nonprofit roles, newest first (all 19). **Updated January 2, 2027.** [Back to every major](../README.md) · [See all 52 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
+18 open Summer 2027 nonprofit roles, newest first (all 18). **Updated January 2, 2027.** [Back to every major](../README.md) · [See all 51 nonprofit internships on InternScout](https://internscout.org/internships/nonprofit/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
 | [Dalio Family Office](https://internscout.org/internships/at/dalio-family-office/) | Philanthropies Programs and Operations Intern - Summer 2027 | Westport, CT | \$20/Hour | Dec 30, 2026 | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307423004) |
-| [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Community Impact | Baltimore, MD |  | Dec 24, 2026 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Community-Impact-MD-21230/1434384000/) |
 | [Milwaukee Bucks](https://internscout.org/internships/at/milwaukee-bucks/) | Community Engagement Intern | Milwaukee, WI |  | Dec 19, 2026 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&ccId=19000101_000001&jobId=575723&lang=en_US) |
 | [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Innovation, Sustainability, and Social Impact | Los Angeles CA +2 | \$25.00 | Dec 18, 2026 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5/application) |
 | [Southern Poverty Law Center](https://internscout.org/internships/at/southern-poverty-law-center/) | Intern, State Community Organizer, Georgia State Office (Summer 2027) | Atlanta, GA | \$18.40 per hour | Dec 18, 2026 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8994266002) |

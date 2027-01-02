@@ -1,6 +1,6 @@
 # Marketing: Summer 2027 Internships
 
-162 open Summer 2027 marketing roles, newest first (all 162). **Updated January 2, 2027.** [Back to every major](../README.md) · [See all 420 marketing internships on InternScout](https://internscout.org/internships/marketing/)
+162 open Summer 2027 marketing roles, newest first (all 162). **Updated January 2, 2027.** [Back to every major](../README.md) · [See all 422 marketing internships on InternScout](https://internscout.org/internships/marketing/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -37,8 +37,9 @@
 | [Hudson Pacific Properties](https://internscout.org/internships/at/hudson-pacific-properties/) | 2027 NextGen Summer Internship - Marketing and Communications | Los Angeles CA +1 | \$25.00 | Dec 18, 2026 | [Apply](https://jobs.ashbyhq.com/hudson-pacific-properties/57190e57-9c97-42bc-8787-08e872fb95dd/application) |
 | [Corsair](https://internscout.org/internships/at/corsair/) | AI Marketing Technology Intern | Milpitas, CA |  | Dec 18, 2026 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) |
 | Whisker | Consumer Insights Intern | Auburn Hills, MI |  | Dec 17, 2026 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) |
-| Prophet | Software Engineer Intern — AI Foundry & Digital Growth | New York +2 | \$1610/week | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/prophet/jobs/4765482005) |
+| Prophet | Software Engineer Intern, AI Foundry & Digital Growth | New York, NY |  | Dec 17, 2026 | [Apply](https://go.vansh.nyc/244) |
 | [Arcesium](https://internscout.org/internships/at/arcesium/) | Corporate Marketing Intern | New York | \$5,500 | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/arcesiumllc/jobs/5326014007) |
+| Equitable Holdings | Marketing Insights & Analytics Intern | NYC |  | Dec 17, 2026 | [Apply](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ) |
 | CSAA Insurance Group | Marketing & Customer Experience Intern | Illinois - Home Teleworkers | \$29.00 | Dec 17, 2026 | [Apply](https://aaaie.wd1.myworkdayjobs.com/CSAACareers2/job/Illinois---Home-Teleworkers/Marketing---Customer-Experience-Intern_R7990) |
 | Forterra | 2027 Intern - Growth | Arlington, VA | \$8,000/month | Dec 17, 2026 | [Apply](https://ats.rippling.com/forterra/jobs/890061e7-3f20-4b67-9a7c-a795ca1bf3f4) |
 | Red Bull | Data Analytics & CRM Intern | Harrison, NJ |  | Dec 16, 2026 | [Apply](https://go.vansh.nyc/230) |
@@ -59,15 +60,15 @@
 | [Huntington Ingalls Industries](https://internscout.org/internships/at/huntington-ingalls-industries/) | 2027 College Summer Intern - Communications | Pascagoula, Mississippi |  | Dec 11, 2026 | [Apply](https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-COMMUNICATIONS-Miss/1430056000/) |
 | [Planet](https://internscout.org/internships/at/planet/) | Intern, Content Marketing (Customer Storytelling) | San Francisco, CA | Paid | Dec 10, 2026 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460727) |
 | Zebra Technologies | 2027 Summer Internship (US) - Solutions Marketing, LATAM | Lincolnshire, Illinois | \$25.50/hour | Dec 10, 2026 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Solutions-Marketing--LATAM_JR103618) |
-| Lansing Board of Water & Light | Intern, Public Relations & Mktg. | Lansing, MI | \$23.00 - \$23.00 | Dec 10, 2026 | [Apply](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--Photographer_JR100494) |
 | [Lunar Outpost](https://internscout.org/internships/at/lunar-outpost/) | Marketing Intern - Summer 2027 | Golden, Colorado |  | Dec 10, 2026 | [Apply](https://lunaroutpost.bamboohr.com/careers/421) |
 | Zebra Technologies | 2027 Summer Internship (US) - Channel Communications | Lincolnshire, Illinois | \$25.50-\$32.00/hour | Dec 9, 2026 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Channel-Communications_JR103614) |
 | [Firefly Aerospace](https://internscout.org/internships/at/firefly-aerospace/) | Internship - Marketing - Summer 2027 | Cedar Park, TX |  | Dec 9, 2026 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Marketing---Summer-2027_JR100534) |
+| Lansing Board of Water & Light | Intern, Public Relations & Mktg. | Lansing, MI | \$23.00 - \$23.00 | Dec 9, 2026 | [Apply](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--Photographer_JR100494) |
 | [Paccar](https://internscout.org/internships/at/paccar/) | Product & Market Intelligence Intern | Renton, WA |  | Dec 8, 2026 | [Apply](https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors) |
 | [Tactile Medical](https://internscout.org/internships/at/tactile-medical/) | Product Marketing Intern | Minneapolis, Minnesota | \$24/hr | Dec 8, 2026 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4539604009) |
 | [Investment Company Institute](https://internscout.org/internships/at/investment-company-institute/) | Strategic Communications Intern Summer 2027 | Washington, DC |  | Dec 8, 2026 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&ccId=19000101_000001&jobId=560677&lang=en_US) |
 | Iridium Communications | Product Management (Sales & Marketing) Intern | McLean, VA |  | Dec 7, 2026 | [Apply](https://go.vansh.nyc/1Uh) |
-| [Xometry](https://internscout.org/internships/at/xometry/) | Marketing Analytics Intern | North Bethesda, MD +1 | \$22.00 per hour | Dec 4, 2026 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
+| [Xometry](https://internscout.org/internships/at/xometry/) | Marketing Analytics Intern | Lexington, KY +1 |  | Dec 4, 2026 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
 | [Sourcebooks](https://internscout.org/internships/at/sourcebooks/) | Summer Intern - Library Marketing (Naperville, IL) | Naperville, IL | \$17/hour | Dec 4, 2026 | [Apply](https://sourcebooks.applytojob.com/apply/SXTrhKwcOh/Summer-Intern-Library-Marketing-Naperville-IL) |
 | [Sourcebooks](https://internscout.org/internships/at/sourcebooks/) | Summer Intern - Digital & Audience Marketing (New York) | New York, NY | \$20/hour | Dec 4, 2026 | [Apply](https://sourcebooks.applytojob.com/apply/zxuP4CPxWz/Summer-Intern-Digital-Audience-Marketing-New-York) |
 | [Sourcebooks](https://internscout.org/internships/at/sourcebooks/) | Summer Intern – Adult Nonfiction Marketing & Publicity (Naperville, IL) | Naperville, IL | \$17/hour | Dec 4, 2026 | [Apply](https://sourcebooks.applytojob.com/apply/oe339ZWzdB/Summer-Intern-Adult-Nonfiction-Marketing-Publicity-Naperville-IL) |
@@ -158,7 +159,6 @@
 | [State of Nebraska](https://internscout.org/internships/at/state-of-nebraska/) | Marketing Internship (Summer 2027) | Lincoln, NE | \$15.000 | Dec 21, 2026 | [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Marketing-Internship--Summer-2027-_JR2026-00030323) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Growth Marketing Intern | Chelmsford, Massachusetts | \$24.00 - \$33.00 per hour | Dec 18, 2026 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/o7uaBfw6/apply) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Marketing Data Intern | Campbell, California +1 | Paid | Dec 18, 2026 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW/apply) |
-| Equitable Holdings | 2027 Summer Intern - Marketing Insights & Analytics | New York, NY +1 | \$23/hour | Dec 17, 2026 | [Apply](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Corporate Marketing Intern | Campbell, California | \$25.00 - \$36.00 per hour | Dec 17, 2026 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/oW27Afwp/apply) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Creative Marketing Intern | Campbell, California | \$25.00 - \$36.00 per hour | Dec 17, 2026 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ovh7Afwd/apply) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Partner Marketing Intern | Chelmsford, Massachusetts | \$24 - \$33 per hour | Dec 17, 2026 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/oH27Afwa/apply) |

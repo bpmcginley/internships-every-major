@@ -1,14 +1,16 @@
 # Sales: Summer 2027 Internships
 
-123 open Summer 2027 sales roles, newest first (all 123). **Updated January 2, 2027.** [Back to every major](../README.md) · [See all 242 sales internships on InternScout](https://internscout.org/internships/sales/)
+124 open Summer 2027 sales roles, newest first (all 124). **Updated January 2, 2027.** [Back to every major](../README.md) · [See all 243 sales internships on InternScout](https://internscout.org/internships/sales/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| [Textron](https://internscout.org/internships/at/textron/) | Data Analyst Intern, Sales | Wichita, KS |  | Jan 1 | [Apply](https://go.vansh.nyc/2ed) |
 | [Textron](https://internscout.org/internships/at/textron/) | 2027 Summer High School Intern - Finance & Sales (Mesa, AZ) | Mesa, Arizona | Paid | Jan 1 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346571) |
 | [Evolve Technology](https://internscout.org/internships/at/evolve-technology/) | Business Development Intern (Summer 27) | Waltham, Massachusetts | \$20–\$27/hr | Dec 31, 2026 | [Apply](https://apply.workable.com/j/70DFB93111/apply) |
 | [Nucor](https://internscout.org/internships/at/nucor/) | Sales & Business Development Intern (Summer 2027) | Kansas City, KS | Paid | Dec 30, 2026 | [Apply](https://jobs.nucor.com/job/Kansas-City-Sales-&-Business-Development-Intern-%28Summer-2027%29-KS-64118/1454926400/) |
 | [Hershey](https://internscout.org/internships/at/hershey/) | Intern Sales Strategy & Planning (Summer 2027) | Hershey, PA |  | Dec 29, 2026 | [Apply](https://careers.thehersheycompany.com/job/Hershey-Intern-Sales-Strategy-&-Planning-%28Summer-2027%29-PA-17033/1454494400/) |
 | Codal | Sales Intern - Summer 2027 Internship | Chicago, IL | Paid | Dec 28, 2026 | [Apply](http://codal.jobs?gh_jid=5520835008) |
+| [Symbotic](https://internscout.org/internships/at/symbotic/) | Intern- Customer Success | USA Wilmington, MA - HQ +1 | \$25.00 - \$32.45 | Dec 28, 2026 | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234) |
 | [Beech-Nut Nutrition Company](https://internscout.org/internships/at/beech-nut-nutrition-company/) | Category and Business Analytics Intern - Sales | New Jersey +1 |  | Dec 27, 2026 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1) |
 | ASICS | Sales AI and Analytics Intern | Irvine, CA |  | Dec 24, 2026 | [Apply](https://go.vansh.nyc/29A) |
 | [Under Armour](https://internscout.org/internships/at/under-armour/) | 2027 Summer Internship, Team Sports/Sales | Baltimore, MD |  | Dec 24, 2026 | [Apply](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Team-SportsSales-MD-21230/1434355500/) |
@@ -18,6 +20,7 @@
 | [Element Biosciences](https://internscout.org/internships/at/element-biosciences/) | Sales Operations Intern | San Diego - Headquarters, CA | \$25 - 40/hr | Dec 21, 2026 | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293636004) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | 2027 Management and Sales Summer Internship (Hawaii) | Honolulu, HI |  | Dec 21, 2026 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631865) |
 | [Milwaukee Bucks](https://internscout.org/internships/at/milwaukee-bucks/) | Business Development Intern | Milwaukee, WI |  | Dec 19, 2026 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&ccId=19000101_000001&jobId=575736&lang=en_US) |
+| Galderma | Sales Capabilities Data Analyst Intern | Boston, MA |  | Dec 18, 2026 | [Apply](https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1) |
 | [Element Biosciences](https://internscout.org/internships/at/element-biosciences/) | Inside Sales Intern | San Diego - Headquarters, CA | \$25 - 40/hr | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293630004) |
 | [InterSystems](https://internscout.org/internships/at/intersystems/) | Sales Operations Intern | Boston, MA |  | Dec 17, 2026 | [Apply](https://job-boards.greenhouse.io/intersystems/jobs/8237330003) |
 | Hudl | Sales Intern | Lincoln, NE, United States | \$15.26 | Dec 16, 2026 | [Apply](https://job-boards.greenhouse.io/hudl/jobs/8487381) |
@@ -67,7 +70,6 @@
 | ParetoHealth | Sales Associate Summer Intern | Philadelphia, Pennsylvania, United States |  | Nov 2, 2026 | [Apply](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725332006) |
 | KnowBe4 | Sales Development Representative Summer Internship (Hybrid) | Clearwater, FL | Paid | Nov 1, 2026 | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8919154002) |
 | KnowBe4 | Sales Development Representative Summer Internship (Hybrid) | Arlington, Virginia | Paid | Nov 1, 2026 | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8919174002) |
-| [Symbotic](https://internscout.org/internships/at/symbotic/) | Customer Success Intern | Wilmington, MA |  | Oct 30, 2026 | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234) |
 | Uline | Sales Analyst Intern | Waukegan, IL +4 |  | Oct 29, 2026 | [Apply](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Sales-Analyst-Internship---Summer-2027_R268774) |
 | [Sherwin-Williams](https://internscout.org/internships/at/sherwin-williams/) | Management and Sales Summer 2027 Internship (Arkansas District) | Little Rock, AR +2 |  | Oct 22, 2026 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2627296) |
 | [Datadog](https://internscout.org/internships/at/datadog/) | Sales Development Representative - Summer 2027 Graduates (Boston) | Boston, Massachusetts, USA | \$50,000 | Oct 20, 2026 | [Apply](https://careers.datadoghq.com/detail/8287316/?gh_jid=8287316) |
@@ -117,7 +119,6 @@
 | Octaura | Intern, Sales GTM | New York |  | Apr 2, 2025 | [Apply](https://job-boards.greenhouse.io/octaura/jobs/4687402007) |
 | [Marmon Holdings](https://internscout.org/internships/at/marmon-holdings/) | 2027 Summer Internship (Engineering, Marketing, Finance, Sales, IT, R&D, HR, Operations) | Milford, NH +1 | \$20 - \$27hr | Jan 2 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Milford-NH/XMLNAME-2027-Summer-Internship--Engineering--Marketing--Finance--Sales--IT--R-D--HR--Operations-_JR0000045839-1) |
 | PEAR Window Cleaning | University Summer Sales Rep (Summer 2027) | Vancouver, BC +2 | \$11,000 to \$45,000 | Jan 1 | [Apply](https://ca.indeed.com/viewjob?jk=b7c9ea8be140703a&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
-| Galderma | Intern: Sales Capabilities Data Analyst | Boston, MA | Paid | Dec 18, 2026 | [Apply](https://interninsider.me/internships/galderma/intern-sales-capabilities-data-analyst-2621efd9-2b81-4c7e-a8a3-ee8c8dbb6ae8?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Sales Renewals Intern | Campbell, California | \$25.00 - \$31.00 per hour | Dec 18, 2026 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ojq8Afwb/apply) |
 | [McKinstry](https://internscout.org/internships/at/mckinstry/) | Sales Excellence Intern | Dallas, Texas | \$26/hr | Dec 18, 2026 | [Apply](https://jobs.jobvite.com/mckinstry/job/ow82Afw0/apply) |
 | [Barracuda Networks](https://internscout.org/internships/at/barracuda-networks/) | Sales Enablement Intern | Alpharetta, Georgia |  | Dec 17, 2026 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/obt8Afw6/apply) |

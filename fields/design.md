@@ -1,6 +1,6 @@
 # Design: Summer 2027 Internships
 
-54 open Summer 2027 design roles, newest first (all 54). **Updated January 2, 2027.** [Back to every major](../README.md) · [See all 122 design internships on InternScout](https://internscout.org/internships/design/)
+54 open Summer 2027 design roles, newest first (all 54). **Updated January 2, 2027.** [Back to every major](../README.md) · [See all 121 design internships on InternScout](https://internscout.org/internships/design/)
 
 | Company | Role | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
@@ -23,8 +23,8 @@
 | [Formlabs](https://internscout.org/internships/at/formlabs/) | Industrial Design Intern (Summer 2027) | Somerville, MA |  | Dec 11, 2026 | [Apply](https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744) |
 | [Activision-Blizzard](https://internscout.org/internships/at/activision-blizzard/) | Summer Intern UI/UX Tech Design - UI/UX Tech Design | Middleton, WI |  | Dec 11, 2026 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072) |
 | [Zoox](https://internscout.org/internships/at/zoox/) | UX Researcher Intern, Rider Experience \[Summer 2027\] | Foster City, CA |  | Dec 8, 2026 | [Apply](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d/apply) |
-| [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | 2027 Summer Intern, Computational Designer, 3D Specialist | 201 Spear Street, San Francisco, CA, USA +2 | Paid | Dec 8, 2026 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002) |
-| [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | 2027 Summer Intern, Computational Designer | 201 Spear Street, San Francisco, CA, USA +2 | Paid | Dec 8, 2026 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002) |
+| [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | Computational Designer Intern - 3D Specialist | SF +1 |  | Dec 8, 2026 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002) |
+| [Samsung Research America](https://internscout.org/internships/at/samsung-research-america/) | Computational Designer Intern | SF +1 |  | Dec 8, 2026 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002) |
 | [Hyundai Motor Company](https://internscout.org/internships/at/hyundai-motor-company/) | UX Prototype Intern | Irvine, CA |  | Dec 2, 2026 | [Apply](https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-%28Internship-Summer-2027%29-CA-92618/1455403700/?ats=successfactors) |
 | [Microsoft](https://internscout.org/internships/at/microsoft/) | UX Engineer Intern | Redmond, WA |  | Dec 1, 2026 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557078228) |
 | [Carnival Corporation](https://internscout.org/internships/at/carnival-corporation/) | Intern, UX Design | Fort Lauderdale, FL | Paid | Nov 30, 2026 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14447) |
